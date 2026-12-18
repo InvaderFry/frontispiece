@@ -121,7 +121,7 @@ A theme biases the art draw (and optionally quotes) toward a tag. It never break
 
 **Only Frontispiece in `/.sleep/`**
 
-`/.sleep/` holds only Frontispiece cards; your own wallpapers stay in their separate folder and aren’t part of the rotation. As a safeguard, Frontispiece still only writes and deletes files named `fp-*.bmp`, so anything else that ends up in `/.sleep/` is left alone and simply joins the shuffle.
+`/.sleep/` holds only Frontispiece cards; your own wallpapers stay in `/wallpaper/` and aren’t part of the rotation. As a safeguard, Frontispiece still only writes and deletes files named `fp-*.bmp`, so anything else that ends up in `/.sleep/` is left alone and simply joins the shuffle.
 
 **Sources and licensing**
 
@@ -406,7 +406,7 @@ The plugin folder is small: a manifest, an on-device catalog, and a phone page. 
   "name": "frontispiece",
   "title": "Frontispiece",
   "description": "Rotating art, quotes, words and history for your lock screen.",
-  "author": "<your GitHub name>",
+  "author": "InvaderFry",
   "version": "0.1.0",
   "compatibility": {
     "firmware_family": ["crosspoint"],
@@ -420,7 +420,7 @@ The plugin folder is small: a manifest, an on-device catalog, and a phone page. 
 **device.json** (on-reader catalog)
 
 - Appears under Home → Plugins → Frontispiece.
-- `browse.url` points to `https://<user>.github.io/frontispiece/catalog.json`.
+- `browse.url` points to `https://invaderfry.github.io/frontispiece/catalog.json`.
 - The catalog lists two items with descriptive names, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · previous pack**. Installing the previous pack is the rollback.
 - Each item is a bundle of up to 63 `fp-NNN.bmp` files, with `frontispiece.json` listed last.
 - Download block, the only native configuration (an empty `subdir` is rejected, and `dest_dir: "/"` fails manifest validation):
@@ -518,8 +518,8 @@ Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite but
 - [ ] Create the public `frontispiece` repo (I’ll provide the files).
 - [ ] Set Pages to deploy from GitHub Actions.
 - [ ] Copy the plugin folder to `/plugins/frontispiece/` on the SD card.
-- [ ] Delete or rename root `sleep.bmp`; keep your original photo in its folder.
-- [ ] Set the sleep screen to Custom, and keep other wallpapers out of /.sleep/ and /sleep/ (the firmware rotates both).
+- [ ] Delete or rename root `sleep.bmp`; keep your original photo in `/wallpaper/`.
+- [ ] Set the sleep screen to Custom, and keep other wallpapers out of /.sleep/ and /sleep/ (the firmware rotates both). Your photos stay in `/wallpaper/`.
 
 **Failure handling**
 
@@ -541,10 +541,13 @@ Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite but
 
 **Open questions**
 
-- The name of your separate wallpaper folder. If it’s `/sleep/` (no dot), the firmware rotates it together with `/.sleep/`, so it needs renaming.
 - Whether the 64-file limit applies to the SDK version CrossPoint 2.1.0 actually uses (settled by the Phase 0 boundary test).
-- Your GitHub username, for the Pages URLs (provided at the first coding session).
-- How often you lock the reader each day. Start on Light and adjust after two weeks of use.
+
+**Answered (Dec 18, 2026)**
+
+- Wallpaper folder: the owner’s photos live in `/wallpaper/`, which the firmware doesn’t rotate, so nothing needs renaming. `/sleep/` (no dot) doesn’t exist yet; Frontispiece may create it if a later design needs it, but it stays empty for now because the firmware rotates it together with `/.sleep/`.
+- GitHub username: `InvaderFry`. Repo `InvaderFry/frontispiece`; Pages at `https://invaderfry.github.io/frontispiece/`.
+- Lock frequency: unknown, so start on Light (28 cards) and adjust after two weeks of use.
 
 ## Review response (for re-review)
 
