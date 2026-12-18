@@ -93,6 +93,11 @@ def cmd_draft(args, cfg) -> int:
         output(action="skip", pack_id=start.isoformat())
         print(f"{start} is already published; nothing to draft")
         return EXIT_NOTHING_TO_DO
+    existing = P.read_json(DRAFT, None)
+    if existing and existing["pack_id"] == start.isoformat() and not args.force:
+        output(action="skip", pack_id=start.isoformat())
+        print(f"{start} is already drafted (use --force to redraft)")
+        return EXIT_NOTHING_TO_DO
     record = P.select(cfg, start, published, today)
     P.write_json(DRAFT, record)
     output(action="drafted", pack_id=record["pack_id"])
@@ -119,7 +124,9 @@ def cmd_stage(args, cfg) -> int:
     elif draft and draft["pack_id"] not in done and date.fromisoformat(draft["end"]) >= today:
         target = draft
     else:
-        start = P.next_pack_start(today)
+        # On a Sunday (the backup run) the only pack to publish is the one starting today;
+        # next week's waits for its own Saturday.
+        start = today if today.weekday() == 6 else P.next_pack_start(today)
         if start.isoformat() in done:
             output(action="skip", pack_id=start.isoformat())
             print(f"{start} is already published (use --revise to change it)")
@@ -247,6 +254,8 @@ def main() -> int:
     for name in ("draft", "stage"):
         s = sub.add_parser(name)
         s.add_argument("--today", help="YYYY-MM-DD (default: today in config.json's time zone)")
+        if name == "draft":
+            s.add_argument("--force", action="store_true", help="redraft even if a draft exists")
         if name == "stage":
             s.add_argument("--revise", action="store_true", help="republish an already published pack")
     v = sub.add_parser("verify")

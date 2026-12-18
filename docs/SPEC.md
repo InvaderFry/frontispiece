@@ -29,7 +29,7 @@ Frontispiece turns the Xteink X4’s lock screen into a rotating almanac: public
 | Target | CrossPoint 2.1.0 on the Xteink X4 classic (480×800, ESP32-C3); confirmed installed on the device; compatibility table kept for later versions |
 | Pack length | Setting: 1 week, 2 weeks or 1 month (4 weeks); default 1 week |
 | Pack size | Presets: Light 28, Standard 42, Heavy 63 cards per week (63 is the native install limit); default Light, changeable in config.json |
-| Schedule | Draft Thursday evening, review Friday–Saturday, publish Saturday 6 pm Central |
+| Schedule | Draft Thursday 5:37 pm, review Friday–Saturday, publish Saturday 5:37 pm Central; backup runs Friday and Sunday mornings; a Cloudflare cron trigger in Phase 2 |
 | Hosting | GitHub Pages via the official Pages deploy actions |
 | Sync | On-reader catalog for the pack; phone page for preview, fallback install and cleanup |
 | Stale pack | Keep showing the last pack if a sync is missed |
@@ -354,9 +354,9 @@ frontispiece/
 
 **Pipeline**
 
-1. **Draft (Thursday 6 pm Central).** Validate `config.json` (including the 63-card native limit), select cards, render, validate every BMP, write `state/draft.json` and a contact sheet. The current site is redeployed with the draft preview added.
+1. **Draft (Thursday 5:37 pm Central; backup Friday 9:17 am).** Validate `config.json` (including the 63-card native limit), select cards, render, validate every BMP, write `state/draft.json` and a contact sheet. The current site is redeployed with the draft preview added.
 2. **Review (Friday–Saturday, optional).** Vetoes edit `pool/veto.json`.
-3. **Publish (Saturday 6 pm Central).** Render exactly the IDs in `state/draft.json`, swapping only vetoed items, then deploy with `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`.
+3. **Publish (Saturday 5:37 pm Central; backup Sunday 9:17 am).** Render exactly the IDs in `state/draft.json`, swapping only vetoed items, then deploy with `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`.
 4. **Verify.** Fetch the live `catalog.json`, `frontispiece.json` and one card, and compare checksums with what was built.
 5. **Record.** Commit `state/art_usage.json`, `state/text_usage.json` and `state/packs.json`.
 6. **Reconcile on every run**, before building anything:
@@ -376,10 +376,14 @@ Schedules use GitHub’s time-zone-aware cron, so daylight saving is handled aut
 ```yaml
 on:
   schedule:
-    - cron: '0 18 * * 4'   # publish-pack.yml uses '0 18 * * 6'
+    - cron: '37 17 * * 4'   # publish-pack.yml uses '37 17 * * 6'
+      timezone: 'America/Chicago'
+    - cron: '17 9 * * 5'    # backup; publish-pack.yml uses '17 9 * * 0'
       timezone: 'America/Chicago'
   workflow_dispatch:
 ```
+
+GitHub's scheduled runs are often late, most of all at the top of the hour, and are sometimes skipped. The times sit off the hour, and each workflow has a next-morning backup run: a repeat draft finds the draft already made, and a repeat publish finds the pack already published, so both do nothing. A late or skipped run costs little, since the pack only starts on Sunday; on a Sunday, publish only ever targets the pack starting that day. Phase 2 adds a Cloudflare cron trigger as the main clock.
 
 GitHub disables scheduled workflows in a public repo after 60 days without activity. The weekly state commit is expected to count but isn’t guaranteed to, so: every workflow has a manual run button, the phone and review pages show the last successful publish date with a warning when a pack is more than 9 days overdue, and the README explains how to re-enable a paused schedule.
 
@@ -506,6 +510,8 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
 Exit: used as the real lock screen for two weeks. Build notes and the device checklist: [PHASE1.md](PHASE1.md).
 
 **Phase 2 — Content automation**
+
+- [ ] Cloudflare cron trigger as the main clock: a small Worker with Cron Triggers (Thursday and Saturday evenings, plus the backup mornings) calls GitHub's `workflow_dispatch` API for `draft-pack` and `publish-pack`. Dispatch runs start within seconds and aren't subject to the 60-day pause. The Worker holds a fine-grained GitHub token limited to this repo with Actions: write, stored as a Worker secret (renew it before it expires). The GitHub schedules stay as a backup; every run is idempotent, so a double trigger does nothing. The Worker can also read `status.json` and flag an overdue pack.
 
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
 - [ ] Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.

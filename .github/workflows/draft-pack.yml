@@ -2,11 +2,21 @@ name: draft-pack
 
 # Thursday evening: reconcile, choose next week's cards, commit state/draft.json,
 # and redeploy the site with the draft preview at /draft/.
+# Friday morning is a backup in case GitHub skips the scheduled run; a second run
+# finds the draft already made and does nothing. Times avoid the top of the hour,
+# when GitHub's scheduler is most often late.
 on:
   schedule:
-    - cron: '0 18 * * 4'
+    - cron: '37 17 * * 4'
+      timezone: 'America/Chicago'
+    - cron: '17 9 * * 5'
       timezone: 'America/Chicago'
   workflow_dispatch:
+    inputs:
+      redraft:
+        description: 'Redraft even if a draft for next week exists'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,7 +47,7 @@ jobs:
       - id: draft
         run: |
           set +e
-          python -m tools.publish draft
+          python -m tools.publish draft ${{ inputs.redraft && '--force' || '' }}
           code=$?
           [ $code -eq 3 ] && exit 0
           exit $code

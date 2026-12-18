@@ -7,13 +7,15 @@ records how it was built and what to check on the device.
 
 | When | Workflow | What it does |
 | --- | --- | --- |
-| Thursday 6 pm Central | `draft-pack` | Reconcile, choose next week's cards, commit `state/draft.json`, deploy the site with the preview at `/draft/` |
-| Saturday 6 pm Central | `publish-pack` | Reconcile, render the draft with vetoes swapped, deploy, verify the live catalog, metadata and one card, then commit usage and `state/packs.json`. If verification fails, the previous site is redeployed and nothing is recorded |
+| Thursday 5:37 pm Central (backup Friday 9:17 am) | `draft-pack` | Reconcile, choose next week's cards, commit `state/draft.json`, deploy the site with the preview at `/draft/` |
+| Saturday 5:37 pm Central (backup Sunday 9:17 am) | `publish-pack` | Reconcile, render the draft with vetoes swapped, deploy, verify the live catalog, metadata and one card, then commit usage and `state/packs.json`. If verification fails, the previous site is redeployed and nothing is recorded |
 | Push to `main` | `deploy-site` | Rebuild the site from committed state (no state change) |
 | Manual | `build-pool` | Add works from `pool/queries.json`, or rerender every cached image |
 
 All four share the `frontispiece-state` concurrency group. `publish-pack` has a **revise**
 checkbox to republish the current pack as a new revision (after a veto, say).
+The backup runs do nothing when the main run worked. A manual publish on a Sunday only
+publishes the pack starting that day; on other days it publishes the coming Sunday's pack.
 
 ## Commands
 
@@ -64,7 +66,7 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
    (`device.json` changed and `plugin.js` is new).
 2. Empty `/.sleep/` once on a computer: it still holds Phase 0 test cards, and a 28-card
    pack only replaces `fp-001`–`fp-028`.
-3. The first pack (Dec 20–26) publishes on its own Saturday at 6 pm Central, or run
+3. *Done Dec 18: the first pack (Dec 20–26) was published by hand.* Otherwise packs publish on Saturdays, or run
    **publish-pack** from the Actions tab sooner. The draft is visible at `/draft/` once
    `deploy-site` has run.
 4. Install it: Plugins → Frontispiece → **Dec 20–26 · Winter · 28 cards**.

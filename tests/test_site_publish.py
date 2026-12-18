@@ -12,7 +12,7 @@ BASE = "https://example.test/fp/"
 
 
 def args(**kw):
-    return type("Args", (), {"today": None, "revise": False, **kw})
+    return type("Args", (), {"today": None, "revise": False, "force": False, **kw})
 
 
 def publish_week(cfg, state, out: Path, today: str, **kw) -> dict:
@@ -63,6 +63,9 @@ def test_revise_bumps_the_revision(cfg, state, tmp_path):
 
 def test_draft_shows_in_preview(cfg, state, tmp_path):
     assert publish.cmd_draft(args(today="2026-12-17"), cfg) == 0
+    # The Friday backup run leaves Thursday's draft alone; --force redrafts.
+    assert publish.cmd_draft(args(today="2026-12-18"), cfg) == publish.EXIT_NOTHING_TO_DO
+    assert publish.cmd_draft(args(today="2026-12-18", force=True), cfg) == 0
     site.build(tmp_path / "s", BASE)
     assert (tmp_path / "s/draft/index.html").exists()
     assert json.loads((tmp_path / "s/catalog.json").read_text())["items"] == []
@@ -123,3 +126,13 @@ def test_phase0_live_pack_counts_as_missing(monkeypatch):
         return json.dumps({"schema_version": 1, "pack_id": "p0-a3"}).encode()
     monkeypatch.setattr(publish, "fetch", fake)
     assert publish.live_pack(BASE) is None
+
+
+def test_sunday_backup_publishes_this_weeks_pack(cfg, state, tmp_path):
+    """Thursday's draft and Saturday's publish were both skipped: Sunday's run still
+    publishes the pack that starts that day."""
+    publish_week(cfg, state, tmp_path / "s", "2026-12-20")
+    packs = json.loads((state / "packs.json").read_text())
+    assert packs[-1]["pack_id"] == "2026-12-20"
+    # A second Sunday run finds it published.
+    assert publish.cmd_stage(args(today="2026-12-20"), cfg) == publish.EXIT_NOTHING_TO_DO

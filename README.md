@@ -18,7 +18,7 @@ Edit [`config.json`](config.json) on github.com (checked by `config.schema.json`
 
 ## Schedule
 
-`draft-pack` runs Thursday 6 pm Central, `publish-pack` Saturday 6 pm Central. Both have a **Run workflow** button in the Actions tab. GitHub pauses scheduled workflows in a public repo after 60 days without activity; if the site shows an overdue warning, open Actions, pick the workflow and choose **Enable workflow**, then run it.
+`draft-pack` runs Thursday 5:37 pm Central, `publish-pack` Saturday 5:37 pm Central, each with a backup run the next morning that does nothing if the first one worked. Both have a **Run workflow** button in the Actions tab. GitHub pauses scheduled workflows in a public repo after 60 days without activity; if the site shows an overdue warning, open Actions, pick the workflow and choose **Enable workflow**, then run it.
 
 ## Development
 
