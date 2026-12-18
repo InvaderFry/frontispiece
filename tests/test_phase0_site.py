@@ -33,6 +33,8 @@ def test_plugin_files():
     assert manifest["name"] == root.name.split(".")[0]
     for f in manifest["files"]:
         assert (root / f).exists(), f
+    # Without browse.url the firmware shows only the README (PluginLocations.h).
+    assert device["browse"]["url"].startswith("https://")
     assert device["download"]["dest_dir"] == ""
     assert device["download"]["bundle"]["subdir"] == ".sleep"
     assert len(json.dumps(device)) < 8 * 1024  # firmware MAX_MANIFEST_SIZE

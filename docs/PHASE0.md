@@ -7,7 +7,7 @@ Target: CrossPoint 2.1.0 on the Xteink X4. Fill in the result column as you go.
 1. In GitHub, set **Settings → Pages → Source** to **GitHub Actions**, then run the
    `deploy-site` workflow (Actions tab → deploy-site → Run workflow).
 2. Check that `https://invaderfry.github.io/frontispiece/` lists the test packs.
-3. Copy `frontispiece.crosspoint-plugin/` to the SD card as `/plugins/frontispiece/`
+3. Copy `frontispiece.crosspoint-plugin/` to the SD card as `/.crosspoint/plugins/frontispiece/` (or `/plugins/frontispiece/`)
    (folder contents: `manifest.json`, `device.json`, `README.md`).
 4. Rename root `/sleep.bmp` if it exists. Leave `/sleep/` empty or absent. Photos stay in `/wallpaper/`.
 5. Sleep screen setting: **Custom**.
@@ -42,6 +42,7 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
   `subdir: ".sleep"` makes the target `/.sleep/` (`PluginCatalogActivity::downloadBundle`).
 - Every file downloads to `<name>.new` first; swaps then run in list order, so the
   last-listed `frontispiece.json` is written last.
+- `device.json` needs `browse.url`; without it the plugin opens its README instead of the catalog.
 - The sleep screen picks from `/.sleep` and `/sleep` (`SleepActivity.cpp`); `/wallpaper/` is not read.
 
 ## Bake-off samples
