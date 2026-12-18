@@ -11,7 +11,12 @@ def write(tmp_path, cfg):
     return p
 
 
-def test_repo_config_is_valid(cfg):
+def test_repo_config_is_valid():
+    """The owner's config.json loads (any valid preset or setting is fine)."""
+    cfgmod.load()
+
+
+def test_fixture_config_is_light(cfg):
     assert cfgmod.mix(cfg) == {"art": 12, "quote": 5, "word": 4, "history": 6, "calendar": 1}
 
 

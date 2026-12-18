@@ -14,7 +14,7 @@ Copy the four files in `frontispiece.crosspoint-plugin/` to `/.crosspoint/plugin
 
 ## Settings
 
-Edit [`config.json`](config.json) on github.com (checked by `config.schema.json`); the next draft picks it up. To keep something out, add its ID (shown in the gallery and `state/draft.json`) to [`pool/veto.json`](pool/veto.json).
+Edit [`config.json`](config.json) on github.com (checked by `config.schema.json`); the next draft picks it up. To keep something out, add its ID (shown under each card in the gallery and the draft preview) to [`pool/veto.json`](pool/veto.json).
 
 ## Schedule
 

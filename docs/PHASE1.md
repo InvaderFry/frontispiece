@@ -9,7 +9,7 @@ records how it was built and what to check on the device.
 | --- | --- | --- |
 | Thursday 5:37 pm Central (backup Friday 9:17 am) | `draft-pack` | Reconcile, choose next week's cards, commit `state/draft.json`, deploy the site with the preview at `/draft/` |
 | Saturday 5:37 pm Central (backup Sunday 9:17 am) | `publish-pack` | Reconcile, render the draft with vetoes swapped, deploy, verify the live catalog, metadata and one card, then commit usage and `state/packs.json`. If verification fails, the previous site is redeployed and nothing is recorded |
-| Push to `main` | `deploy-site` | Rebuild the site from committed state (no state change) |
+| Push to `main` | `deploy-site` | Reconcile (record a live pack whose state commit was lost, or stop if the live pack differs), then rebuild the site from committed state |
 | Manual | `build-pool` | Add works from `pool/queries.json`, or rerender every cached image |
 
 All four share the `frontispiece-state` concurrency group. `publish-pack` has a **revise**
@@ -54,8 +54,18 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
   (wide works still rotate). The crop window slides toward the detailed part of the image.
 - `display.bit_depth: 1` and `install_mode: "phone"` are refused by the schema / loader
   for now (Phase 4).
-- `themes.force` applies once: it is skipped when the previous pack already used it, so the
-  workflows never have to edit `config.json`.
+- `themes.force` applies once per value: each pack records the force it has dealt with
+  (`force_seen`), so the workflows never have to edit `config.json`. To force the same theme
+  again later, set it to `null` for one pack, then back. A holiday doesn't use it up.
+- A pack's render settings (display theme, bit depth, captions, wide layout and rotation,
+  etymology) are snapshotted when it is drafted, so a `config.json` edit applies from the next
+  draft and never changes a drafted or published pack. Staging also records each card's
+  sha256. Every site build checks the current and previous packs against those: if a renderer
+  or art-cache change (`build-pool --rerender`) would alter the current pack, the build stops
+  until **publish-pack** runs with **revise**; an altered previous pack leaves the catalog
+  (no rollback that week) rather than being offered under its old revision.
+- Two-week packs: a draft or publish is skipped while the coming Sunday is inside a published
+  pack.
 - The phone page (`plugin.js`) reads `/.sleep/frontispiece.json` through the reader's
   `/download` endpoint and the live `status.json` through `api.relay`. It hasn't run on the
   device yet; if `/download` refuses the dot folder, it says so instead of failing.

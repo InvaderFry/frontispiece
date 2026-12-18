@@ -6,8 +6,11 @@ A pack is described by a record (state/draft.json, entries of state/packs.json):
      "theme": "winter", "forced": null, "built": "2026-12-17", "config_hash": ...,
      "renderer_version": ..., "source_commit": ..., "cards": [{"slot": 1, "type": "art", "id": ...}, ...]}
 
-The record holds only IDs; `render_pack` turns it into images with the pinned
-fonts and the pool's cached art, so any pack can be rebuilt byte-for-byte.
+The record holds IDs plus the render settings in force when it was drafted
+("render"), so a later config.json edit never changes a pack already drafted or
+published. A staged or published record also carries each card's sha256: the site
+build checks every rebuild against it (renderer or art-cache changes would show up
+there), and a pack whose cards must change gets a new revision.
 """
 from __future__ import annotations
 
@@ -16,6 +19,7 @@ import json
 import random
 import re
 import subprocess
+from collections import Counter
 from datetime import date, timedelta
 from functools import lru_cache
 from pathlib import Path
@@ -108,13 +112,36 @@ def next_pack_start(today: date) -> date:
     return today + timedelta(days=(6 - today.weekday()) % 7 or 7)
 
 
+def covering(d: date, published: list[dict]) -> dict | None:
+    """The published pack whose dates include `d` (a two-week pack covers two Sundays)."""
+    return next((p for p in published if p["start"] <= d.isoformat() <= p["end"]), None)
+
+
 def in_range(d: date, start: str, end: str) -> bool:
     key = d.strftime("%m-%d")
     return start <= key <= end if start <= end else (key >= start or key <= end)
 
 
+def last_force(published: list[dict]) -> str | None:
+    """The themes.force value the newest pack has already dealt with."""
+    if not published:
+        return None
+    p = published[-1]
+    return p.get("force_seen", p.get("forced"))
+
+
+def force_seen(cfg: dict, published: list[dict], forced: str | None) -> str | None:
+    """What to record as dealt with: the force once applied, until the setting changes.
+    A force a holiday pre-empted stays pending for the next pack."""
+    force = cfg["themes"].get("force")
+    if not force:
+        return None
+    return force if forced else last_force(published)
+
+
 def choose_theme(cfg: dict, start: date, published: list[dict]) -> tuple[str | None, str | None]:
-    """Return (theme, forced). Holidays win, then themes.force (once), then auto rotation."""
+    """Return (theme, forced). Holidays win, then themes.force (once per new value), then
+    auto rotation. Setting force to null and back forces the same theme again."""
     t = cfg["themes"]
     if t["mode"] == "off":
         return None, None
@@ -122,8 +149,7 @@ def choose_theme(cfg: dict, start: date, published: list[dict]) -> tuple[str | N
         if in_range(start, h["from"], h["to"]):
             return h["name"], None
     force = t.get("force")
-    already = published[-1].get("forced") if published else None
-    if force and force != already:
+    if force and force != last_force(published):
         return force, force
     if t["mode"] == "auto" and t.get("rotation"):
         n = t.get("every_n_packs", 4)
@@ -177,6 +203,26 @@ def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict) -> l
     return lru_order(ids, usage, rng, prefer=lambda i: i in themed)
 
 
+def pick_art(ids: list[str], usage: dict, n: int, artists: Counter, exclude=frozenset()) -> list[str]:
+    """Up to n works from `ids` (already in preference order). Never-used works always
+    come before used ones; within each, at most MAX_PER_ARTIST per artist if possible."""
+    tiers = ([i for i in ids if last_used(usage, i) == ""], [i for i in ids if last_used(usage, i) != ""])
+    out: list[str] = []
+    for tier in tiers:
+        for capped in (True, False):
+            for art_id in tier:
+                if len(out) == n:
+                    return out
+                if art_id in out or art_id in exclude:
+                    continue
+                artist = art_pool()[art_id]["artist"]
+                if capped and artists[artist] >= MAX_PER_ARTIST:
+                    continue
+                artists[artist] += 1
+                out.append(art_id)
+    return out
+
+
 def text_candidates(kind: str, cfg: dict, pack_id: str, theme: str | None, usage: dict) -> list[str]:
     veto = vetoed()
     if kind == "quote":
@@ -211,9 +257,21 @@ def history_candidates(cfg: dict, start: date, days: int, usage: dict) -> list[s
     return out
 
 
-def fits(card_type: str, rec: dict, ctx: C.Context, cfg: dict) -> bool:
+def history_mix_ok(rec: dict, others: list[dict], max_births: int) -> bool:
+    """One history card per day, and births at most half (rounded up) of them."""
+    if any(o["id"][:5] == rec["id"][:5] for o in others):
+        return False
+    return rec["kind"] != "birth" or sum(o["kind"] == "birth" for o in others) < max_births
+
+
+def probe_context(start: date, end: date, theme: str | None, s: dict) -> C.Context:
+    """Slot 63 (the widest footer number) for checking that text fits."""
+    return C.Context(start, end, 63, theme=s["display"], pack_theme=theme)
+
+
+def fits(card_type: str, rec: dict, ctx: C.Context, s: dict) -> bool:
     try:
-        render_one(card_type, rec, ctx, cfg)
+        render_one(card_type, rec, ctx, s)
         return True
     except C.DoesNotFit:
         return False
@@ -226,47 +284,32 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     end = start + timedelta(days=7 * weeks - 1)
     pack_id = start.isoformat()
     theme, forced = choose_theme(cfg, start, published)
+    s = render_settings(cfg)
     art_usage = read_json(STATE / "art_usage.json", {})
     text_usage = read_json(STATE / "text_usage.json", {})
-    probe = C.Context(start, end, 63, theme=cfg["display"]["theme"], pack_theme=theme)
+    probe = probe_context(start, end, theme, s)
     chosen: list[tuple[str, str]] = []
 
-    artists: dict[str, int] = {}
-    for art_id in art_candidates(cfg, pack_id, theme, art_usage):
-        if sum(t == "art" for t, _ in chosen) == counts["art"]:
-            break
-        artist = art_pool()[art_id]["artist"]
-        if artists.get(artist, 0) >= MAX_PER_ARTIST:
-            continue
-        artists[artist] = artists.get(artist, 0) + 1
-        chosen.append(("art", art_id))
-    if sum(t == "art" for t, _ in chosen) < counts["art"]:  # relax only the artist spread
-        rest = [i for i in art_candidates(cfg, pack_id, theme, art_usage) if ("art", i) not in chosen]
-        chosen += [("art", i) for i in rest[: counts["art"] - sum(t == "art" for t, _ in chosen)]]
+    art = pick_art(art_candidates(cfg, pack_id, theme, art_usage), art_usage, counts["art"], Counter())
+    chosen += [("art", i) for i in art]
 
     for kind in ("quote", "word"):
         n = 0
         for item_id in text_candidates(kind, cfg, pack_id, theme, text_usage.get(kind, {})):
             if n == counts[kind]:
                 break
-            if fits(kind, item(kind, item_id), probe, cfg):
+            if fits(kind, item(kind, item_id), probe, s):
                 chosen.append((kind, item_id))
                 n += 1
-    n = births = 0
+    hist: list[dict] = []
     max_births = (counts["history"] + 1) // 2  # keep events and births mixed
     for item_id in history_candidates(cfg, start, 7 * weeks, text_usage.get("history", {})):
-        if n == counts["history"]:
+        if len(hist) == counts["history"]:
             break
-        day = item_id[:5]
         rec = history_item(item_id)
-        if any(t == "history" and i[:5] == day for t, i in chosen):
-            continue
-        if rec["kind"] == "birth" and births >= max_births:
-            continue
-        if fits("history", rec, probe, cfg):
-            chosen.append(("history", item_id))
-            n += 1
-            births += rec["kind"] == "birth"
+        if history_mix_ok(rec, hist, max_births) and fits("history", rec, probe, s):
+            hist.append(rec)
+    chosen += [("history", r["id"]) for r in hist]
     for w in range(min(counts["calendar"], weeks)):
         chosen.append(("calendar", f"week-{(start + timedelta(days=7 * w)).isoformat()}"))
 
@@ -282,8 +325,9 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     return {
         "pack_id": pack_id, "revision": 1,
         "start": start.isoformat(), "end": end.isoformat(),
-        "theme": theme, "forced": forced, "built": today.isoformat(),
-        "display": cfg["display"]["theme"],
+        "theme": theme, "forced": forced, "force_seen": force_seen(cfg, published, forced),
+        "built": today.isoformat(),
+        "render": s,
         "config_hash": cfgmod.config_hash(cfg),
         "renderer_version": C.RENDERER_VERSION,
         "source_commit": source_commit(),
@@ -292,62 +336,119 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
 
 
 def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
-    """Swap vetoed or missing items for the next candidates; nothing else changes."""
+    """Swap vetoed or missing items for the next candidates; nothing else changes.
+    Replacements follow the same rules as selection: unused art first and the artist
+    spread, text that fits, one history card per day and the births limit."""
     veto = vetoed()
     pack_id = record["pack_id"]
-    start = date.fromisoformat(record["start"])
-    in_pack = {(c["type"], c["id"]) for c in record["cards"]}
+    start, end = date.fromisoformat(record["start"]), date.fromisoformat(record["end"])
+    s = settings(record, cfg)
+    probe = probe_context(start, end, record.get("theme"), s)
     art_usage = read_json(STATE / "art_usage.json", {})
     text_usage = read_json(STATE / "text_usage.json", {})
-    swapped = []
-    weeks = (date.fromisoformat(record["end"]) - start).days // 7 + 1
-    for c in record["cards"]:
+    weeks = (end - start).days // 7 + 1
+
+    def gone(c: dict) -> bool:
         if c["type"] == "calendar":
-            continue
+            return False
         try:
             item(c["type"], c["id"])
-            gone = c["id"] in veto
         except KeyError:
-            gone = True
-        if not gone:
-            continue
+            return True
+        return c["id"] in veto
+
+    pending = [c for c in record["cards"] if gone(c)]
+    swapped = []
+    for c in pending:
+        kept = [k for k in record["cards"] if k["type"] == c["type"] and not any(k is p for p in pending)]
+        in_pack = {k["id"] for k in kept} | {p["id"] for p in pending}
         if c["type"] == "art":
-            pool = art_candidates(cfg, pack_id, record.get("theme"), art_usage)
+            artists = Counter(art_pool()[k["id"]]["artist"] for k in kept)
+            ids = [i for i in art_candidates(cfg, pack_id, record.get("theme"), art_usage) if i not in veto]
+            repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)
         elif c["type"] == "history":
-            pool = history_candidates(cfg, start, 7 * weeks, text_usage.get("history", {}))
+            others = [history_item(k["id"]) for k in kept]
+            max_births = (sum(k["type"] == "history" for k in record["cards"]) + 1) // 2
+            repl = next((i for i in history_candidates(cfg, start, 7 * weeks, text_usage.get("history", {}))
+                         if i not in in_pack and i not in veto
+                         and history_mix_ok(history_item(i), others, max_births)
+                         and fits("history", history_item(i), probe, s)), None)
         else:
-            pool = text_candidates(c["type"], cfg, pack_id, record.get("theme"), text_usage.get(c["type"], {}))
-        repl = next((i for i in pool if (c["type"], i) not in in_pack and i not in veto), None)
+            repl = next((i for i in text_candidates(c["type"], cfg, pack_id, record.get("theme"),
+                                                    text_usage.get(c["type"], {}))
+                         if i not in in_pack and i not in veto and fits(c["type"], item(c["type"], i), probe, s)),
+                        None)
         if repl is None:
             raise PackError(f"no replacement for vetoed {c['type']} {c['id']}")
         swapped.append(f"{c['type']} {c['id']} → {repl}")
-        in_pack.add((c["type"], repl))
         c["id"] = repl
+        c.pop("sha256", None)
+        pending = [p for p in pending if p is not c]
     return record, swapped
 
 
 # ---------------------------------------------------------------- rendering
 
+def render_settings(cfg: dict) -> dict:
+    """The config.json values that change how cards look, snapshotted into each record."""
+    return {
+        "display": cfg["display"]["theme"], "bit_depth": cfg["display"]["bit_depth"],
+        "captions": cfg["display"]["art_captions"], "wide_layout": cfg["art"]["wide_layout"],
+        "wide_rotation": cfg["art"]["wide_rotation"], "etymology": cfg["words"].get("etymology", True),
+    }
+
+
+def settings(record: dict, cfg: dict) -> dict:
+    """The record's render settings; config.json fills in only what an older record lacks."""
+    s = render_settings(cfg)
+    if record.get("display"):  # records before "render" kept only the display theme
+        s["display"] = record["display"]
+    s.update(record.get("render") or {})
+    return s
+
+
 def context(record: dict, slot: int, cfg: dict) -> C.Context:
     start, end = date.fromisoformat(record["start"]), date.fromisoformat(record["end"])
-    return C.Context(start, end, slot, theme=record.get("display", cfg["display"]["theme"]),
+    s = settings(record, cfg)
+    return C.Context(start, end, slot, theme=s["display"],
                      pack_theme=record.get("theme"), built=date.fromisoformat(record["built"]),
-                     next_due=end, wide_rotation=cfg["art"]["wide_rotation"],
-                     wide_layout=cfg["art"]["wide_layout"], captions=cfg["display"]["art_captions"])
+                     next_due=end, wide_rotation=s["wide_rotation"],
+                     wide_layout=s["wide_layout"], captions=s["captions"])
 
 
-def render_one(card_type: str, rec: dict, ctx: C.Context, cfg: dict):
-    opts = {"etymology": cfg["words"].get("etymology", True)} if card_type == "word" else {}
+def render_one(card_type: str, rec: dict, ctx: C.Context, s: dict):
+    opts = {"etymology": s["etymology"]} if card_type == "word" else {}
     return C.render({"type": card_type, "item": rec}, ctx, **opts)
 
 
 def render_pack(record: dict, cfg: dict):
     """Yield (card, grayscale image, bmp bytes) in slot order. Every BMP is validated."""
+    s = settings(record, cfg)
     for c in record["cards"]:
-        img = render_one(c["type"], item(c["type"], c["id"]), context(record, c["slot"], cfg), cfg)
-        data = enc.encode_image(img, cfg["display"]["bit_depth"])
-        enc.validate(data, cfg["display"]["bit_depth"])
+        img = render_one(c["type"], item(c["type"], c["id"]), context(record, c["slot"], cfg), s)
+        data = enc.encode_image(img, s["bit_depth"])
+        enc.validate(data, s["bit_depth"])
         yield c, img, data
+
+
+def seal(record: dict, cfg: dict) -> dict:
+    """Pin the record's render settings and each card's sha256 (done when staging)."""
+    record["render"] = settings(record, cfg)
+    record.pop("display", None)
+    for c, _, data in render_pack(record, cfg):
+        c["sha256"] = hashlib.sha256(data).hexdigest()
+    return record
+
+
+def changed_cards(record: dict, cfg: dict) -> tuple[list[tuple[dict, bytes]], list[int]]:
+    """Render a record; return (card, bmp) pairs and the slots whose bytes differ from
+    the sha256 recorded at publish time (records without checksums never differ)."""
+    out, changed = [], []
+    for c, _, data in render_pack(record, cfg):
+        out.append((c, data))
+        if c.get("sha256") and c["sha256"] != hashlib.sha256(data).hexdigest():
+            changed.append(c["slot"])
+    return out, changed
 
 
 def card_title(card: dict) -> str:

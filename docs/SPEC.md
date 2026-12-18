@@ -175,7 +175,7 @@ Render 10 sample images four ways and compare them on the device: 4-gray without
   3. Eligible art used before, least recently first.
 - “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
 - New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
-- **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards.
+- **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards. Each record also snapshots its render settings, and a published one each card’s sha256; a rebuild that would change a published card needs a new revision.
 - Usage is recorded only after a verified publish (see Repo layout).
 
 **Veto page (optional)**
@@ -305,7 +305,7 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
 | `quotes.modern_ratio` | 0 to 0.5 | 0 |
 | `history.avoid` | Category words; matching entries rank lower, not removed | war, disaster, death |
 | `themes.mode` | `auto`, `off`, `manual` | `auto` |
-| `themes.force` | A theme name or `null`; applies to the next pack, then clears | `null` |
+| `themes.force` | A theme name or `null`; applies to the next pack once (set `null` and back to repeat it) | `null` |
 
 The draft and publish times are not in `config.json`: GitHub reads schedules only from the workflow files, so they live in `draft-pack.yml` and `publish-pack.yml`.
 

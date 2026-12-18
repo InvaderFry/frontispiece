@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pytest
 
 from tools import config as cfgmod
@@ -5,9 +7,14 @@ from tools import pack as P
 from tools import publish
 
 
+FIXTURE_CONFIG = Path(__file__).parent / "fixtures" / "config.json"
+
+
 @pytest.fixture
 def cfg():
-    return cfgmod.load()
+    """A pinned copy of config.json (Light, one week), so the owner can change the real
+    one without breaking the tests that every workflow runs first."""
+    return cfgmod.load(FIXTURE_CONFIG)
 
 
 @pytest.fixture

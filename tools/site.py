@@ -4,8 +4,11 @@
 
 The site is rebuilt in full on every deploy from state/packs.json (published
 packs), an optional staged pack (being published right now) and
-state/draft.json (preview only). Old BMPs are never stored: the gallery is
-re-rendered from the recorded IDs with the pinned renderer.
+state/draft.json (preview only). Old BMPs are never stored: packs are re-rendered
+from the recorded IDs and render settings, and the catalog packs are checked
+against the sha256 recorded at publish time. If the current pack would change, the
+build stops (publish a new revision); if the previous pack would, it leaves the
+catalog rather than offering different cards under its old revision.
 
   catalog.json                 reader catalog: current pack, previous pack
   status.json                  current pack ID and revision, for the phone page
@@ -54,29 +57,40 @@ def pack_label(p: dict, previous: bool = False) -> str:
     return " · ".join(parts)
 
 
-def metadata(p: dict, card_files: list[dict]) -> dict:
+def metadata(p: dict, card_files: list[dict], cfg: dict) -> dict:
     return {
         "schema_version": SCHEMA_VERSION,
         "pack_id": p["pack_id"], "revision": p["revision"],
         "from": p["start"], "to": p["end"], "theme": p.get("theme"),
         "built": p["built"], "card_count": len(card_files),
         "renderer_version": p["renderer_version"], "config_hash": p["config_hash"],
+        "render": P.settings(p, cfg),
         "cards": card_files,
     }
 
 
-def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool) -> dict:
-    """Cards + frontispiece.json for one pack; returns its catalog item."""
+def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool) -> dict | None:
+    """Cards + frontispiece.json for one pack; returns its catalog item, or None when the
+    previous pack can no longer be rebuilt as published."""
+    rendered, changed = P.changed_cards(p, cfg)
+    if changed:
+        what = (f"pack {p['pack_id']} r{p['revision']} would change on cards {', '.join(map(str, changed))} "
+                "(renderer or art cache differs from when it was published)")
+        if previous:
+            print(f"warning: {what}; leaving it out of the catalog, so there is no rollback this week")
+            return None
+        raise P.PackError(f"{what}. Run publish-pack with revise to publish it as revision "
+                          f"{p['revision'] + 1}, or undo the change.")
     d = site / "packs" / p["pack_id"]
     d.mkdir(parents=True, exist_ok=True)
     files = []
-    for c, _, data in P.render_pack(p, cfg):
+    for c, data in rendered:
         name = f"fp-{c['slot']:03d}.bmp"
         (d / name).write_bytes(data)
         files.append({"file": name, "sha256": hashlib.sha256(data).hexdigest(), "type": c["type"], "id": c["id"]})
     if len(files) > cfgmod.NATIVE_LIMIT:
         raise P.PackError(f"{p['pack_id']} has {len(files)} cards; the catalog allows {cfgmod.NATIVE_LIMIT}")
-    (d / "frontispiece.json").write_text(json.dumps(metadata(p, files), indent=1) + "\n")
+    (d / "frontispiece.json").write_text(json.dumps(metadata(p, files, cfg), indent=1) + "\n")
     a, b = date.fromisoformat(p["start"]), date.fromisoformat(p["end"])
     return {
         "id": p["pack_id"],
@@ -98,7 +112,7 @@ body{{font:16px/1.5 Georgia,serif;margin:0 auto;max-width:1100px;padding:16px;co
 a{{color:#111}} h1{{font-weight:normal;margin:.2em 0}} .muted{{color:#555}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px}}
 .grid figure{{margin:0}} .grid img{{width:100%;border:1px solid #ccc;background:#fff;image-rendering:auto}}
-figcaption{{font-size:13px;line-height:1.3}} .warn{{background:#fff3cd;padding:8px 12px;border:1px solid #e0c060}}
+figcaption{{font-size:13px;line-height:1.3}} code.id{{font-size:11px;color:#555;user-select:all}} .warn{{background:#fff3cd;padding:8px 12px;border:1px solid #e0c060}}
 nav a{{margin-right:1em}} li{{margin:.3em 0}}
 </style>
 <nav><a href="{root}">Frontispiece</a><a href="{root}gallery/">Gallery</a><a href="{root}credits/">Credits</a></nav>
@@ -132,14 +146,15 @@ def write_previews(d: Path, p: dict, cfg: dict) -> list[str]:
             figs.append(f"<figure><figcaption><b>{c['slot']}</b> · {esc(c['type'])} {esc(c['id'])} "
                         f"(no longer in the pool)</figcaption></figure>")
             continue
-        img = P.render_one(c["type"], rec, P.context(p, c["slot"], cfg), cfg)
+        img = P.render_one(c["type"], rec, P.context(p, c["slot"], cfg), P.settings(p, cfg))
         gray = Image.fromarray((quantize_to_indices(img, 2) * 85).astype("uint8"), "L")
         small = gray.resize((round(480 * PREVIEW_SCALE), round(800 * PREVIEW_SCALE)), Image.LANCZOS)
         name = f"{c['slot']:02d}.png"
         small.quantize(colors=16).save(d / name, optimize=True)
         label = esc(P.card_title(c))
         link = card_link(c)
-        cap = f"<b>{c['slot']}</b> · {esc(c['type'])}: " + (f"<a href='{esc(link)}'>{label}</a>" if link else label)
+        cap = (f"<b>{c['slot']}</b> · {esc(c['type'])}: " + (f"<a href='{esc(link)}'>{label}</a>" if link else label)
+               + (f"<br><code class=id>{esc(c['id'])}</code>" if c["type"] != "calendar" else ""))
         figs.append(f"<figure><a href='{name}'><img src='{name}' alt='Card {c['slot']}' loading=lazy></a>"
                     f"<figcaption>{cap}</figcaption></figure>")
     return figs
@@ -169,10 +184,11 @@ def credits_rows(packs: list[dict]) -> list[str]:
     return rows
 
 
-def build(site: Path, base_url: str, staged: dict | None = None, now: datetime | None = None) -> dict:
+def build(site: Path, base_url: str, staged: dict | None = None, now: datetime | None = None,
+          cfg: dict | None = None) -> dict:
     if not base_url.endswith("/"):
         base_url += "/"
-    cfg = cfgmod.load()
+    cfg = cfg or cfgmod.load()
     now = now or datetime.now(timezone.utc)
     site.mkdir(parents=True, exist_ok=True)
     (site / ".nojekyll").write_text("")
@@ -180,8 +196,8 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
     items = []
     if packs:
         items.append(write_pack(site, base_url, packs[-1], cfg, previous=False))
-    if len(packs) > 1:
-        items.append(write_pack(site, base_url, packs[-2], cfg, previous=True))
+    if len(packs) > 1 and (prev := write_pack(site, base_url, packs[-2], cfg, previous=True)):
+        items.append(prev)
     (site / "catalog.json").write_text(json.dumps({"items": items}, separators=(",", ":"), ensure_ascii=False))
     current = packs[-1] if packs else None
     status = {
@@ -207,24 +223,31 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
     # Draft preview, until that pack is published.
     draft = P.read_json(P.STATE / "draft.json", None)
     draft_note = ""
+    shown = list(packs)
     if draft and draft["pack_id"] not in {p["pack_id"] for p in packs}:
+        shown.append(draft)
         figs = write_previews(site / "draft", draft, cfg)
         page(site / "draft" / "index.html", "Frontispiece · Draft",
              f"<h1>Draft: {esc(pack_label(draft))}</h1><p class=muted>Publishes Saturday evening as shown. "
-             f"To keep a card out, add its ID to <code>pool/veto.json</code>.</p><div class=grid>{''.join(figs)}</div>", "../")
+             f"To keep a card out, add the ID under it to <code>pool/veto.json</code>.</p><div class=grid>{''.join(figs)}</div>", "../")
         draft_note = f"<p>Draft for next week: <a href='draft/'>{esc(pack_label(draft))}</a></p>"
 
     page(site / "credits" / "index.html", "Frontispiece · Credits",
          "<h1>Credits</h1><p>Art: public-domain and CC0 works from the museums named. History: Wikipedia, "
          "CC BY-SA 4.0, shortened. Quotes: public-domain works. Fonts: EB Garamond and Literata, SIL Open Font "
-         f"License.</p><ul>{''.join(credits_rows(packs))}</ul>", "../")
+         f"License.</p><ul>{''.join(credits_rows(shown))}</ul>", "../")
 
+    # The page is static, so the overdue check also runs in the visitor's browser: a
+    # paused schedule means no rebuild, and a build-time check alone would never fire.
     warn = ""
     if current:
         last = date.fromisoformat((current.get("published") or current["built"])[:10])
-        if (now.date() - last).days > OVERDUE_DAYS:
-            warn = (f"<p class=warn>Last publish {esc(last)}, over {OVERDUE_DAYS} days ago: the weekly publish may be paused. "
-                    "Run publish-pack from the Actions tab (scheduled workflows stop after 60 days without activity).</p>")
+        hidden = "" if (now.date() - last).days > OVERDUE_DAYS else " hidden"
+        warn = (f"<p class=warn id=overdue data-last='{last}'{hidden}>Last publish {esc(last)}, over {OVERDUE_DAYS} "
+                "days ago: the weekly publish may be paused. Run publish-pack from the Actions tab (scheduled "
+                "workflows stop after 60 days without activity).</p>"
+                "<script>(()=>{const w=document.getElementById('overdue');"
+                f"if((Date.now()-Date.parse(w.dataset.last))/864e5>{OVERDUE_DAYS + 1})w.hidden=false}})()</script>")
     cur = (f"<p>Current pack: <a href='gallery/{current['pack_id']}/'>{esc(pack_label(current))}</a>, "
            f"revision {current['revision']}.</p>") if current else "<p>No pack published yet.</p>"
     page(site / "index.html", "Frontispiece",
@@ -240,7 +263,10 @@ def main() -> None:
     ap.add_argument("--staged", type=Path, help="a pack being published, not yet in state/packs.json")
     args = ap.parse_args()
     staged = json.loads(args.staged.read_text()) if args.staged and args.staged.exists() else None
-    result = build(args.out, args.base_url, staged)
+    try:
+        result = build(args.out, args.base_url, staged)
+    except P.PackError as e:
+        raise SystemExit(f"pack error: {e}")
     print(f"site written to {args.out}/ ({len(result['items'])} catalog items)")
 
 

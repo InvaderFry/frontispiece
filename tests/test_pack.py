@@ -86,3 +86,59 @@ def test_render_pack_validates_every_card(cfg, state):
     out = list(P.render_pack(rec, cfg))
     assert len(out) == 28
     assert all(len(data) == 96070 for _, _, data in out)
+
+
+def test_forced_theme_applies_once_per_setting(cfg, state):
+    feb = date(2027, 2, 7)
+    cfg["themes"]["force"] = "birds"
+    p1 = {"pack_id": "2027-01-31", "forced": "birds", "force_seen": "birds"}
+    p2 = {"pack_id": "2027-02-07", "forced": None, "force_seen": P.force_seen(cfg, [p1], None)}
+    assert p2["force_seen"] == "birds"
+    # Not every other pack: the pack after the unforced one stays unforced too.
+    assert P.choose_theme(cfg, date(2027, 2, 14), [p1, p2])[1] is None
+    # Cleared, then set again: it applies again.
+    cfg["themes"]["force"] = None
+    p3 = {"pack_id": "2027-02-14", "forced": None, "force_seen": P.force_seen(cfg, [p1, p2], None)}
+    cfg["themes"]["force"] = "birds"
+    assert P.choose_theme(cfg, date(2027, 2, 21), [p1, p2, p3]) == ("birds", "birds")
+    # A holiday pre-empts it: still pending for the pack after.
+    hol = {"pack_id": "2026-12-20", "forced": None, "force_seen": P.force_seen(cfg, [], None)}
+    assert hol["force_seen"] is None
+    assert P.choose_theme(cfg, date(2027, 1, 3), [hol]) == ("birds", "birds")
+
+
+def test_unseen_art_comes_before_the_artist_spread(cfg, state):
+    """Six packs of 12 from 72 works: no work repeats while unseen ones remain."""
+    from tools import publish
+    published, seen, start = [], set(), START
+    for _ in range(len(P.eligible_art(cfg)) // 12):
+        rec = P.select(cfg, start, published, start)
+        art = {c["id"] for c in rec["cards"] if c["type"] == "art"}
+        assert not art & seen, start
+        seen |= art
+        published.append(rec)
+        publish.record_usage(rec)
+        start = date.fromordinal(start.toordinal() + 7)
+
+
+def test_history_vetoes_keep_one_card_per_day(cfg, state, monkeypatch):
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    hist = [c["id"] for c in rec["cards"] if c["type"] == "history"]
+    monkeypatch.setattr(P, "vetoed", lambda: set(hist[:5]))
+    after, swapped = P.apply_vetoes(rec, cfg)
+    assert len(swapped) == 5
+    recs = [P.history_item(c["id"]) for c in after["cards"] if c["type"] == "history"]
+    days = [r["id"][:5] for r in recs]
+    assert len(set(days)) == len(days) == 6
+    assert sum(r["kind"] == "birth" for r in recs) <= 3
+    assert not set(hist[:5]) & {r["id"] for r in recs}
+
+
+def test_record_pins_render_settings(cfg, state):
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    assert rec["render"]["captions"] is True
+    cfg["display"]["art_captions"] = False
+    assert P.settings(rec, cfg)["captions"] is True  # a later config edit doesn't reach it
+    P.seal(rec, cfg)
+    _, changed = P.changed_cards(rec, cfg)
+    assert changed == [] and all(len(c["sha256"]) == 64 for c in rec["cards"])

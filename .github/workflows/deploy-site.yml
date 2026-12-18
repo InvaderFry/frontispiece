@@ -1,7 +1,10 @@
 name: deploy-site
 
-# Rebuilds the Pages site from the committed state (no state changes).
-# Runs when code, content or state is pushed; publish-pack and draft-pack deploy on their own.
+# Rebuilds the Pages site from the committed state. Runs when code, content or state is
+# pushed; publish-pack and draft-pack deploy on their own.
+# Reconciles first: if a publish deployed but its state commit was lost, the live pack is
+# recorded (and committed) before rebuilding, so a push can't replace it with an older
+# one. If the live pack differs from the record in any other way, the run stops.
 on:
   workflow_dispatch:
   push:
@@ -10,7 +13,7 @@ on:
             'config.schema.json', 'requirements.txt', '.github/workflows/deploy-site.yml']
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -33,6 +36,17 @@ jobs:
       - run: python -m pytest -q
       - id: pages
         uses: actions/configure-pages@v5
+      - id: reconcile
+        run: python -m tools.publish reconcile --base-url "${{ steps.pages.outputs.base_url }}/"
+      - name: Commit repaired history
+        if: steps.reconcile.outputs.action == 'repaired'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          git commit -m "Repair usage history from the live pack ${{ steps.reconcile.outputs.live }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
       - run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
       - uses: actions/upload-pages-artifact@v3
         with:

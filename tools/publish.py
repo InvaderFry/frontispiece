@@ -89,9 +89,10 @@ def cmd_draft(args, cfg) -> int:
     today = date.fromisoformat(args.today) if args.today else local_today(cfg)
     start = P.next_pack_start(today)
     published = P.read_json(PACKS, [])
-    if any(p["pack_id"] == start.isoformat() for p in published):
+    cover = P.covering(start, published)
+    if cover:
         output(action="skip", pack_id=start.isoformat())
-        print(f"{start} is already published; nothing to draft")
+        print(f"{start} is in published pack {cover['pack_id']} (through {cover['end']}); nothing to draft")
         return EXIT_NOTHING_TO_DO
     existing = P.read_json(DRAFT, None)
     if existing and existing["pack_id"] == start.isoformat() and not args.force:
@@ -117,25 +118,31 @@ def cmd_stage(args, cfg) -> int:
         if not published:
             print("nothing published to revise")
             return EXIT_NOTHING_TO_DO
-        target = {k: v for k, v in published[-1].items() if k != "published"}
+        # A revision picks up today's renderer, art cache and render settings.
+        target = json.loads(json.dumps({k: v for k, v in published[-1].items() if k not in ("published", "display")}))
         target["revision"] += 1
         target["source_commit"] = P.source_commit()
         target["renderer_version"] = P.C.RENDERER_VERSION
+        target["config_hash"] = cfgmod.config_hash(cfg)
+        target["render"] = P.render_settings(cfg)
     elif draft and draft["pack_id"] not in done and date.fromisoformat(draft["end"]) >= today:
         target = draft
     else:
         # On a Sunday (the backup run) the only pack to publish is the one starting today;
         # next week's waits for its own Saturday.
         start = today if today.weekday() == 6 else P.next_pack_start(today)
-        if start.isoformat() in done:
+        cover = P.covering(start, published)
+        if cover:
             output(action="skip", pack_id=start.isoformat())
-            print(f"{start} is already published (use --revise to change it)")
+            print(f"{start} is in published pack {cover['pack_id']} (through {cover['end']}); "
+                  "use --revise to change it")
             return EXIT_NOTHING_TO_DO
         print("no current draft; drafting now")
         target = P.select(cfg, start, published, today)
     target, swapped = P.apply_vetoes(target, cfg)
-    for s in swapped:
-        print(f"  veto: {s}")
+    for line in swapped:
+        print(f"  veto: {line}")
+    P.seal(target, cfg)  # pins render settings and card checksums for every later rebuild
     target["published"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     P.write_json(STAGED, target)
     output(action="staged", pack_id=target["pack_id"], revision=target["revision"])
@@ -205,15 +212,32 @@ def live_pack(base: str) -> dict | None:
     return meta
 
 
-def repaired_record(meta: dict) -> dict:
-    return {
+def live_published(base: str, meta: dict) -> str | None:
+    """The live site's publish time for this pack (status.json), or None."""
+    try:
+        raw = fetch(base + "status.json", tries=3)
+        status = json.loads(raw) if raw else {}
+    except Exception:  # noqa: BLE001 - a missing time is fine; the record is what matters
+        return None
+    cur = status.get("current") or {}
+    if (cur.get("pack_id"), cur.get("revision")) != (meta["pack_id"], meta["revision"]):
+        return None
+    return status.get("last_published")
+
+
+def repaired_record(meta: dict, published: str | None) -> dict:
+    rec = {
         "pack_id": meta["pack_id"], "revision": meta["revision"],
         "start": meta["from"], "end": meta["to"], "theme": meta.get("theme"), "forced": None,
         "built": meta["built"], "config_hash": meta["config_hash"],
         "renderer_version": meta["renderer_version"], "source_commit": "unknown (repaired from the live pack)",
-        "published": "unknown",
-        "cards": [{"slot": int(c["file"][3:6]), "type": c["type"], "id": c["id"]} for c in meta["cards"]],
+        "published": published,
+        "cards": [{"slot": int(c["file"][3:6]), "type": c["type"], "id": c["id"], "sha256": c["sha256"]}
+                  for c in meta["cards"]],
     }
+    if meta.get("render"):
+        rec["render"] = meta["render"]
+    return rec
 
 
 def cmd_reconcile(args, cfg) -> int:
@@ -226,7 +250,7 @@ def cmd_reconcile(args, cfg) -> int:
         return 0
     rec = next((p for p in packs if p["pack_id"] == meta["pack_id"]), None)
     if rec is None:
-        r = repaired_record(meta)
+        r = repaired_record(meta, live_published(base, meta))
         add_pack(r)
         record_usage(r)
         output(action="repaired", live=meta["pack_id"])

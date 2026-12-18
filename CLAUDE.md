@@ -19,6 +19,9 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   fit, paper trim), `fonts.py` (committed fonts in `fonts/`, wrapping, smart quotes),
   `cards.py` (the five card types; bump `RENDERER_VERSION` when output changes).
 - `tools/pack.py`: selection (no-repeat, themes, seeded slot order), vetoes, rendering.
+  Records pin render settings (`render`) and, once staged, each card's `sha256`; the site build
+  refuses to change a published current pack (publish with revise instead).
+- Tests use `tests/fixtures/config.json`, never the owner's `config.json`.
 - `tools/publish.py`: draft / stage / verify / record / reconcile. `tools/site.py`: Pages site.
 - `tools/pool/`: museum sources and `build.py`; `pool/art.json`, `pool/art/*.png` (dithered
   regions, a cache), `pool/queries.json`, `pool/skip.json`, `pool/veto.json`.

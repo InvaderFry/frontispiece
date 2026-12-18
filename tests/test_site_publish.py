@@ -18,7 +18,7 @@ def args(**kw):
 def publish_week(cfg, state, out: Path, today: str, **kw) -> dict:
     assert publish.cmd_stage(args(today=today, **kw), cfg) == 0
     staged = json.loads(publish.STAGED.read_text())
-    result = site.build(out, BASE, staged)
+    result = site.build(out, BASE, staged, cfg=cfg)
     assert publish.cmd_record(args(), cfg) == 0
     return result
 
@@ -66,7 +66,7 @@ def test_draft_shows_in_preview(cfg, state, tmp_path):
     # The Friday backup run leaves Thursday's draft alone; --force redrafts.
     assert publish.cmd_draft(args(today="2026-12-18"), cfg) == publish.EXIT_NOTHING_TO_DO
     assert publish.cmd_draft(args(today="2026-12-18", force=True), cfg) == 0
-    site.build(tmp_path / "s", BASE)
+    site.build(tmp_path / "s", BASE, cfg=cfg)
     assert (tmp_path / "s/draft/index.html").exists()
     assert json.loads((tmp_path / "s/catalog.json").read_text())["items"] == []
 
@@ -136,3 +136,84 @@ def test_sunday_backup_publishes_this_weeks_pack(cfg, state, tmp_path):
     assert packs[-1]["pack_id"] == "2026-12-20"
     # A second Sunday run finds it published.
     assert publish.cmd_stage(args(today="2026-12-20"), cfg) == publish.EXIT_NOTHING_TO_DO
+
+
+def test_config_edits_dont_change_published_packs(cfg, state, tmp_path):
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")
+    before = (tmp_path / "a/packs/2026-12-20/frontispiece.json").read_text()
+    cfg["display"]["art_captions"] = False
+    cfg["art"]["wide_rotation"] = "cw"
+    site.build(tmp_path / "b", BASE, cfg=cfg)
+    after = json.loads((tmp_path / "b/packs/2026-12-20/frontispiece.json").read_text())
+    assert [c["sha256"] for c in after["cards"]] == [c["sha256"] for c in json.loads(before)["cards"]]
+
+
+def test_rebuild_that_changes_cards_needs_a_revision(cfg, state, tmp_path):
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")
+    publish_week(cfg, state, tmp_path / "b", "2026-12-26")
+    packs = json.loads((state / "packs.json").read_text())
+    for p in packs:  # as if the renderer or art cache changed after both were published
+        p["cards"][0]["sha256"] = "0" * 64
+    (state / "packs.json").write_text(json.dumps(packs))
+    with pytest.raises(P.PackError, match="revise"):
+        site.build(tmp_path / "c", BASE, cfg=cfg)
+    # A revision of the current pack fixes it; the previous pack leaves the catalog.
+    publish_week(cfg, state, tmp_path / "d", "2026-12-26", revise=True)
+    items = json.loads((tmp_path / "d/catalog.json").read_text())["items"]
+    assert [i["id"] for i in items] == ["2026-12-27"]
+    assert json.loads((tmp_path / "d/packs/2026-12-27/frontispiece.json").read_text())["revision"] == 2
+
+
+def test_repair_then_rebuild(cfg, state, tmp_path, monkeypatch):
+    """Deploy worked, state commit lost: reconcile repairs it and the site still builds."""
+    out = tmp_path / "site"
+    publish_week(cfg, state, out, "2026-12-19")
+    published_at = json.loads((state / "packs.json").read_text())[0]["published"]
+    (state / "packs.json").unlink()
+    monkeypatch.setattr(publish, "fetch", FakeSite(out))
+    assert publish.cmd_reconcile(args(base_url=BASE), cfg) == 0
+    repaired = json.loads((state / "packs.json").read_text())[0]
+    assert repaired["published"] == published_at
+    assert repaired["render"] == P.render_settings(cfg)
+    site.build(tmp_path / "rebuilt", BASE, cfg=cfg)
+    for name in ("catalog.json", "packs/2026-12-20/frontispiece.json", "packs/2026-12-20/fp-014.bmp"):
+        assert (tmp_path / "rebuilt" / name).read_bytes() == (out / name).read_bytes()
+    # Without a usable status.json the time is null, and the site still builds.
+    (out / "status.json").unlink()
+    (state / "packs.json").unlink()
+    assert publish.cmd_reconcile(args(base_url=BASE), cfg) == 0
+    assert json.loads((state / "packs.json").read_text())[0]["published"] is None
+    site.build(tmp_path / "rebuilt2", BASE, cfg=cfg)
+
+
+def test_two_week_packs_dont_overlap(cfg, state, tmp_path):
+    cfg["pack_weeks"] = 2
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")  # Dec 20 – Jan 2
+    # The next Thursday and Saturday: Dec 27 is still covered.
+    assert publish.cmd_draft(args(today="2026-12-24"), cfg) == publish.EXIT_NOTHING_TO_DO
+    assert publish.cmd_stage(args(today="2026-12-26"), cfg) == publish.EXIT_NOTHING_TO_DO
+    assert publish.cmd_stage(args(today="2026-12-27"), cfg) == publish.EXIT_NOTHING_TO_DO  # Sunday backup
+    assert publish.cmd_draft(args(today="2026-12-31"), cfg) == 0
+    assert json.loads(publish.DRAFT.read_text())["start"] == "2027-01-03"
+
+
+def test_gallery_shows_ids_and_draft_credits(cfg, state, tmp_path):
+    assert publish.cmd_draft(args(today="2026-12-17"), cfg) == 0
+    site.build(tmp_path / "s", BASE, cfg=cfg)
+    draft = json.loads(publish.DRAFT.read_text())
+    html = (tmp_path / "s/draft/index.html").read_text()
+    credits = (tmp_path / "s/credits/index.html").read_text()
+    for c in draft["cards"]:
+        if c["type"] != "calendar":
+            assert f"<code class=id>{c['id']}</code>" in html
+    art = P.item("art", next(c["id"] for c in draft["cards"] if c["type"] == "art"))
+    assert site.esc(art["title"]) in credits
+
+
+def test_overdue_warning_is_checked_in_the_browser(cfg, state, tmp_path):
+    from datetime import datetime, timezone
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")
+    page = (tmp_path / "a/index.html").read_text()
+    assert "id=overdue" in page and " hidden>" in page and "Date.now()" in page
+    site.build(tmp_path / "b", BASE, now=datetime(2027, 1, 20, tzinfo=timezone.utc), cfg=cfg)
+    assert " hidden>" not in (tmp_path / "b/index.html").read_text()
