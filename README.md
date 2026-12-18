@@ -6,3 +6,11 @@ It is a pure [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader
 
 - **Spec:** [docs/SPEC.md](docs/SPEC.md)
 - **Status:** Phase 0 (proof of concept)
+
+## Development
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python -m tools.phase0_samples   # writes 3 test cards to out/phase0/
+```
