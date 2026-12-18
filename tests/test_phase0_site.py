@@ -46,3 +46,10 @@ def test_bakeoff_cards():
     assert len(seen) == 40
     for _, method, data in seen[:4]:
         enc.validate(data, 1 if method == "mono" else 2)
+
+
+def test_bakeoff_folder(tmp_path):
+    import zipfile
+    phase0_site.write_bakeoff_folder(tmp_path, [(1, "none", b"a"), (1, "floyd-steinberg", b"b")])
+    names = zipfile.ZipFile(tmp_path / "bakeoff.zip").namelist()
+    assert names == ["frontispiece-bakeoff/01-1-none.bmp", "frontispiece-bakeoff/01-3-floyd.bmp"]

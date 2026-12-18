@@ -94,6 +94,26 @@ def build_pack(site: Path, base_url: str, pack_id: str, label: str, card_data,
     }
 
 
+BAKEOFF_SHORT = {"none": "1-none", "atkinson": "2-atkinson",
+                 "floyd-steinberg": "3-floyd", "mono": "4-mono"}
+
+
+def write_bakeoff_folder(site: Path, rendered) -> None:
+    """Named copies for browsing in order: bakeoff/01-2-atkinson.bmp etc., plus a zip.
+
+    Unzipped into a visible SD folder, the file viewer lists each image's four
+    methods side by side instead of the sleep screen's shuffle.
+    """
+    import zipfile
+    folder = site / "bakeoff"
+    folder.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(site / "bakeoff.zip", "w", zipfile.ZIP_DEFLATED) as zf:
+        for n, method, data in rendered:
+            name = f"{n:02d}-{BAKEOFF_SHORT[method]}.bmp"
+            (folder / name).write_bytes(data)
+            zf.writestr(f"frontispiece-bakeoff/{name}", data)
+
+
 def build(site: Path, base_url: str, bakeoff: bool = True) -> None:
     if not base_url.endswith("/"):
         base_url += "/"
@@ -106,17 +126,20 @@ def build(site: Path, base_url: str, bakeoff: bool = True) -> None:
     if bakeoff:
         from tools.bakeoff import cards as bakeoff_cards
         pack_id, label, catalog = BAKEOFF
+        rendered = list(bakeoff_cards())
         catalogs[catalog].append(build_pack(
             site, base_url, pack_id, label,
-            ((data, 1 if method == "mono" else 2) for _, method, data in bakeoff_cards()),
+            ((data, 1 if method == "mono" else 2) for _, method, data in rendered),
             built))
+        write_bakeoff_folder(site, rendered)
     for name, items in catalogs.items():
         (site / name).write_text(json.dumps({"items": items}, separators=(",", ":")))
     rows = "".join(f"<li>{i['title']} — <a href='packs/{i['id']}/frontispiece.json'>metadata</a></li>"
                    for items in catalogs.values() for i in items)
     (site / "index.html").write_text(
         f"<!DOCTYPE html><meta charset=utf-8><title>Frontispiece</title>"
-        f"<h1>Frontispiece · Phase 0</h1><p>Built {built}</p><ul>{rows}</ul>")
+        f"<h1>Frontispiece · Phase 0</h1><p>Built {built}</p><ul>{rows}</ul>"
+        f"<p><a href='bakeoff.zip'>Bake-off cards as a zip</a> (unzip to the SD card root)</p>")
     (site / ".nojekyll").write_text("")
 
 

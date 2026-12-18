@@ -52,11 +52,11 @@ CrossPoint plugins can’t run code on the reader, so every decision is made bef
 | --- | --- | --- | --- |
 | Code | `plugin.js` runs in the browser; `device.json` is declarative only | All logic lives in the GitHub Action | Docs |
 | Bundle installs | Files go into `dest_dir` + `subdir`; `subdir` defaults to the item’s `{id}`, and an empty `subdir` is rejected | Use `dest_dir: ""` + `subdir: ".sleep"` (the only native configuration); resolves to `/.sleep/` | Source (confirmed Dec 18); device test |
-| Bundle size | The catalog parser (FreeInk SDK `JsonListParser.cpp`) marks a bundle malformed past 64 files | Native packs capped at 63 cards + `frontispiece.json`; larger packs only via the phone page | Reviewer’s source read; Phase 0 boundary test |
+| Bundle size | The catalog parser (FreeInk SDK `JsonListParser.cpp`) marks a bundle malformed past 64 files | Native packs capped at 63 cards + `frontispiece.json`; larger packs only via the phone page. A 64-file item makes the whole list fail (“failed to parse feed”), not just that item | Confirmed on the device Dec 18 (63 installs, 64 fails) |
 | Allowed paths | `dest_dir` is checked against protected paths (credential storage, unsafe paths); an explicit `"/"` in `device.json` is rejected even though the config override accepts it | Keep `dest_dir` empty; `.sleep` passes the checks | Reviewer’s source read; device test |
 | Staging | Bundle files download as `.new` and are swapped in list order; a failure during the swap can leave old and new files mixed | Per-card checksums detect a mixed pack; full reinstall always possible; `frontispiece.json` listed last is written last | Source (confirmed Dec 18) |
 | Version tracking | Compares against an installed plugin’s `manifest.json` | Doesn’t cover `/.sleep/`; pack metadata file instead | Source |
-| Sleep image choice | Root `/sleep.bmp` wins when valid; otherwise images from `/sleep/` and `/.sleep/` together, in a shuffled cycle; folders, hidden and non-image files skipped | Remove root `sleep.bmp`; keep `/sleep/` empty or absent; `frontispiece.json` and `.new` files are ignored | Reviewer’s source read; device test |
+| Sleep image choice | Root `/sleep.bmp` wins when valid; otherwise images from `/sleep/` and `/.sleep/` together, in a full-cycle LCG shuffle (every card once per cycle, then reseeded); folders, hidden and non-image files skipped | Remove root `sleep.bmp`; keep `/sleep/` empty or absent; `frontispiece.json` and `.new` files are ignored; card types are assigned to `fp-NNN` slots in a seeded random order, never a regular pattern, because the LCG’s low bits repeat | Source (confirmed Dec 18); device test passed |
 | Image formats | Native 1-bit and 2-bit BMPs, fast path for screen-sized 4-gray palettes | 2-bit, 480×800, palette 0/85/170/255 | Reviewer’s source read; device test |
 | Redirects | `api.relay` doesn’t follow redirects, response ≤ 64 KB; catalog downloads allow up to 5 | Serve from GitHub Pages | Docs |
 | Catalog responses | Browse ≤ 1 MB, details ≤ 24 KB, 30 s timeout | Keep `catalog.json` tiny | Docs |
@@ -90,7 +90,7 @@ Each pack holds five card types. The reader shuffles through the pack, so the ca
 | Fits about | 4 locks a day | 6 locks a day | 9 locks a day |
 | Download | 2.7 MB | 4.0 MB | 6.0 MB |
 
-A pack installed from the reader holds at most **63 cards**, because the catalog parser accepts 64 files per bundle and `frontispiece.json` takes one. `pack_weeks` multiplies the weekly counts, so the build validates the total before rendering:
+A pack installed from the reader holds at most **63 cards**, because the catalog parser accepts 64 files per bundle and `frontispiece.json` takes one (confirmed on the device). Card types are spread over the `fp-NNN` slots in a seeded random order. `pack_weeks` multiplies the weekly counts, so the build validates the total before rendering:
 
 | Preset | 1 week | 2 weeks | 1 month (4 weeks) |
 | --- | --- | --- | --- |
@@ -547,13 +547,15 @@ Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite but
 
 **Open questions**
 
-- Whether the 64-file limit applies to the SDK version CrossPoint 2.1.0 actually uses (settled by the Phase 0 boundary test).
+- None at the moment.
 
 **Answered (Dec 18, 2026)**
 
 - Wallpaper folder: the owner’s photos live in `/wallpaper/`, which the firmware doesn’t rotate, so nothing needs renaming. `/sleep/` (no dot) doesn’t exist yet; Frontispiece may create it if a later design needs it, but it stays empty for now because the firmware rotates it together with `/.sleep/`.
 - GitHub username: `InvaderFry`. Repo `InvaderFry/frontispiece`; Pages at `https://invaderfry.github.io/frontispiece/`.
 - Lock frequency: unknown, so start on Light (28 cards) and adjust after two weeks of use.
+- 64-file limit: confirmed on the device (63 cards install; 64 makes the list fail to parse).
+- Rotation: no repeats within a cycle, as designed; see Platform constraints for the slot-order rule.
 - Wide works: rotate them sideways to fill the screen rather than shrinking them upright (decided after the Phase 0 bake-off preview, where upright wide works used about half the screen). Built in Phase 1.
 
 ## Review response (for re-review)
