@@ -1,6 +1,6 @@
 # Frontispiece: CrossPoint lock-screen plugin spec
 
-Dec 18, 2026 · @Zach
+Dec 18, 2026 · @Zach · updated after Phase 0
 
 ## Overview
 
@@ -40,6 +40,9 @@ Frontispiece turns the Xteink X4’s lock screen into a rotating almanac: public
 | Quotes | Cited, public-domain sources; modern quotes off by default, available as a setting |
 | Words | Everyday good words with pronunciation, definition, example, optional etymology |
 | Look | Light background by default; dark mode flag; art caption as a thin bottom band |
+| Dithering | Floyd–Steinberg by default (Phase 0 bake-off), per-artwork override |
+| Wide art | Rotated 90° to fill the screen; upright fit available as a setting |
+| Finding a card | Card number in every footer plus a web gallery of all packs; `/.sleep/` stays hidden |
 | Root `sleep.bmp` | Removed once by hand (it overrides the rotation) |
 | Repo | Public GitHub repo, settings edited as JSON on github.com |
 | Name | Frontispiece (`frontispiece`) |
@@ -200,7 +203,7 @@ Both fonts are under the SIL Open Font License and are committed to the repo.
 
 - 32 px outer margin; 24 px baseline rhythm.
 - Header strip on text cards: card type and date in small caps (e.g. “WORD · DEC 21”).
-- Footer: a small Frontispiece mark and pack week, 16 px.
+- Footer: a small Frontispiece mark, the pack dates and the card number, 16 px (e.g. “DEC 20–26 · 12”). The number is the card’s `fp-NNN` slot, so a card seen on the lock screen can be found in the gallery.
 - No hairlines thinner than 2 px and no light-gray text: 2-bit e-ink turns both to noise.
 - Text fits by shrinking in steps down to the minimum size; if it still doesn’t fit, the item is skipped and the next one is used.
 
@@ -397,8 +400,10 @@ GitHub disables scheduled workflows in a public repo after 60 days without activ
 | `/draft/` | Draft contact sheet (Thursday to Saturday) |
 | `/review/` | Veto page and pool previews |
 | `/credits/` | Attribution for every card source |
+| `/gallery/` | Every published pack, newest first, kept permanently |
+| `/gallery/<pack-id>/` | Numbered PNG previews of that pack’s cards (matching the footer number), each art card linked to its museum page |
 
-The repo stays around 250 MB at 2,000 images, and the site under 400 MB, inside GitHub’s free limits.
+The repo stays around 250 MB at 2,000 images, and the site under 400 MB, inside GitHub’s free limits. Gallery previews are small PNGs (about 30 KB each, roughly 45 MB a year at Light), and are rebuilt from `state/packs.json` and the pinned renderer, so the site is regenerated in full on each deploy without storing old BMPs.
 
 ## Plugin files
 
@@ -454,7 +459,7 @@ The plugin folder is small: a manifest, an on-device catalog, and a phone page. 
 
 Nothing large gets built until Phase 0 proves that a pack installs into `/.sleep/` from the reader and rotates. Each phase has an exit test.
 
-**Phase 0 — Proof of concept**
+**Phase 0 — Proof of concept** ✅ *Completed Dec 18, 2026; results in [PHASE0.md](PHASE0.md).* Exit test met: packs install from the X4 alone. Not run (optional): write-order timestamps, 30-lock log, install time and battery, rollback.
 
 CrossPoint 2.1.0 is confirmed on the device. Tests, in order:
 
@@ -481,6 +486,10 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
 **Phase 1 — Working MVP**
 
 - [ ] Light 28-card weekly pack (preset changeable), light theme, basic `config.json`.
+- [ ] Real card designs with EB Garamond and Literata (replacing the Phase 0 test font); card number in every footer.
+- [ ] Card types spread over `fp-NNN` slots in a seeded random order (the firmware shuffle repeats low-bit patterns).
+- [ ] Gallery on GitHub Pages: every published pack as numbered PNG previews with museum links.
+- [ ] Replace the Phase 0 test packs and the 64-card test list in `device.json` with the real current/previous catalog; bump the plugin version.
 - [ ] Draft and publish workflows with Pages deploy, verify, reconcile and a shared concurrency group.
 - [ ] Current and previous packs in the catalog; reliable reinstall; phone page Status only.
 - [ ] Wide art rotated 90° to fill the screen (`art.wide_layout: "rotate"`); check on the device which rotation direction reads best.
@@ -517,7 +526,7 @@ Exit: used as the real lock screen for two weeks.
 
 Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite button. Only considered after a month of daily use shows they’re missed.
 
-**Later ideas, not scheduled:** favorites collection, QR code linking to the museum page, a monthly stats page (packs, artists, pool remaining).
+**Later ideas, not scheduled:** favorites collection (built on the gallery), QR code linking to the museum page, a monthly stats page (packs, artists, pool remaining).
 
 **One-time setup on your side**
 
@@ -556,6 +565,8 @@ Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite but
 - Lock frequency: unknown, so start on Light (28 cards) and adjust after two weeks of use.
 - 64-file limit: confirmed on the device (63 cards install; 64 makes the list fail to parse).
 - Rotation: no repeats within a cycle, as designed; see Platform constraints for the slot-order rule.
+- Finding a card later: keep `/.sleep/` hidden; print the card number in the footer and publish a gallery of every pack on GitHub Pages (Phase 1). A visible `/sleep/` would only show the current pack, while the gallery keeps history and museum links.
+- Dithering: Floyd–Steinberg default (owner preferred it; Atkinson close on most images).
 - Wide works: rotate them sideways to fill the screen rather than shrinking them upright (decided after the Phase 0 bake-off preview, where upright wide works used about half the screen). Built in Phase 1.
 
 ## Review response (for re-review)
