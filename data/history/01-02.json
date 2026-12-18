@@ -1,0 +1,145 @@
+[
+ {
+  "id": "01-02-1891-giovanni-michelucci",
+  "month": 1,
+  "day": 2,
+  "year": 1891,
+  "kind": "birth",
+  "heading": "Giovanni Michelucci",
+  "text": "Giovanni Michelucci was an Italian architect, urban planner, and designer. He is known for projects such as the Firenze Santa Maria Novella railway station and the San Giovanni Battista church on the Autostrada del Sole.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giovanni_Michelucci",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giovanni Michelucci” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1462-piero-di-cosimo",
+  "month": 1,
+  "day": 2,
+  "year": 1462,
+  "kind": "birth",
+  "heading": "Piero di Cosimo",
+  "text": "Piero di Cosimo, also known as Piero di Lorenzo, was an Italian Renaissance painter, who continued to use an essentially Early Renaissance style into the 16th century.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piero_di_Cosimo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Piero di Cosimo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1732-franti-ek-brixi",
+  "month": 1,
+  "day": 2,
+  "year": 1732,
+  "kind": "birth",
+  "heading": "František Brixi",
+  "text": "František Xaver Brixi was a Czech classical composer. He was the son of composer Šimon Brixi.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Brixi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “František Brixi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1777-christian-daniel-rauch",
+  "month": 1,
+  "day": 2,
+  "year": 1777,
+  "kind": "birth",
+  "heading": "Christian Daniel Rauch",
+  "text": "Christian Daniel Rauch was a German sculptor. He founded the Berlin school of sculpture, and was the foremost German sculptor of the 19th century.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christian_Daniel_Rauch",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christian Daniel Rauch” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1860-vulcan-hypothetical-planet",
+  "month": 1,
+  "day": 2,
+  "year": 1860,
+  "kind": "event",
+  "heading": "Vulcan",
+  "text": "The putative discovery of the planet Vulcan was announced at a meeting at the French Academy of Sciences in Paris. Vulcan was a proposed planet that some pre-20th century astronomers thought existed in an orbit between Mercury and the Sun.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Vulcan (hypothetical planet)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1959-vostok-rocket-family",
+  "month": 1,
+  "day": 2,
+  "year": 1959,
+  "kind": "event",
+  "heading": "Vostok",
+  "text": "The Soviet Luna 1, the first spacecraft to reach the vicinity of the Moon, was launched by a Vostok rocket from the Baikonur Cosmodrome. Vostok was a family of rockets derived from the Soviet R-7 Semyorka ICBM and was designed for the human spaceflight programme.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vostok_(rocket_family)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Vostok (rocket family)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-2004-stardust-spacecraft",
+  "month": 1,
+  "day": 2,
+  "year": 2004,
+  "kind": "event",
+  "heading": "Stardust",
+  "text": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth. Stardust was a 385-kilogram robotic space probe launched by NASA on 7 February 1999.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Stardust_(spacecraft)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Stardust (spacecraft)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-02-1967-ronald-reagan",
+  "month": 1,
+  "day": 2,
+  "year": 1967,
+  "kind": "event",
+  "heading": "Ronald Reagan",
+  "text": "Ronald Reagan  began his career in government when he was sworn in as the 33rd governor of California. Ronald Wilson Reagan was an American politician and actor who was the 40th president of the United States from 1981 to 1989.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ronald Reagan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

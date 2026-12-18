@@ -1,0 +1,274 @@
+"""Draft, publish, verify and reconcile packs (spec: Repo layout → Pipeline).
+
+    python -m tools.publish reconcile --base-url URL   # before every run
+    python -m tools.publish draft                      # Thursday: write state/draft.json
+    python -m tools.publish stage [--revise]           # Saturday: draft + vetoes → state/staged.json
+    python -m tools.publish verify --base-url URL --site out/site
+    python -m tools.publish record                     # after a verified deploy
+
+Usage history (state/art_usage.json, state/text_usage.json) and state/packs.json
+change only in `record` (after verification) or in a reconcile repair.
+Each command prints `action=...` lines for $GITHUB_OUTPUT.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
+
+from tools import config as cfgmod
+from tools import pack as P
+
+STAGED = P.STATE / "staged.json"
+DRAFT = P.STATE / "draft.json"
+PACKS = P.STATE / "packs.json"
+EXIT_NOTHING_TO_DO = 3
+
+
+def output(**kv) -> None:
+    for k, v in kv.items():
+        print(f"{k}={v}")
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+                fh.write(f"{k}={v}\n")
+
+
+def local_today(cfg: dict) -> date:
+    return datetime.now(ZoneInfo(cfg["timezone"])).date()
+
+
+def fetch(url: str, tries: int = 1, wait: float = 20) -> bytes | None:
+    """GET with a cache-busting query; None on 404."""
+    sep = "&" if "?" in url else "?"
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(f"{url}{sep}t={time.time_ns()}", headers={"Cache-Control": "no-cache"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if attempt == tries - 1:
+                raise
+        except urllib.error.URLError:
+            if attempt == tries - 1:
+                raise
+        time.sleep(wait)
+    return None
+
+
+def record_usage(p: dict) -> None:
+    art = P.read_json(P.STATE / "art_usage.json", {})
+    text = P.read_json(P.STATE / "text_usage.json", {})
+    for c in p["cards"]:
+        if c["type"] == "calendar":
+            continue
+        book = art if c["type"] == "art" else text.setdefault(c["type"], {})
+        dates = book.setdefault(c["id"], [])
+        if p["start"] not in dates:
+            dates.append(p["start"])
+            dates.sort()
+    P.write_json(P.STATE / "art_usage.json", dict(sorted(art.items())))
+    P.write_json(P.STATE / "text_usage.json", {k: dict(sorted(v.items())) for k, v in sorted(text.items())})
+
+
+def add_pack(p: dict) -> None:
+    packs = [x for x in P.read_json(PACKS, []) if x["pack_id"] != p["pack_id"]] + [p]
+    P.write_json(PACKS, sorted(packs, key=lambda x: x["pack_id"]))
+
+
+# ---------------------------------------------------------------- commands
+
+def cmd_draft(args, cfg) -> int:
+    today = date.fromisoformat(args.today) if args.today else local_today(cfg)
+    start = P.next_pack_start(today)
+    published = P.read_json(PACKS, [])
+    if any(p["pack_id"] == start.isoformat() for p in published):
+        output(action="skip", pack_id=start.isoformat())
+        print(f"{start} is already published; nothing to draft")
+        return EXIT_NOTHING_TO_DO
+    record = P.select(cfg, start, published, today)
+    P.write_json(DRAFT, record)
+    output(action="drafted", pack_id=record["pack_id"])
+    for c in record["cards"]:
+        print(f"  {c['slot']:2d} {c['type']:8s} {c['id']}")
+    return 0
+
+
+def cmd_stage(args, cfg) -> int:
+    """Pick what to publish: the unpublished draft if it hasn't ended, else a fresh draft for
+    the coming Sunday. With --revise, the newest published pack gets a new revision."""
+    today = date.fromisoformat(args.today) if args.today else local_today(cfg)
+    published = P.read_json(PACKS, [])
+    done = {p["pack_id"] for p in published}
+    draft = P.read_json(DRAFT, None)
+    if args.revise:
+        if not published:
+            print("nothing published to revise")
+            return EXIT_NOTHING_TO_DO
+        target = {k: v for k, v in published[-1].items() if k != "published"}
+        target["revision"] += 1
+        target["source_commit"] = P.source_commit()
+        target["renderer_version"] = P.C.RENDERER_VERSION
+    elif draft and draft["pack_id"] not in done and date.fromisoformat(draft["end"]) >= today:
+        target = draft
+    else:
+        start = P.next_pack_start(today)
+        if start.isoformat() in done:
+            output(action="skip", pack_id=start.isoformat())
+            print(f"{start} is already published (use --revise to change it)")
+            return EXIT_NOTHING_TO_DO
+        print("no current draft; drafting now")
+        target = P.select(cfg, start, published, today)
+    target, swapped = P.apply_vetoes(target, cfg)
+    for s in swapped:
+        print(f"  veto: {s}")
+    target["published"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    P.write_json(STAGED, target)
+    output(action="staged", pack_id=target["pack_id"], revision=target["revision"])
+    return 0
+
+
+def cmd_verify(args, cfg) -> int:
+    """Compare the live catalog, the current pack's metadata and one card with what was built."""
+    base = args.base_url.rstrip("/") + "/"
+    built_catalog = json.loads((args.site / "catalog.json").read_text())
+    if not built_catalog["items"]:
+        print("empty catalog; nothing to verify")
+        return 0
+    pack_id = built_catalog["items"][0]["id"]
+    checks = ["catalog.json", f"packs/{pack_id}/frontispiece.json"]
+    meta = json.loads((args.site / checks[1]).read_text())
+    checks.append(f"packs/{pack_id}/{meta['cards'][len(meta['cards']) // 2]['file']}")
+    for attempt in range(args.tries):
+        bad = []
+        for path in checks:
+            try:
+                live = fetch(base + path)
+            except Exception as e:  # noqa: BLE001 - any network error is a failed check
+                live = None
+                print(f"  {path}: {e}")
+            if live != (args.site / path).read_bytes():
+                bad.append(path)
+        if not bad:
+            print(f"verified {pack_id}: " + ", ".join(checks))
+            output(verified="true")
+            return 0
+        print(f"attempt {attempt + 1}: mismatch in {', '.join(bad)}")
+        time.sleep(args.wait)
+    output(verified="false")
+    return 1
+
+
+def cmd_record(args, cfg) -> int:
+    staged = P.read_json(STAGED, None)
+    if not staged:
+        print("nothing staged")
+        return EXIT_NOTHING_TO_DO
+    add_pack(staged)
+    record_usage(staged)
+    draft = P.read_json(DRAFT, None)
+    if draft and draft["pack_id"] <= staged["pack_id"]:
+        DRAFT.unlink()
+    STAGED.unlink()
+    output(action="recorded", pack_id=staged["pack_id"], revision=staged["revision"])
+    return 0
+
+
+def live_pack(base: str) -> dict | None:
+    """The live current pack's metadata, or None (missing, or a Phase 0 test pack)."""
+    raw = fetch(base + "catalog.json", tries=3)
+    if not raw:
+        return None
+    items = json.loads(raw).get("items") or []
+    if not items:
+        return None
+    meta_raw = fetch(f"{base}packs/{items[0]['id']}/frontispiece.json", tries=3)
+    if not meta_raw:
+        return None
+    meta = json.loads(meta_raw)
+    if meta.get("schema_version", 1) < 2:
+        return None
+    return meta
+
+
+def repaired_record(meta: dict) -> dict:
+    return {
+        "pack_id": meta["pack_id"], "revision": meta["revision"],
+        "start": meta["from"], "end": meta["to"], "theme": meta.get("theme"), "forced": None,
+        "built": meta["built"], "config_hash": meta["config_hash"],
+        "renderer_version": meta["renderer_version"], "source_commit": "unknown (repaired from the live pack)",
+        "published": "unknown",
+        "cards": [{"slot": int(c["file"][3:6]), "type": c["type"], "id": c["id"]} for c in meta["cards"]],
+    }
+
+
+def cmd_reconcile(args, cfg) -> int:
+    base = args.base_url.rstrip("/") + "/"
+    meta = live_pack(base)
+    packs = P.read_json(PACKS, [])
+    if meta is None:
+        output(action="ok", live="none")
+        print("no Frontispiece pack live yet" + (" (records exist; the next deploy restores it)" if packs else ""))
+        return 0
+    rec = next((p for p in packs if p["pack_id"] == meta["pack_id"]), None)
+    if rec is None:
+        r = repaired_record(meta)
+        add_pack(r)
+        record_usage(r)
+        output(action="repaired", live=meta["pack_id"])
+        print(f"live pack {meta['pack_id']} wasn't recorded; usage history repaired from it")
+        return 0
+    live_ids = [(int(c["file"][3:6]), c["type"], c["id"]) for c in meta["cards"]]
+    rec_ids = [(c["slot"], c["type"], c["id"]) for c in rec["cards"]]
+    if rec["revision"] != meta["revision"] or live_ids != rec_ids:
+        output(action="stop", live=meta["pack_id"])
+        print(f"live pack {meta['pack_id']} r{meta['revision']} differs from the record "
+              f"r{rec['revision']}; a change needs a new revision (publish with revise)", file=sys.stderr)
+        return 1
+    if rec is not packs[-1]:
+        output(action="stop", live=meta["pack_id"])
+        print(f"live pack {meta['pack_id']} is older than the newest record {packs[-1]['pack_id']}", file=sys.stderr)
+        return 1
+    output(action="ok", live=meta["pack_id"])
+    print(f"live pack {meta['pack_id']} r{meta['revision']} matches the record")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    for name in ("draft", "stage"):
+        s = sub.add_parser(name)
+        s.add_argument("--today", help="YYYY-MM-DD (default: today in config.json's time zone)")
+        if name == "stage":
+            s.add_argument("--revise", action="store_true", help="republish an already published pack")
+    v = sub.add_parser("verify")
+    v.add_argument("--base-url", required=True)
+    v.add_argument("--site", type=lambda s: __import__("pathlib").Path(s), required=True)
+    v.add_argument("--tries", type=int, default=6)
+    v.add_argument("--wait", type=float, default=30)
+    sub.add_parser("record")
+    r = sub.add_parser("reconcile")
+    r.add_argument("--base-url", required=True)
+    args = ap.parse_args()
+    try:
+        cfg = cfgmod.load()
+    except cfgmod.ConfigError as e:
+        print(f"config error: {e}", file=sys.stderr)
+        return 2
+    try:
+        return globals()[f"cmd_{args.cmd}"](args, cfg)
+    except P.PackError as e:
+        print(f"pack error: {e}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

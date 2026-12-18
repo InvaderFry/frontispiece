@@ -1,0 +1,146 @@
+[
+ {
+  "id": "02-03-1777-john-cheyne-physician",
+  "month": 2,
+  "day": 3,
+  "year": 1777,
+  "kind": "birth",
+  "heading": "John Cheyne",
+  "text": "John Cheyne FRSE FKQCPI was a British physician, surgeon, Professor of Medicine in the Royal College of Surgeons in Ireland and author of monographs on a number of medical topics. He was one of the people to identify Cheyne–Stokes respiration.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Cheyne_(physician)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Cheyne (physician)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1920-henry-heimlich",
+  "month": 2,
+  "day": 3,
+  "year": 1920,
+  "kind": "birth",
+  "heading": "Henry Heimlich",
+  "text": "Henry Judah Heimlich was an American thoracic surgeon and medical researcher. He is widely credited for the discovery of the Heimlich maneuver, a technique of abdominal thrusts to stop choking, first described in 1974.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Henry_Heimlich",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Henry Heimlich” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1677-jan-santini-aichel",
+  "month": 2,
+  "day": 3,
+  "year": 1677,
+  "kind": "birth",
+  "heading": "Jan Santini Aichel",
+  "text": "Jan Blažej Santini Aichel was a Czech architect of Italian descent. His major works are representative of the unique Baroque Gothic style.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jan_Santini_Aichel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jan Santini Aichel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1763-caroline-von-wolzogen",
+  "month": 2,
+  "day": 3,
+  "year": 1763,
+  "kind": "birth",
+  "heading": "Caroline von Wolzogen",
+  "text": "Friederike Sophie Caroline Auguste von Wolzogen was a German writer in the Weimar Classicism circle. Her best-known works are a novel, Agnes von Lilien, and a biography of Friedrich Schiller, her brother-in-law.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caroline_von_Wolzogen",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Caroline von Wolzogen” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1986-pixar",
+  "month": 2,
+  "day": 3,
+  "year": 1986,
+  "kind": "event",
+  "heading": "Pixar",
+  "text": "Steve Jobs purchased Pixar from Lucasfilm and launched it as an independent computer-animation studio. Pixar, doing business as Pixar Animation Studios, is an American animation studio based in Emeryville, California, known for its critically and commercially successful computer-animated feature films.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pixar",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pixar” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1995-sts-63",
+  "month": 2,
+  "day": 3,
+  "year": 1995,
+  "kind": "event",
+  "heading": "STS-63",
+  "text": "In mission STS-63, astronaut Eileen Collins became the first woman to pilot the Space Shuttle. STS-63 was the second mission of the U.S.-Russian Shuttle–Mir program and the 20th flight of Space Shuttle Discovery.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/STS-63",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “STS-63” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-2010-alberto-giacometti",
+  "month": 2,
+  "day": 3,
+  "year": 2010,
+  "kind": "event",
+  "heading": "Alberto Giacometti",
+  "text": "An edition of L'Homme qui marche I, a bronze sculpture by Swiss sculptor Alberto Giacometti, was sold for £65 million, setting the record for the most expensive sculpture sold at auction. Alberto Giacometti was a Swiss sculptor, painter, draftsman and printmaker, who was one of the most important sculptors of the 20th century.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alberto_Giacometti",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alberto Giacometti” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-03-1047-drogo-of-hauteville",
+  "month": 2,
+  "day": 3,
+  "year": 1047,
+  "kind": "event",
+  "heading": "Drogo of Hauteville",
+  "text": "Emperor Henry III declared Drogo of Hauteville to be count of all Apulian and Calabrian Normans. Drogo of Hauteville was the second Norman Count of Apulia.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Drogo_of_Hauteville",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Drogo of Hauteville” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

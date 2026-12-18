@@ -1,0 +1,148 @@
+[
+ {
+  "id": "01-01-1878-agner-krarup-erlang",
+  "month": 1,
+  "day": 1,
+  "year": 1878,
+  "kind": "birth",
+  "heading": "Agner Krarup Erlang",
+  "text": "Agner Krarup Erlang was a Danish mathematician, statistician and engineer, who invented the fields of teletraffic engineering and queueing theory.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agner_Krarup_Erlang",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Agner Krarup Erlang” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1998-ads-cft-correspondence",
+  "month": 1,
+  "day": 1,
+  "year": 1998,
+  "kind": "event",
+  "heading": "AdS/CFT correspondence",
+  "text": "Argentinian physicist Juan Maldacena published a landmark paper initiating the study of AdS/CFT correspondence, which links string theory and quantum gravity. In theoretical physics, the anti-de Sitter/conformal field theory correspondence is a conjectured relationship between two kinds of physical theories.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/AdS%2FCFT_correspondence",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “AdS/CFT correspondence” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1628-christoph-bernhard",
+  "month": 1,
+  "day": 1,
+  "year": 1628,
+  "kind": "birth",
+  "heading": "Christoph Bernhard",
+  "text": "Christoph Bernhard was born in Kolberg, Pomerania, and died in Dresden. He was a German Baroque composer and musician.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christoph_Bernhard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christoph Bernhard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1714-giovanni-battista-mancini",
+  "month": 1,
+  "day": 1,
+  "year": 1714,
+  "kind": "birth",
+  "heading": "Giovanni Battista Mancini",
+  "text": "Giovanni Battista Mancini was an Italian soprano castrato, voice teacher, and author of books on singing.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Mancini",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giovanni Battista Mancini” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1714-kristijonas-donelaitis",
+  "month": 1,
+  "day": 1,
+  "year": 1714,
+  "kind": "birth",
+  "heading": "Kristijonas Donelaitis",
+  "text": "Kristijonas Donelaitis was a Prussian Lithuanian poet and Lutheran pastor. He lived and worked in Lithuania Minor, a territory in the Kingdom of Prussia, that had a sizable Lithuanian-speaking minority.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kristijonas_Donelaitis",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kristijonas Donelaitis” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1725-johann-sebastian-bach",
+  "month": 1,
+  "day": 1,
+  "year": 1725,
+  "kind": "event",
+  "heading": "Johann Sebastian Bach",
+  "text": "J. S. Bach led the first performance of his chorale cantata Jesu, nun sei gepreiset, which features trumpet fanfares at the start and end. Johann Sebastian Bach was a German composer and musician of the late Baroque period.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Sebastian Bach” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1773-amazing-grace",
+  "month": 1,
+  "day": 1,
+  "year": 1773,
+  "kind": "event",
+  "heading": "Amazing Grace",
+  "text": "The hymn \"Amazing Grace\" was probably first used in a prayer meeting in Olney, England, without the music familiar to modern listeners. \"Amazing Grace\" is a Christian hymn published in 1779 by the English clergyman John Newton.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Amazing_Grace",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Amazing Grace” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-01-1801-ceres-dwarf-planet",
+  "month": 1,
+  "day": 1,
+  "year": 1801,
+  "kind": "event",
+  "heading": "Ceres",
+  "text": "Italian astronomer Giuseppe Piazzi discovered the dwarf planet Ceres, naming it after the Roman goddess of agriculture and of motherly love. Ceres is a dwarf planet and asteroid in the main asteroid belt between the orbits of Mars and Jupiter.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ceres_(dwarf_planet)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ceres (dwarf planet)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

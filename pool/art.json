@@ -1,0 +1,3428 @@
+[
+ {
+  "source": "artic",
+  "source_id": "10926",
+  "title": "Mishima: Morning Mist (Mishima, asagiri), from the series \"Fifty-three Stations of the Tokaido Road (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1833/34",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/10926",
+  "image_url": "https://www.artic.edu/iiif/2/c047003a-949c-a581-7c5a-2c415e8cac75/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A group of light-skinned people accompanied by a horse and rider carry a palanquin, or box on two poles used to transport a person. A silhouetted backdrop of huts and trees in black and gray contrasts with the colored figures.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   12,
+   1686,
+   1078
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.908,
+  "contrast": 1.0,
+  "balance": 0.853,
+  "fill": 0.838,
+  "id": "artic-10926",
+  "size": [
+   1686,
+   1080
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "71d029199d9d4d60"
+ },
+ {
+  "source": "artic",
+  "source_id": "109780",
+  "title": "Love of Winter",
+  "artist": "George Wesley Bellows",
+  "date": "1914",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/109780",
+  "image_url": "https://www.artic.edu/iiif/2/18ab0c35-e35c-0216-9afd-f93357920db1/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "oil painting",
+   "landscapes",
+   "oil paint (paint)",
+   "Impressionism",
+   "painting (image making)",
+   "painting",
+   "modern and contemporary art",
+   "children",
+   "families",
+   "weather/seasons",
+   "leisure",
+   "winter",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs",
+   "fashion",
+   "people",
+   "portraits",
+   "Modernism"
+  ],
+  "alt": "Painting of a crowd of well-dressed light-skinned people in an open, snowy field surrounded by large rolling hills. At center a woman in a bright-yellow coat and skirt holds the hand of a child in red, who pulls to turn her toward the others.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1338
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.888,
+  "contrast": 1.0,
+  "balance": 0.958,
+  "fill": 0.668,
+  "id": "artic-109780",
+  "size": [
+   1686,
+   1338
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3e7a66cfc5564e8c"
+ },
+ {
+  "source": "artic",
+  "source_id": "11054",
+  "title": "No. 32: Seba, from the series \"Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1835/38",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/11054",
+  "image_url": "https://www.artic.edu/iiif/2/f7a5cc17-a592-2068-49db-fbc068e9491c/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   2,
+   0,
+   1686,
+   1071
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.911,
+  "contrast": 1.0,
+  "balance": 0.87,
+  "fill": 0.833,
+  "id": "artic-11054",
+  "size": [
+   1686,
+   1071
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "4507196f0d375c41"
+ },
+ {
+  "source": "artic",
+  "source_id": "11056",
+  "title": "Calvary",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1503–04",
+  "medium": "Woodcut in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/11056",
+  "image_url": "https://www.artic.edu/iiif/2/93259665-fa1d-c166-6dec-ad51fe805848/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodcut",
+   "woodcut",
+   "woodcut (process)",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing",
+   "paper",
+   "ink",
+   "laid paper"
+  ],
+  "alt": "A work made of woodcut in black on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   30,
+   0,
+   820,
+   1224
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.968,
+  "contrast": 1.0,
+  "balance": 0.957,
+  "fill": 0.937,
+  "id": "artic-11056",
+  "size": [
+   843,
+   1224
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "0b6ae2d2e5c96f65"
+ },
+ {
+  "source": "artic",
+  "source_id": "111",
+  "title": "Martin Vanden Bogaert Desjardins",
+  "artist": "Gérard Edelinck",
+  "date": "n.d.",
+  "medium": "Engraving and etching on cream wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/111",
+  "image_url": "https://www.artic.edu/iiif/2/13bb7117-5115-b409-1dbb-1d9c1d70a5c9/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving and etching on cream wove paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2188
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.885,
+  "contrast": 1.0,
+  "balance": 0.778,
+  "fill": 0.837,
+  "id": "artic-111",
+  "size": [
+   1686,
+   2188
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "2f53717155474979"
+ },
+ {
+  "source": "artic",
+  "source_id": "154235",
+  "title": "The Girl by the Window",
+  "artist": "Edvard Munch",
+  "date": "1893",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/154235",
+  "image_url": "https://www.artic.edu/iiif/2/d7df2633-3b40-f570-c906-211503a37cde/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "Post-Impressionism",
+   "interiors",
+   "oil painting",
+   "oil paint (paint)",
+   "window",
+   "night",
+   "light",
+   "girl",
+   "domestic",
+   "curtains",
+   "blue (color)",
+   "blue",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "painting (image making)",
+   "painting",
+   "european painting",
+   "domestic scenes",
+   "night scenes",
+   "children"
+  ],
+  "alt": "Loosely painted scene of a brown-haired girl in her nightgown standing in a dark room, gazing out a window into a brighter night, her face unseen and her hand drawing back the pale curtain. Light blues and pink whites dominate the girl and the window, while deep browns, blues, and greens color the darkened portions of her room.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   1642,
+   2492
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 0.99,
+  "balance": 0.731,
+  "fill": 0.954,
+  "id": "artic-154235",
+  "size": [
+   1686,
+   2492
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "81a128a8d9c1c3b7"
+ },
+ {
+  "source": "artic",
+  "source_id": "156072",
+  "title": "Abigail Inskeep Bradford",
+  "artist": "Rembrandt Peale",
+  "date": "1803–8",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/156072",
+  "image_url": "https://www.artic.edu/iiif/2/f73f1bb1-a961-ca90-9984-f783b5a5a005/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "oil paint (paint)",
+   "painting",
+   "fashion",
+   "canvas",
+   "american arts",
+   "women",
+   "portraits",
+   "people"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2067
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 1.0,
+  "balance": 0.716,
+  "fill": 0.791,
+  "id": "artic-156072",
+  "size": [
+   1686,
+   2067
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "cdc7b2b3e1e0e4c3"
+ },
+ {
+  "source": "artic",
+  "source_id": "19",
+  "title": "View of Ponte Lugano on the Anio, from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1763, published 1800–07",
+  "medium": "Etching on heavy ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19",
+  "image_url": "https://www.artic.edu/iiif/2/7f5429b5-a966-ccbe-1ce3-7f131e96bf87/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on heavy ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1155
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.887,
+  "contrast": 1.0,
+  "balance": 0.851,
+  "fill": 0.774,
+  "id": "artic-19",
+  "size": [
+   1686,
+   1155
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "8ac47b7b574b4f5c"
+ },
+ {
+  "source": "artic",
+  "source_id": "19040",
+  "title": "Snow at Benzaiten Shrine in Inokashira Pond (Inokashira no ike Benzaiten no yashiro yuki no kei), from the series \"Snow, Moon, and Flowers at Famous Places (Meisho setsugekka)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1844/45",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19040",
+  "image_url": "https://www.artic.edu/iiif/2/880f5bf5-4675-c0aa-2e39-1eec70e6c9df/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1083
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.899,
+  "contrast": 0.989,
+  "balance": 0.853,
+  "fill": 0.825,
+  "id": "artic-19040",
+  "size": [
+   1686,
+   1083
+  ],
+  "themes": [
+   "astronomy",
+   "botanical",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "c2ac9c66f39be6e2"
+ },
+ {
+  "source": "artic",
+  "source_id": "19559",
+  "title": "The Lamentation, from The Large Passion",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1498–99",
+  "medium": "Woodcut in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19559",
+  "image_url": "https://www.artic.edu/iiif/2/ce36d103-0a28-b409-d441-6ee7806e835f/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodcut",
+   "woodcut",
+   "woodcut (process)",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing",
+   "paper",
+   "ink",
+   "laid paper"
+  ],
+  "alt": "A work made of woodcut in black on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   796,
+   1154
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.932,
+  "contrast": 1.0,
+  "balance": 0.889,
+  "fill": 0.883,
+  "id": "artic-19559",
+  "size": [
+   843,
+   1154
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "99f1b1c952536674"
+ },
+ {
+  "source": "artic",
+  "source_id": "2158",
+  "title": "Noah Smith",
+  "artist": "Ralph Earl",
+  "date": "1798",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/2158",
+  "image_url": "https://www.artic.edu/iiif/2/59bf5216-383d-c2d4-912a-f8cfcbdaa55a/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "oil paint (paint)",
+   "fashion",
+   "organic material",
+   "american arts",
+   "men",
+   "maps",
+   "portraits",
+   "people"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   4,
+   0,
+   834,
+   1286
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.746,
+  "contrast": 0.859,
+  "balance": 0.358,
+  "fill": 0.984,
+  "id": "artic-2158",
+  "size": [
+   843,
+   1286
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "91ccadc9cd54d8b2"
+ },
+ {
+  "source": "artic",
+  "source_id": "21720",
+  "title": "Cranes on snow-covered pine",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1834",
+  "medium": "Color woodblock print; vertical nagaban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21720",
+  "image_url": "https://www.artic.edu/iiif/2/cc5fce96-3635-35da-e7fd-a68f4b2a26c3/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A pair of white, blue, pink, and black cranes, one with wing extended, perch on a wide, knotty, snow-covered pine branch.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1834
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.978,
+  "fill": 0.712,
+  "id": "artic-21720",
+  "size": [
+   843,
+   1834
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "6c696529345c5267"
+ },
+ {
+  "source": "artic",
+  "source_id": "22",
+  "title": "Villa Pamphili outside Porta S. Pancrazio, from Views of Rome",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1776, published 1800–07",
+  "medium": "Etching on heavy ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22",
+  "image_url": "https://www.artic.edu/iiif/2/a76844cc-cec8-6026-5609-50d3961aed4c/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on heavy ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1220
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.913,
+  "contrast": 1.0,
+  "balance": 0.976,
+  "fill": 0.732,
+  "id": "artic-22",
+  "size": [
+   1686,
+   1220
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "d3b371134b3db125"
+ },
+ {
+  "source": "artic",
+  "source_id": "2287",
+  "title": "The Fifth Knot",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1507",
+  "medium": "Woodcut in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/2287",
+  "image_url": "https://www.artic.edu/iiif/2/f8e9efbf-e143-8bd9-45b6-9f2065704859/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodcut",
+   "woodcut",
+   "woodcut (process)",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing",
+   "paper",
+   "ink",
+   "laid paper"
+  ],
+  "alt": "A work made of woodcut in black on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   12,
+   13,
+   825,
+   1058
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.936,
+  "fill": 0.829,
+  "id": "artic-2287",
+  "size": [
+   843,
+   1073
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "696b3b7175230b69"
+ },
+ {
+  "source": "artic",
+  "source_id": "23506",
+  "title": "Young Bull",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1496, erroneously inscribed in another hand 1508",
+  "medium": "Pen and black ink on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/23506",
+  "image_url": "https://www.artic.edu/iiif/2/982b219e-8c76-6870-23a1-292dcbb4347a/full/1686,/0/default.jpg",
+  "keywords": [
+   "pen and ink drawings",
+   "pen and ink drawings",
+   "ink",
+   "drawing (image-making)",
+   "bulls",
+   "animals",
+   "drawings (visual works)",
+   "prints and drawing",
+   "paper (fiber product)",
+   "laid paper",
+   "paper"
+  ],
+  "alt": "A work made of pen and black ink on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   842,
+   1057
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.79,
+  "contrast": 0.804,
+  "balance": 0.751,
+  "fill": 0.81,
+  "id": "artic-23506",
+  "size": [
+   843,
+   1057
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c0c2286656476d2c"
+ },
+ {
+  "source": "artic",
+  "source_id": "24645",
+  "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "1830/33",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/24645",
+  "image_url": "https://www.artic.edu/iiif/2/b3974542-b9b4-7568-fc4b-966738f61d78/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "waves",
+   "wood blocks (printing blocks)",
+   "printing",
+   "Japanese (culture or style)",
+   "print",
+   "asian art",
+   "Mount Fuji",
+   "water",
+   "storms",
+   "mountains",
+   "sailing",
+   "ships",
+   "19th century",
+   "wood engraving (process)"
+  ],
+  "alt": "A crashing wave looms over two small ships, Mount Fuji in the background.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1155
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.883,
+  "contrast": 1.0,
+  "balance": 0.838,
+  "fill": 0.774,
+  "id": "artic-24645",
+  "size": [
+   1686,
+   1155
+  ],
+  "themes": [
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "499d9d15796e4d59"
+ },
+ {
+  "source": "artic",
+  "source_id": "4368",
+  "title": "Mitsuke: Ferries Crossing the Tenryu River (Mitsuke, Tenryugawa funawatashi), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1837/42",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/4368",
+  "image_url": "https://www.artic.edu/iiif/2/2920ee93-7e74-393e-c270-d58847eb9af7/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "Color print of a Japanese landscape with a person on horseback in the foreground, flanked by several trees and low green hills. Beyond this figure, others on ferries cross a winding river in rowboats toward tent-like structures in the distance. Vertical text in Japanese peppers the top half of the work, with text in a vertical red banner at upper right.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1259
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.846,
+  "contrast": 1.0,
+  "balance": 0.777,
+  "fill": 0.71,
+  "id": "artic-4368",
+  "size": [
+   1686,
+   1259
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "f0bcd321696dd84c"
+ },
+ {
+  "source": "artic",
+  "source_id": "4371",
+  "title": "Hamamatsu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1837/42",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/4371",
+  "image_url": "https://www.artic.edu/iiif/2/cef4e5df-a749-090b-b897-7d5f40654685/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "Color print of travelers of foot and horseback following a grassy route flanked by Japanese bungalows and groves of trees.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1256
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.861,
+  "contrast": 1.0,
+  "balance": 0.825,
+  "fill": 0.711,
+  "id": "artic-4371",
+  "size": [
+   1686,
+   1256
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "d0b880274bda2f44"
+ },
+ {
+  "source": "artic",
+  "source_id": "4374",
+  "title": "Maisaka: The Ferry at Imagiri (Maisaka, Imagiri funawatashi), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1837/42",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/4374",
+  "image_url": "https://www.artic.edu/iiif/2/1c1e5e7e-3031-5e5e-3cd6-b744dc7927d3/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "Print in color of two sailboats on blue water carrying cargo. One boat has five humans in it, two wearing red with wide hats, three in blue. A black mountain range, sparse with trees, rises in the background. Japanese characters appear in black ink in the upper portion of the image, with additional text on a red vertical banner in the the upper-right corner and in red at lower left.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   9,
+   0,
+   1686,
+   1233
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.831,
+  "contrast": 0.955,
+  "balance": 0.777,
+  "fill": 0.721,
+  "id": "artic-4374",
+  "size": [
+   1686,
+   1233
+  ],
+  "themes": [
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "15ac8c1f69398f69"
+ },
+ {
+  "source": "artic",
+  "source_id": "51498",
+  "title": "Adam and Eve",
+  "artist": "Albrecht Dürer",
+  "date": "1504",
+  "medium": "Engraving in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/51498",
+  "image_url": "https://www.artic.edu/iiif/2/45152df7-713b-7cfa-ce00-7822b5b285b3/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "engraving (printing process)",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing",
+   "paper",
+   "ink",
+   "laid paper"
+  ],
+  "alt": "A work made of engraving in black on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1077
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.911,
+  "contrast": 1.0,
+  "balance": 0.878,
+  "fill": 0.824,
+  "id": "artic-51498",
+  "size": [
+   843,
+   1077
+  ],
+  "themes": [],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "13d14444c4943454"
+ },
+ {
+  "source": "artic",
+  "source_id": "55330",
+  "title": "The Four Horsemen of the Apocalypse, from The Apocalypse",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1497/98",
+  "medium": "Woodcut in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/55330",
+  "image_url": "https://www.artic.edu/iiif/2/a15d737a-63d6-f4cf-7a8f-e7ee049de449/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodcut",
+   "woodcut",
+   "woodcut (process)",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing",
+   "paper",
+   "ink",
+   "laid paper"
+  ],
+  "alt": "A work made of woodcut in black on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   796,
+   1163
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.923,
+  "contrast": 1.0,
+  "balance": 0.854,
+  "fill": 0.89,
+  "id": "artic-55330",
+  "size": [
+   843,
+   1163
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "cfc74595556b4771"
+ },
+ {
+  "source": "artic",
+  "source_id": "6655",
+  "title": "Panel (Furnishing Fabric)",
+  "artist": "Bannister Hall Print Works",
+  "date": "c. 1815",
+  "medium": "Cotton, plain weave; block printed",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/6655",
+  "image_url": "https://www.artic.edu/iiif/2/400678f1-1783-6066-098b-8dcb9ce2adc7/full/1686,/0/default.jpg",
+  "keywords": [
+   "textile",
+   "block printing",
+   "textile",
+   "weaving - printed"
+  ],
+  "alt": "A work made of cotton, plain weave; block printed.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1810
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.871,
+  "contrast": 1.0,
+  "balance": 0.878,
+  "fill": 0.693,
+  "id": "artic-6655",
+  "size": [
+   1686,
+   1810
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "2b1b733f3f1333af"
+ },
+ {
+  "source": "artic",
+  "source_id": "70019",
+  "title": "Adam and Eve",
+  "artist": "Rembrandt van Rijn",
+  "date": "1638",
+  "medium": "Etching on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/70019",
+  "image_url": "https://www.artic.edu/iiif/2/905bea59-a6d2-52ef-90ee-cec035ecdf85/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing",
+   "ink",
+   "paper",
+   "laid paper"
+  ],
+  "alt": "A work made of etching on ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   54,
+   1,
+   785,
+   1134
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.95,
+  "contrast": 1.0,
+  "balance": 0.926,
+  "fill": 0.906,
+  "id": "artic-70019",
+  "size": [
+   843,
+   1135
+  ],
+  "themes": [],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "4763292c4c6c3d59"
+ },
+ {
+  "source": "artic",
+  "source_id": "72801",
+  "title": "Icebound",
+  "artist": "John Henry Twachtman",
+  "date": "c. 1889",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/72801",
+  "image_url": "https://www.artic.edu/iiif/2/3ae75415-0551-ae17-c478-3b8687a6f246/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "landscapes",
+   "oil paint (paint)",
+   "Impressionism",
+   "oil painting",
+   "organic material",
+   "winter",
+   "snow",
+   "trees",
+   "american arts",
+   "weather/seasons",
+   "water",
+   "Century of Progress",
+   "world's fairs",
+   "Chicago World's Fairs",
+   "painting (image making)"
+  ],
+  "alt": "Winter landscape painting with rocky stream lined by orange leafed trees.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1411
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.783,
+  "contrast": 0.949,
+  "balance": 0.712,
+  "fill": 0.633,
+  "id": "artic-72801",
+  "size": [
+   1686,
+   1411
+  ],
+  "themes": [
+   "botanical",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3919c933334bd8d0"
+ },
+ {
+  "source": "artic",
+  "source_id": "7364",
+  "title": "The Giant Wheel, plate 9 from Imaginary Prisons",
+  "artist": "Giovanni Battista Piranesi",
+  "date": "1761",
+  "medium": "Etching and engraving on heavy ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/7364",
+  "image_url": "https://www.artic.edu/iiif/2/6a1f1c8a-d515-6ba7-3b18-2b21c2d48806/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching and engraving on heavy ivory laid paper.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2236
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.903,
+  "contrast": 1.0,
+  "balance": 0.82,
+  "fill": 0.856,
+  "id": "artic-7364",
+  "size": [
+   1686,
+   2236
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "8a0f2323333727c8"
+ },
+ {
+  "source": "artic",
+  "source_id": "74",
+  "title": "Three Oriental Figures (Jacob and Laban?)",
+  "artist": "Rembrandt van Rijn",
+  "date": "1641",
+  "medium": "Etching on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/74",
+  "image_url": "https://www.artic.edu/iiif/2/5a1ce126-9ffd-36d2-21f1-21c667c4241c/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing",
+   "ink",
+   "paper"
+  ],
+  "alt": "Print in black ink of three bearded men dressed in voluminous cloth hats. A fourth man in a tall cloth hat leans out of a doorway or window in apparent conversation with the others.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   30,
+   9,
+   1668,
+   2143
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.917,
+  "contrast": 1.0,
+  "balance": 0.884,
+  "fill": 0.841,
+  "id": "artic-74",
+  "size": [
+   1686,
+   2146
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "093d7d4b13371159"
+ },
+ {
+  "source": "artic",
+  "source_id": "86998",
+  "title": "Sandvika, Norway",
+  "artist": "Claude Monet",
+  "date": "1895",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/86998",
+  "image_url": "https://www.artic.edu/iiif/2/07d8dd31-d44b-85aa-ab09-ca51ee86f631/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "Impressionism",
+   "oil painting",
+   "landscapes",
+   "oil paint (paint)",
+   "winter",
+   "white (color)",
+   "tree of life",
+   "towns",
+   "snow",
+   "red (color)",
+   "buildings",
+   "building",
+   "bridge",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "french",
+   "paint",
+   "oil paintings (visual works)",
+   "painting",
+   "european painting",
+   "weather/seasons"
+  ],
+  "alt": "Light-colored snowscape with visible brushstrokes featuring a bridge in front of red and white barns and farmhouses, surrounded by trees.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1319
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.874,
+  "contrast": 1.0,
+  "balance": 0.904,
+  "fill": 0.677,
+  "id": "artic-86998",
+  "size": [
+   1686,
+   1319
+  ],
+  "themes": [
+   "architecture",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "80184cf0b1e10d2d"
+ },
+ {
+  "source": "artic",
+  "source_id": "895",
+  "title": "Man with Lance Riding through the Snow",
+  "artist": "Adolphe Schreyer",
+  "date": "c. 1880",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/895",
+  "image_url": "https://www.artic.edu/iiif/2/fa96ef54-c3b1-8f4d-390a-219f7bc64c4a/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "nineteenth century",
+   "oil painting",
+   "oil paint (paint)",
+   "weather/seasons",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "oil on canvas",
+   "german",
+   "snow",
+   "landscape",
+   "winter",
+   "man",
+   "spears",
+   "weapons",
+   "horse",
+   "horses",
+   "animals",
+   "european painting"
+  ],
+  "alt": "A hunched figure on horseback holds a thin shaft as he makes his way through windy, snowy weather suggested by strokes of white, gray, and brown.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1226
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 1.0,
+  "balance": 0.946,
+  "fill": 0.729,
+  "id": "artic-895",
+  "size": [
+   1686,
+   1226
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "060d6ace9e89b0aa"
+ },
+ {
+  "source": "artic",
+  "source_id": "93450",
+  "title": "Winter Scene",
+  "artist": "Francisco José de Goya y Lucientes",
+  "date": "c. 1786",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/93450",
+  "image_url": "https://www.artic.edu/iiif/2/61c3e72f-b453-1ada-62a5-9539afbe0641/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "oil paint (paint)",
+   "oil painting",
+   "18th Century",
+   "travel",
+   "studies",
+   "oil paintings (visual works)",
+   "paint",
+   "spanish",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "animals",
+   "dog",
+   "figure",
+   "figures",
+   "gray (color)",
+   "horse",
+   "hunter",
+   "men",
+   "people",
+   "pigs",
+   "road",
+   "snow",
+   "storms",
+   "studies",
+   "study",
+   "trees",
+   "weather/seasons",
+   "white (color)",
+   "winter",
+   "painting",
+   "european painting"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1638
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.853,
+  "contrast": 1.0,
+  "balance": 0.884,
+  "fill": 0.627,
+  "id": "artic-93450",
+  "size": [
+   1686,
+   1638
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "02c1d13b4e0f5b5e"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "103244",
+  "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake, from One Hundred Famous Views of Edo",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.318",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.318/1921.318_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Published two years after the great earthquake and fire of 1855, this print design illustrates the newly rebuilt Great Bridge over the Sumida River in Edo (now Tokyo). The design shows Utagawa Hiroshige’s skill in capturing atmospheric conditions. People try to protect themselves from sudden sheets of rain as they cross the bridge in opposite directions. The Atake neighborhood is seen in the distance.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   2240,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.873,
+  "contrast": 0.875,
+  "balance": 0.783,
+  "fill": 0.96,
+  "id": "cleveland-103244",
+  "size": [
+   2285,
+   3400
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "57454d415d21070d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "106962",
+  "title": "Eight Views of Kanazawa at Night",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "Triptych of color woodblock prints",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.967",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.967/1924.967_print.jpg",
+  "keywords": [
+   "Print",
+   "Triptych of color woodblock prints",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Late in his career, Hiroshige explored the poetic theme of <em>setsugekka</em>, “snow, moon, and flowers,” in a set of three triptychs. This panoramic scene shows the autumn moon over Kanazawa, near Tokyo. Hiroshige’s contemporaries would have recognized the coastline dotted with villages, fishing boats, and the distinctive double-arched bridge at the bottom right.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   119,
+   0,
+   3291,
+   1681
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.918,
+  "contrast": 0.962,
+  "balance": 0.844,
+  "fill": 0.933,
+  "id": "cleveland-106962",
+  "size": [
+   3400,
+   1681
+  ],
+  "themes": [
+   "architecture",
+   "astronomy",
+   "botanical",
+   "japanese-prints",
+   "sea",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "373607090c0c1d13"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "107249",
+  "title": "Views",
+  "artist": "Antonio Canaletto",
+  "date": "1735–46",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1925.1239",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.1239/1925.1239_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Italy, Venice"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2385
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.867,
+  "contrast": 1.0,
+  "balance": 0.801,
+  "fill": 0.756,
+  "id": "cleveland-107249",
+  "size": [
+   3400,
+   2385
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "1d2f232362606159"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "107261",
+  "title": "Views: The Tower of Malghera",
+  "artist": "Antonio Canaletto",
+  "date": "1735–1746",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1925.1239.2",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.1239.2/1925.1239.2_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Italy, Venice"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2368
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.874,
+  "contrast": 1.0,
+  "balance": 0.819,
+  "fill": 0.761,
+  "id": "cleveland-107261",
+  "size": [
+   3400,
+   2368
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "6d7840c00210094d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "107277",
+  "title": "Views:  The Canal Lock at Dolo",
+  "artist": "Antonio Canaletto",
+  "date": "1735–46",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1925.1239.6",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.1239.6/1925.1239.6_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Italy, Venice"
+  ],
+  "alt": "Antonio Canaletto took up etching as an extension of his painting practice, which consisted of representing topographical views of Venice for wealthy patrons. This print belongs to a series he made of rural scenery outside the city—here, the village of Dolo and its canal. Etching provided the artist with a means of formal experimentation, and he became a master of describing Venice’s distinctive buildings and the reflections and shadows from its many canals. Prints also provided the artist with a steady income; this series was likely marketed to affluent British tourists as a souvenir.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2375
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 1.0,
+  "balance": 0.915,
+  "fill": 0.759,
+  "id": "cleveland-107277",
+  "size": [
+   3400,
+   2375
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c1c3e6da4e3c4959"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "108103",
+  "title": "St. Jerome Seated near a Pollard Willow",
+  "artist": "Albrecht Dürer",
+  "date": "1512",
+  "medium": "drypoint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1925.72",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.72/1925.72_print.jpg",
+  "keywords": [
+   "Print",
+   "drypoint",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "Of the hundreds of prints Albrecht Dürer\rmade, only three were drypoints, in which a\rneedle scratched directly into a copperplate creates velvety, fuzzy lines. In this image\rof Saint Jerome, Dürer exploited these\rqualities of drypoint to manifest the natural,\rspiritual realm of the saint’s hermitage in the\rwilderness. Jerome pauses from his studies\rto pray in a setting that buzzes with life. The\rsaint’s isolation and communion with Christ\rresult in spiritual rebirth, symbolized by\rthe bumpy pollard (trimmed) willow, cut to\rgenerate new growth.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2961,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.918,
+  "contrast": 1.0,
+  "balance": 0.986,
+  "fill": 0.741,
+  "id": "cleveland-108103",
+  "size": [
+   2961,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "65c4c25151534c79"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "108380",
+  "title": "The Last Supper",
+  "artist": "Albrecht Dürer",
+  "date": "1510",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1926.112",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1926.112/1926.112_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "The Christian sacrament of the Eucharist is traced to the Last Supper, when Christ said of the wine, “This is my blood.” For artists, the scene was full of both symbolic and narrative potential. Albrecht Dürer created a compact, vertical composition that focuses on the closeness of the disciples and the moment, wine flowing, when Christ reveals his fate. Dürer’s ingenious woodcut technique includes the creation of a halo made from parallel lines around Christ’s head that continue outward to define the shadow of the vaulted room.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   161,
+   0,
+   2355,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.87,
+  "contrast": 0.989,
+  "balance": 0.709,
+  "fill": 0.874,
+  "id": "cleveland-108380",
+  "size": [
+   2521,
+   3400
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "032529317b649653"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "108501",
+  "title": "Melencolia I",
+  "artist": "Albrecht Dürer",
+  "date": "1514",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1926.211",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1926.211/1926.211_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "A crowning achievement of Albrecht Dürer’s engraved works, <em>Melencolia I</em> captivates the viewer with abundant variety. Melancholy, or sadness, was associated with introspective, creative minds, and here, Dürer personified it as an immobilized, winged figure, unable to use the tools scattered around her. A magic square whose numbers total 34 in all directions, an emaciated dog, an hourglass, and a ladder evoke time, order, suffering, life, and death. Despite its implication of inner turmoil, the engraving demonstrates Dürer’s expertise in capturing visual perception. Light behaves differently against a transparent hourglass, a bursting comet, a rainbow, and a geometric stone.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2693,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.952,
+  "fill": 0.815,
+  "id": "cleveland-108501",
+  "size": [
+   2693,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "47654547545d1b1e"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "109180",
+  "title": "Young Girl Holding a Bird",
+  "artist": "Gilles Demarteau",
+  "date": "mid-1700s",
+  "medium": "chalk-manner etching and engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1927.335",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1927.335/1927.335_print.jpg",
+  "keywords": [
+   "Print",
+   "chalk-manner etching and engraving",
+   "Prints",
+   "France"
+  ],
+  "alt": "In 1757, a printmaker named Jean-Charles François developed a printing technique to make facsimiles of chalk drawings. He perfected his method by inventing tools with toothed points of varying thicknesses set at irregular intervals and angles, imitating the random character of grains of chalk on textured paper. Gilles Demarteau adopted François's specialized implements to copy the chalk drawings of such well-known artists as Jean Baptiste le Prince and François Boucher.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2881
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.828,
+  "contrast": 1.0,
+  "balance": 0.8,
+  "fill": 0.625,
+  "id": "cleveland-109180",
+  "size": [
+   3400,
+   2881
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "89cd496333337143"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "119728",
+  "title": "Descent into the Plain of Granada",
+  "artist": "David Roberts",
+  "date": "1834",
+  "medium": "watercolor with gouache, scratch-away, and graphite",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1940.563",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.563/1940.563_print.jpg",
+  "keywords": [
+   "Drawing",
+   "watercolor with gouache, scratch-away, and graphite",
+   "Drawings",
+   "England, 19th century"
+  ],
+  "alt": "Later celebrated for his topographical landscapes of the Middle East, David Roberts’s first extended trip abroad was in 1832 when he traveled through France to Spain over a period of 10 months. This watercolor records a scene from Roberts’s journey from Madrid to Andalusia. He described the trip in a letter to his sister: \"I jogged on a considerable part of the way on foot, happy and contented. Granada is in the most beautiful situation that can be imagined. It lies at the foot of a ridge of high mountains, called the Sierra Nevada, or the Mountains of Snow.\" Replete with burdened mules, a lone figure on foot, and sun-drenched mountains with a view of Granada in the distance, this watercolor vividly illustrates the artist’s recollections.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2451
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.9,
+  "contrast": 1.0,
+  "balance": 0.93,
+  "fill": 0.735,
+  "id": "cleveland-119728",
+  "size": [
+   3400,
+   2454
+  ],
+  "themes": [
+   "architecture",
+   "astronomy",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "7f63034879731139"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "120225",
+  "title": "Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo",
+  "artist": "Utagawa Hiroshige",
+  "date": "1858",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1940.986",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.986/1940.986_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "The Ryōgoku Bridge, a repeated subject of Hiroshige’s prints, spanned the Sumida River connecting bustling Edo (present-day Tokyo) neighborhoods. Here, Hiroshige devoted nearly half the composition to the night sky glittering with fireworks. Restaurants and other businesses along the riverbank frequently sponsored these dazzling displays during the 1850s. The pyrotechnics drew large crowds, who gathered atop the bridge, along the shore, in teashops, and on rented pleasure boats to enjoy the show.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   22,
+   0,
+   2216,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.784,
+  "contrast": 0.925,
+  "balance": 0.403,
+  "fill": 0.978,
+  "id": "cleveland-120225",
+  "size": [
+   2244,
+   3400
+  ],
+  "themes": [
+   "architecture",
+   "astronomy",
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "66777151797d094d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "120228",
+  "title": "The Snowy Garden",
+  "artist": "Utagawa Hiroshige",
+  "date": "1854",
+  "medium": "Triptych of color woodblock prints, ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1940.989",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.989/1940.989_print.jpg",
+  "keywords": [
+   "Print",
+   "Triptych of color woodblock prints, ink and color on paper",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "These prints depict an episode from <em>A Rustic Genji</em>, a Japanese graphic novel based on the 11th-century classic <em>The Tale of Genji</em>. Three maidservants are making a giant snow rabbit while the protagonist of A Rustic Genji, Ashikaga Jiro Mitsuuji, stands in the snow with a woman who is possibly his lover. Stylistic hallmarks tell us that Utagawa Kunisada was responsible for the figures and the giant snow rabbit and Utagawa Hiroshige designed the background landscape. This collaboration—both artists signed the prints—on a <em>Genji</em>-related work targeted a broader audience by capitalizing on each artist’s individual strengths.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   136,
+   0,
+   3268,
+   1660
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.931,
+  "contrast": 0.957,
+  "balance": 0.908,
+  "fill": 0.921,
+  "id": "cleveland-120228",
+  "size": [
+   3400,
+   1664
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "654b4e7a311d4d43"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "126086",
+  "title": "Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō",
+  "artist": "Utagawa Hiroshige",
+  "date": "1833",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1948.306",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Utagawa Hiroshige’s design for this print captures the atmospheric qualities of rain and its effects on two groups of travelers. Three printing blocks were required to produce the three shades of gray used to suggest distance in the thickets of bamboo in the background. The publisher’s name, “Takenouchi,” and part of the series title, <em>Fifty-Three Stations</em>, are written on one person’s umbrella. Hiroshige created many different print series on the Tokaidō, a road that ran from Kyoto to Edo (now Tokyo). Shōno was a minor way station along this largely coastal route.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2270
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.931,
+  "contrast": 1.0,
+  "balance": 0.977,
+  "fill": 0.794,
+  "id": "cleveland-126086",
+  "size": [
+   3400,
+   2270
+  ],
+  "themes": [
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "59415161610d0343"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "130372",
+  "title": "The Promenade",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1497",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1953.139",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1953.139/1953.139_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "Balancing an hourglass on his head, Death stalks this fashionable couple strolling in the countryside. When Dürer created this print, figures of Death were moral reminders that life was brief, and they were also associated with the dangers of carnal desire. The improper placement of the man’s sword betrays his dishonorable intentions, while the woman’s bonnet signifies her married status. Their liaison is not innocent, but one of sinful infidelity.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   43,
+   2145,
+   3368
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.975,
+  "contrast": 1.0,
+  "balance": 0.938,
+  "fill": 0.978,
+  "id": "cleveland-130372",
+  "size": [
+   2145,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "2113b72d1b191a26"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "132618",
+  "title": "The Botanical Magazine or Flower Garden Displayed:  White Cape - Coast Lily",
+  "artist": "Sydenham Edwards",
+  "date": "1806",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.142",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.142/1955.142_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "England was central to botanical concerns in the 18th century. For example, Kew Gardens was founded in 1721 and became a major institution for knowledge about plants from every continent. Interest in gardening led William Curtis to found the specialized magazine <em>Botanical Magazine: or Flower Garden Displayed</em> in 1787. Curtis aimed “to illustrate and describe the most ornamental flowering plants including information on their cultivation and illustrations drawn from living plants and colored as near to nature as the imperfection of color will admit.”",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2753
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.806,
+  "contrast": 0.958,
+  "balance": 0.757,
+  "fill": 0.655,
+  "id": "cleveland-132618",
+  "size": [
+   3400,
+   2753
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "d09517092d25270e"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "132620",
+  "title": "The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily",
+  "artist": "Thomas Curtis",
+  "date": "1807",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.144",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.144/1955.144_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "England was central to botanical concerns in the 18th century. For example, Kew Gardens was founded in 1721 and became a major institution for knowledge about plants from every continent. Interest in gardening led William Curtis to found the specialized magazine <em>Botanical Magazine: or Flower Garden Displayed</em> in 1787. Curtis aimed “to illustrate and describe the most ornamental flowering plants including information on their cultivation and illustrations drawn from living plants and colored as near to nature as the imperfection of color will admit.”",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   4,
+   3285,
+   2827
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.833,
+  "contrast": 1.0,
+  "balance": 0.827,
+  "fill": 0.617,
+  "id": "cleveland-132620",
+  "size": [
+   3400,
+   2845
+  ],
+  "themes": [
+   "birds",
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "a62f1b25694fce69"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "132850",
+  "title": "Pomona Britannica:  No. 17 - Plums",
+  "artist": "George Brookshaw",
+  "date": "1806",
+  "medium": "aquatint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.310",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.310/1955.310_print.jpg",
+  "keywords": [
+   "Print",
+   "aquatint",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "<em>Pomona Britannica </em>illustrates fruits cultivated at Hampton Court Palace’s gardens, the most celebrated around London. It was devoted to the most handsome varieties of fruit cultivated in England. Most of the 90 plates in this large and sumptuous book, like these, have dark aquatint backgrounds.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   39,
+   5,
+   2614,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.848,
+  "contrast": 1.0,
+  "balance": 0.642,
+  "fill": 0.851,
+  "id": "cleveland-132850",
+  "size": [
+   2614,
+   3400
+  ],
+  "themes": [
+   "architecture",
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "5d79694b2d757171"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "135794",
+  "title": "Winter",
+  "artist": "Wenceslaus Hollar",
+  "date": "1643–44",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1959.317.4",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1959.317.4/1959.317.4_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Bohemia"
+  ],
+  "alt": "Increments of time, such as the seasons, were one of the most popular subjects for printed sets. Wenceslaus Hollar alone made six different versions. Hollar was a professional printmaker with over 3,000 prints to his credit. Born in Bohemia, he worked in Germany, London, and Antwerp. He came to London in 1636 while in the employ of the Earl of Arundel, an important collector that Hollar met in Germany. Apparently free to pursue independent projects, Hollar designed and etched this series around 1643–44. Here, each season is personified by elegantly clad ladies, appropriately dressed for their particular climate, with recognizable landmarks in and around London in the backgrounds. The inscriptions, in an older version of English, are slightly suggestive, in keeping with the lighthearted character of the imagery. The building on the extreme right is the Tun. It was built in 1283 and served as a lockup for drunks and other public offenders. The inscription reads: \"The cold, not cruelty makes her wear / In Winter, furs and Wild beasts hair / For a smoother skin at night, / Embrace her with more delight.\"",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   95,
+   0,
+   2289,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.953,
+  "contrast": 1.0,
+  "balance": 0.921,
+  "fill": 0.922,
+  "id": "cleveland-135794",
+  "size": [
+   2380,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "8d4ccc86168d47cb"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "138787",
+  "title": "The Mosque, Córdoba",
+  "artist": "Unknown artist",
+  "date": "1800s",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1963.173",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1963.173/1963.173_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "England"
+  ],
+  "alt": "This print shows the Mosque of Córdoba, in Andalusia, southern Spain, being used as a Catholic cathedral. The site was used as a mosque from 785 through 1236 when it was converted into a cathedral under the Christian kingdom of Castile. Today the building includes both Islamic and Christian architectural elements. The scalloped archway recalls the period in which the Moors, a Muslim cultural group, ruled parts of Spain and Portugal. An altar with a crucifix is visible, and the Christogram <em>IHS</em> (an abbreviation of the first three letters of Jesus’s name in Greek) can be seen on one priest’s shoulder.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   108,
+   0,
+   2302,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.934,
+  "contrast": 0.943,
+  "balance": 0.945,
+  "fill": 0.911,
+  "id": "cleveland-138787",
+  "size": [
+   2408,
+   3400
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "fd7fe561a9a9b3f2"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "140339",
+  "title": "The Virgin and Child with a Monkey",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1498",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1964.29",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1964.29/1964.29_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany, late 15th Century-early 16th Century"
+  ],
+  "alt": "Catholic theology during the Renaissance taught the Virgin Mary as a woman born without original sin, an idea manifested in botanical and zoological symbols. Albrecht Dürer portrayed the Virgin and Christ child within a garden enclosed by a low wood gate. Mary gazes down at her son, who holds a bird with his left hand, a symbol of the souls he <br>will save through his Crucifixion. The tamed monkey, chained to the fence, is an accurate zoological study (probably a Barbary macaque) with a theological role: associated with bodily pleasure, it shows the power of Mary’s virtue over Eve’s sin.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   44,
+   0,
+   2238,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.962,
+  "contrast": 1.0,
+  "balance": 0.895,
+  "fill": 0.979,
+  "id": "cleveland-140339",
+  "size": [
+   2263,
+   3400
+  ],
+  "themes": [
+   "birds",
+   "botanical"
+  ],
+  "flags": [
+   "nudity",
+   "violence"
+  ],
+  "phash": "47630b13351d4973"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "147904",
+  "title": "At the Sea Side",
+  "artist": "James Tissot",
+  "date": "1880",
+  "medium": "etching and drypoint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1974.258",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1974.258/1974.258_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and drypoint",
+   "Prints",
+   "France"
+  ],
+  "alt": "This print is one of several works in which James Tissot represented his lover and frequent model, Kathleen Newton, near a window. Here, the young woman sits on an open sill, looking outward as if caught in a daydream. Although set in Tissot’s London home and featuring props from his studio, the image includes nautical details added by the artist to suggest a coastal location. The invented ship, lighthouse, and expansive sea visible outdoors convey a sense of longing for travel and freedom.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   43,
+   4,
+   1286,
+   3386
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.866,
+  "contrast": 1.0,
+  "balance": 0.983,
+  "fill": 0.57,
+  "id": "cleveland-147904",
+  "size": [
+   1336,
+   3400
+  ],
+  "themes": [
+   "sea"
+  ],
+  "flags": [],
+  "phash": "75353d1d15174f73"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "152499",
+  "title": "The Moon-Viewing Promontory, from One Hundred Views of Famous Places in Edo",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1985.320",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1985.320/1985.320_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Here, Utagawa Hiroshige’s design places the viewer by pine trees, peering beyond a doorway at the end of a moon-viewing party. The silhouette of a figure with an elaborate hairstyle is visible through a translucent paper door; only the person’s hem trails into view. Another individual remains seated on the floor in the upper right, near a musical instrument and a tray with blue-and-white ceramics, possibly still admiring the autumn moon over ships in Edo (now Tokyo) Bay.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   70,
+   0,
+   2264,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.885,
+  "contrast": 0.924,
+  "balance": 0.771,
+  "fill": 0.947,
+  "id": "cleveland-152499",
+  "size": [
+   2317,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "264dd9212d20411d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "160743",
+  "title": "Interior of St. Stephen's Cathedral in Vienna",
+  "artist": "Karl Friedrich Schinkel",
+  "date": "c. 1810",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1998.8",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1998.8/1998.8_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "Germany, 19th century"
+  ],
+  "alt": "Renowned as an architect and an imaginative draftsman and painter, Schinkel was an important early practitioner of lithography, a technique invented at the end of the 18th century in Germany. Schinkel experimented with this new medium in creative ways, searching for a means to achieve tone. In order to simulate the effect of bright light illuminating the interior of Saint Stephen's Cathedral, he covered the surface of the stone with lithographic ink and then scratched out the design with a sharp tool. One of only a few impressions of this print, <em>Interior of Saint Stephen's Cathedral in Vienna</em> exemplifies the museum's extensive early lithography collection.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   70,
+   0,
+   2264,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.876,
+  "contrast": 1.0,
+  "balance": 0.65,
+  "fill": 0.937,
+  "id": "cleveland-160743",
+  "size": [
+   2340,
+   3400
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "452515554d4d1d5d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "162905",
+  "title": "The Woods, Winter",
+  "artist": "Henri Rivière",
+  "date": "1898",
+  "medium": "color lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2003.383",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2003.383/2003.383_print.jpg",
+  "keywords": [
+   "Print",
+   "color lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "Prints were typically collected and kept in portfolios, but around 1891 some artists began to produce large color lithographs to be framed and hung indoors. Beginning in 1896, Henri Rivière designed 12 compositions titled <em>Aspects of Nature</em>, meant to be hung in vestibules, dining rooms, children’s bedrooms, or in schools to enliven classrooms and cultivate the students’ love for nature.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2250
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.929,
+  "contrast": 1.0,
+  "balance": 0.963,
+  "fill": 0.801,
+  "id": "cleveland-162905",
+  "size": [
+   3400,
+   2250
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5f5f5bdbabcb4c8c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "163010",
+  "title": "The Cathedral",
+  "artist": "James Ensor",
+  "date": "1886",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2003.46",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2003.46/2003.46_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Belgium, 19th century"
+  ],
+  "alt": "James Ensor used tiny, repetitive marks possible with etching to develop a new, expressive style that contrasted with that of most of his contemporaries. The Gothic architecture, worn facade, and overwhelming scale of the cathedral seen here in exacting detail show that it has withstood the test of time. Ensor juxtaposed the building with a dense crowd of grotesque figures that push forward seemingly irrationally, presenting a symbolic contrast between their whims and the permanence of both the church and the past.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   12,
+   2625,
+   3366
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.927,
+  "contrast": 1.0,
+  "balance": 0.933,
+  "fill": 0.824,
+  "id": "cleveland-163010",
+  "size": [
+   2625,
+   3400
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "b597163635694d4d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "380082",
+  "title": "Lillium Pomponium (Turban Lily), plate 7 from Les Liliacées",
+  "artist": "De Gouy",
+  "date": "1802–16",
+  "medium": "stipple engraving with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2020.164",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2020.164/2020.164_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple engraving with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "The Belgian Pierre-Joseph Redouté became the most celebrated botanical illustrator of his day, serving as court painter in France to Marie Antoinette and later, the Empress Josephina. Called the “Raphaël des fleurs” (Raphael of flowers), he published two lavish collections of his botanical illustrations that were reproduced as stipple engravings, printed in color, and finished with painting by hand. This is one plate from the eight-volume <em>Les Liliacées</em> (1802–1816), which is devoted to the lily family—plants that grow from bulbs, corms, or tubers.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   77,
+   0,
+   2271,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.812,
+  "contrast": 0.783,
+  "balance": 0.706,
+  "fill": 0.955,
+  "id": "cleveland-380082",
+  "size": [
+   2336,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "609e0fc92fa52539"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "523533",
+  "title": "Norwegian Seacoast During a Storm",
+  "artist": "Johan Christian Clausen Dahl",
+  "date": "1819",
+  "medium": "etching, open-bite, black ink",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2022.249",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2022.249/2022.249_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, open-bite, black ink",
+   "Prints",
+   "Norway"
+  ],
+  "alt": "Johan Christian Clausen Dahl depicted his native Norway in dramatic landscapes that used figures to evoke the grandiose scale of nature. This etching—one of four created by the artist—shows the aftermath of a storm. A ship floats damaged in the distance while a man and his dog sit despondent on a massive rock nearby. Dahl rendered the sky and churning waves in jagged etched lines that suggest the violent movement and force of the sea outside Bergen, where he grew up. He considered this composition to be among his very best works.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2861
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.809,
+  "contrast": 0.991,
+  "balance": 0.745,
+  "fill": 0.63,
+  "id": "cleveland-523533",
+  "size": [
+   3400,
+   2861
+  ],
+  "themes": [
+   "sea"
+  ],
+  "flags": [],
+  "phash": "c0333b3b332333c4"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "678440",
+  "title": "Westlake Panorama",
+  "artist": "Unknown artist",
+  "date": "mid-1700s",
+  "medium": "One of four woodblock prints; ink on paper; printed with three woodblocks in shades of black",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.82.4",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.82.4/2025.82.4_print.jpg",
+  "keywords": [
+   "Print",
+   "One of four woodblock prints; ink on paper; printed with three woodblocks in shades of black",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)"
+  ],
+  "alt": "This print, while being a stand-alone composition, is part of a panorama of four prints presenting the Ten Scenes of the West Lake and other sights. Southern inspection tours—travels of the emperor from Beijing into the empire’s south—had revived the popularity of the West Lake in Hangzhou as a tourist spot. <br><br>The linear perspective and hatching (closely spaced parallel lines) that depict shading, water, or sky derive from European copperplate prints. Suzhou printmakers, such as Guan Ruiyu, used them as trendy novelties to attract locals, tourists, and agents from overseas. Guan was a Catholic convert whose prints were traded as far as Europe.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2200
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.87,
+  "fill": 0.819,
+  "id": "cleveland-678440",
+  "size": [
+   3400,
+   2205
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "a64b752f1e676551"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679062",
+  "title": "Gusu Beauty–Winter",
+  "artist": "Unknown artist",
+  "date": "1736–95",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.49",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.49/2025.49_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)"
+  ],
+  "alt": "A woman in a fur-lined coat, her left hand on a handwarmer, watches children lighting firecrackers to welcome the New Year. The panel above her mentions the printmaker’s workshop name, which also appears in the <em>West Lake Panorama,</em> <a href=\"https://www.clevelandart.org/art/2025.82\"><u>CMA 2025.82</u></a>.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   210,
+   1913,
+   3175
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 0.915,
+  "balance": 0.993,
+  "fill": 0.872,
+  "id": "cleveland-679062",
+  "size": [
+   1913,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "137676716565935a"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679064",
+  "title": "Gusu Beauties of the Four Seasons–Winter",
+  "artist": "Unknown artist",
+  "date": "1736–95",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.51",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.51/2025.51_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)"
+  ],
+  "alt": "“Beautiful women” (<em>meiren</em>) was a popular subject in prints from Suzhou, a city that set trends in fashion and art. This print is from a set of Four Beauties representing the Four Seasons, along with <a href=\"http://www.cma.org/art/2025.46\"><u>CMA 2025.46</u></a>, <a href=\"http://www.cma.org/art/2025.48\"><u>CMA 2025.48</u></a>, and <a href=\"http://www.cma.org/art/2025.50\"><u>CMA 2025.50</u></a>.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   169,
+   1983,
+   3243
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.89,
+  "contrast": 0.936,
+  "balance": 0.816,
+  "fill": 0.904,
+  "id": "cleveland-679064",
+  "size": [
+   1987,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "7369797961252d29"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679088",
+  "title": "Picture of a Cat, a Bird, and a Crabapple",
+  "artist": "Unknown artist",
+  "date": "1662–1735",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.60",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.60/2025.60_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911), Kangxi reign (1662–1722) to Yongzheng reign (1723–35)"
+  ],
+  "alt": "The motifs of a cat (<em>mao</em>, 貓) combined with an Amur paradise flycatcher bird (<em>shoudai</em>, 綬帶) on a crabapple tree (<em>haitang</em>, 海棠) form a pun that expresses the wish to invite wealth, nobility, and longevity to the household. <br><br>This print is inscribed and can be assigned to the Ding family workshops, located in the Jinchang district, near the Chang Gate in the northwest of Suzhou, the city’s busiest commercial area.",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   72,
+   229,
+   1979,
+   3185
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.897,
+  "contrast": 1.0,
+  "balance": 0.787,
+  "fill": 0.869,
+  "id": "cleveland-679088",
+  "size": [
+   2090,
+   3400
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "581a282f5e0d373b"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679347",
+  "title": "Bird on Pomegranate",
+  "artist": "Unknown artist",
+  "date": "1700–1750",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.108",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.108/2025.108_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911)"
+  ],
+  "alt": "Look closely at the pomegranate and magnolia flowers in this print. Notice the raised, impressed texture on the paper. This is from embossing (<em>gǒnghuā</em>, 拱花), which results in an almost three-dimensional appearance. Astonishingly, even after 300 years the imprint is still visible! <br><br>Signed <em>Ding Liangxian</em>, the print is among the finest products of his workshop. Textual evidence reveals that Master Ding was a Catholic convert who had exchange with agents from Europe and was active around the 1730s–40s in Suzhou.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2761
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.664,
+  "contrast": 0.692,
+  "balance": 0.639,
+  "fill": 0.653,
+  "id": "cleveland-679347",
+  "size": [
+   3400,
+   2761
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "d06c6c74ccc965b6"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679353",
+  "title": "Sleeping Birds",
+  "artist": "Unknown artist",
+  "date": "1700–1750",
+  "medium": "Multicolor woodblock print; ink and five colors on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.111",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.111/2025.111_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and five colors on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911)"
+  ],
+  "alt": "Two birds perch on a plum branch at night, combined with sprigs of bamboo and camellia—all plants of the winter season.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   20,
+   0,
+   3400,
+   2686
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.685,
+  "contrast": 0.722,
+  "balance": 0.655,
+  "fill": 0.667,
+  "id": "cleveland-679353",
+  "size": [
+   3400,
+   2686
+  ],
+  "themes": [
+   "astronomy",
+   "birds",
+   "botanical",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "dc8925219105cbb8"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679368",
+  "title": "Bird on Lotus",
+  "artist": "Unknown artist",
+  "date": "1700–1750",
+  "medium": "Multicolor woodblock print and embossing; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.118",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.118/2025.118_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print and embossing; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911)"
+  ],
+  "alt": "Here, a lotus blossom is combined with a bird on a lotus pod picking its seeds, which is a word play with the similarly sounding good wish: <em>Lian zhong san yuan</em> “May you achieve three successive firsts in the imperial examinations.” <br><br>Prints from the Ding workshops were probably given away as gifts, either in sets or as single sheets, conveying wishes for happiness, wealth, multiple offspring, professional success, or longevity.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2724
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.844,
+  "contrast": 1.0,
+  "balance": 0.819,
+  "fill": 0.662,
+  "id": "cleveland-679368",
+  "size": [
+   3400,
+   2724
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "de0971567e3e7268"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679369",
+  "title": "Three Friends of Winter",
+  "artist": "Unknown artist",
+  "date": "1700s",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.119",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.119/2025.119_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911)"
+  ],
+  "alt": "The Ding workshops specialized in album-size, single-sheet prints depicting flowers and birds, insects and plants, fruit dishes, and antiquities in imitation of expensive paintings. <br><br>The <em>Three Friends of Winter</em> (pine, plum, bamboo), symbolizing enduring friendship in paintings of the educated elite, are transformed here into a popular New Year image. When spoken, the words for <em>bamboo</em> and <em>good wishes</em> (<em>zhu</em>) sound the same, while the red berries (<em>nandina</em>) are sold in Southeast China during the Lunar New Year celebrations.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2752
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.738,
+  "contrast": 0.828,
+  "balance": 0.703,
+  "fill": 0.655,
+  "id": "cleveland-679369",
+  "size": [
+   3400,
+   2752
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "f098dd6e6647e3f0"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "681922",
+  "title": "Seashore with a High Sea",
+  "artist": "Magdalena van de Passe",
+  "date": "1620",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2024.151",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2024.151/2024.151_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Netherlands"
+  ],
+  "alt": "Magdalena van de Passe is among a small number of female printmakers in the early modern period to have made a name for herself during her life. She likely knew the painter Adam Willaerts, who lived in the same town of Utrecht, since she made this engraving after one of Willaert’s coastal scenes. Van de Passe enhanced the scene by adding a figure depicting the Old Testament prophet Elijah emerging from a cave to listen to God, with engraved quotations from 1 Kings 17-19 beneath. Her meticulous engraving style, characterized by diminutive and somewhat irregular marks, is suited to the weather-worn scene, with its rocky outcrops, dramatic waterspout, and rolling hills.",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   9,
+   16,
+   3400,
+   2786
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.859,
+  "contrast": 1.0,
+  "balance": 0.88,
+  "fill": 0.649,
+  "id": "cleveland-681922",
+  "size": [
+   3400,
+   2786
+  ],
+  "themes": [
+   "macabre",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "06455949754d0fc9"
+ },
+ {
+  "source": "met",
+  "source_id": "264591",
+  "title": "Botanical Garden",
+  "artist": "Unknown",
+  "date": "1860s–70s",
+  "medium": "Albumen silver print from glass negative",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/264591",
+  "image_url": "https://images.metmuseum.org/CRDImages/ph/original/DP72089.jpg",
+  "keywords": [
+   "Photographs",
+   "Photographs",
+   "",
+   "Gardens",
+   "Landscapes"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3277,
+   2420
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.886,
+  "contrast": 1.0,
+  "balance": 0.902,
+  "fill": 0.718,
+  "id": "met-264591",
+  "size": [
+   3277,
+   2420
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "ae6dca4adcfce14d"
+ },
+ {
+  "source": "met",
+  "source_id": "336259",
+  "title": "Landscape with a Double Spruce",
+  "artist": "Albrecht Altdorfer",
+  "date": "ca. 1521–22",
+  "medium": "Etching",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/336259",
+  "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP822181.jpg",
+  "keywords": [
+   "Prints",
+   "Drawings and Prints",
+   "",
+   "Landscapes"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3327,
+   2276
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.895,
+  "contrast": 1.0,
+  "balance": 0.874,
+  "fill": 0.775,
+  "id": "met-336259",
+  "size": [
+   3327,
+   2276
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "86cc667656972326"
+ },
+ {
+  "source": "met",
+  "source_id": "361985",
+  "title": "Crucifixion, from \"The Small Woodcut Passion\"",
+  "artist": "Albrecht Dürer",
+  "date": "1509–10",
+  "medium": "Hand-colored woodcut",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/361985",
+  "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP820402.jpg",
+  "keywords": [
+   "Prints",
+   "Drawings and Prints",
+   "",
+   "Christ",
+   "Cross",
+   "Crucifixion",
+   "Crowd"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2212,
+   2861
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.95,
+  "contrast": 1.0,
+  "balance": 0.999,
+  "fill": 0.834,
+  "id": "met-361985",
+  "size": [
+   2212,
+   2861
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "6363275373636398"
+ },
+ {
+  "source": "met",
+  "source_id": "362627",
+  "title": "Botanical Studies",
+  "artist": "Anonymous, French, 19th century",
+  "date": "ca. 1820",
+  "medium": "Watercolor over graphite",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/362627",
+  "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP823474.jpg",
+  "keywords": [
+   "Drawings",
+   "Drawings and Prints",
+   "",
+   "Plants",
+   "Botany"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   12,
+   0,
+   2412,
+   3720
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.787,
+  "contrast": 0.69,
+  "balance": 0.715,
+  "fill": 0.989,
+  "id": "met-362627",
+  "size": [
+   2427,
+   3720
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "d5b6a4e4a4e4d8d4"
+ },
+ {
+  "source": "met",
+  "source_id": "37193",
+  "title": "Seaside Village in Winter, from Hokusai’s Album of Realistic Pictures (Hokusai shashin gafu)",
+  "artist": "Katsushika Hokusai",
+  "date": "1814",
+  "medium": "Detached plate from a woodblock printed book; ink and color on paper",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/37193",
+  "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP148844.jpg",
+  "keywords": [
+   "Prints",
+   "Asian Art",
+   "Japan",
+   "Houses",
+   "Mountains",
+   "Landscapes",
+   "Winter",
+   "Snow"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1915,
+   1218
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.909,
+  "contrast": 1.0,
+  "balance": 0.863,
+  "fill": 0.833,
+  "id": "met-37193",
+  "size": [
+   1915,
+   1218
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "bfdf441469cb2ba9"
+ },
+ {
+  "source": "met",
+  "source_id": "54433",
+  "title": "Mystical Bird (Karyōbinga)",
+  "artist": "Katsushika Hokusai",
+  "date": "1820–33",
+  "medium": "Woodblock print (surimono); ink and color on paper",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/54433",
+  "image_url": "https://images.metmuseum.org/CRDImages/as/original/DP143421.jpg",
+  "keywords": [
+   "Prints",
+   "Asian Art",
+   "Japan",
+   "Musical Instruments",
+   "Birds",
+   "Women"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   4,
+   0,
+   3115,
+   3685
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.9,
+  "contrast": 1.0,
+  "balance": 0.904,
+  "fill": 0.764,
+  "id": "met-54433",
+  "size": [
+   3115,
+   3685
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "62071b21270d3f3e"
+ },
+ {
+  "source": "met",
+  "source_id": "690986",
+  "title": "Landscape",
+  "artist": "Goya (Francisco de Goya y Lucientes)",
+  "date": "ca. 1807–10",
+  "medium": "Etching, aquatint",
+  "museum": "The Met",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/690986",
+  "image_url": "https://images.metmuseum.org/CRDImages/dp/original/DP854974.jpg",
+  "keywords": [
+   "Prints",
+   "Drawings and Prints",
+   "",
+   "Buildings",
+   "Landscapes",
+   "Trees"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-18",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   352,
+   0,
+   3094,
+   2625
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.801,
+  "contrast": 1.0,
+  "balance": 0.718,
+  "fill": 0.618,
+  "id": "met-690986",
+  "size": [
+   3643,
+   2625
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "6d332727230b1b07"
+ }
+]

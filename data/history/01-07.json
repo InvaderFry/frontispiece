@@ -1,0 +1,148 @@
+[
+ {
+  "id": "01-07-1834-johann-philipp-reis",
+  "month": 1,
+  "day": 7,
+  "year": 1834,
+  "kind": "birth",
+  "heading": "Johann Philipp Reis",
+  "text": "Johann Philipp Reis was a self-taught German scientist and inventor. In 1861, he constructed the first telephone, today called the Reis telephone.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Philipp_Reis",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Philipp Reis” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1863-anna-murray-vail",
+  "month": 1,
+  "day": 7,
+  "year": 1863,
+  "kind": "birth",
+  "heading": "Anna Murray Vail",
+  "text": "Anna Murray Vail was an American botanist and the first librarian of the New York Botanical Garden. She was a student and collaborator of botanist and geologist Nathaniel Lord Britton, with whom she helped to found the New York Botanical Garden.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anna_Murray_Vail",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Anna Murray Vail” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1610-galilean-moons",
+  "month": 1,
+  "day": 7,
+  "year": 1610,
+  "kind": "event",
+  "heading": "Galilean moons",
+  "text": "Through his telescope, Italian astronomer Galileo Galilei made the first observation of Jupiter's Galilean moons: Io, Europa, Ganymede and Callisto, although he was not able to distinguish the first two until the following night. The Galilean moons, or Galilean satellites, are the four largest moons of Jupiter.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Galilean_moons",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Galilean moons” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1634-adam-krieger",
+  "month": 1,
+  "day": 7,
+  "year": 1634,
+  "kind": "birth",
+  "heading": "Adam Krieger",
+  "text": "Adam Krieger was a German composer. Born in Driesen, Neumark, he studied organ with Samuel Scheidt in Halle.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Adam_Krieger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Adam Krieger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1814-robert-nicoll",
+  "month": 1,
+  "day": 7,
+  "year": 1814,
+  "kind": "birth",
+  "heading": "Robert Nicoll",
+  "text": "Robert Nicoll was a Scottish poet, lyricist and newspaper editor.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Nicoll",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Nicoll” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1904-cqd",
+  "month": 1,
+  "day": 7,
+  "year": 1904,
+  "kind": "event",
+  "heading": "CQD",
+  "text": "The Marconi International Marine Communication Company specified CQD (audio featured) as the distress signal to be used by its operators. CQD is one of the first distress signals adopted for radio use.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/CQD",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “CQD” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1939-marguerite-perey",
+  "month": 1,
+  "day": 7,
+  "year": 1939,
+  "kind": "event",
+  "heading": "Marguerite Perey",
+  "text": "French physicist Marguerite Perey identified francium, the last element to be discovered in nature rather than by synthesis. Marguerite Catherine Perey was a French physicist and a student of Marie Curie.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Marguerite_Perey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Marguerite Perey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-07-1955-marian-anderson",
+  "month": 1,
+  "day": 7,
+  "year": 1955,
+  "kind": "event",
+  "heading": "Marian Anderson",
+  "text": "Marian Anderson became the first African-American to perform with the Metropolitan Opera in New York. Marian Anderson was an American contralto.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Marian_Anderson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Marian Anderson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

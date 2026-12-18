@@ -1,0 +1,29 @@
+{
+  "_note": "Searches used by `python -m tools.pool.build`. Each result is screened, framed and dithered; pool/skip.json drops works that look bad on the device.",
+  "artic": [
+    { "q": "Hiroshige snow", "limit": 8 },
+    { "q": "Hokusai Mount Fuji", "limit": 6 },
+    { "q": "Hokusai birds flowers", "limit": 4 },
+    { "q": "Albrecht Dürer engraving", "limit": 6 },
+    { "q": "Rembrandt etching landscape", "limit": 4 },
+    { "q": "Whistler etching Thames", "limit": 4 },
+    { "q": "Piranesi Rome", "limit": 4 },
+    { "q": "botanical engraving flower", "limit": 6 },
+    { "q": "winter snow etching", "limit": 6 },
+    { "q": "moon night print", "limit": 4 },
+    { "q": "map engraving", "limit": 3 }
+  ],
+  "cleveland": [
+    { "q": "snow landscape", "limit": 6 },
+    { "q": "winter", "limit": 6 },
+    { "q": "Hiroshige", "limit": 5 },
+    { "q": "botanical", "limit": 5 },
+    { "q": "bird", "limit": 5 },
+    { "q": "ship sea", "limit": 4 },
+    { "q": "cathedral", "limit": 3 },
+    { "q": "Dürer", "limit": 4 },
+    { "q": "Canaletto", "limit": 3 },
+    { "q": "map", "limit": 3 }
+  ],
+  "met": [361985, 690986, 336259, 362627, 37193, 54433, 264591, 827080, 45734]
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "12-28-1612-neptune",
+  "month": 12,
+  "day": 28,
+  "year": 1612,
+  "kind": "event",
+  "heading": "Neptune",
+  "text": "Galileo Galilei became the first person to observe the planet Neptune, although he mistakenly catalogued it as a fixed star. Neptune is the eighth and farthest known planet orbiting the Sun.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Neptune",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Neptune” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1619-antoine-fureti-re",
+  "month": 12,
+  "day": 28,
+  "year": 1619,
+  "kind": "birth",
+  "heading": "Antoine Furetière",
+  "text": "Antoine Furetière was a French scholar, writer, and lexicographer, known best for his satirical novel Le Roman bourgeois, and also for his famous Dictionnaire universel. The Académie Française charged him with lexicographic plagiarism and ousted him for seeking to publish his own French language dictionary.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antoine_Fureti%C3%A8re",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Antoine Furetière” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1651-johann-krieger",
+  "month": 12,
+  "day": 28,
+  "year": 1651,
+  "kind": "birth",
+  "heading": "Johann Krieger",
+  "text": "Johann Krieger was a German composer and organist, younger brother of Johann Philipp Krieger. Born in Nuremberg, he worked at Bayreuth, Zeitz, and Greiz before settling in Zittau.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Krieger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Krieger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1775-jean-gabriel-eynard",
+  "month": 12,
+  "day": 28,
+  "year": 1775,
+  "kind": "birth",
+  "heading": "Jean-Gabriel Eynard",
+  "text": "Jean-Gabriel Eynard was a Swiss banker and significant benefactor of the Greek independence movement.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Gabriel_Eynard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Gabriel Eynard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1789-catharine-sedgwick",
+  "month": 12,
+  "day": 28,
+  "year": 1789,
+  "kind": "birth",
+  "heading": "Catharine Maria Sedgwick",
+  "text": "Catharine Maria Sedgwick was an American novelist of domestic fiction. From the 1820s to the 1850s, Sedgwick made a living writing short stories for a variety of periodicals.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Catharine_Sedgwick",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Catharine Sedgwick” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-2009-dhondup-wangchen",
+  "month": 12,
+  "day": 28,
+  "year": 2009,
+  "kind": "event",
+  "heading": "Dhondup Wangchen",
+  "text": "Tibetan dissident filmmaker Dhondup Wangchen was imprisoned for subversion by Chinese authorities after a secret trial. Dhondup Wangchen is a Tibetan filmmaker who had been imprisoned by the Chinese government in 2008 on charges related to his documentary Leaving Fear Behind.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dhondup_Wangchen",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dhondup Wangchen” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1065-westminster-abbey",
+  "month": 12,
+  "day": 28,
+  "year": 1065,
+  "kind": "event",
+  "heading": "Westminster Abbey",
+  "text": "Westminster Abbey, built by Edward the Confessor as the first Romanesque church in England, was first consecrated. Westminster Abbey, formally titled the Collegiate Church of Saint Peter at Westminster, is an Anglican church in the City of Westminster, London, England.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Westminster Abbey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-28-1907-north-island",
+  "month": 12,
+  "day": 28,
+  "year": 1907,
+  "kind": "event",
+  "heading": "North Island",
+  "text": "The last confirmed sighting of the now-extinct huia occurred in the Tararua Range on New Zealand's North Island. The North Island is one of the two main islands of New Zealand, separated from the larger but less populous South Island by Cook Strait.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/North_Island",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “North Island” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

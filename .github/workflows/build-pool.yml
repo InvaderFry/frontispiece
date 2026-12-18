@@ -1,0 +1,42 @@
+name: build-pool
+
+# Manual: add works from pool/queries.json to the art pool, or rerender every cached image
+# after a dithering or layout change. Commits pool/.
+on:
+  workflow_dispatch:
+    inputs:
+      rerender:
+        description: 'Rerender every cached image instead of adding new works'
+        type: boolean
+        default: false
+      limit:
+        description: 'Stop after this many new works (empty for no limit)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: frontispiece-state
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: |
+          python -m tools.pool.build ${{ inputs.rerender && '--rerender' || '' }} ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - run: python -m pytest -q
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pool
+          git diff --cached --quiet && exit 0
+          git commit -m "Art pool: ${{ inputs.rerender && 'rerender' || 'new works' }}"
+          git pull --rebase origin main
+          git push origin HEAD:main

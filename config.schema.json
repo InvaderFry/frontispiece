@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Frontispiece config.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["timezone", "pack_weeks", "install_mode", "preset", "display", "filters", "art", "quotes", "words", "history", "themes"],
+  "properties": {
+    "timezone": { "type": "string", "description": "IANA time zone used for pack dates." },
+    "pack_weeks": { "enum": [1, 2, 4] },
+    "install_mode": { "enum": ["native", "phone"], "description": "native: reader catalog, at most 63 cards. phone: phone-page install (Phase 4)." },
+    "preset": { "enum": ["light", "standard", "heavy", "custom"] },
+    "custom_mix_per_week": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["art", "quote", "word", "history", "calendar"],
+      "properties": {
+        "art": { "type": "integer", "minimum": 0 },
+        "quote": { "type": "integer", "minimum": 0 },
+        "word": { "type": "integer", "minimum": 0 },
+        "history": { "type": "integer", "minimum": 0 },
+        "calendar": { "type": "integer", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "display": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["theme", "bit_depth", "dither", "art_captions"],
+      "properties": {
+        "theme": { "enum": ["light", "dark"] },
+        "bit_depth": { "enum": [2], "description": "2-bit (4 grays). The 1-bit option comes back in Phase 4." },
+        "dither": { "enum": ["none", "atkinson", "floyd-steinberg"] },
+        "art_captions": { "type": "boolean" }
+      }
+    },
+    "filters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["no_nudity", "no_violence"],
+      "properties": {
+        "no_nudity": { "type": "boolean" },
+        "no_violence": { "type": "boolean" }
+      }
+    },
+    "art": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allow_wide", "wide_layout", "wide_rotation"],
+      "properties": {
+        "pool_target": { "type": "integer", "minimum": 1 },
+        "min_score": { "type": "number", "minimum": 0, "maximum": 1 },
+        "allow_wide": { "type": "boolean" },
+        "wide_layout": { "enum": ["rotate", "fit"] },
+        "wide_rotation": { "enum": ["ccw", "cw"] },
+        "sources": { "type": "array", "items": { "enum": ["artic", "met", "cleveland", "rijksmuseum"] } }
+      }
+    },
+    "quotes": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "modern_ratio": { "type": "number", "minimum": 0, "maximum": 0.5 },
+        "max_chars": { "type": "integer", "minimum": 40, "maximum": 400 }
+      }
+    },
+    "words": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "etymology": { "type": "boolean" } }
+    },
+    "history": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "favor": { "type": "array", "items": { "type": "string" } },
+        "avoid": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "themes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode"],
+      "properties": {
+        "mode": { "enum": ["auto", "off", "manual"] },
+        "every_n_packs": { "type": "integer", "minimum": 1 },
+        "rotation": { "type": "array", "items": { "type": "string" } },
+        "holidays": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "from", "to"],
+            "properties": {
+              "name": { "type": "string" },
+              "from": { "type": "string", "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" },
+              "to": { "type": "string", "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$" }
+            }
+          }
+        },
+        "force": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

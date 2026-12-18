@@ -1,0 +1,144 @@
+[
+ {
+  "id": "02-02-1829-alfred-brehm",
+  "month": 2,
+  "day": 2,
+  "year": 1829,
+  "kind": "birth",
+  "heading": "Alfred Brehm",
+  "text": "Alfred Edmund Brehm was a German zoologist and writer. His multi-volume book Brehms Tierleben, which he co-authored with Eduard Pechuël-Loesche, Wilhelm Haacke, and Richard Schmidtlein, became a household word for popular zoological literature.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alfred_Brehm",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alfred Brehm” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1929-john-henry-holland",
+  "month": 2,
+  "day": 2,
+  "year": 1929,
+  "kind": "birth",
+  "heading": "John Henry Holland",
+  "text": "John Henry Holland was an American scientist and professor of electrical engineering and computer science at the University of Michigan. He was a pioneer in what became known as genetic algorithms.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Henry_Holland",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Henry Holland” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1522-lodovico-ferrari",
+  "month": 2,
+  "day": 2,
+  "year": 1522,
+  "kind": "birth",
+  "heading": "Lodovico Ferrari",
+  "text": "Lodovico de Ferrari was an Italian mathematician best known today for solving the quartic equation.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lodovico_Ferrari",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lodovico Ferrari” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1536-piotr-skarga",
+  "month": 2,
+  "day": 2,
+  "year": 1536,
+  "kind": "birth",
+  "heading": "Piotr Skarga",
+  "text": "Piotr Skarga was a Polish Jesuit, preacher, hagiographer, polemicist, and leading figure of the Counter-Reformation in the Polish–Lithuanian Commonwealth. Due to his oratorical gifts, he has been called \"the Polish Bossuet\".",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Piotr_Skarga",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Piotr Skarga” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1725-mit-fried-und-freud-ich-fahr-dahin-bwv-1",
+  "month": 2,
+  "day": 2,
+  "year": 1725,
+  "kind": "event",
+  "heading": "Mit Fried und Freud ich fahr dahin, BWV 125",
+  "text": "J. S. Bach led the first performance of his chorale cantata Mit Fried und Freud ich fahr dahin, BWV 125, based on Luther's paraphrase of the Nunc dimittis. Johann Sebastian Bach composed the cantata Mit Fried und Freud ich fahr dahin, BWV 125, for use in a Lutheran service.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mit_Fried_und_Freud_ich_fahr_dahin%2C_BWV_125",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mit Fried und Freud ich fahr dahin, BWV 125” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-2009-omid",
+  "month": 2,
+  "day": 2,
+  "year": 2009,
+  "kind": "event",
+  "heading": "Omid",
+  "text": "Omid, Iran's first domestically made satellite, was launched from Semnan Space Center. Omid was Iran's first domestically made satellite.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Omid",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Omid” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1033-payerne-priory",
+  "month": 2,
+  "day": 2,
+  "year": 1033,
+  "kind": "event",
+  "heading": "Payerne Priory",
+  "text": "An assembly at the Abbey of Payerne crowned Conrad II king of Burgundy. Payerne Priory was a Cluniac monastery at Payerne, in Vaud, Switzerland.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Payerne_Priory",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Payerne Priory” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-02-1659-south-african-wine",
+  "month": 2,
+  "day": 2,
+  "year": 1659,
+  "kind": "event",
+  "heading": "South African wine",
+  "text": "Jan van Riebeeck, the founder of Cape Town, produced the first bottle of South African wine. South African wine has a history dating back to 1659, with the first bottle being produced in Cape Town by its founder and governor Jan van Riebeeck.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/South_African_wine",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “South African wine” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

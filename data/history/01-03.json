@@ -1,0 +1,146 @@
+[
+ {
+  "id": "01-03-1698-pietro-metastasio",
+  "month": 1,
+  "day": 3,
+  "year": 1698,
+  "kind": "birth",
+  "heading": "Pietro Metastasio",
+  "text": "Pietro Antonio Domenico Trapassi, better known by his pseudonym of Pietro Metastasio, was an Italian poet and librettist, considered the most important writer of opera seria libretti.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pietro_Metastasio",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pietro Metastasio” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1749-berlingske",
+  "month": 1,
+  "day": 3,
+  "year": 1749,
+  "kind": "event",
+  "heading": "Berlingske",
+  "text": "The first issue of Berlingske, Denmark's oldest continually operating newspaper, was published. Berlingske, previously known as Berlingske Tidende, is a Danish national daily newspaper based in Copenhagen.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Berlingske",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Berlingske” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1810-antoine-thomson-d-abbadie",
+  "month": 1,
+  "day": 3,
+  "year": 1810,
+  "kind": "birth",
+  "heading": "Antoine Thomson d'Abbadie",
+  "text": "Antoine Thomson d'Abbadie d'Arrast was a Basque-Irish explorer, geographer, ethnologist, linguist and astronomer, renowned for his expeditions in Ethiopia during the early 19th century. He was the elder brother of Arnaud-Michel d'Abbadie, who accompanied him on his travels.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antoine_Thomson_d'Abbadie",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Antoine Thomson d'Abbadie” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1819-charles-piazzi-smyth",
+  "month": 1,
+  "day": 3,
+  "year": 1819,
+  "kind": "birth",
+  "heading": "Charles Piazzi Smyth",
+  "text": "Charles Piazzi Smyth was a British astronomer who was Astronomer Royal for Scotland from 1846 to 1888; he is known for many innovations in astronomy and, along with his wife Jessica Duncan Piazzi Smyth, his pyramidological and metrological studies of the Great Pyramid of Giza.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Piazzi_Smyth",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Piazzi Smyth” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1847-ettore-marchiafava",
+  "month": 1,
+  "day": 3,
+  "year": 1847,
+  "kind": "birth",
+  "heading": "Ettore Marchiafava",
+  "text": "Ettore Marchiafava was an Italian physician, pathologist and neurologist. He spent most of his career as professor of medicine at the University of Rome.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ettore_Marchiafava",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ettore Marchiafava” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1938-polio",
+  "month": 1,
+  "day": 3,
+  "year": 1938,
+  "kind": "event",
+  "heading": "Polio",
+  "text": "The American health charity March of Dimes was founded as the National Foundation for Infantile Paralysis to help raise money for polio research. Poliomyelitis, commonly shortened to polio, is a vaccine-preventable infectious disease caused by the poliovirus.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Polio",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Polio” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-1973-cbs",
+  "month": 1,
+  "day": 3,
+  "year": 1973,
+  "kind": "event",
+  "heading": "CBS",
+  "text": "CBS announced the sale of the New York Yankees professional baseball team to a group of investors headed by American businessman George Steinbrenner. CBS is an American commercial broadcast television network and the flagship property of the CBS Entertainment division of Skydance.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/CBS",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “CBS” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-03-2009-satoshi-nakamoto",
+  "month": 1,
+  "day": 3,
+  "year": 2009,
+  "kind": "event",
+  "heading": "Satoshi Nakamoto",
+  "text": "The cryptocurrency network of bitcoin was created when Satoshi Nakamoto mined the first block of the chain. Satoshi Nakamoto is the name used by the presumed pseudonymous person who developed bitcoin, authored the bitcoin white paper, and created and deployed bitcoin's original reference implementation.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Satoshi_Nakamoto",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Satoshi Nakamoto” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

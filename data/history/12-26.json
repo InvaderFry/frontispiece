@@ -1,0 +1,149 @@
+[
+ {
+  "id": "12-26-1780-mary-somerville",
+  "month": 12,
+  "day": 26,
+  "year": 1780,
+  "kind": "birth",
+  "heading": "Mary Somerville",
+  "text": "Mary Somerville was a Scottish scientist, writer, and polymath. She studied mathematics and astronomy, and in 1835 she and Caroline Herschel were elected as the first female Honorary Members of the Royal Astronomical Society.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mary_Somerville",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mary Somerville” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1791-charles-babbage",
+  "month": 12,
+  "day": 26,
+  "year": 1791,
+  "kind": "birth",
+  "heading": "Charles Babbage",
+  "text": "Charles Babbage was an English polymath. A mathematician, philosopher, inventor and mechanical engineer, Babbage originated the concept of a digital programmable computer.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Babbage",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Babbage” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1803-friedrich-reinhold-kreutzwald",
+  "month": 12,
+  "day": 26,
+  "year": 1803,
+  "kind": "birth",
+  "heading": "Friedrich Reinhold Kreutzwald",
+  "text": "Friedrich Reinhold Kreutzwald was an Estonian writer who is considered to be the father of the national literature for the country. He is the author of Estonian national epic Kalevipoeg.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Friedrich_Reinhold_Kreutzwald",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Friedrich Reinhold Kreutzwald” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1709-agrippina-opera",
+  "month": 12,
+  "day": 26,
+  "year": 1709,
+  "kind": "event",
+  "heading": "Agrippina",
+  "text": "The opera Agrippina, described as George Frideric Handel's first masterpiece, premiered in Venice. Agrippina is an opera seria in three acts by George Frideric Handel with a libretto by Cardinal Vincenzo Grimani.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agrippina_(opera)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Agrippina (opera)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1716-thomas-gray",
+  "month": 12,
+  "day": 26,
+  "year": 1716,
+  "kind": "birth",
+  "heading": "Thomas Gray",
+  "text": "Thomas Gray was an English poet, letter-writer, and classical scholar at Cambridge University, being a fellow first of Peterhouse then of Pembroke College. He is widely known for his Elegy Written in a Country Churchyard, published in 1751.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Gray",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Gray” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1723-christmas-cantata",
+  "month": 12,
+  "day": 26,
+  "year": 1723,
+  "kind": "event",
+  "heading": "Christmas cantata",
+  "text": "Johann Sebastian Bach directed the premiere of Darzu ist erschienen der Sohn Gottes, his first Christmas cantata composed in Leipzig. A Christmas cantata or Nativity cantata is a cantata, music for voice or voices in several movements, for Christmas.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christmas_cantata",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christmas cantata” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1871-thespis-opera",
+  "month": 12,
+  "day": 26,
+  "year": 1871,
+  "kind": "event",
+  "heading": "Thespis",
+  "text": "Thespis, the first comic opera by Gilbert and Sullivan, premiered at the Gaiety Theatre in London. Thespis, or The Gods Grown Old, is an operatic extravaganza that was the first collaboration between dramatist W. S. Gilbert and composer Arthur Sullivan.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thespis_(opera)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thespis (opera)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-26-1898-french-academy-of-sciences",
+  "month": 12,
+  "day": 26,
+  "year": 1898,
+  "kind": "event",
+  "heading": "French Academy of Sciences",
+  "text": "At the French Academy of Sciences, physicists Pierre and Marie Curie announced the discovery of a new element, naming it radium.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “French Academy of Sciences” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

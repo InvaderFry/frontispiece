@@ -1,0 +1,141 @@
+[
+ {
+  "id": "01-30-1781-adelbert-von-chamisso",
+  "month": 1,
+  "day": 30,
+  "year": 1781,
+  "kind": "birth",
+  "heading": "Adelbert von Chamisso",
+  "text": "Adelbert von Chamisso was a German poet, writer and botanist. He was commonly known in French as Adelbert de Chamisso de Boncourt, a name referring to the family estate at Boncourt.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Adelbert_von_Chamisso",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Adelbert von Chamisso” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-1697-johann-joachim-quantz",
+  "month": 1,
+  "day": 30,
+  "year": 1697,
+  "kind": "birth",
+  "heading": "Johann Joachim Quantz",
+  "text": "Johann Joachim Quantz was a German composer, flautist and flute maker of the late Baroque period. Much of his professional career was spent in the court of Frederick the Great, where he served as the king's flute teacher.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Joachim_Quantz",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Joachim Quantz” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-1775-walter-savage-landor",
+  "month": 1,
+  "day": 30,
+  "year": 1775,
+  "kind": "birth",
+  "heading": "Walter Savage Landor",
+  "text": "Walter Savage Landor was an English writer, poet, and activist. His best known works were the prose Imaginary Conversations, and the poem \"Rose Aylmer,\" but the critical acclaim he received from contemporary poets and reviewers was not matched by public popularity.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Walter_Savage_Landor",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Walter Savage Landor” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-1822-franz-ritter-von-hauer",
+  "month": 1,
+  "day": 30,
+  "year": 1822,
+  "kind": "birth",
+  "heading": "Franz Ritter von Hauer",
+  "text": "Franz Ritter von Hauer, or Franz von Hauer was an Austrian geologist.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Franz_Ritter_von_Hauer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Franz Ritter von Hauer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-2013-naro-1",
+  "month": 1,
+  "day": 30,
+  "year": 2013,
+  "kind": "event",
+  "heading": "Naro-1",
+  "text": "The Korea Aerospace Research Institute launched Naro-1, South Korea's first carrier rocket and their first launch vehicle to achieve Earth orbit. Naro-1, previously designated the Korea Space Launch Vehicle or KSLV, was South Korea's first carrier rocket, and the first South Korean launch vehicle to achieve Earth orbit.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Naro-1",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Naro-1” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-1287-wareru",
+  "month": 1,
+  "day": 30,
+  "year": 1287,
+  "kind": "event",
+  "heading": "Wareru",
+  "text": "Wareru created the Hanthawaddy Kingdom in today's Lower Burma and declared himself king following the collapse of the Pagan Empire. Wareru, personal name Magadu, was the founder of the Martaban Kingdom, located in present-day Myanmar.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wareru",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wareru” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-1862-united-states-navy",
+  "month": 1,
+  "day": 30,
+  "year": 1862,
+  "kind": "event",
+  "heading": "United States Navy",
+  "text": "The United States Navy launched USS Monitor, the first American ironclad warship. The United States Navy is the maritime service branch of the United States Armed Forces and is designated as the navy of the United States in the Constitution.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/United_States_Navy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “United States Navy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-30-2020-covid-19-pandemic",
+  "month": 1,
+  "day": 30,
+  "year": 2020,
+  "kind": "event",
+  "heading": "COVID-19 pandemic",
+  "text": "The World Health Organization declared the COVID-19 pandemic to be a public health emergency of international concern. The global COVID-19 pandemic, caused by severe acute respiratory syndrome coronavirus 2, began with an outbreak in Wuhan, China, in December 2019.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “COVID-19 pandemic” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

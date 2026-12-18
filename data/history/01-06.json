@@ -1,0 +1,142 @@
+[
+ {
+  "id": "01-06-1486-martin-agricola",
+  "month": 1,
+  "day": 6,
+  "year": 1486,
+  "kind": "birth",
+  "heading": "Martin Agricola",
+  "text": "Martin Agricola was a German composer of Renaissance music and a music theorist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Martin_Agricola",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Martin Agricola” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1488-helius-eobanus-hessus",
+  "month": 1,
+  "day": 6,
+  "year": 1488,
+  "kind": "birth",
+  "heading": "Helius Eobanus Hessus",
+  "text": "Helius Eobanus Hessus was a German Latin poet and later a Lutheran humanist. He was born at Halgehausen in Hesse-Kassel.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Helius_Eobanus_Hessus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Helius Eobanus Hessus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1525-caspar-peucer",
+  "month": 1,
+  "day": 6,
+  "year": 1525,
+  "kind": "birth",
+  "heading": "Caspar Peucer",
+  "text": "Caspar Peucer was a German reformer, physician, and scholar of Sorbian origin.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caspar_Peucer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Caspar Peucer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1561-thomas-fincke",
+  "month": 1,
+  "day": 6,
+  "year": 1561,
+  "kind": "birth",
+  "heading": "Thomas Fincke",
+  "text": "Thomas Fincke was a Danish mathematician and physicist, and a professor at the University of Copenhagen for more than 60 years.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Fincke",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Fincke” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1912-alfred-wegener",
+  "month": 1,
+  "day": 6,
+  "year": 1912,
+  "kind": "event",
+  "heading": "Alfred Wegener",
+  "text": "German geophysicist Alfred Wegener presented his theory of continental drift, the precursor of plate tectonics, to the German Geological Society. Alfred Lothar Wegener was a German climatologist, geologist, geophysicist, meteorologist, and polar researcher.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alfred_Wegener",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alfred Wegener” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1907-maria-montessori",
+  "month": 1,
+  "day": 6,
+  "year": 1907,
+  "kind": "event",
+  "heading": "Maria Montessori",
+  "text": "Italian educator Maria Montessori opened her first school and day-care centre for working-class children in Rome, employing a philosophy of education that now bears her name. Maria Tecla Artemisia Montessori was an Italian physician and educator best known for her philosophy of education and her writing on scientific pedagogy.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Maria_Montessori",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Maria Montessori” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1066-harold-godwinson",
+  "month": 1,
+  "day": 6,
+  "year": 1066,
+  "kind": "event",
+  "heading": "Harold Godwinson",
+  "text": "Harold Godwinson, the last Anglo-Saxon monarch before the Norman Conquest, was crowned King of England. Harold Godwinson, also called Harold II, was the last crowned Anglo-Saxon king of England.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Harold_Godwinson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Harold Godwinson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-06-1540-anne-of-cleves",
+  "month": 1,
+  "day": 6,
+  "year": 1540,
+  "kind": "event",
+  "heading": "Anne of Cleves",
+  "text": "King Henry VIII of England married his fourth wife, Anne of Cleves; the marriage was annulled six months later. Anne of Cleves was a German princess who briefly became Queen of England in 1540 as the fourth wife of Henry VIII, from their marriage on 6 January until its annulment on 12 July.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anne_of_Cleves",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Anne of Cleves” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

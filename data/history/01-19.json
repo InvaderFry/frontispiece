@@ -1,0 +1,139 @@
+[
+ {
+  "id": "01-19-1736-james-watt",
+  "month": 1,
+  "day": 19,
+  "year": 1736,
+  "kind": "birth",
+  "heading": "James Watt",
+  "text": "James Watt was a Scottish inventor, engineer and chemist who improved on Thomas Newcomen's 1712 Newcomen steam engine with his Watt steam engine in 1776, which was fundamental to the changes brought by the Industrial Revolution in both his native Great Britain and the rest of the world.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/James_Watt",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “James Watt” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1617-lucas-faydherbe",
+  "month": 1,
+  "day": 19,
+  "year": 1617,
+  "kind": "birth",
+  "heading": "Lucas Faydherbe",
+  "text": "Lucas Faydherbe was a Flemish architect and sculptor who played a major role in the development of the High Baroque in the Southern Netherlands.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lucas_Faydherbe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lucas Faydherbe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1721-jean-philippe-baratier",
+  "month": 1,
+  "day": 19,
+  "year": 1721,
+  "kind": "birth",
+  "heading": "Jean-Philippe Baratier",
+  "text": "Jean-Philippe Baratier was a German scholar. A noted child prodigy of the 18th century, he published eleven works and authored a great quantity of unpublished manuscripts.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Baratier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Philippe Baratier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1737-giuseppe-millico",
+  "month": 1,
+  "day": 19,
+  "year": 1737,
+  "kind": "birth",
+  "heading": "Giuseppe Millico",
+  "text": "Vito Giuseppe Millico, called \"Il Moscovita\", was an Italian soprano castrato, composer, and music teacher of the 18th century who is best remembered for his performances in the operas of Christoph Willibald Gluck.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giuseppe_Millico",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giuseppe Millico” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1795-batavian-revolution-in-amsterdam",
+  "month": 1,
+  "day": 19,
+  "year": 1795,
+  "kind": "event",
+  "heading": "Batavian Revolution in Amsterdam",
+  "text": "The Batavian Republic was established the day after William V fled the Dutch Republic as a result of the Batavian Revolution in Amsterdam.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Batavian_Revolution_in_Amsterdam",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Batavian Revolution in Amsterdam” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1920-american-civil-liberties-union",
+  "month": 1,
+  "day": 19,
+  "year": 1920,
+  "kind": "event",
+  "heading": "American Civil Liberties Union",
+  "text": "The American Civil Liberties Union was founded by the directors of the National Civil Liberties Bureau.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/American_Civil_Liberties_Union",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “American Civil Liberties Union” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1972-l-aurore-newspaper-founded-1944",
+  "month": 1,
+  "day": 19,
+  "year": 1972,
+  "kind": "event",
+  "heading": "L'Aurore",
+  "text": "The French newspaper L'Aurore revealed that the former Nazi SS officer Klaus Barbie, the \"Butcher of Lyon\", had been found to be living in Peru. L'Aurore was a French newspaper first sold on 11 September 1944 soon after the Liberation of Paris.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/L'Aurore_(newspaper_founded_1944)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “L'Aurore (newspaper founded 1944)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-19-1977-gerald-ford",
+  "month": 1,
+  "day": 19,
+  "year": 1977,
+  "kind": "event",
+  "heading": "Gerald Ford",
+  "text": "Iva Toguri, convicted of treason for broadcasting Japanese propaganda, was granted a full pardon by U.S. president Gerald Ford. Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gerald_Ford",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Gerald Ford” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

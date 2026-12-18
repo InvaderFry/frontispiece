@@ -1,7 +1,8 @@
-"""Grayscale-to-palette dithering for the Phase 0 bake-off.
+"""Grayscale-to-palette dithering.
 
-Methods: none, atkinson, floyd-steinberg (4 grays) and mono (1-bit Atkinson,
-high contrast). Each returns palette indices ready for bmp_encoder.encode_indices.
+Methods: none, atkinson, floyd-steinberg (4 grays; the Phase 0 bake-off picked
+floyd-steinberg) and mono (1-bit Atkinson, kept for the later 1-bit option).
+Each returns palette indices ready for bmp_encoder.encode_indices.
 """
 from __future__ import annotations
 

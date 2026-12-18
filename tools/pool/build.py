@@ -1,0 +1,221 @@
+"""Grow the art pool (spec: Art pipeline).
+
+    python -m tools.pool.build [--cache DIR] [--limit N]   # add new works from pool/queries.json
+    python -m tools.pool.build --rerender [--cache DIR]    # redo every cached image
+
+For each candidate: screen, trim the paper, choose portrait or rotated-wide
+layout, crop (slid toward detail) or fit whole, stretch contrast, dither, score,
+tag, and de-duplicate with a perceptual hash. The dithered art region is saved
+as pool/art/<id>.png (4 grays) and its record goes into pool/art.json. The
+PNGs are a cache: the record keeps the image URL and crop box, so --rerender
+rebuilds them after a change to dithering or layout.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import io
+import json
+import re
+from datetime import date
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+
+from tools import config as cfgmod
+from tools.pool import sources
+from tools.render import dither as dith
+from tools.render import frame
+
+ROOT = cfgmod.ROOT
+POOL = ROOT / "pool"
+ART_DIR = POOL / "art"
+ART_JSON = POOL / "art.json"
+SKIP_JSON = POOL / "skip.json"
+MIN_LONG_SIDE = 1000
+Image.MAX_IMAGE_PIXELS = 400_000_000
+
+REJECT = re.compile(r"\b(fragment|binding|book ?cover|label|textile sample|photograph of|verso|"
+                    r"wallpaper|playing card|bookplate|trade card|ticket)\b", re.I)
+THEMES = {
+    "winter": r"\bsnow|winter|\bice\b|skat|sleigh|frost|christmas|yule|blizzard",
+    "botanical": r"botan|flower|\bplant|\brose|lily|lilies|tulip|fruit|\bleaf|leaves|blossom|iris|peony|chrysanthemum",
+    "japanese-prints": r"woodblock print|ukiyo|\bjapan|hokusai|hiroshige|utagawa|kuniyoshi|hasui",
+    "maps": r"\bmap\b|\bmaps\b|\bchart\b|atlas|plan of|\bplan de",
+    "birds": r"\bbirds?\b|owl|heron|crane|eagle|sparrow|hawk|parrot|swallow|goose|geese|duck|rooster|cock\b|pheasant",
+    "woodcuts": r"woodcut",
+    "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet|celestial|\bsun\b|night",
+    "architecture": r"cathedral|church|temple|palace|bridge|\bview of|architect|ruins|basilica|piazza|tower",
+    "sea": r"\bships?\b|\bsea\b|harbou?r|\bboats?\b|coast|\bwaves?\b|sail|shore|ocean|fishing",
+    "macabre": r"skelet|death|devil|witch|ghost|demon|skull|macabre|grave",
+}
+FLAGS = {
+    "nudity": r"\bnude|naked|bather|bathing|venus|adam and eve|\beve\b|nymph",
+    "violence": r"battle|\bwar\b|massacre|martyr|murder|execution|crucifi|slaughter|beheading|disasters of war|combat",
+}
+
+
+def slug_id(rec: dict) -> str:
+    return f"{rec['source']}-{rec['source_id']}"
+
+
+def load_json(path: Path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def download(url: str, cache: Path | None) -> bytes:
+    if cache:
+        f = cache / (hashlib.sha1(url.encode()).hexdigest() + ".img")
+        if f.exists():
+            return f.read_bytes()
+    data = sources.get(url)
+    if cache:
+        cache.mkdir(parents=True, exist_ok=True)
+        f.write_bytes(data)
+    return data
+
+
+def dhash(img: Image.Image) -> str:
+    """64-bit difference hash: near-identical prints from two museums match."""
+    g = np.asarray(img.convert("L").resize((9, 8), Image.LANCZOS), dtype=np.int16)
+    bits = (g[:, 1:] > g[:, :-1]).ravel()
+    return f"{int(''.join('1' if b else '0' for b in bits), 2):016x}"
+
+
+def hamming(a: str, b: str) -> int:
+    return bin(int(a, 16) ^ int(b, 16)).count("1")
+
+
+def tags_for(rec: dict) -> tuple[list[str], list[str]]:
+    text = " ".join([rec["title"], rec["medium"], rec.get("alt", "")] + rec.get("keywords", []))
+    themes = sorted(k for k, pat in THEMES.items() if re.search(pat, text, re.I))
+    flags = sorted(k for k, pat in FLAGS.items() if re.search(pat, text, re.I))
+    return themes, flags
+
+
+def score(toned: Image.Image, indices: np.ndarray, fill: float) -> dict:
+    g = np.asarray(toned, dtype=np.float64)
+    contrast = min(1.0, g.std() / 64)
+    levels = np.array([0, 85, 170, 255])[indices]
+    balance = max(0.0, 1 - abs(levels.mean() - 160) / 160)
+    total = 0.4 * contrast + 0.3 * balance + 0.3 * fill
+    return {"score": round(total, 3), "contrast": round(contrast, 3),
+            "balance": round(balance, 3), "fill": round(fill, 3)}
+
+
+def render(rec: dict, img: Image.Image, cfg: dict) -> tuple[dict, Image.Image]:
+    """Frame, tone and dither one work; returns updated render fields and the 4-gray image."""
+    captions = cfg["display"]["art_captions"]
+    if "box" in rec:  # rerender with the recorded crop
+        box, layout, mode = tuple(rec["box"]), rec["layout"], rec["mode"]
+        sub = img.crop(box)
+        region_img, _ = frame.frame(sub, layout, mode, captions, box=(0, 0, sub.width, sub.height))
+    else:
+        trim = frame.trim_paper(img)
+        sub = img.crop(trim)
+        layout, mode = frame.choose_layout(sub.size, captions, cfg["art"]["allow_wide"])
+        region_img, crop = frame.frame(sub, layout, mode, captions)
+        box = (trim[0] + crop[0], trim[1] + crop[1], trim[0] + crop[2], trim[1] + crop[3])
+    toned = frame.tone(region_img)
+    method = rec.get("dither") or cfg["display"]["dither"]
+    indices, _ = dith.dither(toned, method)
+    out = Image.fromarray(np.array([0, 85, 170, 255], dtype=np.uint8)[indices], "L")
+    fill = frame.fill(sub.width / sub.height, frame.regions(captions)[layout])
+    fields = {"layout": layout, "mode": mode, "box": list(map(int, box)), "dither": method,
+              "captions": captions, **score(toned, indices, fill)}
+    return fields, out
+
+
+def process(rec: dict, cfg: dict, cache: Path | None) -> tuple[dict, Image.Image] | None:
+    img = Image.open(io.BytesIO(download(rec["image_url"], cache)))
+    img.load()
+    if max(img.size) < MIN_LONG_SIDE:
+        print(f"  skip {slug_id(rec)}: {img.size} too small")
+        return None
+    fields, out = render(rec, img.convert("L"), cfg)
+    themes, flags = tags_for(rec)
+    rec = {**rec, **fields, "id": slug_id(rec), "size": list(img.size), "themes": themes,
+           "flags": flags, "phash": dhash(img)}
+    rec.pop("source_size", None)
+    return rec, out
+
+
+def save(pool: list[dict]) -> None:
+    pool.sort(key=lambda r: r["id"])
+    ART_JSON.write_text(json.dumps(pool, indent=1, ensure_ascii=False) + "\n")
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cache", type=Path, help="keep downloaded images here")
+    ap.add_argument("--rerender", action="store_true")
+    ap.add_argument("--limit", type=int, help="stop after this many new works")
+    args = ap.parse_args()
+    cfg = cfgmod.load()
+    ART_DIR.mkdir(parents=True, exist_ok=True)
+    pool = load_json(ART_JSON, [])
+
+    if args.rerender:
+        for i, rec in enumerate(pool):
+            img = Image.open(io.BytesIO(download(rec["image_url"], args.cache))).convert("L")
+            fields, out = render(rec, img, cfg)
+            rec.update(fields)
+            out.save(ART_DIR / f"{rec['id']}.png", optimize=True)
+            print(f"{i + 1}/{len(pool)} {rec['id']} {rec['layout']}/{rec['mode']} {rec['score']}")
+        return save(pool)
+
+    skip = set(load_json(SKIP_JSON, {}).get("ids", []))
+    have = {r["id"] for r in pool}
+    titles = {(r["title"].lower(), r["artist"].lower()) for r in pool}
+    queries = load_json(POOL / "queries.json", {})
+    candidates = []
+    for source in ("artic", "cleveland"):
+        if source not in cfg["art"].get("sources", [source]):
+            continue
+        for q in queries.get(source, []):
+            found = getattr(sources, source)(q["q"], q["limit"])
+            print(f"{source} “{q['q']}”: {len(found)}")
+            candidates += found
+    if "met" in cfg["art"].get("sources", ["met"]):
+        for oid in queries.get("met", []):
+            r = sources.met(oid)
+            if r:
+                candidates.append(r)
+    added = 0
+    retrieved = date.today().isoformat()
+    for rec in candidates:
+        rid = slug_id(rec)
+        key = (rec["title"].lower(), rec["artist"].lower())
+        if rid in have or rid in skip or key in titles:
+            continue
+        if REJECT.search(rec["title"] + " " + rec["medium"]):
+            print(f"  skip {rid}: rejected by title/medium")
+            continue
+        try:
+            result = process({**rec, "retrieved": retrieved}, cfg, args.cache)
+        except Exception as e:  # one bad image shouldn't stop the build
+            print(f"  skip {rid}: {e}")
+            continue
+        if not result:
+            continue
+        rec, out = result
+        dup = next((p for p in pool if hamming(p["phash"], rec["phash"]) <= 6), None)
+        if dup:
+            print(f"  skip {rid}: looks like {dup['id']}")
+            continue
+        out.save(ART_DIR / f"{rid}.png", optimize=True)
+        pool.append(rec)
+        have.add(rid)
+        titles.add(key)
+        added += 1
+        print(f"+ {rid} {rec['layout']}/{rec['mode']} score {rec['score']} {rec['themes']} {rec['title'][:60]}")
+        save(pool)
+        if args.limit and added >= args.limit:
+            break
+    save(pool)
+    print(f"added {added}; pool has {len(pool)} works")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "12-29-1766-charles-macintosh",
+  "month": 12,
+  "day": 29,
+  "year": 1766,
+  "kind": "birth",
+  "heading": "Charles Macintosh",
+  "text": "Charles Macintosh FRS was a Scottish chemist and the inventor of the modern waterproof raincoat. The mackintosh raincoat is named after him.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Macintosh",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Macintosh” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1800-charles-goodyear",
+  "month": 12,
+  "day": 29,
+  "year": 1800,
+  "kind": "birth",
+  "heading": "Charles Goodyear",
+  "text": "Charles Goodyear was an American self-taught chemist and manufacturing engineer who developed vulcanized rubber, for which he received patent number 3633 from the United States Patent Office on June 15, 1844.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Goodyear",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Goodyear” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1908-magnus-pyke",
+  "month": 12,
+  "day": 29,
+  "year": 1908,
+  "kind": "birth",
+  "heading": "Magnus Pyke",
+  "text": "Magnus Alfred Pyke was an English nutritional scientist, governmental scientific adviser, writer and presenter. He worked for the UK Ministry of Food, the post-war Allied Commission for Austria, and different food manufacturers.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Magnus_Pyke",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Magnus Pyke” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1919-alfred-de-grazia",
+  "month": 12,
+  "day": 29,
+  "year": 1919,
+  "kind": "birth",
+  "heading": "Alfred de Grazia",
+  "text": "Alfred de Grazia, born in Chicago, Illinois, was a political scientist and author. He developed techniques of computer-based social network analysis in the 1950s, developed new ideas about personal digital archives in the 1970s, and defended the catastrophism thesis of Immanuel Velikovsky.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alfred_de_Grazia",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alfred de Grazia” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1959-there-s-plenty-of-room-at-the-bottom",
+  "month": 12,
+  "day": 29,
+  "year": 1959,
+  "kind": "event",
+  "heading": "There's Plenty of Room at the Bottom",
+  "text": "American physicist Richard Feynman gave a speech entitled \"There's Plenty of Room at the Bottom\" at Caltech, anticipating the field of nanotechnology.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/There's_Plenty_of_Room_at_the_Bottom",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “There's Plenty of Room at the Bottom” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1845-texas-annexation",
+  "month": 12,
+  "day": 29,
+  "year": 1845,
+  "kind": "event",
+  "heading": "Texas annexation",
+  "text": "The Republic of Texas was annexed by the United States, becoming the 28th state to be admitted to the Union. The Texas annexation was the incorporation of the Republic of Texas into the United States by joint resolution of Congress, culminating in its admission to the Union as the 28th state on December 29, 1845.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Texas_annexation",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Texas annexation” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1913-the-squaw-man-1914-film",
+  "month": 12,
+  "day": 29,
+  "year": 1913,
+  "kind": "event",
+  "heading": "The Squaw Man",
+  "text": "Cecil B. DeMille started filming Hollywood's first feature film, The Squaw Man. The Squaw Man is a 1914 American silent Western film directed by Cecil B. DeMille and Oscar C. Apfel, and starring Dustin Farnum.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Squaw_Man_(1914_film)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “The Squaw Man (1914 film)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "12-29-1812-war-of-1812",
+  "month": 12,
+  "day": 29,
+  "year": 1812,
+  "kind": "event",
+  "heading": "War of 1812",
+  "text": "War of 1812: In a three-hour single-ship action, HMS Java was captured by USS Constitution off the coast of Brazil. The War of 1812 was a conflict initiated by the United States against the United Kingdom and its allies fought mainly in North America and at sea during the wider Napoleonic Wars.",
+  "categories": [
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/War_of_1812",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “War of 1812” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

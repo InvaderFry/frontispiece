@@ -1,0 +1,100 @@
+name: publish-pack
+
+# Saturday evening: reconcile, render the draft (vetoes swapped), deploy, verify the
+# live files, then record usage. If verification fails, the last good site is redeployed
+# and nothing is recorded.
+on:
+  schedule:
+    - cron: '0 18 * * 6'
+      timezone: 'America/Chicago'
+  workflow_dispatch:
+    inputs:
+      revise:
+        description: 'Republish the current pack as a new revision (after a veto or fix)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: frontispiece-state
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - id: pages
+        uses: actions/configure-pages@v5
+      - id: reconcile
+        run: python -m tools.publish reconcile --base-url "${{ steps.pages.outputs.base_url }}/"
+      - name: Commit repaired history
+        if: steps.reconcile.outputs.action == 'repaired'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          git commit -m "Repair usage history from the live pack ${{ steps.reconcile.outputs.live }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - id: stage
+        if: steps.reconcile.outputs.action == 'ok'
+        run: |
+          set +e
+          python -m tools.publish stage ${{ inputs.revise && '--revise' || '' }}
+          code=$?
+          [ $code -eq 3 ] && exit 0
+          exit $code
+      - if: steps.stage.outputs.action == 'staged'
+        run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site --staged state/staged.json
+      - if: steps.stage.outputs.action == 'staged'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/site
+      - id: deployment
+        if: steps.stage.outputs.action == 'staged'
+        uses: actions/deploy-pages@v4
+      - id: verify
+        if: steps.stage.outputs.action == 'staged'
+        continue-on-error: true
+        run: python -m tools.publish verify --base-url "${{ steps.pages.outputs.base_url }}/" --site out/site
+      - name: Record and commit
+        if: steps.stage.outputs.action == 'staged' && steps.verify.outcome == 'success'
+        run: |
+          python -m tools.publish record
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          git commit -m "Publish pack ${{ steps.stage.outputs.pack_id }} r${{ steps.stage.outputs.revision }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      # Verification failed: put the last known-good site back and fail the run.
+      - name: Build last good site
+        if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
+        run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/rollback
+      - if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/rollback
+          name: rollback
+      - if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: rollback
+      - if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
+        run: |
+          echo "::error::The live site didn't match the build; the previous site was redeployed and nothing was recorded."
+          exit 1

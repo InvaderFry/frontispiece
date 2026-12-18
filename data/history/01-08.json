@@ -1,0 +1,146 @@
+[
+ {
+  "id": "01-08-1923-joseph-weizenbaum",
+  "month": 1,
+  "day": 8,
+  "year": 1923,
+  "kind": "birth",
+  "heading": "Joseph Weizenbaum",
+  "text": "Joseph Weizenbaum was a German-American computer scientist and a professor at the Massachusetts Institute of Technology. He is the namesake of the Weizenbaum Award and the Weizenbaum Institute.",
+  "categories": [
+   "art",
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Joseph_Weizenbaum",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Joseph Weizenbaum” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1037-su-shi",
+  "month": 1,
+  "day": 8,
+  "year": 1037,
+  "kind": "birth",
+  "heading": "Su Dongpo",
+  "text": "Su Shi, courtesy name Zizhan, art name Householder Dongpo, was a Chinese literatus, scholar-official, poet, writer, calligrapher, painter and gastronomist of the Song dynasty. Born into a prominent literary family in Meizhou, he was the son of Su Xun and brother of Su Zhe.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Su_Shi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Su Shi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1345-kadi-burhan-al-din",
+  "month": 1,
+  "day": 8,
+  "year": 1345,
+  "kind": "birth",
+  "heading": "Kadi Burhan al-Din",
+  "text": "Kadi Ahmad Burhan al-Din was a Turcoman poet, scholar, and statesman. He was vizier to the Eretnid rulers of Anatolia.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kadi_Burhan_al-Din",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kadi Burhan al-Din” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1587-johannes-fabricius",
+  "month": 1,
+  "day": 8,
+  "year": 1587,
+  "kind": "birth",
+  "heading": "Johannes Fabricius",
+  "text": "Johann Goldsmid, better known by his Latinized name Johann Fabricius, eldest son of David Fabricius, was a Frisian astronomer and a modern era discoverer of sunspots in 1611, preceded by Thomas Harriot and followed by Galileo Galilei.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johannes_Fabricius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johannes Fabricius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1735-ariodante",
+  "month": 1,
+  "day": 8,
+  "year": 1735,
+  "kind": "event",
+  "heading": "Ariodante",
+  "text": "George Frideric Handel's opera Ariodante premiered at the Covent Garden Theatre in London. Ariodante is an opera seria in three acts by George Frideric Handel.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ariodante",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ariodante” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1904-chicago-public-library",
+  "month": 1,
+  "day": 8,
+  "year": 1904,
+  "kind": "event",
+  "heading": "Chicago Public Library",
+  "text": "Blackstone Library, the first branch of the Chicago Public Library system, was dedicated. The Chicago Public Library is the municipal public library system of the City of Chicago in Illinois, United States.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chicago_Public_Library",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Chicago Public Library” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1889-herman-hollerith",
+  "month": 1,
+  "day": 8,
+  "year": 1889,
+  "kind": "event",
+  "heading": "Herman Hollerith",
+  "text": "American statistician Herman Hollerith received a patent for his electromechanical tabulating machine for punched-card data. Herman Hollerith was a German-American statistician, inventor, and businessman who developed an electromechanical tabulating machine for punched cards to assist in summarizing information and, later, in accounting.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Herman Hollerith” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-08-1790-george-washington",
+  "month": 1,
+  "day": 8,
+  "year": 1790,
+  "kind": "event",
+  "heading": "George Washington",
+  "text": "George Washington delivered the first State of the Union address in New York City, then the provisional capital of the United States. George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/George_Washington",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “George Washington” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "01-14-1800-ludwig-ritter-von-k-chel",
+  "month": 1,
+  "day": 14,
+  "year": 1800,
+  "kind": "birth",
+  "heading": "Ludwig Ritter von Köchel",
+  "text": "Ludwig Ritter von Köchel was an Austrian musicologist, writer, composer, botanist, and publisher. He is best known for cataloguing the works of Mozart and originating the 'KV-numbers' by which they are known.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ludwig_Ritter_von_K%C3%B6chel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ludwig Ritter von Köchel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1451-franchinus-gaffurius",
+  "month": 1,
+  "day": 14,
+  "year": 1451,
+  "kind": "birth",
+  "heading": "Franchinus Gaffurius",
+  "text": "Franchinus Gaffurius was an Italian music theorist and composer of the Renaissance.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Franchinus_Gaffurius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Franchinus Gaffurius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1507-luca-longhi",
+  "month": 1,
+  "day": 14,
+  "year": 1507,
+  "kind": "birth",
+  "heading": "Luca Longhi",
+  "text": "Luca Longhi was an Italian painter of the late-Renaissance or Mannerist period, active in and near Ravenna, where he mainly produced religious paintings and portraits.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luca_Longhi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luca Longhi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1684-johann-matthias-hase",
+  "month": 1,
+  "day": 14,
+  "year": 1684,
+  "kind": "birth",
+  "heading": "Johann Matthias Hase",
+  "text": "Johann Matthias Hase  was a German mathematician, astronomer, and cartographer.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Matthias_Hase",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Matthias Hase” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1900-tosca",
+  "month": 1,
+  "day": 14,
+  "year": 1900,
+  "kind": "event",
+  "heading": "Tosca",
+  "text": "Giacomo Puccini's opera Tosca (poster pictured), based on the play La Tosca by French dramatist Victorien Sardou, premiered at the Teatro Costanzi in Rome. Tosca is an opera in three acts by Giacomo Puccini to an Italian libretto by Luigi Illica and Giuseppe Giacosa.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tosca",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Tosca” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1973-aloha-from-hawaii-via-satellite",
+  "month": 1,
+  "day": 14,
+  "year": 1973,
+  "kind": "event",
+  "heading": "Aloha from Hawaii via Satellite",
+  "text": "Elvis Presley's  concert Aloha from Hawaii via Satellite was broadcast live to audiences in Asia and Oceania.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aloha_from_Hawaii_via_Satellite",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Aloha from Hawaii via Satellite” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1939-queen-maud-land",
+  "month": 1,
+  "day": 14,
+  "year": 1939,
+  "kind": "event",
+  "heading": "Queen Maud Land",
+  "text": "Norway claimed Queen Maud Land, a 2.7-million km2 (1.0-million sq mi) region of Antarctica, as a dependent territory. Queen Maud Land is a roughly 2.7-million-square-kilometre region of Antarctica claimed by Norway as a dependent territory.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Queen_Maud_Land",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Queen Maud Land” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-14-1966-vietnam-war",
+  "month": 1,
+  "day": 14,
+  "year": 1966,
+  "kind": "event",
+  "heading": "Vietnam War",
+  "text": "Vietnam War: United States and Australian troops ended Operation Crimp; during the military operation, troops discovered an extensive tunnel network used by the Viet Cong. The Vietnam War was an armed conflict in Vietnam, Laos, and Cambodia fought between North Vietnam and South Vietnam and their allies.",
+  "categories": [
+   "science",
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Vietnam War” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

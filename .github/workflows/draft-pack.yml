@@ -1,0 +1,61 @@
+name: draft-pack
+
+# Thursday evening: reconcile, choose next week's cards, commit state/draft.json,
+# and redeploy the site with the draft preview at /draft/.
+on:
+  schedule:
+    - cron: '0 18 * * 4'
+      timezone: 'America/Chicago'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: frontispiece-state
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - id: pages
+        uses: actions/configure-pages@v5
+      - id: reconcile
+        run: python -m tools.publish reconcile --base-url "${{ steps.pages.outputs.base_url }}/"
+      - id: draft
+        run: |
+          set +e
+          python -m tools.publish draft
+          code=$?
+          [ $code -eq 3 ] && exit 0
+          exit $code
+      - name: Commit state
+        if: steps.reconcile.outputs.action == 'repaired' || steps.draft.outputs.action == 'drafted'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "Draft pack ${{ steps.draft.outputs.pack_id }}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - if: steps.draft.outputs.action == 'drafted'
+        run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
+      - if: steps.draft.outputs.action == 'drafted'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out/site
+      - id: deployment
+        if: steps.draft.outputs.action == 'drafted'
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,145 @@
+[
+ {
+  "id": "01-31-1997-final-fantasy",
+  "month": 1,
+  "day": 31,
+  "year": 1997,
+  "kind": "event",
+  "heading": "Final Fantasy",
+  "text": "Final Fantasy VII, the first video game in the Final Fantasy franchise to use 3-D computer graphics, was released. Final Fantasy is a Japanese science fantasy media franchise created by Hironobu Sakaguchi which is owned, developed, and published by Square Enix.",
+  "categories": [
+   "science",
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Final_Fantasy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Final Fantasy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-1928-irma-wyman",
+  "month": 1,
+  "day": 31,
+  "year": 1928,
+  "kind": "birth",
+  "heading": "Irma Wyman",
+  "text": "Irma M. Wyman was an early computer engineer and the first woman to become vice president of Honeywell Inc. She was also the first woman to be the company's CIO and was a systems thinking tutor.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Irma_Wyman",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Irma Wyman” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-1759-fran-ois-devienne",
+  "month": 1,
+  "day": 31,
+  "year": 1759,
+  "kind": "birth",
+  "heading": "François Devienne",
+  "text": "François Devienne was a French composer of the Classical period and professor for flute at the Paris Conservatory.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Devienne",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “François Devienne” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-1769-andr-jacques-garnerin",
+  "month": 1,
+  "day": 31,
+  "year": 1769,
+  "kind": "birth",
+  "heading": "André-Jacques Garnerin",
+  "text": "André-Jacques Garnerin was a French balloonist and the inventor of the frameless parachute. He was appointed Official Aeronaut of France.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Andr%C3%A9-Jacques_Garnerin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “André-Jacques Garnerin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-1785-magdalena-dobromila-rettigov",
+  "month": 1,
+  "day": 31,
+  "year": 1785,
+  "kind": "birth",
+  "heading": "Magdalena Dobromila Rettigová",
+  "text": "Magdalena Dobromila Rettigová was a Czech writer known for her famous cookery book.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Magdalena_Dobromila_Rettigov%C3%A1",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Magdalena Dobromila Rettigová” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-2007-aqua-teen-hunger-force",
+  "month": 1,
+  "day": 31,
+  "year": 2007,
+  "kind": "event",
+  "heading": "Aqua Teen Hunger Force",
+  "text": "Emergency officials in Boston mistakenly identified LED placards depicting characters from Aqua Teen Hunger Force as IEDs, causing a panic. Aqua Teen Hunger Force is an American adult animated television series created by Dave Willis and Matt Maiellaro for Cartoon Network's late night programming block Adult Swim.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aqua_Teen_Hunger_Force",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Aqua Teen Hunger Force” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-314-constantine-the-great",
+  "month": 1,
+  "day": 31,
+  "year": 314,
+  "kind": "event",
+  "heading": "Constantine the Great",
+  "text": "Sylvester I (bust depicted), during whose pontificate many churches in Rome were constructed by Constantine the Great, began his reign as pope. Constantine I, also known as Constantine the Great, was a Roman emperor from AD 306 to 337, co-ruling as part of the Tetrarchy until 324.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Constantine the Great” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-31-1747-london-lock-hospital",
+  "month": 1,
+  "day": 31,
+  "year": 1747,
+  "kind": "event",
+  "heading": "London Lock Hospital",
+  "text": "The London Lock Hospital, the first voluntary hospital specialising in the treatment of venereal diseases, opened. The London Lock Hospital was the first voluntary hospital for venereal disease.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/London_Lock_Hospital",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “London Lock Hospital” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

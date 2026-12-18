@@ -6,34 +6,34 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 
 ## Where things stand (Dec 18, 2026)
 
-- **Phase 0 is done.** Confirmed on the device: bundles install into `/.sleep/`
-  (`dest_dir: ""`, `subdir: ".sleep"`), 2-bit BMPs render four clean grays, 63 cards
-  install, a 64-file item makes the whole list fail ("failed to parse feed"), a
-  cancelled install keeps the old pack, `frontispiece.json` is never shown.
-- **Decisions after Phase 0:** Floyd–Steinberg dithering by default; Light (28 cards)
-  weekly; wide works rotated 90° to fill the screen; `/.sleep/` stays hidden, so each
-  card prints its number in the footer and a Pages gallery shows every pack.
-- **Next: Phase 1** (MVP). Its checklist is under "Phases, setup and risks" in the spec.
+- **Phase 0 is done** (device results in `docs/PHASE0.md`): bundles install into `/.sleep/`,
+  2-bit BMPs show four grays, 63 cards install, 64 files break the whole list.
+- **Phase 1 is built** and in device testing; notes and the owner's checklist are in
+  `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
+- **Next: Phase 2** (content automation) once Phase 1 passes on the device.
 
 ## Layout today
 
-- `tools/render/bmp_encoder.py`: native 1/2-bit BMP writer and `validate()`. Keep it.
-- `tools/render/dither.py`: none / atkinson / floyd-steinberg / mono (pure Python loop,
-  about 0.7 s per card; fine for 28–63 cards, speed up if the pool build needs it).
-- `tools/render/frame.py`: center crop, upright fit, paper-margin trim (misses toned paper).
-- `tools/phase0_site.py`, `tools/phase0_samples.py`, `tools/bakeoff.py`, `samples/bakeoff/`:
-  Phase 0 only. Replace them with the real pipeline and site in Phase 1, then delete.
-- `frontispiece.crosspoint-plugin/`: manifest, `device.json`, README. `device.json` still
-  lists the Phase 0 test catalogs; Phase 1 replaces them with current/previous packs.
-- `.github/workflows/deploy-site.yml`: tests, builds the site, deploys with the official
-  Pages actions. Concurrency group `frontispiece-state` (share it with new workflows).
+- `config.json` + `config.schema.json`, loaded by `tools/config.py` (presets, 63-card limit).
+- `tools/render/`: `bmp_encoder.py` (keep), `dither.py`, `frame.py` (layout choice, crop or
+  fit, paper trim), `fonts.py` (committed fonts in `fonts/`, wrapping, smart quotes),
+  `cards.py` (the five card types; bump `RENDERER_VERSION` when output changes).
+- `tools/pack.py`: selection (no-repeat, themes, seeded slot order), vetoes, rendering.
+- `tools/publish.py`: draft / stage / verify / record / reconcile. `tools/site.py`: Pages site.
+- `tools/pool/`: museum sources and `build.py`; `pool/art.json`, `pool/art/*.png` (dithered
+  regions, a cache), `pool/queries.json`, `pool/skip.json`, `pool/veto.json`.
+- `tools/import_text.py`: Wikipedia history import, quote checks against Gutenberg.
+- `data/`: quotes, words, `history/MM-DD.json`. `state/`: usage, `draft.json`, `packs.json`.
+- Workflows: `draft-pack`, `publish-pack`, `deploy-site`, `build-pool`, all in the
+  `frontispiece-state` concurrency group. Usage is recorded only after a verified deploy.
 
 ## Commands
 
 ```bash
 pip install -r requirements.txt
 python -m pytest -q
-python -m tools.phase0_site --base-url https://invaderfry.github.io/frontispiece/ out/site
+python -m tools.publish draft
+python -m tools.site --base-url https://invaderfry.github.io/frontispiece/ out/site
 ```
 
 ## Firmware facts worth remembering (CrossPoint 2.1.0 source)
@@ -46,5 +46,7 @@ python -m tools.phase0_site --base-url https://invaderfry.github.io/frontispiece
   packs count in order; low bits repeat, so spread card types over slots randomly.
 - The reader's file viewer hides dot-folders. Pillow's default font is ASCII-only.
 - GitHub Pages sometimes returns a 503; the reader doesn't retry, the owner just reinstalls.
+- The Met's search API is behind bot protection since Oct 2026; object lookups by ID work.
+- Wikimedia rate-limits this session's proxy (429s); `import_text` waits and honors Retry-After.
 - The session proxy blocks some GitHub API paths (enabling Pages failed); ask the owner
   to change repository settings.

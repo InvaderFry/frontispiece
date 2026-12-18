@@ -1,10 +1,13 @@
 name: deploy-site
 
+# Rebuilds the Pages site from the committed state (no state changes).
+# Runs when code, content or state is pushed; publish-pack and draft-pack deploy on their own.
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['tools/**', 'samples/**', '.github/workflows/deploy-site.yml', 'requirements.txt']
+    paths: ['tools/**', 'fonts/**', 'data/**', 'pool/**', 'state/**', 'config.json',
+            'config.schema.json', 'requirements.txt', '.github/workflows/deploy-site.yml']
 
 permissions:
   contents: read
@@ -16,8 +19,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,17 +33,9 @@ jobs:
       - run: python -m pytest -q
       - id: pages
         uses: actions/configure-pages@v5
-      - run: python -m tools.phase0_site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
+      - run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out/site
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - id: deployment
         uses: actions/deploy-pages@v4

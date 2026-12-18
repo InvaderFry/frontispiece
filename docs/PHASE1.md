@@ -1,0 +1,83 @@
+# Phase 1: working MVP
+
+Started Dec 18, 2026. The plan is the Phase 1 checklist in [SPEC.md](SPEC.md); this page
+records how it was built and what to check on the device.
+
+## What runs
+
+| When | Workflow | What it does |
+| --- | --- | --- |
+| Thursday 6 pm Central | `draft-pack` | Reconcile, choose next week's cards, commit `state/draft.json`, deploy the site with the preview at `/draft/` |
+| Saturday 6 pm Central | `publish-pack` | Reconcile, render the draft with vetoes swapped, deploy, verify the live catalog, metadata and one card, then commit usage and `state/packs.json`. If verification fails, the previous site is redeployed and nothing is recorded |
+| Push to `main` | `deploy-site` | Rebuild the site from committed state (no state change) |
+| Manual | `build-pool` | Add works from `pool/queries.json`, or rerender every cached image |
+
+All four share the `frontispiece-state` concurrency group. `publish-pack` has a **revise**
+checkbox to republish the current pack as a new revision (after a veto, say).
+
+## Commands
+
+```bash
+python -m tools.publish draft                 # write state/draft.json for the coming Sunday
+python -m tools.publish stage [--revise]      # draft + vetoes → state/staged.json
+python -m tools.site --base-url URL out/site [--staged state/staged.json]
+python -m tools.publish verify --base-url URL --site out/site
+python -m tools.publish record                # after a verified deploy
+python -m tools.publish reconcile --base-url URL
+python -m tools.pool.build [--rerender] [--cache DIR]
+python -m tools.import_text history --from 02-04 --days 30 [--cache DIR]
+python -m tools.import_text verify-quotes     # every quote against its Gutenberg text
+```
+
+## Content at the start
+
+- **Art:** 72 works (Art Institute of Chicago, Cleveland Museum of Art, 8 Met works from the
+  bake-off). 86 were fetched; 14 that wouldn't read on e-ink (near-blank sketches, textile
+  patterns, very dark paintings) are listed in `pool/skip.json`. 17 carry the winter tag.
+- **Quotes:** 43, each checked word-for-word against a Project Gutenberg edition
+  (`verify-quotes`). Three candidates were dropped because no edition could be matched.
+- **Words:** 42, with definitions and examples written for Frontispiece (CC0).
+- **History:** Wikipedia "On this day" (selected events plus births of artists, writers,
+  scientists and inventors born before 1936), 8 per day, Dec 19 to Feb 3. Extend it before
+  then with `import_text history --from 02-04 --days 30` (Phase 2 imports all 366 days).
+
+## How it differs from the spec
+
+- The pool caches each work's dithered art region as a 4-gray PNG (`pool/art/<id>.png`),
+  not a BMP: it's the cache the spec describes, smaller, and the gallery reads it directly.
+  `pool/art.json` keeps the image URL and crop box, so `--rerender` rebuilds them.
+- The Met's search endpoint moved behind bot protection (Oct 2026), so searches use the
+  Art Institute of Chicago and Cleveland; Met works are added by object ID.
+- Works that would lose more than 14% to a crop are fitted whole on white paper instead
+  (wide works still rotate). The crop window slides toward the detailed part of the image.
+- `display.bit_depth: 1` and `install_mode: "phone"` are refused by the schema / loader
+  for now (Phase 4).
+- `themes.force` applies once: it is skipped when the previous pack already used it, so the
+  workflows never have to edit `config.json`.
+- The phone page (`plugin.js`) reads `/.sleep/frontispiece.json` through the reader's
+  `/download` endpoint and the live `status.json` through `api.relay`. It hasn't run on the
+  device yet; if `/download` refuses the dot folder, it says so instead of failing.
+
+## On your side
+
+1. Re-copy `frontispiece.crosspoint-plugin/` to `/.crosspoint/plugins/frontispiece/`
+   (`device.json` changed and `plugin.js` is new).
+2. Empty `/.sleep/` once on a computer: it still holds Phase 0 test cards, and a 28-card
+   pack only replaces `fp-001`–`fp-028`.
+3. The first pack (Dec 20–26) publishes on its own Saturday at 6 pm Central, or run
+   **publish-pack** from the Actions tab sooner. The draft is visible at `/draft/` once
+   `deploy-site` has run.
+4. Install it: Plugins → Frontispiece → **Dec 20–26 · Winter · 28 cards**.
+
+## Device checks
+
+| # | Check | Result |
+| --- | --- | --- |
+| 1 | Install the current pack from the reader | |
+| 2 | Text cards: sizes readable, no light-gray noise, footer number visible | |
+| 3 | Wide art: rotated counter-clockwise (art's top on the left) reads well when the reader is turned; try `art.wide_rotation: "cw"` if not | |
+| 4 | Captions sit clear of the bezel | |
+| 5 | Phone page (file-transfer mode): shows installed vs live pack | |
+| 6 | Card number on a lock screen matches the gallery | |
+| 7 | Next Saturday: new pack appears with the old one listed as "previous pack" | |
+| 8 | Two weeks as the real lock screen (Phase 1 exit) | |

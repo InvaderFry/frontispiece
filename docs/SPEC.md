@@ -1,6 +1,6 @@
 # Frontispiece: CrossPoint lock-screen plugin spec
 
-Dec 18, 2026 · @Zach · updated after Phase 0
+Dec 18, 2026 · @Zach · updated at the start of Phase 1
 
 ## Overview
 
@@ -130,9 +130,9 @@ A theme biases the art draw (and optionally quotes) toward a tag. It never break
 
 | Card | Source | Stored as | License handling |
 | --- | --- | --- | --- |
-| Art | Art Institute of Chicago, The Met, Cleveland Museum of Art, Rijksmuseum open-access APIs | `pool/art/*.bmp` + `pool/art.json` | Public domain or CC0 only; license field per image |
+| Art | Art Institute of Chicago and Cleveland Museum of Art searches, The Met by object ID (its search API now sits behind bot protection), Rijksmuseum later | `pool/art/*.png` (dithered art regions) + `pool/art.json` | Public domain or CC0 only; license field per image |
 | Quotes | Public-domain authors and editions, cross-checked against Wikiquote sourced entries | `data/quotes.json` | Public domain only by default; `modern_ratio` setting available, default 0 |
-| Words | Curated everyday-word list with Wiktionary definitions | `data/words.json` (about 1,500 words) | CC BY-SA, attributed per record |
+| Words | Curated everyday-word list; MVP definitions and examples are written for Frontispiece (CC0), Wiktionary for the full import | `data/words.json` (about 1,500 words) | CC0 for original records; CC BY-SA, attributed per record, for imported ones |
 | History | Wikimedia “On this day” feed plus the linked article’s summary, all 366 days fetched once | `data/history/MM-DD.json` | CC BY-SA, attributed per record |
 
 Every imported record keeps its source URL, author, work, year, license, attribution, whether it was shortened, and the retrieval date. The build generates `CREDITS.md` and a credits page on GitHub Pages from those fields. This is a reasonable approach, not legal advice.
@@ -337,7 +337,7 @@ frontispiece/
 ├── pool/
 │   ├── art.json                # inventory + metadata
 │   ├── veto.json               # never show
-│   └── art/*.bmp
+│   └── art/*.png               # dithered art regions (a cache)
 ├── state/
 │   ├── art_usage.json          # publish dates per art ID
 │   ├── text_usage.json         # same for quotes and words
@@ -485,15 +485,15 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
 
 **Phase 1 — Working MVP**
 
-- [ ] Light 28-card weekly pack (preset changeable), light theme, basic `config.json`.
-- [ ] Real card designs with EB Garamond and Literata (replacing the Phase 0 test font); card number in every footer.
-- [ ] Card types spread over `fp-NNN` slots in a seeded random order (the firmware shuffle repeats low-bit patterns).
-- [ ] Gallery on GitHub Pages: every published pack as numbered PNG previews with museum links.
-- [ ] Replace the Phase 0 test packs and the 64-card test list in `device.json` with the real current/previous catalog; bump the plugin version.
-- [ ] Draft and publish workflows with Pages deploy, verify, reconcile and a shared concurrency group.
-- [ ] Current and previous packs in the catalog; reliable reinstall; phone page Status only.
-- [ ] Wide art rotated 90° to fill the screen (`art.wide_layout: "rotate"`); check on the device which rotation direction reads best.
-- [ ] About a month of content, enough to judge the experience:
+- [x] Light 28-card weekly pack (preset changeable), light theme, basic `config.json`.
+- [x] Real card designs with EB Garamond and Literata (replacing the Phase 0 test font); card number in every footer.
+- [x] Card types spread over `fp-NNN` slots in a seeded random order (the firmware shuffle repeats low-bit patterns).
+- [x] Gallery on GitHub Pages: every published pack as numbered PNG previews with museum links.
+- [x] Replace the Phase 0 test packs and the 64-card test list in `device.json` with the real current/previous catalog; bump the plugin version (0.1.0).
+- [x] Draft and publish workflows with Pages deploy, verify, reconcile and a shared concurrency group.
+- [x] Current and previous packs in the catalog; reliable reinstall; phone page Status only (on-device check pending).
+- [x] Wide art rotated 90° to fill the screen (`art.wide_layout: "rotate"`); still to check on the device which rotation direction reads best.
+- [x] About a month of content, enough to judge the experience (Dec 18: 72 works, 43 quotes, 42 words, history Dec 19 – Feb 3, themes: winter holiday plus tags for the rotation):
 
   | Content | MVP | Eventual target |
   | --- | --- | --- |
@@ -503,7 +503,7 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
   | History | Next 30 days | All 366 days |
   | Themes | 1–2 | 8+ |
 
-Exit: used as the real lock screen for two weeks.
+Exit: used as the real lock screen for two weeks. Build notes and the device checklist: [PHASE1.md](PHASE1.md).
 
 **Phase 2 — Content automation**
 

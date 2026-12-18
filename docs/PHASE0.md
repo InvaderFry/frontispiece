@@ -73,3 +73,6 @@ none, atkinson, floyd-steinberg, mono; then image 2; and so on. Mono cards are 1
 Known Phase 0 shortcuts: Pillow's built-in font with ASCII-only captions (real fonts come
 with the card designs), center crop instead of a saliency crop, and a simple paper-margin
 trim that misses toned paper (e.g. the Goya).
+
+*Phase 1 (Dec 18) replaced the test catalog, the bake-off zip and the Phase 0 tools with the
+real pipeline; this log is kept as the record of the device tests.*

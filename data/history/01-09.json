@@ -1,0 +1,144 @@
+[
+ {
+  "id": "01-09-1912-ralph-tubbs",
+  "month": 1,
+  "day": 9,
+  "year": 1912,
+  "kind": "birth",
+  "heading": "Ralph Tubbs",
+  "text": "Ralph Sydney Tubbs OBE FRIBA was a British architect. Well known amongst the buildings he designed was the Dome of Discovery at the successful Festival of Britain on the South Bank in London in 1951.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ralph_Tubbs",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ralph Tubbs” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1992-aleksander-wolszczan",
+  "month": 1,
+  "day": 9,
+  "year": 1992,
+  "kind": "event",
+  "heading": "Aleksander Wolszczan",
+  "text": "Radio astronomers Aleksander Wolszczan and Dale Frail announced the discovery of two pulsar planets orbiting PSR B1257+12, the first confirmed detection of exoplanets. Aleksander Wolszczan is a Polish astronomer.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aleksander_Wolszczan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Aleksander Wolszczan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1674-reinhard-keiser",
+  "month": 1,
+  "day": 9,
+  "year": 1674,
+  "kind": "birth",
+  "heading": "Reinhard Keiser",
+  "text": "Reinhard Keiser was a German opera composer based in Hamburg. He wrote over a hundred operas.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Reinhard_Keiser",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Reinhard Keiser” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1728-thomas-warton",
+  "month": 1,
+  "day": 9,
+  "year": 1728,
+  "kind": "birth",
+  "heading": "Thomas Warton",
+  "text": "Thomas Warton was an English literary historian, critic, and poet. He was appointed Poet Laureate in 1785, following the death of William Whitehead.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Warton",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Warton” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1773-cassandra-austen",
+  "month": 1,
+  "day": 9,
+  "year": 1773,
+  "kind": "birth",
+  "heading": "Cassandra Austen",
+  "text": "Cassandra Elizabeth Austen was an amateur English watercolourist and the elder sister of Jane Austen. The letters between her and Jane form a substantial foundation for scholarly understanding of the life of the novelist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cassandra_Austen",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Cassandra Austen” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1978-iranian-revolution",
+  "month": 1,
+  "day": 9,
+  "year": 1978,
+  "kind": "event",
+  "heading": "Iranian Revolution",
+  "text": "Iranian Revolution: Protests took place in Qom after an article insulting Ruhollah Khomeini was published. The Iranian Revolution, also known as the Islamic Revolution, culminated in the overthrow of the Pahlavi dynasty in 1979.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Iranian_Revolution",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Iranian Revolution” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1970-presidential-council-for-minority-rights",
+  "month": 1,
+  "day": 9,
+  "year": 1970,
+  "kind": "event",
+  "heading": "Presidential Council for Minority Rights",
+  "text": "The Presidential Council for Minority Rights, an appointed body to review legislation and prevent discrimination against minorities, was created in Singapore.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Presidential_Council_for_Minority_Rights",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Presidential Council for Minority Rights” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "01-09-1972-los-angeles-lakers",
+  "month": 1,
+  "day": 9,
+  "year": 1972,
+  "kind": "event",
+  "heading": "Los Angeles Lakers",
+  "text": "The Los Angeles Lakers of the National Basketball Association lost to the Milwaukee Bucks, ending a 33-game winning streak, the longest in major American professional team sports. The Los Angeles Lakers are an American professional basketball team based in Los Angeles.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Los Angeles Lakers” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]
