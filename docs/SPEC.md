@@ -1,0 +1,593 @@
+# Frontispiece: CrossPoint lock-screen plugin spec
+
+Dec 18, 2026 · @Zach
+
+## Overview
+
+Frontispiece turns the Xteink X4’s lock screen into a rotating almanac: public-domain art, quotes, everyday words and history cards, refreshed with one short Wi-Fi sync per pack. It is a pure CrossPoint SD-card plugin targeting CrossPoint 2.1.0, with no firmware changes. A free GitHub Action does all the work; the reader only downloads finished BMPs and shows them.
+
+**Goals**
+
+- A new, good-looking card on every lock, with few repeats.
+- Mostly offline: Wi-Fi once per pack (1 week by default).
+- No art repeated across packs until the eligible pool runs out.
+- Everything adjustable through one `config.json` in the repo.
+- Never touch wallpapers that Frontispiece didn’t install.
+
+**Non-goals**
+
+- Timed rotation, a live clock, or button actions. These need firmware changes (Phase 5, optional).
+- Weather and “last book” cards.
+- Tracking which cards you personally saw. Frontispiece guarantees no repeats across packs, not per lock.
+- Sharing with other users. Built personal-first, shareable later.
+
+**Decisions**
+
+| Topic | Decision |
+| --- | --- |
+| Delivery | Pure plugin on official CrossPoint; no fork |
+| Target | CrossPoint 2.1.0 on the Xteink X4 classic (480×800, ESP32-C3); confirmed installed on the device; compatibility table kept for later versions |
+| Pack length | Setting: 1 week, 2 weeks or 1 month (4 weeks); default 1 week |
+| Pack size | Presets: Light 28, Standard 42, Heavy 63 cards per week (63 is the native install limit); default Light, changeable in config.json |
+| Schedule | Draft Thursday evening, review Friday–Saturday, publish Saturday 6 pm Central |
+| Hosting | GitHub Pages via the official Pages deploy actions |
+| Sync | On-reader catalog for the pack; phone page for preview, fallback install and cleanup |
+| Stale pack | Keep showing the last pack if a sync is missed |
+| Art pool | Start with 50–100 curated images, grow to 500, then 2,000; auto-approved with an optional veto page |
+| Image format | Native 2-bit BMP (4 grays), 96 KB each, written by a custom encoder |
+| Content filters | Nudity and violence allowed by default; two flags hide them |
+| History | One event per card with two sentences of context; favors science, art, inventions and births |
+| Quotes | Cited, public-domain sources; modern quotes off by default, available as a setting |
+| Words | Everyday good words with pronunciation, definition, example, optional etymology |
+| Look | Light background by default; dark mode flag; art caption as a thin bottom band |
+| Root `sleep.bmp` | Removed once by hand (it overrides the rotation) |
+| Repo | Public GitHub repo, settings edited as JSON on github.com |
+| Name | Frontispiece (`frontispiece`) |
+
+## Platform constraints
+
+CrossPoint plugins can’t run code on the reader, so every decision is made before the files reach the SD card. The target is CrossPoint 2.1.0, where SD-card plugins ship in a stable release. “Status” says how each fact is known: read in docs or source, or still to be proven on the device in Phase 0.
+
+| Area | CrossPoint 2.1.0 behavior | Effect on Frontispiece | Status |
+| --- | --- | --- | --- |
+| Code | `plugin.js` runs in the browser; `device.json` is declarative only | All logic lives in the GitHub Action | Docs |
+| Bundle installs | Files go into `dest_dir` + `subdir`; `subdir` defaults to the item’s `{id}`, and an empty `subdir` is rejected | Use `dest_dir: ""` + `subdir: ".sleep"` (the only native configuration) | Source (confirmed); device test |
+| Bundle size | The catalog parser (FreeInk SDK `JsonListParser.cpp`) marks a bundle malformed past 64 files | Native packs capped at 63 cards + `frontispiece.json`; larger packs only via the phone page | Reviewer’s source read; Phase 0 boundary test |
+| Allowed paths | `dest_dir` is checked against protected paths (credential storage, unsafe paths); an explicit `"/"` in `device.json` is rejected even though the config override accepts it | Keep `dest_dir` empty; `.sleep` passes the checks | Reviewer’s source read; device test |
+| Staging | Bundle files download as `.new` and are swapped in; a failure during the swap can leave old and new files mixed | Per-card checksums detect a mixed pack; full reinstall always possible | Reviewer’s source read |
+| Version tracking | Compares against an installed plugin’s `manifest.json` | Doesn’t cover `/.sleep/`; pack metadata file instead | Source |
+| Sleep image choice | Root `/sleep.bmp` wins when valid; otherwise images from `/sleep/` and `/.sleep/` together, in a shuffled cycle; folders, hidden and non-image files skipped | Remove root `sleep.bmp`; keep `/sleep/` empty or absent; `frontispiece.json` and `.new` files are ignored | Reviewer’s source read; device test |
+| Image formats | Native 1-bit and 2-bit BMPs, fast path for screen-sized 4-gray palettes | 2-bit, 480×800, palette 0/85/170/255 | Reviewer’s source read; device test |
+| Redirects | `api.relay` doesn’t follow redirects, response ≤ 64 KB; catalog downloads allow up to 5 | Serve from GitHub Pages | Docs |
+| Catalog responses | Browse ≤ 1 MB, details ≤ 24 KB, 30 s timeout | Keep `catalog.json` tiny | Docs |
+| Events | `sleep.enter` can join Wi-Fi on every sleep | Not used (mostly-offline goal) | Docs |
+| Timers, drawing | No timer wake; plugins can’t draw | No timed rotation or live clock | Docs |
+| Clock | Rough clock in flash, corrected by SNTP on each Wi-Fi join | Cards print dates, never times | Docs |
+| Hardware | ESP32-C3, about 380 KB RAM, no PSRAM | Small BMPs, nothing computed on device | Docs |
+
+Sources: [Plugin Hub contract](https://github.com/crosspoint-reader/crosspoint-plugin-hub/blob/main/PLUGIN_HUB_CONTRACT.md), [PluginCatalogActivity.cpp (2.1.0)](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/src/activities/plugins/PluginCatalogActivity.cpp), [SleepActivity.cpp (2.1.0)](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/src/activities/boot_sleep/SleepActivity.cpp), [Bitmap.cpp (2.1.0)](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/lib/GfxRenderer/Bitmap.cpp), [plugin-events.md](https://github.com/crosspoint-reader/crosspoint-reader/blob/develop/docs/plugin-events.md), [limits and gotchas](https://github.com/FrediBach/crosspoint-plugin-docs/blob/main/docs/07-limits-and-gotchas.md), [FreeInk SDK JsonListParser.cpp](https://github.com/Free-Ink/freeink-sdk/blob/f588436f25c226d4d9e9de53ab042d1871a885ac/libs/network/CatalogList/src/JsonListParser.cpp#L126-L134).
+
+## Architecture
+
+*Diagram: The reader only downloads; GitHub does all the work (Frontispiece architecture · 6 parts, one weekly sync)*
+
+A draft pack builds Thursday evening and publishes Saturday through the official GitHub Pages deploy actions. One sync on the reader installs it; the phone page is only for previews, the fallback install and cleanup.
+
+## Content
+
+Each pack holds five card types. The reader shuffles through the pack, so the card counts set the mix. Size the pack to how often you lock the device: cards beyond that are generated but never seen.
+
+**Card mix per week (presets)**
+
+| Card | Light (default) | Standard | Heavy |
+| --- | --- | --- | --- |
+| Art | 12 | 21 | 34 |
+| Quote | 5 | 7 | 14 |
+| Word | 4 | 6 | 7 |
+| History | 6 | 7 | 7 |
+| Calendar | 1 | 1 | 1 |
+| **Total** | **28** | **42** | **63** |
+| Fits about | 4 locks a day | 6 locks a day | 9 locks a day |
+| Download | 2.7 MB | 4.0 MB | 6.0 MB |
+
+A pack installed from the reader holds at most **63 cards**, because the catalog parser accepts 64 files per bundle and `frontispiece.json` takes one. `pack_weeks` multiplies the weekly counts, so the build validates the total before rendering:
+
+| Preset | 1 week | 2 weeks | 1 month (4 weeks) |
+| --- | --- | --- | --- |
+| Light | 28 ✓ | 56 ✓ | 112: phone install only |
+| Standard | 42 ✓ | 84: phone install only | 168: phone install only |
+| Heavy | 63 ✓ | 126: phone install only | 252: phone install only |
+
+Packs over 63 cards fail validation unless `install_mode` is `phone`, which installs through the phone page in Phase 4. Splitting one pack into several catalog items is not planned: it would mean several manual installs per sync. At Light, 12 art cards a week, 2,000 images last about 167 weeks; at Standard, about 95 weeks. A `custom` preset takes your own counts.
+
+**Card types**
+
+- **Art.** Full-screen image with a thin caption band: title, artist, year, museum. Wide works (maps, landscapes, architecture) are framed with margins and a larger caption instead of being cropped.
+- **Quote.** Quote text, author, and the cited work and year. Up to about 220 characters.
+- **Word.** An everyday word, its pronunciation, part of speech, a plain definition, a natural example sentence, and an optional one-line etymology.
+- **History.** One event, headed with its date and year (“DECEMBER 17 · 1903”), a short title, and two sentences of context. Weighted to science, art, inventions and births.
+- **Calendar.** The week’s dates, this pack’s theme, when it was built, and when the next sync is due.
+
+No card says “today” or “of the day”, because the order is shuffled. Dates are printed explicitly.
+
+**Themed packs**
+
+A theme biases the art draw (and optionally quotes) toward a tag. It never breaks the no-repeat rule: if the pool runs short of unseen art in a theme, general art fills the gap.
+
+- **Auto mode (default):** one themed pack every 4 packs, rotating through `themes.rotation`.
+- **Holiday overrides:** fixed date ranges always win, e.g. late October (macabre engravings), December (winter scenes), spring (botanical plates).
+- **Starter themes:** Woodcuts, Maps & Charts, Botanical Plates, Japanese Woodblock Prints, Birds, Astronomy, Architecture, Ships & Sea.
+- **Manual:** set `themes.force` to a theme name for the next pack.
+
+**Only Frontispiece in `/.sleep/`**
+
+`/.sleep/` holds only Frontispiece cards; your own wallpapers stay in their separate folder and aren’t part of the rotation. As a safeguard, Frontispiece still only writes and deletes files named `fp-*.bmp`, so anything else that ends up in `/.sleep/` is left alone and simply joins the shuffle.
+
+**Sources and licensing**
+
+| Card | Source | Stored as | License handling |
+| --- | --- | --- | --- |
+| Art | Art Institute of Chicago, The Met, Cleveland Museum of Art, Rijksmuseum open-access APIs | `pool/art/*.bmp` + `pool/art.json` | Public domain or CC0 only; license field per image |
+| Quotes | Public-domain authors and editions, cross-checked against Wikiquote sourced entries | `data/quotes.json` | Public domain only by default; `modern_ratio` setting available, default 0 |
+| Words | Curated everyday-word list with Wiktionary definitions | `data/words.json` (about 1,500 words) | CC BY-SA, attributed per record |
+| History | Wikimedia “On this day” feed plus the linked article’s summary, all 366 days fetched once | `data/history/MM-DD.json` | CC BY-SA, attributed per record |
+
+Every imported record keeps its source URL, author, work, year, license, attribution, whether it was shortened, and the retrieval date. The build generates `CREDITS.md` and a credits page on GitHub Pages from those fields. This is a reasonable approach, not legal advice.
+
+## Art pipeline
+
+The pool is judged by how each image looks after dithering on the X4, not by the museum scan. A separate `build-pool` workflow grows it in stages: 50–100 hand-picked images for the MVP, then 500, then 2,000.
+
+**Steps (per candidate)**
+
+1. **Fetch.** Query the museum APIs for public-domain works in suitable media (etching, engraving, woodcut, lithograph, drawing, botanical plate, map, woodblock print). Keep the museum ID, title, artist, date, medium, tags, license and image URL.
+2. **Screen.** Skip scans under 1,200 px on the long side, and records tagged as fragments, bindings, labels or object photos.
+3. **Frame.** Portrait works: saliency crop to the art region (480×744 with a caption, 480×800 without). Wide works: fit inside margins with a larger caption area instead of cropping.
+4. **Dither.** Grayscale, then dither to 4 levels and write a native 2-bit BMP (see Card design).
+5. **Score the dithered result.** Starting weights, tuned in Phase 2 against what looks good on the device:
+
+   | Metric | Weight |
+   | --- | --- |
+   | Contrast after conversion | 25% |
+   | Subject visibility after framing | 20% |
+   | Detail kept after dithering | 20% |
+   | Fit to portrait framing | 15% |
+   | Balance of light and dark | 10% |
+   | Distinct from the rest of the pool | 10% |
+6. **De-duplicate.** A perceptual hash (pHash) drops near-identical works supplied by more than one museum.
+7. **Tag.** `nudity` and `violence` flags from museum keywords plus a small keyword list; theme tags from medium and subject.
+8. **Approve.** Added to `pool/art.json` as approved unless it falls below `art.min_score`.
+
+**Dithering bake-off (Phase 0)**
+
+Render 10 sample images four ways and compare them on the device: 4-gray without dithering, 4-gray Atkinson, 4-gray Floyd–Steinberg, and high-contrast 1-bit. The winner becomes the default; the setting stays available.
+
+**No-repeat selection**
+
+- Inventory and history are separate files: `pool/art.json` (what exists), `state/art_usage.json` (when each ID was published), `pool/veto.json` (never show).
+- `pool/art.json` keeps each work’s source URL, crop box and render settings. The stored BMPs are a cache that can be regenerated, so a new dither or caption layout doesn’t mean re-curating.
+- Selection order for each pack, stopping when the art count is filled:
+  1. Eligible, never-used art matching the pack’s theme.
+  2. Eligible, never-used general art.
+  3. Eligible art used before, least recently first.
+- “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
+- New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
+- **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards.
+- Usage is recorded only after a verified publish (see Repo layout).
+
+**Veto page (optional)**
+
+- A static page on GitHub Pages shows the draft pack as a contact sheet from Thursday evening, plus the whole pool with theme and flag filters.
+- Two actions per image: **Replace in this pack** and **Never show again**. Both open a prefilled GitHub edit link, so no token is stored anywhere.
+- If you don’t open it, the draft publishes Saturday as built.
+- The filters rely on museum tagging, so occasional misses are expected; a veto removes them for good.
+
+## Card design and rendering
+
+Cards are drawn by a Python renderer (Pillow) in the Action at 480×800 portrait, then saved as 2-bit BMPs. Every card shares one grid so the rotation feels like one publication.
+
+**Type**
+
+| Role | Font | Size (px) | Why |
+| --- | --- | --- | --- |
+| Quote text, word, headings | EB Garamond | 30–46, shrinks to fit | Classic book look, fits the frontispiece idea |
+| Body: definitions, history entries | Literata | 22–24 | Designed for e-reader screens, reads well dithered |
+| Small labels: captions, dates, footer | Literata Medium | 16–18 | Medium weight survives 2-bit rendering better than Regular at small sizes |
+
+Both fonts are under the SIL Open Font License and are committed to the repo.
+
+**Grid and rules**
+
+- 32 px outer margin; 24 px baseline rhythm.
+- Header strip on text cards: card type and date in small caps (e.g. “WORD · DEC 21”).
+- Footer: a small Frontispiece mark and pack week, 16 px.
+- No hairlines thinner than 2 px and no light-gray text: 2-bit e-ink turns both to noise.
+- Text fits by shrinking in steps down to the minimum size; if it still doesn’t fit, the item is skipped and the next one is used.
+
+**Art cards**
+
+Each layout renders into its own region, so the caption never covers the art and nothing is cropped twice.
+
+| Layout | Art or text region |
+| --- | --- |
+| Portrait art, caption on | 480×744 art + 56 px caption band |
+| Portrait art, caption off | 480×800 |
+| Wide art (maps, landscapes, architecture) | Fitted inside 416 px width with margins, larger caption area below |
+| Text cards | 416 px wide (32 px margins) |
+
+Caption: title in italic (one line, truncated with an ellipsis), then artist, year and museum.
+
+**Light and dark**
+
+- `display.theme: "light"` (default): white background, black text.
+- `display.theme: "dark"`: black background, white text. Art images keep their own tones; only the caption band inverts.
+
+**Mockups to produce first**
+
+Before wiring the Action, render one of each card type in both themes and view them on the device. That checks font sizes, dithering and the BMP format.
+
+**BMP encoder**
+
+Pillow can’t write 2-bit BMPs: it saves palette images as 8-bit. So `tools/render/bmp_encoder.py` writes the file directly.
+
+- 480×800, uncompressed, 2 bits per pixel, 4-entry palette at grays 0, 85, 170 and 255.
+- Rows padded to 4-byte boundaries; bottom-up row order.
+- Exactly 96,000 bytes of pixel data plus headers (about 96 KB).
+- Unit tests read the header fields back and decode the pixels with an independent reader, comparing against the source image.
+- A 1-bit path (48 KB) is kept for the `display.bit_depth: 1` setting.
+- Every card is validated before publishing; a file that fails is rebuilt or the pack isn’t published.
+
+## config.json
+
+All settings live in `config.json` at the repo root. Edit it on github.com; the next draft picks up the change. A JSON schema (`config.schema.json`) checks it, and a bad value stops the build with a clear message while the last published pack stays live.
+
+```json
+{
+  "timezone": "America/Chicago",
+  "pack_weeks": 1,
+  "install_mode": "native",
+
+  "preset": "light",
+  "custom_mix_per_week": { "art": 12, "quote": 5, "word": 4, "history": 6, "calendar": 1 },
+
+  "display": { "theme": "light", "bit_depth": 2, "dither": "atkinson", "art_captions": true },
+
+  "filters": { "no_nudity": false, "no_violence": false },
+
+  "art": {
+    "pool_target": 100,
+    "min_score": 0.55,
+    "allow_wide": true,
+    "sources": ["artic", "met", "cleveland", "rijksmuseum"]
+  },
+
+  "quotes": { "modern_ratio": 0, "max_chars": 220 },
+
+  "words": { "etymology": true },
+
+  "history": {
+    "favor": ["science", "art", "invention", "birth"],
+    "avoid": ["war", "disaster", "death"]
+  },
+
+  "themes": {
+    "mode": "auto",
+    "every_n_packs": 4,
+    "rotation": ["woodcuts", "maps", "botanical", "japanese-prints", "birds", "astronomy", "architecture", "sea"],
+    "holidays": [
+      { "name": "macabre", "from": "10-20", "to": "10-31" },
+      { "name": "winter", "from": "12-01", "to": "12-31" }
+    ],
+    "force": null
+  }
+}
+```
+
+| Setting | Values | Default |
+| --- | --- | --- |
+| `pack_weeks` | 1, 2 or 4 | 1 |
+| `install_mode` | `native` (reader catalog, ≤ 63 cards per pack), `phone` (phone page, Phase 4) | `native` |
+| `preset` | `light` (28), `standard` (42), `heavy` (63), `custom` | `light` |
+| `custom_mix_per_week.*` | Whole numbers; used only with `custom`; pack total checked against `install_mode` | 12 / 5 / 4 / 6 / 1 |
+| `display.theme` | `light`, `dark` | `light` |
+| `display.bit_depth` | 1, 2 | 2 |
+| `display.dither` | `none`, `atkinson`, `floyd-steinberg`, `mono` | set after the Phase 0 bake-off |
+| `filters.no_nudity`, `filters.no_violence` | true, false | false (allowed) |
+| `art.pool_target` | Raised in stages: 100, 500, 2,000 | 100 |
+| `quotes.modern_ratio` | 0 to 0.5 | 0 |
+| `history.avoid` | Category words; matching entries rank lower, not removed | war, disaster, death |
+| `themes.mode` | `auto`, `off`, `manual` | `auto` |
+| `themes.force` | A theme name or `null`; applies to the next pack, then clears | `null` |
+
+The draft and publish times are not in `config.json`: GitHub reads schedules only from the workflow files, so they live in `draft-pack.yml` and `publish-pack.yml`.
+
+The history setting is separate from the art filters: `history.avoid` lowers the rank of entries, while `filters.no_violence` applies to art only.
+
+## Repo layout, build and publishing
+
+One public repo, `frontispiece`, with a single `main` branch. The site is built in the workflow and deployed with GitHub’s official Pages actions. A commit to a Pages branch made with the workflow’s `GITHUB_TOKEN` doesn’t trigger a Pages build, so the plan avoids that route ([GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)).
+
+```text
+frontispiece/
+├── config.json                 # your settings
+├── config.schema.json
+├── .github/workflows/
+│   ├── draft-pack.yml          # Thursday: build the draft
+│   ├── publish-pack.yml        # Saturday: apply vetoes, deploy, verify
+│   └── build-pool.yml          # manual + monthly: grow the art pool
+├── tools/
+│   ├── render/                 # card renderer + bmp_encoder.py
+│   ├── pool/                   # museum fetch, frame, dither, score, pHash
+│   ├── import_text.py          # one-time quotes/words/history import
+│   └── site.py                 # assembles the Pages site
+├── tests/                      # encoder, selection, schema, site checks
+├── fonts/                      # EB Garamond, Literata (OFL)
+├── data/
+│   ├── quotes.json
+│   ├── words.json
+│   └── history/01-01.json … 12-31.json
+├── pool/
+│   ├── art.json                # inventory + metadata
+│   ├── veto.json               # never show
+│   └── art/*.bmp
+├── state/
+│   ├── art_usage.json          # publish dates per art ID
+│   ├── text_usage.json         # same for quotes and words
+│   ├── draft.json              # the upcoming pack
+│   └── packs.json              # published packs
+├── review/                     # veto page source
+├── CREDITS.md                  # generated
+└── frontispiece.crosspoint-plugin/
+    ├── manifest.json
+    ├── device.json
+    ├── plugin.js
+    └── README.md
+```
+
+**Pipeline**
+
+1. **Draft (Thursday 6 pm Central).** Validate `config.json` (including the 63-card native limit), select cards, render, validate every BMP, write `state/draft.json` and a contact sheet. The current site is redeployed with the draft preview added.
+2. **Review (Friday–Saturday, optional).** Vetoes edit `pool/veto.json`.
+3. **Publish (Saturday 6 pm Central).** Render exactly the IDs in `state/draft.json`, swapping only vetoed items, then deploy with `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`.
+4. **Verify.** Fetch the live `catalog.json`, `frontispiece.json` and one card, and compare checksums with what was built.
+5. **Record.** Commit `state/art_usage.json`, `state/text_usage.json` and `state/packs.json`.
+6. **Reconcile on every run**, before building anything:
+
+   | Live pack | Recorded in `state/packs.json` | Action |
+   | --- | --- | --- |
+   | Missing | Missing | Publish normally |
+   | Present | Present | Skip (nothing to do) |
+   | Present | Missing | Repair the usage history from the live pack’s IDs, then stop |
+   | Different from the record | Present | Stop and report; a change needs a new revision |
+   | Verification failed | Unknown | Retry verification; if it still fails, redeploy the last known-good site |
+
+All three workflows (`draft-pack`, `publish-pack`, `build-pool`) share one concurrency group, so only one can change state at a time.
+
+Schedules use GitHub’s time-zone-aware cron, so daylight saving is handled automatically:
+
+```yaml
+on:
+  schedule:
+    - cron: '0 18 * * 4'   # publish-pack.yml uses '0 18 * * 6'
+      timezone: 'America/Chicago'
+  workflow_dispatch:
+```
+
+GitHub disables scheduled workflows in a public repo after 60 days without activity. The weekly state commit is expected to count but isn’t guaranteed to, so: every workflow has a manual run button, the phone and review pages show the last successful publish date with a warning when a pack is more than 9 days overdue, and the README explains how to re-enable a paused schedule.
+
+**Files on the reader**
+
+- Cards install as `/.sleep/fp-001.bmp`, `fp-002.bmp` and so on, overwritten by each pack.
+- `/.sleep/frontispiece.json` describes the installed pack: `pack_id`, `revision`, dates, `card_count`, theme, `schema_version`, and a SHA-256 per card. It’s listed last in the bundle, so it should be written last (Phase 0 checks the order).
+- The sleep screen ignores `frontispiece.json` and leftover `.new` files.
+- Cleanup only removes `fp-*.bmp` files above the current `card_count`.
+
+**What GitHub Pages serves**
+
+| Path | Contents |
+| --- | --- |
+| `/catalog.json` | On-device catalog: current pack, previous pack |
+| `/packs/<pack-id>/fp-NNN.bmp` | Card files (current and previous pack only) |
+| `/packs/<pack-id>/frontispiece.json` | Pack metadata, installed with the cards |
+| `/draft/` | Draft contact sheet (Thursday to Saturday) |
+| `/review/` | Veto page and pool previews |
+| `/credits/` | Attribution for every card source |
+
+The repo stays around 250 MB at 2,000 images, and the site under 400 MB, inside GitHub’s free limits.
+
+## Plugin files
+
+The plugin folder is small: a manifest, an on-device catalog, and a phone page. It holds no secrets, so it’s safe in a public repo.
+
+**manifest.json** (follows the Plugin Hub contract)
+
+```json
+{
+  "name": "frontispiece",
+  "title": "Frontispiece",
+  "description": "Rotating art, quotes, words and history for your lock screen.",
+  "author": "<your GitHub name>",
+  "version": "0.1.0",
+  "compatibility": {
+    "firmware_family": ["crosspoint"],
+    "plugin_api_min": 1,
+    "requires": ["catalog.bundle_install"]
+  },
+  "files": ["manifest.json", "device.json", "plugin.js", "README.md"]
+}
+```
+
+**device.json** (on-reader catalog)
+
+- Appears under Home → Plugins → Frontispiece.
+- `browse.url` points to `https://<user>.github.io/frontispiece/catalog.json`.
+- The catalog lists two items with descriptive names, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · previous pack**. Installing the previous pack is the rollback.
+- Each item is a bundle of up to 63 `fp-NNN.bmp` files, with `frontispiece.json` listed last.
+- Download block, the only native configuration (an empty `subdir` is rejected, and `dest_dir: "/"` fails manifest validation):
+
+  ```json
+  { "download": { "dest_dir": "", "bundle": { "base": "base", "files": "files", "subdir": ".sleep" } } }
+  ```
+- No “installed” badge is promised on the reader: the built-in version tracking only reads plugin manifests. The item names carry the dates instead.
+
+**plugin.js** (phone or PC page, while the reader is in file-transfer mode)
+
+- **Status:** reads `/.sleep/frontispiece.json` and compares its `pack_id` and revision with the live catalog: “Up to date” or “New pack available”. This is cheap and runs every time.
+- **Verify installation (optional button):** reads each `fp-*.bmp` back from the reader and checks it against the SHA-256 in `frontispiece.json`. This is the only reliable way to catch a mixed pack, since old and new cards share names and sizes. Offers a full reinstall if any card fails.
+- **Preview:** the installed pack and the draft as thumbnails, loaded from GitHub Pages.
+- **Install now:** a fallback that downloads the pack with `api.fetchToSd`; also the route for packs over 63 cards (`install_mode: "phone"`).
+- **Clean up:** deletes `fp-*.bmp` slots above the current `card_count`, and offers to remove a root `sleep.bmp`. Both ask first, and nothing else is ever deleted.
+- **Links:** the veto page, `config.json` on github.com, and the museum page for each art card.
+- MVP scope: Status and reinstall only. Verify, cleanup and phone install come in Phase 3–4.
+
+**Not used**
+
+- `sleep.enter` events (would join Wi-Fi on every lock).
+- `token.json` (nothing needs a login).
+
+## Phases, setup and risks
+
+Nothing large gets built until Phase 0 proves that a pack installs into `/.sleep/` from the reader and rotates. Each phase has an exit test.
+
+**Phase 0 — Proof of concept**
+
+CrossPoint 2.1.0 is confirmed on the device. Tests, in order:
+
+| Test | Expected result | Priority |
+| --- | --- | --- |
+| Encoder: 1-bit and 2-bit BMPs pass header and pixel tests | Valid files, 96 KB for 2-bit | Critical |
+| Install 3 cards + `frontispiece.json` through the catalog | Files land directly in `/.sleep/`; 4-gray rendering correct | Critical |
+| Rotate with metadata present | `frontispiece.json` never shown | Critical |
+| Replace the 3-card pack with another | All three replaced | Critical |
+| Install 28 cards + metadata | Success | Critical |
+| Check write order | `frontispiece.json` written last | High |
+| Install 42 and 63 cards + metadata | Success (63 is the boundary) | High |
+| Install 64 cards + metadata, in an isolated test catalog | Rejected; confirms the 64-file limit | High |
+| Interrupt a download | Previous pack still usable | High |
+| Full reinstall after an interrupted install | Consistent pack, checksums match | High |
+| Dithering bake-off, 10 images, 4 methods | Pick the default | High |
+| 30 sleep/wake cycles on the 28-card pack | Shuffle behaves as expected, few early repeats | High |
+| Install time and battery % before and after | Practical cost recorded | Medium |
+| Install the previous pack | Rollback works | Medium |
+| Install a smaller pack over a larger one | Leftover slots identified | Medium |
+
+Exit: a new pack installs from the X4 alone, no phone or computer.
+
+**Phase 1 — Working MVP**
+
+- [ ] Light 28-card weekly pack (preset changeable), light theme, basic `config.json`.
+- [ ] Draft and publish workflows with Pages deploy, verify, reconcile and a shared concurrency group.
+- [ ] Current and previous packs in the catalog; reliable reinstall; phone page Status only.
+- [ ] About a month of content, enough to judge the experience:
+
+  | Content | MVP | Eventual target |
+  | --- | --- | --- |
+  | Artwork | 50–100 | 2,000 |
+  | Quotes | 30–50 | 500+ |
+  | Words | 30–50 | 1,500 |
+  | History | Next 30 days | All 366 days |
+  | Themes | 1–2 | 8+ |
+
+Exit: used as the real lock screen for two weeks.
+
+**Phase 2 — Content automation**
+
+- [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
+- [ ] Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
+- [ ] Themes and holiday overrides.
+- [ ] Grow the pool to 500, then 2,000.
+
+**Phase 3 — Companion pages**
+
+- [ ] Phone page: status, preview, fallback install, cleanup.
+- [ ] Draft review and veto page.
+
+**Phase 4 — Options**
+
+- [ ] Dark mode, 2- and 4-week packs, presets and custom mix.
+- [ ] Optional: publish to Plugin Hub for other users.
+
+**Phase 5 — Firmware (optional, separate project)**
+
+Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite button. Only considered after a month of daily use shows they’re missed.
+
+**Later ideas, not scheduled:** favorites collection, QR code linking to the museum page, a monthly stats page (packs, artists, pool remaining).
+
+**One-time setup on your side**
+
+- [ ] Create the public `frontispiece` repo (I’ll provide the files).
+- [ ] Set Pages to deploy from GitHub Actions.
+- [ ] Copy the plugin folder to `/plugins/frontispiece/` on the SD card.
+- [ ] Delete or rename root `sleep.bmp`; keep your original photo in its folder.
+- [ ] Set the sleep screen to Custom, and keep other wallpapers out of /.sleep/ and /sleep/ (the firmware rotates both).
+
+**Failure handling**
+
+| Failure | Behavior |
+| --- | --- |
+| Wi-Fi drops during download | Old pack keeps working; reinstall from the catalog |
+| Swap fails partway (old and new files mixed) | Phone page’s Verify finds checksum mismatches; full reinstall fixes it |
+| GitHub Pages down | Old pack keeps working |
+| Invalid `config.json` or a pack over 63 cards in native mode | Build stops; last live pack stays |
+| Not enough eligible art | Validation fails without loosening filters; last pack stays |
+| Museum API down | Build uses the existing pool |
+| Corrupt BMP | Caught by validation; pack not published |
+| SD card full | Install fails; old pack keeps working |
+| Smaller pack replaces a larger one | Phone page cleans up extra `fp-*` slots |
+| Deploy succeeds, state commit fails | Next run sees a live pack with no record and repairs the history |
+| Workflow runs twice | Concurrency group queues it; reconcile then skips |
+| Schedule paused after 60 days | Overdue warning on the phone page; manual run; re-enable steps in README |
+| Firmware update | Re-run the Phase 0 checks; record results in a compatibility table |
+
+**Open questions**
+
+- The name of your separate wallpaper folder. If it’s `/sleep/` (no dot), the firmware rotates it together with `/.sleep/`, so it needs renaming.
+- Whether the 64-file limit applies to the SDK version CrossPoint 2.1.0 actually uses (settled by the Phase 0 boundary test).
+- Your GitHub username, for the Pages URLs (provided at the first coding session).
+- How often you lock the reader each day. Start on Light and adjust after two weeks of use.
+
+## Review response (for re-review)
+
+The first review of this spec (rated 8.2/10) was checked against the CrossPoint 2.1.0 source where possible, and most of it was adopted. Two claims were confirmed directly: bundle `subdir` defaults to `{id}` in `PluginCatalogActivity.cpp`, and GitHub’s docs state that `GITHUB_TOKEN` commits don’t trigger Pages builds. Other source-level claims (shuffled cycle, `.new` staging, native 2-bit fast path) are marked “Reviewer’s source read” in Platform constraints and are Phase 0 device tests.
+
+| # | Review item | Outcome | Where |
+| --- | --- | --- | --- |
+| 1 | Target CrossPoint 2.1.0 | Adopted; 2.1.0 confirmed on the device | Overview, Platform constraints |
+| 2 | Bundle destination subfolder | Adopted; `subdir: ".sleep"` (the alternative was dropped after the second review) | Plugin files, Phase 0 |
+| 3 | Pages deployment | Adopted; official deploy actions, single `main` branch | Repo layout |
+| 4 | Native 2-bit BMP encoder | Adopted, with tests | Card design |
+| 5 | Version tracking | Adopted; `frontispiece.json` + descriptive item names, no badge promised | Plugin files |
+| 6 | No-repeat algorithm | Adopted; usage history, least-recently-used, seeded, usage recorded only after verified publish, pHash | Art pipeline |
+| 7 | Pack size presets | Adopted; default Light (28) until lock frequency is known | Content, config.json |
+| 8 | Art quality control | Adopted; scoring on dithered output, bake-off, wide art framed | Art pipeline |
+| 9 | Draft and publish window | Adopted; Thursday draft, Saturday publish. “Report incorrect metadata” declined (veto covers it); favorites deferred | Art pipeline, Repo layout |
+| 10 | Failure recovery | Adopted; cleanup limited to `fp-*.bmp` | Phases, setup and risks |
+| 11 | Modern quotes and attribution | Adopted with a change: default 0, setting kept because the owner wants the option; per-record attribution and `CREDITS.md` | Content |
+| 12 | History and word cards | Adopted; one event with context; etymology optional | Content |
+| — | Personal wallpaper collection | Declined: the owner keeps wallpapers in a separate folder and wants `/.sleep/` for Frontispiece only | Content |
+| — | Features list (QR, stats, favorites) | Deferred to “Later ideas”; literary excerpts and second-language words not planned | Phases |
+| — | Revised roadmap | Adopted as Phases 0–5 | Phases, setup and risks |
+
+**Second review (rated 9.1/10)**
+
+Verified independently: GitHub’s docs confirm time-zone-aware `schedule` (IANA names) and the 60-day pause for public repos. The FreeInk SDK file couldn’t be opened from here, so the 64-file limit is treated as real and settled by a Phase 0 boundary test.
+
+| # | Review item | Outcome | Where |
+| --- | --- | --- | --- |
+| 1 | 64-file bundle limit | Adopted; native packs ≤ 63 cards + metadata, validated before rendering | Platform constraints, Content, config.json |
+| 2 | Heavy = 63; larger packs via the phone page | Adopted; `install_mode: "phone"` for packs over 63 (Phase 4) | Content, config.json |
+| 3 | Remove the empty-`subdir` alternative; note `dest_dir: "/"` | Adopted | Plugin files, Phase 0 |
+| 4 | Per-card checksums; metadata last | Adopted; Verify is an optional button, not run on every page load | Repo layout, Plugin files |
+| 5 | Reconcile a live pack with missing history | Adopted as a reconcile table run before every build | Repo layout |
+| 6 | Serialize state-changing workflows | Adopted; one concurrency group | Repo layout |
+| 7 | 63/64 boundary tests in Phase 0 | Adopted, plus write order and 30 sleep/wake cycles | Phases |
+| 8 | Time-zone-aware cron | Adopted (verified) | Repo layout |
+| 9 | Schedules in YAML, not `config.json` | Adopted | config.json |
+| 10 | Rule for too little eligible art | Adopted; never-used themed, never-used general, then least recently used; filters never loosened | Art pipeline |
+| 11 | Render captioned art at 480×744 | Adopted, with a region table | Card design, Art pipeline |
+| 12 | Reproducible drafts | Adopted; draft records IDs, config hash, renderer version, source commit; dependencies pinned | Art pipeline |
+| 13 | Small MVP content | Adopted (one month of content) | Phases |
+| 14 | 60-day rule likely but not guaranteed | Adopted; overdue warning, manual run, re-enable steps | Repo layout |
+| — | `/sleep/` and `/.sleep/` rotate together | Adopted; setup keeps `/sleep/` empty or absent | Platform constraints, setup |
+
+**For the Phase 0 review:** encoder tests, the boundary results (63 vs 64), write order, the dithering choice, and the 30-cycle rotation log.
