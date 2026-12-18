@@ -1,0 +1,13 @@
+{
+  "name": "frontispiece",
+  "title": "Frontispiece",
+  "description": "Rotating art, quotes, words and history for your lock screen.",
+  "author": "InvaderFry",
+  "version": "0.0.1",
+  "compatibility": {
+    "firmware_family": ["crosspoint"],
+    "plugin_api_min": 1,
+    "requires": ["catalog.bundle_install"]
+  },
+  "files": ["manifest.json", "device.json", "README.md"]
+}

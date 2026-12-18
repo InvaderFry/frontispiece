@@ -51,10 +51,10 @@ CrossPoint plugins can’t run code on the reader, so every decision is made bef
 | Area | CrossPoint 2.1.0 behavior | Effect on Frontispiece | Status |
 | --- | --- | --- | --- |
 | Code | `plugin.js` runs in the browser; `device.json` is declarative only | All logic lives in the GitHub Action | Docs |
-| Bundle installs | Files go into `dest_dir` + `subdir`; `subdir` defaults to the item’s `{id}`, and an empty `subdir` is rejected | Use `dest_dir: ""` + `subdir: ".sleep"` (the only native configuration) | Source (confirmed); device test |
+| Bundle installs | Files go into `dest_dir` + `subdir`; `subdir` defaults to the item’s `{id}`, and an empty `subdir` is rejected | Use `dest_dir: ""` + `subdir: ".sleep"` (the only native configuration); resolves to `/.sleep/` | Source (confirmed Dec 18); device test |
 | Bundle size | The catalog parser (FreeInk SDK `JsonListParser.cpp`) marks a bundle malformed past 64 files | Native packs capped at 63 cards + `frontispiece.json`; larger packs only via the phone page | Reviewer’s source read; Phase 0 boundary test |
 | Allowed paths | `dest_dir` is checked against protected paths (credential storage, unsafe paths); an explicit `"/"` in `device.json` is rejected even though the config override accepts it | Keep `dest_dir` empty; `.sleep` passes the checks | Reviewer’s source read; device test |
-| Staging | Bundle files download as `.new` and are swapped in; a failure during the swap can leave old and new files mixed | Per-card checksums detect a mixed pack; full reinstall always possible | Reviewer’s source read |
+| Staging | Bundle files download as `.new` and are swapped in list order; a failure during the swap can leave old and new files mixed | Per-card checksums detect a mixed pack; full reinstall always possible; `frontispiece.json` listed last is written last | Source (confirmed Dec 18) |
 | Version tracking | Compares against an installed plugin’s `manifest.json` | Doesn’t cover `/.sleep/`; pack metadata file instead | Source |
 | Sleep image choice | Root `/sleep.bmp` wins when valid; otherwise images from `/sleep/` and `/.sleep/` together, in a shuffled cycle; folders, hidden and non-image files skipped | Remove root `sleep.bmp`; keep `/sleep/` empty or absent; `frontispiece.json` and `.new` files are ignored | Reviewer’s source read; device test |
 | Image formats | Native 1-bit and 2-bit BMPs, fast path for screen-sized 4-gray palettes | 2-bit, 480×800, palette 0/85/170/255 | Reviewer’s source read; device test |

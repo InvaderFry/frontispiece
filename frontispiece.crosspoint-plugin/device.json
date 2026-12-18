@@ -1,0 +1,23 @@
+{
+  "title": "Frontispiece",
+  "description": "Lock-screen packs. Installing a pack replaces the cards in /.sleep/.",
+  "browse": {
+    "format": "json",
+    "items": "items",
+    "page_size": 8,
+    "fields": {
+      "title": "title",
+      "author": "author",
+      "id": "id",
+      "description": "description"
+    },
+    "lists": [
+      { "title": "Packs", "url": "https://invaderfry.github.io/frontispiece/catalog.json" },
+      { "title": "Phase 0: 64-card test", "url": "https://invaderfry.github.io/frontispiece/test-64.json" }
+    ]
+  },
+  "download": {
+    "dest_dir": "",
+    "bundle": { "base": "base", "files": "files", "subdir": ".sleep" }
+  }
+}

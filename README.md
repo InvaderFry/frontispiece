@@ -13,4 +13,7 @@ It is a pure [CrossPoint](https://github.com/crosspoint-reader/crosspoint-reader
 pip install -r requirements.txt
 python -m pytest -q
 python -m tools.phase0_samples   # writes 3 test cards to out/phase0/
+python -m tools.phase0_site --base-url https://invaderfry.github.io/frontispiece/ out/site
 ```
+
+Phase 0 device tests: [docs/PHASE0.md](docs/PHASE0.md).
