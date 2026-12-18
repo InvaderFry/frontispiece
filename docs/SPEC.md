@@ -160,7 +160,7 @@ The pool is judged by how each image looks after dithering on the X4, not by the
 
 **Dithering bake-off (Phase 0)**
 
-Render 10 sample images four ways and compare them on the device: 4-gray without dithering, 4-gray Atkinson, 4-gray Floyd–Steinberg, and high-contrast 1-bit. The winner becomes the default; the setting stays available.
+Render 10 sample images four ways and compare them on the device: 4-gray without dithering, 4-gray Atkinson, 4-gray Floyd–Steinberg, and high-contrast 1-bit. The winner becomes the default; the setting stays available. **Result (Dec 18): Floyd–Steinberg.** Atkinson was close on most images; no dithering lost pale works almost entirely.
 
 **No-repeat selection**
 
@@ -251,7 +251,7 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
   "preset": "light",
   "custom_mix_per_week": { "art": 12, "quote": 5, "word": 4, "history": 6, "calendar": 1 },
 
-  "display": { "theme": "light", "bit_depth": 2, "dither": "atkinson", "art_captions": true },
+  "display": { "theme": "light", "bit_depth": 2, "dither": "floyd-steinberg", "art_captions": true },
 
   "filters": { "no_nudity": false, "no_violence": false },
 
@@ -294,7 +294,7 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
 | `custom_mix_per_week.*` | Whole numbers; used only with `custom`; pack total checked against `install_mode` | 12 / 5 / 4 / 6 / 1 |
 | `display.theme` | `light`, `dark` | `light` |
 | `display.bit_depth` | 1, 2 | 2 |
-| `display.dither` | `none`, `atkinson`, `floyd-steinberg`, `mono` | set after the Phase 0 bake-off |
+| `display.dither` | `none`, `atkinson`, `floyd-steinberg`, `mono`; `pool/art.json` can override per artwork | `floyd-steinberg` (Phase 0 bake-off, Dec 18) |
 | `filters.no_nudity`, `filters.no_violence` | true, false | false (allowed) |
 | `art.wide_layout` | `rotate` (sideways, fills the screen), `fit` (upright with margins) | `rotate` |
 | `art.wide_rotation` | `ccw` (art’s top on the screen’s left), `cw` | `ccw` |
