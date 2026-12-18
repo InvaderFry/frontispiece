@@ -20,7 +20,7 @@ so you can tell which pack is installed and whether 4-gray rendering is right.
 | # | Test | How | Expected | Result |
 | --- | --- | --- | --- | --- |
 | 1 | Encoder | `python -m pytest -q` | All pass; 2-bit cards are 96,070 bytes | ✅ CI |
-| 2 | Install 3 cards | Plugins → Frontispiece → Packs → *pack A* | `/.sleep/fp-001..003.bmp` + `frontispiece.json`; four distinct grays | ✅ Dec 18: installed and shown (gray check pending photo) |
+| 2 | Install 3 cards | Plugins → Frontispiece → Packs → *pack A* | `/.sleep/fp-001..003.bmp` + `frontispiece.json`; four distinct grays | ✅ Dec 18: installed; photo shows four distinct, smooth grays and sharp text. The card's 4 px black edge frame isn't visible in the photo: check whether the outer pixels sit under the bezel |
 | 3 | Metadata hidden | Sleep/wake ~10 times | Only cards 1–3 of P0-A3 appear, never a blank/error | ✅ Dec 18: 2, 3, 1, 2 over 4 locks; metadata never shown; looks like a shuffled cycle |
 | 4 | Replace pack | Install *pack B* | All three cards now say P0-B3 | |
 | 5 | 28 cards | Install *28 cards* | Success | |
