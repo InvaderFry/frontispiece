@@ -102,7 +102,7 @@ Packs over 63 cards fail validation unless `install_mode` is `phone`, which inst
 
 **Card types**
 
-- **Art.** Full-screen image with a thin caption band: title, artist, year, museum. Wide works (maps, landscapes, architecture) are framed with margins and a larger caption instead of being cropped.
+- **Art.** Full-screen image with a thin caption band: title, artist, year, museum. Wide works (maps, landscapes, architecture) are rotated 90° to fill the screen sideways, with the caption running along the long edge; turn the reader to view them.
 - **Quote.** Quote text, author, and the cited work and year. Up to about 220 characters.
 - **Word.** An everyday word, its pronunciation, part of speech, a plain definition, a natural example sentence, and an optional one-line etymology.
 - **History.** One event, headed with its date and year (“DECEMBER 17 · 1903”), a short title, and two sentences of context. Weighted to science, art, inventions and births.
@@ -142,7 +142,7 @@ The pool is judged by how each image looks after dithering on the X4, not by the
 
 1. **Fetch.** Query the museum APIs for public-domain works in suitable media (etching, engraving, woodcut, lithograph, drawing, botanical plate, map, woodblock print). Keep the museum ID, title, artist, date, medium, tags, license and image URL.
 2. **Screen.** Skip scans under 1,200 px on the long side, and records tagged as fragments, bindings, labels or object photos.
-3. **Frame.** Portrait works: saliency crop to the art region (480×744 with a caption, 480×800 without). Wide works: fit inside margins with a larger caption area instead of cropping.
+3. **Frame.** Portrait works: saliency crop to the art region (480×744 with a caption, 480×800 without). Wide works: rotate 90° and fit the 800×424 landscape region (800×480 without a caption); a light trim or saliency crop is allowed, never a crop of the subject. `art.wide_layout: "fit"` keeps the older upright-with-margins layout.
 4. **Dither.** Grayscale, then dither to 4 levels and write a native 2-bit BMP (see Card design).
 5. **Score the dithered result.** Starting weights, tuned in Phase 2 against what looks good on the device:
 
@@ -151,7 +151,7 @@ The pool is judged by how each image looks after dithering on the X4, not by the
    | Contrast after conversion | 25% |
    | Subject visibility after framing | 20% |
    | Detail kept after dithering | 20% |
-   | Fit to portrait framing | 15% |
+   | Fit to framing (portrait, or landscape for rotated wide works) | 15% |
    | Balance of light and dark | 10% |
    | Distinct from the rest of the pool | 10% |
 6. **De-duplicate.** A perceptual hash (pHash) drops near-identical works supplied by more than one museum.
@@ -212,7 +212,8 @@ Each layout renders into its own region, so the caption never covers the art and
 | --- | --- |
 | Portrait art, caption on | 480×744 art + 56 px caption band |
 | Portrait art, caption off | 480×800 |
-| Wide art (maps, landscapes, architecture) | Fitted inside 416 px width with margins, larger caption area below |
+| Wide art, rotated (default) | Composed as 800×480 landscape (800×424 art + 56 px caption band), then rotated 90° counter-clockwise into the 480×800 card, so the art’s top edge sits on the screen’s left |
+| Wide art, `wide_layout: "fit"` | Upright, fitted inside 416 px width with margins, larger caption area below |
 | Text cards | 416 px wide (32 px margins) |
 
 Caption: title in italic (one line, truncated with an ellipsis), then artist, year and museum.
@@ -258,6 +259,8 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
     "pool_target": 100,
     "min_score": 0.55,
     "allow_wide": true,
+    "wide_layout": "rotate",
+    "wide_rotation": "ccw",
     "sources": ["artic", "met", "cleveland", "rijksmuseum"]
   },
 
@@ -293,6 +296,8 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
 | `display.bit_depth` | 1, 2 | 2 |
 | `display.dither` | `none`, `atkinson`, `floyd-steinberg`, `mono` | set after the Phase 0 bake-off |
 | `filters.no_nudity`, `filters.no_violence` | true, false | false (allowed) |
+| `art.wide_layout` | `rotate` (sideways, fills the screen), `fit` (upright with margins) | `rotate` |
+| `art.wide_rotation` | `ccw` (art’s top on the screen’s left), `cw` | `ccw` |
 | `art.pool_target` | Raised in stages: 100, 500, 2,000 | 100 |
 | `quotes.modern_ratio` | 0 to 0.5 | 0 |
 | `history.avoid` | Category words; matching entries rank lower, not removed | war, disaster, death |
@@ -478,6 +483,7 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
 - [ ] Light 28-card weekly pack (preset changeable), light theme, basic `config.json`.
 - [ ] Draft and publish workflows with Pages deploy, verify, reconcile and a shared concurrency group.
 - [ ] Current and previous packs in the catalog; reliable reinstall; phone page Status only.
+- [ ] Wide art rotated 90° to fill the screen (`art.wide_layout: "rotate"`); check on the device which rotation direction reads best.
 - [ ] About a month of content, enough to judge the experience:
 
   | Content | MVP | Eventual target |
@@ -548,6 +554,7 @@ Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite but
 - Wallpaper folder: the owner’s photos live in `/wallpaper/`, which the firmware doesn’t rotate, so nothing needs renaming. `/sleep/` (no dot) doesn’t exist yet; Frontispiece may create it if a later design needs it, but it stays empty for now because the firmware rotates it together with `/.sleep/`.
 - GitHub username: `InvaderFry`. Repo `InvaderFry/frontispiece`; Pages at `https://invaderfry.github.io/frontispiece/`.
 - Lock frequency: unknown, so start on Light (28 cards) and adjust after two weeks of use.
+- Wide works: rotate them sideways to fill the screen rather than shrinking them upright (decided after the Phase 0 bake-off preview, where upright wide works used about half the screen). Built in Phase 1.
 
 ## Review response (for re-review)
 
@@ -562,7 +569,7 @@ The first review of this spec (rated 8.2/10) was checked against the CrossPoint 
 | 5 | Version tracking | Adopted; `frontispiece.json` + descriptive item names, no badge promised | Plugin files |
 | 6 | No-repeat algorithm | Adopted; usage history, least-recently-used, seeded, usage recorded only after verified publish, pHash | Art pipeline |
 | 7 | Pack size presets | Adopted; default Light (28) until lock frequency is known | Content, config.json |
-| 8 | Art quality control | Adopted; scoring on dithered output, bake-off, wide art framed | Art pipeline |
+| 8 | Art quality control | Adopted; scoring on dithered output, bake-off, wide art rotated sideways (owner decision, Dec 18) | Art pipeline |
 | 9 | Draft and publish window | Adopted; Thursday draft, Saturday publish. “Report incorrect metadata” declined (veto covers it); favorites deferred | Art pipeline, Repo layout |
 | 10 | Failure recovery | Adopted; cleanup limited to `fp-*.bmp` | Phases, setup and risks |
 | 11 | Modern quotes and attribution | Adopted with a change: default 0, setting kept because the owner wants the option; per-record attribution and `CREDITS.md` | Content |
