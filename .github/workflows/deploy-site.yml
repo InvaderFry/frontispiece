@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['tools/**', '.github/workflows/deploy-site.yml', 'requirements.txt']
+    paths: ['tools/**', 'samples/**', '.github/workflows/deploy-site.yml', 'requirements.txt']
 
 permissions:
   contents: read

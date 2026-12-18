@@ -29,7 +29,7 @@ so you can tell which pack is installed and whether 4-gray rendering is right.
 | 8 | 64 boundary | Plugins → Frontispiece → *Phase 0: 64-card test* | Rejected or list fails to parse; `Packs` list unaffected | |
 | 9 | Interrupted download | Start *63 cards*, turn Wi-Fi off / cancel midway | Previous pack still shows; leftover `.new` files ignored | |
 | 10 | Reinstall after interrupt | Install *63 cards* again | Complete; checksums match `frontispiece.json` | |
-| 11 | Dithering bake-off | (cards coming next) | Pick default | |
+| 11 | Dithering bake-off | Install *dithering bake-off · 40 cards*; each caption reads `NN · METHOD` (10 Met images × none, atkinson, floyd-steinberg, mono) | Pick the method that looks best on the screen; note any image where another wins | |
 | 12 | 30 sleep/wake cycles | 28-card pack; note each card number | Shuffle, few early repeats | |
 | 13 | Cost | Time an install of 28; battery % before/after | Recorded | |
 | 14 | Smaller over larger | Install *28* after *63* | `fp-029..063` remain from the old pack (cleanup is the phone page's job) | |
@@ -43,3 +43,14 @@ Exit: a new pack installs from the X4 alone, no phone or computer.
 - Every file downloads to `<name>.new` first; swaps then run in list order, so the
   last-listed `frontispiece.json` is written last.
 - The sleep screen picks from `/.sleep` and `/sleep` (`SleepActivity.cpp`); `/wallpaper/` is not read.
+
+## Bake-off samples
+
+`samples/bakeoff/` holds 10 CC0 images from The Met (`samples.json` has titles, IDs and
+source URLs), stored as grayscale JPEGs at 1,600 px. Card order in the pack: image 1 with
+none, atkinson, floyd-steinberg, mono; then image 2; and so on. Mono cards are 1-bit
+(48,062 bytes), so the pack also tests mixed 1-bit/2-bit files in `/.sleep/`.
+
+Known Phase 0 shortcuts: Pillow's built-in font with ASCII-only captions (real fonts come
+with the card designs), center crop instead of a saliency crop, and a simple paper-margin
+trim that misses toned paper (e.g. the Goya).

@@ -35,6 +35,8 @@ TEST_PACKS = [
     ("p0-64", "Phase 0 · 64 cards (should be rejected)", 64, "test-64.json"),
 ]
 
+BAKEOFF = ("p0-dither", "Phase 0 · dithering bake-off · 40 cards", "catalog.json")
+
 
 def test_card(pack_label: str, pack_id: str, n: int, total: int) -> Image.Image:
     """A numbered card: big number, pack name, and the four grays as bars."""
@@ -53,15 +55,20 @@ def test_card(pack_label: str, pack_id: str, n: int, total: int) -> Image.Image:
     return img
 
 
-def build_pack(site: Path, base_url: str, pack_id: str, label: str, count: int,
+def numbered_cards(label: str, pack_id: str, count: int):
+    for n in range(1, count + 1):
+        yield enc.encode_image(test_card(label, pack_id, n, count), 2), 2
+
+
+def build_pack(site: Path, base_url: str, pack_id: str, label: str, card_data,
                built: str) -> dict:
+    """card_data yields (bmp bytes, bit depth) in card order."""
     pack_dir = site / "packs" / pack_id
     pack_dir.mkdir(parents=True, exist_ok=True)
     cards = []
-    for n in range(1, count + 1):
+    for n, (data, depth) in enumerate(card_data, 1):
         name = f"fp-{n:03d}.bmp"
-        data = enc.encode_image(test_card(label, pack_id, n, count), 2)
-        enc.validate(data, 2)
+        enc.validate(data, depth)
         (pack_dir / name).write_bytes(data)
         cards.append({"file": name, "sha256": hashlib.sha256(data).hexdigest()})
     meta = {
@@ -72,14 +79,14 @@ def build_pack(site: Path, base_url: str, pack_id: str, label: str, count: int,
         "from": None,
         "to": None,
         "theme": "phase0-test",
-        "card_count": count,
+        "card_count": len(cards),
         "cards": cards,
     }
     (pack_dir / "frontispiece.json").write_text(json.dumps(meta, indent=1) + "\n")
     return {
         "id": pack_id,
         "title": label,
-        "author": f"{count} cards · built {built[:10]}",
+        "author": f"{len(cards)} cards · built {built[:10]}",
         "description": "Phase 0 test pack. Installs into /.sleep/.",
         "base": f"{base_url}packs/{pack_id}/",
         # frontispiece.json last: the firmware swaps files in list order.
@@ -87,14 +94,22 @@ def build_pack(site: Path, base_url: str, pack_id: str, label: str, count: int,
     }
 
 
-def build(site: Path, base_url: str) -> None:
+def build(site: Path, base_url: str, bakeoff: bool = True) -> None:
     if not base_url.endswith("/"):
         base_url += "/"
     built = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     catalogs: dict[str, list] = {}
     for pack_id, label, count, catalog in TEST_PACKS:
         catalogs.setdefault(catalog, []).append(
-            build_pack(site, base_url, pack_id, label, count, built))
+            build_pack(site, base_url, pack_id, label,
+                       numbered_cards(label, pack_id, count), built))
+    if bakeoff:
+        from tools.bakeoff import cards as bakeoff_cards
+        pack_id, label, catalog = BAKEOFF
+        catalogs[catalog].append(build_pack(
+            site, base_url, pack_id, label,
+            ((data, 1 if method == "mono" else 2) for _, method, data in bakeoff_cards()),
+            built))
     for name, items in catalogs.items():
         (site / name).write_text(json.dumps({"items": items}, separators=(",", ":")))
     rows = "".join(f"<li>{i['title']} — <a href='packs/{i['id']}/frontispiece.json'>metadata</a></li>"
