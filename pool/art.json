@@ -306,6 +306,54 @@
  },
  {
   "source": "artic",
+  "source_id": "102075",
+  "title": "Moon of Enlightenment (Godo no tsuki), from the series \"One Hundred Aspects of the Moon (Tsuki hyakushi)\"",
+  "artist": "Tsukioka Yoshitoshi",
+  "date": "1881",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/102075",
+  "image_url": "https://www.artic.edu/iiif/2/056f0ac8-d565-e3d2-beed-c35dc47617e0/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Buddhism",
+   "Japanese (culture or style)",
+   "print",
+   "asian art",
+   "religion"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   1627,
+   2443
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 0.849,
+  "balance": 0.773,
+  "fill": 0.935,
+  "id": "artic-102075",
+  "size": [
+   1686,
+   2443
+  ],
+  "themes": [
+   "astronomy",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "175c746627869d8b"
+ },
+ {
+  "source": "artic",
   "source_id": "102164",
   "title": "The Dragon Devouring the Companions of Cadmus",
   "artist": "Hendrick Goltzius",
@@ -412,6 +460,54 @@
   ],
   "flags": [],
   "phash": "30f3f1f4f8e8cc98"
+ },
+ {
+  "source": "artic",
+  "source_id": "105469",
+  "title": "The Translation of the Ashes of Napoleon: 15 December, 1840",
+  "artist": "Eugène Louis Lami",
+  "date": "c. 1842",
+  "medium": "Watercolor and gouache, with traces of graphite, on ivory wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/105469",
+  "image_url": "https://www.artic.edu/iiif/2/b1b82f80-25e9-6540-52f1-386affaa1c20/full/1686,/0/default.jpg",
+  "keywords": [
+   "watercolor",
+   "watercolor",
+   "paper (fiber product)",
+   "watercolor",
+   "water-base paint",
+   "paint",
+   "gouache",
+   "graphite",
+   "drawings (visual works)",
+   "prints and drawing"
+  ],
+  "alt": "A work made of watercolor and gouache, with traces of graphite, on ivory wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   102,
+   1686,
+   996
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.947,
+  "contrast": 1.0,
+  "balance": 0.834,
+  "fill": 0.991,
+  "id": "artic-105469",
+  "size": [
+   1686,
+   1004
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "44646c7c346c5c3b"
  },
  {
   "source": "artic",
@@ -976,6 +1072,103 @@
   ],
   "flags": [],
   "phash": "3e7a66cfc5564e8c"
+ },
+ {
+  "source": "artic",
+  "source_id": "110242",
+  "title": "The Temptation of Saint Jerome",
+  "artist": "Giorgio Vasari",
+  "date": "1541–48",
+  "medium": "Oil on panel",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/110242",
+  "image_url": "https://www.artic.edu/iiif/2/8b529ec9-7a47-28bf-8d09-3c993fa5d4aa/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on panel",
+   "oil on panel",
+   "saints",
+   "sixteenth century",
+   "oil painting",
+   "oil paint (paint)",
+   "woman",
+   "wilderness",
+   "water",
+   "Venus",
+   "trees",
+   "river",
+   "religious scenes",
+   "religious figures",
+   "religious",
+   "religion",
+   "nature",
+   "man",
+   "love",
+   "lions",
+   "landscapes",
+   "landscape",
+   "grids",
+   "Greek mythology",
+   "Greek gods",
+   "goddesses",
+   "doves",
+   "cupids",
+   "crucifixions",
+   "Christianity",
+   "Christian subjects",
+   "children",
+   "cherubs",
+   "bibles",
+   "babies",
+   "arrow",
+   "animals",
+   "16th Century",
+   "panel painting",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "wood (plant material)",
+   "plant material",
+   "panel (wood)",
+   "painting",
+   "paint",
+   "organic material",
+   "Italian",
+   "oil paintings (visual works)",
+   "paint",
+   "painting",
+   "european painting"
+  ],
+  "alt": "A work made of oil on panel.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   84,
+   0,
+   1591,
+   2336
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.878,
+  "contrast": 1.0,
+  "balance": 0.701,
+  "fill": 0.894,
+  "id": "artic-110242",
+  "size": [
+   1686,
+   2336
+  ],
+  "themes": [
+   "birds",
+   "botanical"
+  ],
+  "flags": [
+   "nudity",
+   "violence"
+  ],
+  "phash": "90683098c287d3ca"
  },
  {
   "source": "artic",
@@ -2114,6 +2307,51 @@
  },
  {
   "source": "artic",
+  "source_id": "127991",
+  "title": "December, from Twelve Months of Flowers",
+  "artist": "Henry Fletcher",
+  "date": "n.d.",
+  "medium": "Engraving in black ink with opaque and translucent watercolor on cream laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/127991",
+  "image_url": "https://www.artic.edu/iiif/2/963953f6-d65f-2412-5f0f-b24b4d380709/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving in black ink with opaque and translucent watercolor on cream laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2122
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.879,
+  "fill": 0.812,
+  "id": "artic-127991",
+  "size": [
+   1686,
+   2122
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "f02a26161f0f2af0"
+ },
+ {
+  "source": "artic",
   "source_id": "13143",
   "title": "The Amphitheatre of the Jardin des Plantes",
   "artist": "Charles François Daubigny",
@@ -2839,6 +3077,49 @@
   "themes": [],
   "flags": [],
   "phash": "641e131b0d154824"
+ },
+ {
+  "source": "artic",
+  "source_id": "140641",
+  "title": "Count Robert de Montesquiou-Fezensac",
+  "artist": "Henri Charles Guérard",
+  "date": "1894",
+  "medium": "Etching, drypoint, roulette, and lavis in black on cream laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/140641",
+  "image_url": "https://www.artic.edu/iiif/2/8590b2c5-0736-4b8c-28b9-f18ae2e02b10/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching, drypoint, roulette, and lavis in black on cream laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   103,
+   0,
+   1576,
+   2283
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.883,
+  "contrast": 1.0,
+  "balance": 0.733,
+  "fill": 0.878,
+  "id": "artic-140641",
+  "size": [
+   1686,
+   2283
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4d4d595f3939791d"
  },
  {
   "source": "artic",
@@ -5875,6 +6156,53 @@
  },
  {
   "source": "artic",
+  "source_id": "183040",
+  "title": "Black Backed Gull",
+  "artist": "Robert Havell",
+  "date": "1826/39",
+  "medium": "Hand-colored engraving with aquatint and etching on cream wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/183040",
+  "image_url": "https://www.artic.edu/iiif/2/a48d77a6-ee9d-5da8-00e1-3f8a41a00d2a/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "prints and drawing",
+   "print",
+   "etching",
+   "aquatint"
+  ],
+  "alt": "A work made of hand-colored engraving with aquatint and etching on cream wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   10,
+   6,
+   816,
+   1255
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.976,
+  "contrast": 1.0,
+  "balance": 0.933,
+  "fill": 0.986,
+  "id": "artic-183040",
+  "size": [
+   843,
+   1267
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "22c71d1b1d991131"
+ },
+ {
+  "source": "artic",
   "source_id": "18329",
   "title": "Kuwana: Ferryboat at Shichiri Crossing (Kuwana, Shichiri no watashibune)—No. 43, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -6350,6 +6678,140 @@
   "themes": [],
   "flags": [],
   "phash": "b266f1fc7e764e38"
+ },
+ {
+  "source": "artic",
+  "source_id": "18876",
+  "title": "Great American Shrike",
+  "artist": "Robert Havell",
+  "date": "1834",
+  "medium": "Hand-colored engraving, with aquatint, on ivory wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18876",
+  "image_url": "https://www.artic.edu/iiif/2/3f0ab072-0d40-61b3-c60f-c1341454e5da/full/1686,/0/default.jpg",
+  "keywords": [
+   "lithograph",
+   "lithograph",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of hand-colored engraving, with aquatint, on ivory wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   125,
+   68,
+   843,
+   1181
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.848,
+  "contrast": 0.96,
+  "balance": 0.659,
+  "fill": 0.888,
+  "id": "artic-18876",
+  "size": [
+   843,
+   1253
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "209656162f1f1620"
+ },
+ {
+  "source": "artic",
+  "source_id": "18878",
+  "title": "Florida Jay",
+  "artist": "Robert Havell",
+  "date": "1830",
+  "medium": "Hand-colored engraving, with aquatint, on ivory wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18878",
+  "image_url": "https://www.artic.edu/iiif/2/bf44e53f-9df4-3246-8acd-3af23625396a/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of hand-colored engraving, with aquatint, on ivory wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   251,
+   136,
+   1686,
+   2360
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.884,
+  "contrast": 1.0,
+  "balance": 0.72,
+  "fill": 0.892,
+  "id": "artic-18878",
+  "size": [
+   1686,
+   2493
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "0894260b978e6200"
+ },
+ {
+  "source": "artic",
+  "source_id": "18883",
+  "title": "Male Bay Breasted Warbler",
+  "artist": "Robert Havell",
+  "date": "1829",
+  "medium": "Hand-colored engraving, with aquatint, on cream wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18883",
+  "image_url": "https://www.artic.edu/iiif/2/573befa5-fd0a-d12f-488a-0aebd7646b26/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing",
+   "paper"
+  ],
+  "alt": "A work made of hand-colored engraving, with aquatint, on cream wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1654,
+   2499
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.685,
+  "contrast": 0.605,
+  "balance": 0.52,
+  "fill": 0.956,
+  "id": "artic-18883",
+  "size": [
+   1686,
+   2499
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "00208e9e86966a10"
  },
  {
   "source": "artic",
@@ -6900,6 +7362,50 @@
  },
  {
   "source": "artic",
+  "source_id": "194728",
+  "title": "John James Audubon discovering his drawings eaten by a rat",
+  "artist": "Unknown artist",
+  "date": "1870s",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/194728",
+  "image_url": "https://www.artic.edu/iiif/2/b4f4b7b6-8a1f-c143-9caf-7154b8290059/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   21,
+   0,
+   825,
+   1246
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.929,
+  "contrast": 0.856,
+  "balance": 0.997,
+  "fill": 0.958,
+  "id": "artic-194728",
+  "size": [
+   843,
+   1246
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "264e6c61494da549"
+ },
+ {
+  "source": "artic",
   "source_id": "19475",
   "title": "Rooster Perched on Mortar",
   "artist": "Okumura Masanobu",
@@ -7408,6 +7914,97 @@
  },
  {
   "source": "artic",
+  "source_id": "197414",
+  "title": "Moon and Smoke (Enchu no tsuki), from the series \"One Hundred Aspects of the Moon (Tsuki hyaku sugata)\"",
+  "artist": "Tsukioka Yoshitoshi",
+  "date": "1886",
+  "medium": "Color woodblock print",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/197414",
+  "image_url": "https://www.artic.edu/iiif/2/1caa7802-9a9e-8e3c-9511-fbb8f04dea23/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print"
+  ],
+  "alt": "A work made of color woodblock print.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   30,
+   0,
+   814,
+   1215
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.947,
+  "contrast": 1.0,
+  "balance": 0.893,
+  "fill": 0.93,
+  "id": "artic-197414",
+  "size": [
+   843,
+   1215
+  ],
+  "themes": [
+   "astronomy",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "bc9e93b159193d39"
+ },
+ {
+  "source": "artic",
+  "source_id": "19812",
+  "title": "Golden Pheasant (Kinkeicho)",
+  "artist": "Okumura Masanobu",
+  "date": "c. 1720/25",
+  "medium": "Hand-colored woodblock print; hosoban, urushi-e",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19812",
+  "image_url": "https://www.artic.edu/iiif/2/630b167e-004a-937b-67b4-d2aa0dbada7e/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of hand-colored woodblock print; hosoban, urushi-e.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1712
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.89,
+  "contrast": 0.982,
+  "balance": 0.893,
+  "fill": 0.763,
+  "id": "artic-19812",
+  "size": [
+   843,
+   1712
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "47943d8e4f336b95"
+ },
+ {
+  "source": "artic",
   "source_id": "20",
   "title": "It Rocks but is Not Sunk",
   "artist": "Charles Meryon",
@@ -7865,6 +8462,65 @@
  },
  {
   "source": "artic",
+  "source_id": "20700",
+  "title": "The Temptation of Saint Anthony",
+  "artist": "Giovanni Battista Tiepolo",
+  "date": "c. 1734",
+  "medium": "Pen and brown ink and brush and brown wash, with black chalk and traces of charcoal, heightened with touches of white gouache, on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/20700",
+  "image_url": "https://www.artic.edu/iiif/2/313b22c7-4c03-1e7c-0d49-c53cd5a76125/full/1686,/0/default.jpg",
+  "keywords": [
+   "pen and ink drawings",
+   "pen and ink drawings",
+   "paper (fiber product)",
+   "charcoal",
+   "plant material",
+   "black chalk",
+   "chalk",
+   "inorganic material",
+   "brown ink",
+   "colored ink",
+   "ink",
+   "coating (material)",
+   "brown wash",
+   "wash",
+   "white gouache",
+   "gouache",
+   "watercolor",
+   "water-base paint",
+   "paint",
+   "drawings (visual works)",
+   "prints and drawing"
+  ],
+  "alt": "A work made of pen and brown ink and brush and brown wash, with black chalk and traces of charcoal, heightened with touches of white gouache, on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   34,
+   843,
+   1341
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 0.991,
+  "balance": 0.874,
+  "fill": 0.952,
+  "id": "artic-20700",
+  "size": [
+   843,
+   1372
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "34c6e394a6eec860"
+ },
+ {
+  "source": "artic",
   "source_id": "20823",
   "title": "Chrysanthemums and the Rising Moon",
   "artist": "Suzuki Harunobu",
@@ -8135,6 +8791,52 @@
   "themes": [],
   "flags": [],
   "phash": "0b071313131d4db0"
+ },
+ {
+  "source": "artic",
+  "source_id": "21090",
+  "title": "Cherry Tree and Pheasant",
+  "artist": "Komatsuya Hyakki",
+  "date": "1765",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21090",
+  "image_url": "https://www.artic.edu/iiif/2/ff170f7e-0f9f-fb02-5202-527d4abdd6e2/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   110,
+   0,
+   1567,
+   2258
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.851,
+  "contrast": 0.87,
+  "balance": 0.813,
+  "fill": 0.864,
+  "id": "artic-21090",
+  "size": [
+   1686,
+   2258
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "d0692f23647571cd"
  },
  {
   "source": "artic",
@@ -8956,6 +9658,52 @@
  },
  {
   "source": "artic",
+  "source_id": "22442",
+  "title": "Five Young Boys Rolling a Large Snowball",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1772",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22442",
+  "image_url": "https://www.artic.edu/iiif/2/5d6fd2b2-1897-432d-8183-5ad21ee67cba/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   110,
+   0,
+   1574,
+   2269
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.764,
+  "contrast": 0.763,
+  "balance": 0.66,
+  "fill": 0.868,
+  "id": "artic-22442",
+  "size": [
+   1686,
+   2269
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "444ce00c7d306988"
+ },
+ {
+  "source": "artic",
   "source_id": "22459",
   "title": "The Superb Lily, from The Temple of Flora",
   "artist": "Richard Earlom",
@@ -9368,6 +10116,51 @@
   ],
   "flags": [],
   "phash": "696b3b7175230b69"
+ },
+ {
+  "source": "artic",
+  "source_id": "22881",
+  "title": "Moonrise",
+  "artist": "Charles François Daubigny",
+  "date": "1861",
+  "medium": "Etching on cream chine laid down on white wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22881",
+  "image_url": "https://www.artic.edu/iiif/2/14f6954b-90c2-991a-607b-e8a04891cd1c/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on cream chine laid down on white wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   67,
+   1686,
+   961
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.891,
+  "contrast": 0.977,
+  "balance": 0.791,
+  "fill": 0.875,
+  "id": "artic-22881",
+  "size": [
+   1686,
+   1026
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "19493098ba7c7c74"
  },
  {
   "source": "artic",
@@ -10074,6 +10867,53 @@
  },
  {
   "source": "artic",
+  "source_id": "25117",
+  "title": "Hydrangea and Swallow, from an untitled series of large flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1833/34",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25117",
+  "image_url": "https://www.artic.edu/iiif/2/9bc87079-663c-f320-2da5-29dcd86c68f4/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1663,
+   1151
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.863,
+  "contrast": 1.0,
+  "balance": 0.777,
+  "fill": 0.766,
+  "id": "artic-25117",
+  "size": [
+   1686,
+   1151
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "ce49498f4e0e5b5b"
+ },
+ {
+  "source": "artic",
   "source_id": "25613",
   "title": "Kanbara: Evening Snow (Kanbara, yoru no yuki), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -10184,6 +11024,53 @@
  },
  {
   "source": "artic",
+  "source_id": "25873",
+  "title": "Swallows and Cherry Blossoms",
+  "artist": "Utagawa Hiroshige",
+  "date": "early 1830s",
+  "medium": "Color woodblock print; chu-tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25873",
+  "image_url": "https://www.artic.edu/iiif/2/36e4a2c2-e803-900b-7cf1-37452ce0201b/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chu-tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2368
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.689,
+  "contrast": 0.826,
+  "balance": 0.643,
+  "fill": 0.552,
+  "id": "artic-25873",
+  "size": [
+   843,
+   2368
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "3147079c586b2019"
+ },
+ {
+  "source": "artic",
   "source_id": "25986",
   "title": "Kingfisher and roses",
   "artist": "Utagawa Hiroshige",
@@ -10228,6 +11115,98 @@
   ],
   "flags": [],
   "phash": "4c31608507664c39"
+ },
+ {
+  "source": "artic",
+  "source_id": "26219",
+  "title": "A Golden Pheasant amid Snow-Covered Bamboo on a Steep Hillside",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1840",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/26219",
+  "image_url": "https://www.artic.edu/iiif/2/e6b42dd4-d61d-c589-1d47-3800ec22d0a9/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   38,
+   0,
+   804,
+   1187
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.894,
+  "contrast": 0.824,
+  "balance": 0.973,
+  "fill": 0.908,
+  "id": "artic-26219",
+  "size": [
+   843,
+   1187
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5841a40c2c3c11c1"
+ },
+ {
+  "source": "artic",
+  "source_id": "267785",
+  "title": "Tycho Brahe, Astronomer",
+  "artist": "Jacques de Gheyn, II",
+  "date": "c. 1595",
+  "medium": "Engraving on laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/267785",
+  "image_url": "https://www.artic.edu/iiif/2/161d6c57-7096-950b-92d6-56386ab9ae02/full/1686,/0/default.jpg",
+  "keywords": [
+   "print",
+   "print",
+   "engraving",
+   "paper",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   116,
+   0,
+   1573,
+   2259
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.946,
+  "contrast": 1.0,
+  "balance": 0.948,
+  "fill": 0.873,
+  "id": "artic-267785",
+  "size": [
+   1686,
+   2259
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "13794d043323356d"
  },
  {
   "source": "artic",
@@ -10364,6 +11343,51 @@
   ],
   "flags": [],
   "phash": "30716975797363c8"
+ },
+ {
+  "source": "artic",
+  "source_id": "268263",
+  "title": "Winter, from The Four Seasons",
+  "artist": "Matthäus Greuter",
+  "date": "c. 1589-1600",
+  "medium": "Engraving on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/268263",
+  "image_url": "https://www.artic.edu/iiif/2/d52ad069-01d8-47db-f9f7-2ef7492c6e45/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   89,
+   0,
+   1582,
+   2314
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.913,
+  "contrast": 1.0,
+  "balance": 0.815,
+  "fill": 0.897,
+  "id": "artic-268263",
+  "size": [
+   1686,
+   2314
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "200f0b0f0f2f23cd"
  },
  {
   "source": "artic",
@@ -10877,6 +11901,48 @@
   "themes": [],
   "flags": [],
   "phash": "d86527474b63738c"
+ },
+ {
+  "source": "artic",
+  "source_id": "28824",
+  "title": "The Vampire",
+  "artist": "Charles Meryon",
+  "date": "1853",
+  "medium": "Etching and drypoint in dark brown on greenish-ivory laid chine",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/28824",
+  "image_url": "https://www.artic.edu/iiif/2/5900370b-50b8-e5a0-2e34-b22be22a7fdd/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching and drypoint in dark brown on greenish-ivory laid chine.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   253,
+   105,
+   1391,
+   1869
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.957,
+  "contrast": 1.0,
+  "balance": 0.947,
+  "fill": 0.91,
+  "id": "artic-28824",
+  "size": [
+   1686,
+   2296
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "691717371b0f0ff0"
  },
  {
   "source": "artic",
@@ -11704,6 +12770,52 @@
  },
  {
   "source": "artic",
+  "source_id": "32578",
+  "title": "The Actor Iwai Hanshiro IV as a Boy Blowing on His Hands beside a Large Snowball, in the Play Nigiwai Genji Hana Saku Kado, Performed at the Kawarazaki Theater in the Eleventh Month, 1793",
+  "artist": "Katsukawa Shun'ei",
+  "date": "c. 1793",
+  "medium": "Color woodblock print; hosoban; left sheet of diptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/32578",
+  "image_url": "https://www.artic.edu/iiif/2/29622ff6-2a62-c6fb-fee3-e9feffaae232/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; hosoban; left sheet of diptych.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   4,
+   0,
+   840,
+   1776
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.872,
+  "contrast": 0.987,
+  "balance": 0.861,
+  "fill": 0.73,
+  "id": "artic-32578",
+  "size": [
+   843,
+   1776
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "31755f57576d3333"
+ },
+ {
+  "source": "artic",
   "source_id": "3394",
   "title": "\"- Can you see the comet?... just there, at the tip of my finger ... don't lose sight of my finger tip!,\" plate 5 from La Comète De 1857",
   "artist": "Honoré-Victorin Daumier",
@@ -11954,6 +13066,51 @@
   ],
   "flags": [],
   "phash": "700c4f5b0b4b5347"
+ },
+ {
+  "source": "artic",
+  "source_id": "3702",
+  "title": "The Woman with an Owl",
+  "artist": "Master MZ",
+  "date": "after 1512",
+  "medium": "Etching in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/3702",
+  "image_url": "https://www.artic.edu/iiif/2/da8d2e05-18a3-b9c2-a59e-499bf20ab514/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching in black on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2205
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.941,
+  "contrast": 1.0,
+  "balance": 0.961,
+  "fill": 0.844,
+  "id": "artic-3702",
+  "size": [
+   1686,
+   2205
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "0b9bd41f3a595f5b"
  },
  {
   "source": "artic",
@@ -12234,6 +13391,51 @@
  },
  {
   "source": "artic",
+  "source_id": "4016",
+  "title": "Ornament with Owl Mocked by Day Birds",
+  "artist": "Martin Schongauer",
+  "date": "c. 1474",
+  "medium": "Engraving on buff laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/4016",
+  "image_url": "https://www.artic.edu/iiif/2/10a5f87f-dd01-73f3-4085-dd06f718c989/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on buff laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   808,
+   1199
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.946,
+  "contrast": 1.0,
+  "balance": 0.902,
+  "fill": 0.918,
+  "id": "artic-4016",
+  "size": [
+   843,
+   1199
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "91db634d21dd0f2f"
+ },
+ {
+  "source": "artic",
   "source_id": "4066",
   "title": "Coat of Arms with Lion and Rooster",
   "artist": "Albrecht Dürer",
@@ -12457,6 +13659,51 @@
   "themes": [],
   "flags": [],
   "phash": "e3929a3d91935737"
+ },
+ {
+  "source": "artic",
+  "source_id": "42820",
+  "title": "Swallows",
+  "artist": "Félix Henri Bracquemond",
+  "date": "1882",
+  "medium": "Etching and drypoint on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/42820",
+  "image_url": "https://www.artic.edu/iiif/2/422eb360-9eed-0577-bb9f-5973fa1d5a08/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching and drypoint on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1683,
+   1963
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.906,
+  "contrast": 1.0,
+  "balance": 0.936,
+  "fill": 0.752,
+  "id": "artic-42820",
+  "size": [
+   1686,
+   1974
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "9939391d18110749"
  },
  {
   "source": "artic",
@@ -13185,6 +14432,49 @@
  },
  {
   "source": "artic",
+  "source_id": "46370",
+  "title": "Harvest",
+  "artist": "Léon Augustin Lhermitte",
+  "date": "1872",
+  "medium": "Etching, aquatint, and scraping on tan wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/46370",
+  "image_url": "https://www.artic.edu/iiif/2/d17950b4-a93e-c56f-99fa-f90e8605b08d/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching, aquatint, and scraping on tan wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   62,
+   0,
+   1525,
+   1608
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.815,
+  "contrast": 0.941,
+  "balance": 0.752,
+  "fill": 0.709,
+  "id": "artic-46370",
+  "size": [
+   1686,
+   1608
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "112d0b07271d1b31"
+ },
+ {
+  "source": "artic",
   "source_id": "4714",
   "title": "Ideal Pastoral Life",
   "artist": "Edward Calvert",
@@ -13228,6 +14518,144 @@
   ],
   "flags": [],
   "phash": "35074d276d757327"
+ },
+ {
+  "source": "artic",
+  "source_id": "47398",
+  "title": "Kohada Koheiji, from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "1831-32",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47398",
+  "image_url": "https://www.artic.edu/iiif/2/792d6c6e-1782-dc76-f75a-35e8d1a60357/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color woodblock print of a ghostly skeletal figure, pulling down a shear blue cloth, sticks its head out from the darkness. From the left, wisps of orange and black, escape.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   93,
+   0,
+   1606,
+   2345
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.791,
+  "contrast": 0.91,
+  "balance": 0.527,
+  "fill": 0.897,
+  "id": "artic-47398",
+  "size": [
+   1686,
+   2345
+  ],
+  "themes": [
+   "japanese-prints",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "8bc8786939190551"
+ },
+ {
+  "source": "artic",
+  "source_id": "47407",
+  "title": "The Mansion of the Plates (Sara yashiki), from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "1831-32",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47407",
+  "image_url": "https://www.artic.edu/iiif/2/0b59ff1e-d677-8eed-75ab-d5dad6fd1865/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color wood block print of a human ghost head with long black hair and blue/white plates for a spine, emerging out of a broken barrel shape",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   792,
+   1149
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.805,
+  "contrast": 0.972,
+  "balance": 0.508,
+  "fill": 0.879,
+  "id": "artic-47407",
+  "size": [
+   843,
+   1149
+  ],
+  "themes": [
+   "japanese-prints",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "891a791df1714969"
+ },
+ {
+  "source": "artic",
+  "source_id": "47417",
+  "title": "Memorial Anniversary (Shunen), from the series \"One Hundred Ghost Tales (Hyaku monogatari)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "1831-32",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47417",
+  "image_url": "https://www.artic.edu/iiif/2/9df55daa-afc7-9df3-1fbf-da7fb896771e/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2191
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.943,
+  "contrast": 1.0,
+  "balance": 0.971,
+  "fill": 0.838,
+  "id": "artic-47417",
+  "size": [
+   1686,
+   2191
+  ],
+  "themes": [
+   "japanese-prints",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "5c3c5c18382c36a1"
  },
  {
   "source": "artic",
@@ -13279,6 +14707,53 @@
   "themes": [],
   "flags": [],
   "phash": "c10138341a1ab139"
+ },
+ {
+  "source": "artic",
+  "source_id": "47526",
+  "title": "Small-horned owl, pine, and crescent moon",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "medium": "Color woodblock print; chutanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47526",
+  "image_url": "https://www.artic.edu/iiif/2/997dc4f5-3a37-5b64-3fa6-efce356ebe01/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chutanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2316
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.774,
+  "contrast": 0.981,
+  "balance": 0.707,
+  "fill": 0.564,
+  "id": "artic-47526",
+  "size": [
+   843,
+   2316
+  ],
+  "themes": [
+   "astronomy",
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "75395d3d2d656161"
  },
  {
   "source": "artic",
@@ -14190,6 +15665,49 @@
  },
  {
   "source": "artic",
+  "source_id": "54366",
+  "title": "London from Greenwich Observatory",
+  "artist": "George Baxter",
+  "date": "1845",
+  "medium": "Steel etching, aquatint, and stipple printed in purple, with block printing in colors, on wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/54366",
+  "image_url": "https://www.artic.edu/iiif/2/0a8d3257-cf65-c6f2-d2d8-c271326780e1/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of steel etching, aquatint, and stipple printed in purple, with block printing in colors, on wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   17,
+   1684,
+   2627
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.825,
+  "contrast": 0.801,
+  "balance": 0.692,
+  "fill": 0.988,
+  "id": "artic-54366",
+  "size": [
+   1686,
+   2641
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "681e2667260ecda1"
+ },
+ {
+  "source": "artic",
   "source_id": "55330",
   "title": "The Four Horsemen of the Apocalypse, from The Apocalypse",
   "artist": "Albrecht Dürer",
@@ -14329,6 +15847,54 @@
   ],
   "flags": [],
   "phash": "6965634b5b391fce"
+ },
+ {
+  "source": "artic",
+  "source_id": "56240",
+  "title": "The Sumida River in Winter (Fuyu, Sumidagawa), from the series \"Views of the Four Seasons in Famous Places (Meisho shiki no nagame)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "early 1840s",
+  "medium": "Woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/56240",
+  "image_url": "https://www.artic.edu/iiif/2/377f08a8-a185-97ed-0061-0e4b625d7d14/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "paper (fiber product)",
+   "Japanese (culture or style)",
+   "print",
+   "asian art",
+   "woodblock"
+  ],
+  "alt": "A work made of woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   84,
+   0,
+   1600,
+   2350
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.921,
+  "contrast": 1.0,
+  "balance": 0.838,
+  "fill": 0.899,
+  "id": "artic-56240",
+  "size": [
+   1686,
+   2350
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "79095d7f152d3cd8"
  },
  {
   "source": "artic",
@@ -14503,6 +16069,52 @@
   "themes": [],
   "flags": [],
   "phash": "60131f0b2b132350"
+ },
+ {
+  "source": "artic",
+  "source_id": "59064",
+  "title": "The Sumida River in Winter Snow (Fuyu Sumidagawa no yuki), from the series \"Famous Places in Edo in the Four Seasons (Shiki Koto meisho)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1834/35",
+  "medium": "Color woodblock print; chu-tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/59064",
+  "image_url": "https://www.artic.edu/iiif/2/93ce8998-5a79-cbd0-5221-40434bcb5985/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chu-tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   841,
+   2432
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.816,
+  "contrast": 1.0,
+  "balance": 0.851,
+  "fill": 0.536,
+  "id": "artic-59064",
+  "size": [
+   843,
+   2432
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "1d5153785947617d"
  },
  {
   "source": "artic",
@@ -15668,6 +17280,49 @@
  },
  {
   "source": "artic",
+  "source_id": "71923",
+  "title": "Entrance to Saint-Germain-l'Auxerrois, Paris",
+  "artist": "Edgar Chahine",
+  "date": "1902",
+  "medium": "Etching and aquatint in dark brown on cream Japanese paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/71923",
+  "image_url": "https://www.artic.edu/iiif/2/26131452-283f-ca5e-a3ff-ef4d4ae6c95f/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching and aquatint in dark brown on cream japanese paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   51,
+   1686,
+   2664
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.95,
+  "contrast": 0.973,
+  "balance": 0.902,
+  "fill": 0.967,
+  "id": "artic-71923",
+  "size": [
+   1686,
+   2703
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "65675b4b633b2b6c"
+ },
+ {
+  "source": "artic",
   "source_id": "72801",
   "title": "Icebound",
   "artist": "John Henry Twachtman",
@@ -16443,6 +18098,53 @@
  },
  {
   "source": "artic",
+  "source_id": "77322",
+  "title": "A Wild Duck Swimming by a Snow-covered Bank beneath Snow-laden Reeds",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "medium": "Color woodblock print; ōtanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/77322",
+  "image_url": "https://www.artic.edu/iiif/2/c62e23b0-42b5-9f82-e89a-52a0c6240ef2/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; ōtanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   3718
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.874,
+  "contrast": 1.0,
+  "balance": 0.877,
+  "fill": 0.703,
+  "id": "artic-77322",
+  "size": [
+   1686,
+   3718
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "31675f0d03530777"
+ },
+ {
+  "source": "artic",
   "source_id": "7733",
   "title": "Peasants Going to Work",
   "artist": "Jean François Millet",
@@ -16760,6 +18462,51 @@
   "themes": [],
   "flags": [],
   "phash": "4b5f1d1b7965016d"
+ },
+ {
+  "source": "artic",
+  "source_id": "80179",
+  "title": "Winter, from The Four Seasons",
+  "artist": "Jan Saenredam",
+  "date": "1601",
+  "medium": "Engraving on cream laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/80179",
+  "image_url": "https://www.artic.edu/iiif/2/d835e8f8-3f0a-2b73-6761-fdb78d0dea0b/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on cream laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   84,
+   0,
+   1594,
+   2340
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.915,
+  "contrast": 0.992,
+  "balance": 0.832,
+  "fill": 0.895,
+  "id": "artic-80179",
+  "size": [
+   1686,
+   2340
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "27439b999d1b3359"
  },
  {
   "source": "artic",
@@ -18185,6 +19932,63 @@
  },
  {
   "source": "artic",
+  "source_id": "884",
+  "title": "Tiger Resting",
+  "artist": "Pierre Andrieu",
+  "date": "c. 1845",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/884",
+  "image_url": "https://www.artic.edu/iiif/2/1bc44619-6b1d-5398-cf41-f4af38f6e17f/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "oil paint (paint)",
+   "oil painting",
+   "19th century",
+   "animals",
+   "rocks",
+   "french",
+   "oil on canvas",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "landscape",
+   "sky",
+   "european painting"
+  ],
+  "alt": "A boldly painted orange tiger lies on brown, rocky ground, his body nearly filling the canvas, blue water and gray sky in the background.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   1643,
+   853
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.855,
+  "contrast": 0.892,
+  "balance": 0.706,
+  "fill": 0.955,
+  "id": "artic-884",
+  "size": [
+   1686,
+   853
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "e8700ca1b0a67944"
+ },
+ {
+  "source": "artic",
   "source_id": "88576",
   "title": "Hour of the Sheep [2 pm] (hitsuji no koku), from the series “Sundial of Young Women\" (\"Musume hi-dokei\")",
   "artist": "Kitagawa Utamaro",
@@ -18477,6 +20281,52 @@
  },
  {
   "source": "artic",
+  "source_id": "89001",
+  "title": "Making a Giant Snowball",
+  "artist": "Suzuki Harunobu",
+  "date": "c. 1767",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/89001",
+  "image_url": "https://www.artic.edu/iiif/2/9f678f7d-5056-c5e1-0f9d-a7de9cc23e7a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2203
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.945,
+  "contrast": 1.0,
+  "balance": 0.973,
+  "fill": 0.843,
+  "id": "artic-89001",
+  "size": [
+   1686,
+   2203
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5149795dd5e54361"
+ },
+ {
+  "source": "artic",
   "source_id": "89033",
   "title": "Fidelity (Shin), from the series Five Cardinal Virtues",
   "artist": "Suzuki Harunobu",
@@ -18680,6 +20530,52 @@
  },
  {
   "source": "artic",
+  "source_id": "89740",
+  "title": "A Cauldron on a Moonlit Night (Tsukiyo no kama), from the series \"One Hundred Aspects of the Moon (Tsuki hyakushi)\"",
+  "artist": "Tsukioka Yoshitoshi",
+  "date": "1886",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/89740",
+  "image_url": "https://www.artic.edu/iiif/2/574c8d58-13af-81e0-a688-bb2dcf9deff4/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   1636,
+   2445
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 0.947,
+  "balance": 0.917,
+  "fill": 0.936,
+  "id": "artic-89740",
+  "size": [
+   1686,
+   2445
+  ],
+  "themes": [
+   "astronomy",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "157567634d4965e5"
+ },
+ {
+  "source": "artic",
   "source_id": "8980",
   "title": "Landscape with Two Poplars",
   "artist": "Vasily Kandinsky",
@@ -18728,6 +20624,49 @@
   ],
   "flags": [],
   "phash": "1434561ddbe22632"
+ },
+ {
+  "source": "artic",
+  "source_id": "89831",
+  "title": "The Ex-Minister and the Meteor",
+  "artist": "Charles Williams",
+  "date": "published April 13, 1804",
+  "medium": "Hand-colored etching on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/89831",
+  "image_url": "https://www.artic.edu/iiif/2/09f39e4f-bc2c-c0e0-b97c-884c7ef09697/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of hand-colored etching on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1653,
+   2177
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.891,
+  "contrast": 0.965,
+  "balance": 0.835,
+  "fill": 0.85,
+  "id": "artic-89831",
+  "size": [
+   1686,
+   2177
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "694935397961616b"
  },
  {
   "source": "artic",
@@ -18895,6 +20834,94 @@
   ],
   "flags": [],
   "phash": "02c1d13b4e0f5b5e"
+ },
+ {
+  "source": "artic",
+  "source_id": "93525",
+  "title": "The Virgin and Child on a Crescent Moon",
+  "artist": "Heinrich Aldegrever",
+  "date": "1553",
+  "medium": "Engraving in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/93525",
+  "image_url": "https://www.artic.edu/iiif/2/d8c63c8f-5748-e432-0400-5ac2c3e57fc9/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving in black on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   0,
+   1686,
+   2613
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.97,
+  "contrast": 1.0,
+  "balance": 0.902,
+  "fill": 0.999,
+  "id": "artic-93525",
+  "size": [
+   1686,
+   2615
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "848e270743238686"
+ },
+ {
+  "source": "artic",
+  "source_id": "93600",
+  "title": "Arrangement in Grey and Black: Portrait of the Artist's Mother, after Whistler",
+  "artist": "Thomas Robert Way",
+  "date": "1892",
+  "medium": "Lithograph in black on thin cream Asian paper laid down on heavy ivory plate paper (chine collé)",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/93600",
+  "image_url": "https://www.artic.edu/iiif/2/fed41bfa-222e-6b74-74c3-0ee55720b3e0/full/1686,/0/default.jpg",
+  "keywords": [
+   "lithograph",
+   "lithograph",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of lithograph in black on thin cream asian paper laid down on heavy ivory plate paper (chine collé).",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   138,
+   108,
+   1588,
+   1540
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.863,
+  "contrast": 1.0,
+  "balance": 0.906,
+  "fill": 0.637,
+  "id": "artic-93600",
+  "size": [
+   1686,
+   1572
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "7135312163070f4d"
  },
  {
   "source": "artic",
@@ -20877,6 +22904,52 @@
  },
  {
   "source": "cleveland",
+  "source_id": "103359",
+  "title": "Evening View of the Eight Famous Places near Kanazawa Under Full Moon in Musashi Province",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "One of a triptych of color woodblock prints",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.410.c",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.410.c/1921.410.c_print.jpg",
+  "keywords": [
+   "Print",
+   "One of a triptych of color woodblock prints",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Late in his career, Hiroshige explored the poetic theme of <em>setsugekka</em>, “snow, moon, and flowers,” in a set of three triptychs. This panoramic scene shows the autumn moon over Kanazawa, near Tokyo. Hiroshige’s contemporaries would have recognized the coastline dotted with villages, fishing boats, and the distinctive double-arched bridge at the bottom right.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   96,
+   0,
+   2290,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.782,
+  "contrast": 0.676,
+  "balance": 0.793,
+  "fill": 0.912,
+  "id": "cleveland-103359",
+  "size": [
+   2419,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "sea",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "ad91312909e1230d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "103360",
   "title": "The Monkey Bridge",
   "artist": "Katsushika Taito II",
@@ -21092,6 +23165,48 @@
    "violence"
   ],
   "phash": "99e38d1b59dd4971"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "103786",
+  "title": "Street in Cairo",
+  "artist": "Marius Alexander Jacques Bauer",
+  "date": "1882–1921",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.80",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.80/1921.80_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Netherlands"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   62,
+   70,
+   2552,
+   3343
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.952,
+  "contrast": 1.0,
+  "balance": 0.994,
+  "fill": 0.848,
+  "id": "cleveland-103786",
+  "size": [
+   2635,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4c7d351d13414969"
  },
  {
   "source": "cleveland",
@@ -21608,6 +23723,94 @@
   ],
   "flags": [],
   "phash": "6465254c4c4b4de9"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "104279",
+  "title": "Parisian Service (Haviland service): Snow (no. 6)",
+  "artist": "Félix Bracquemond",
+  "date": "1875",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1922.412.6",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1922.412.6/1922.412.6_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   491,
+   0,
+   3373,
+   3249
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.724,
+  "contrast": 0.715,
+  "balance": 0.733,
+  "fill": 0.727,
+  "id": "cleveland-104279",
+  "size": [
+   3400,
+   3249
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "e2181b31999b9644"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "104325",
+  "title": "Nocturne:  Palaces",
+  "artist": "James McNeill Whistler",
+  "date": "1879–80",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1922.461",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1922.461/1922.461_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   63,
+   0,
+   2257,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.838,
+  "contrast": 0.96,
+  "balance": 0.565,
+  "fill": 0.949,
+  "id": "cleveland-104325",
+  "size": [
+   2316,
+   3400
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "417d0d2d290d0d0d"
  },
  {
   "source": "cleveland",
@@ -22516,6 +24719,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "106382",
+  "title": "Charity (from the Tarocchi, series B: Cosmic Principles & Virtues, #38)",
+  "artist": "Master of the E-Series Tarocchi",
+  "date": "before 1467",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.432.38",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.432.38/1924.432.38_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Italy, Ferrara, 15th century"
+  ],
+  "alt": "This engraving is part of the group marked with the letter “B,” and named<em> Cosmic Principles and the Virtues</em>, which comprises the three Universal principles (Light, Time, and Space) alongside the four cardinal virtues (Prudence, Temperance, Fortitude, and Justice) and the three theological ones (Faith, Hope, and Charity). The latter are a Christian concept originating from a passage in the first Book of Corinthians (1 Corinthians 13:13). <br><br>Here personified as a full-length female figure, <em>Charita </em>(Charity) simultaneously personifies the love of God (<em>caritas Dei </em>or <em>amor Dei</em>)—by parting her cloak with her left hand in order to reveal her flaming heart—and the love of one’s neighbor (<em>caritas proximi</em>)—by shaking coins from an open purse with her right hand. Charity looks downcast at her lower left and toward her symbol, a pelican. This bird was thought to open its breast with its beak to feed its young with its own blood.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   149,
+   0,
+   2343,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.895,
+  "contrast": 0.85,
+  "balance": 0.959,
+  "fill": 0.89,
+  "id": "cleveland-106382",
+  "size": [
+   2504,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "6b2f2f0747133341"
+ },
+ {
+  "source": "cleveland",
   "source_id": "106386",
   "title": "Luna (from the Tarocchi, series A:  Firmaments of the Universe, #41)",
   "artist": "Master of the E-Series Tarocchi",
@@ -22823,6 +25068,50 @@
   "themes": [],
   "flags": [],
   "phash": "8d0d0d1333290dcf"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "106527",
+  "title": "Design for a Chalice (recto)",
+  "artist": "Luzio Romano",
+  "date": "mid-1500s",
+  "medium": "Black chalk, pen and brown ink, and brown wash, over black chalk, on laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.587.a",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.587.a/1924.587.a_print.jpg",
+  "keywords": [
+   "Drawing",
+   "Black chalk, pen and brown ink, and brown wash, over black chalk, on laid paper",
+   "Drawings",
+   "Italy"
+  ],
+  "alt": "An assistant to influential Renaissance designer Perino del Vaga (1501–1547), Luzio Romano is known primarily through the drawings he made for liturgical objects (objects used for public worship), such as this chalice, likely a goldsmith’s design. The foot is decorated with seraphim—the highest order of angels—and nude children below figures of women and pelicans on the base of the bowl, which together allude to the theological virtue of charity. A pelican piercing its breast to feed its young with its blood is also a symbol of Christ’s sacrifice on the cross, fitting for a vessel meant to hold the eucharistic wine.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   43,
+   2133,
+   3349
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.817,
+  "contrast": 0.604,
+  "balance": 0.946,
+  "fill": 0.972,
+  "id": "cleveland-106527",
+  "size": [
+   2133,
+   3400
+  ],
+  "themes": [],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "27374d4d4d0f0709"
  },
  {
   "source": "cleveland",
@@ -23168,6 +25457,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "106796",
+  "title": "Virgin on a Crescent with a Starry Crown",
+  "artist": "Albrecht Dürer",
+  "date": "1500s",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.819",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.819/1924.819_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "Albrecht Dürer’s many small engravings of the Virgin Mary were extremely popular with a rising middle-class public in search of small devotional works for personal use. Thus, his small compositions depicting the Virgin were frequently copied. Although a mirror image, this print is otherwise a very accurate copy of Dürer’s <em>Virgin with a Starry Crown</em>. A reversed copy means that the copyist attached one of Dürer’s original engravings to a plate and then engraved over the lines, destroying the print in the process.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   11,
+   0,
+   2205,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.958,
+  "contrast": 1.0,
+  "balance": 0.876,
+  "fill": 0.983,
+  "id": "cleveland-106796",
+  "size": [
+   2232,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4e0e0b1f1d191b5e"
+ },
+ {
+  "source": "cleveland",
   "source_id": "106798",
   "title": "Goat and Donkeys",
   "artist": "Johann Heinrich Roos",
@@ -23293,6 +25624,48 @@
   ],
   "flags": [],
   "phash": "606a785ddadbc9d6"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "106840",
+  "title": "James McNeill Whistler",
+  "artist": "Henri Charles Guérard",
+  "date": "1888",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.85",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.85/1924.85_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   164,
+   6,
+   2348,
+   3391
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.814,
+  "contrast": 1.0,
+  "balance": 0.514,
+  "fill": 0.868,
+  "id": "cleveland-106840",
+  "size": [
+   2517,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "072b653313471131"
  },
  {
   "source": "cleveland",
@@ -23437,6 +25810,48 @@
   ],
   "flags": [],
   "phash": "2755032731535a9c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "107024",
+  "title": "The Mother of the Gracchi",
+  "artist": "Honoré Daumier",
+  "date": "1842",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1925.1021",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1925.1021/1925.1021_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "This print was published in <em>Le Charivari </em>(December 23, 1842) as plate 46 from the series <em>Ancient History</em>.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   180,
+   8,
+   2349,
+   3370
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.923,
+  "contrast": 1.0,
+  "balance": 0.825,
+  "fill": 0.92,
+  "id": "cleveland-107024",
+  "size": [
+   2560,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "8d515759115933cc"
  },
  {
   "source": "cleveland",
@@ -24822,6 +27237,51 @@
   ],
   "flags": [],
   "phash": "4945717169591931"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "108405",
+  "title": "And the Devil That Deceived Them was Cast into the Lake of Fire and Brimstone, Where the Beast and the False Prophet Are",
+  "artist": "Odilon Redon",
+  "date": "1899",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1926.140.10",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1926.140.10/1926.140.10_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France, late 19th Century"
+  ],
+  "alt": "The last of Odilon Redon’s 11 lithographic portfolios, this series relates to the Book of Revelation from the Christian Bible. The subject had been explored throughout art history, allowing the artist to align himself with past masters, such as Albrecht Dürer. Although Redon often vaguely referenced texts, these prints directly illustrate 12 individual passages, including one about a woman clothed with the sun and another focused on a great star falling from heaven. By the time he created this portfolio, Redon’s reputation was well established. The project was published by art dealer Ambroise Vollard, who began to sell and promote Redon’s work about a year earlier, building a market for his prints in Paris and abroad.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   37,
+   46,
+   2802,
+   3394
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.908,
+  "fill": 0.781,
+  "id": "cleveland-108405",
+  "size": [
+   2839,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "470d195b6971410f"
  },
  {
   "source": "cleveland",
@@ -28164,6 +30624,52 @@
  },
  {
   "source": "cleveland",
+  "source_id": "114740",
+  "title": "The Sea Monster",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1501",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1934.340",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1934.340/1934.340_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany, late 15th-early 16th Century"
+  ],
+  "alt": "The precise narrative of Dürer’s Sea Monster remains a source of debate among scholars because locating the origin of this imagery in either classical or German mythology has been difficult. The engraving depicts a woman’s abduction by a horned mythical hybrid creature that has the torso of a man and the tail of a fish. Set before a detailed coastal landscape featuring Nuremberg castle, the woman’s companions across the river flail their arms in distress over her kidnapping. While it is clear that Dürer aimed to showcase his achievements in portraying a reclining female nude, her somewhat blasé appearance and lack of struggle add to the peculiarity of this image.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2608,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.904,
+  "contrast": 1.0,
+  "balance": 0.839,
+  "fill": 0.841,
+  "id": "cleveland-114740",
+  "size": [
+   2608,
+   3400
+  ],
+  "themes": [
+   "sea"
+  ],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "707072450b636748"
+ },
+ {
+  "source": "cleveland",
   "source_id": "114919",
   "title": "A Pier in England",
   "artist": "Félix Hilaire Buhot",
@@ -29373,6 +31879,50 @@
   ],
   "flags": [],
   "phash": "1319136d61710d49"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118414",
+  "title": "Starry Night, Alassio",
+  "artist": "John Copley",
+  "date": "1928",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.450",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.450/1939.450_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "England, 20th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   148,
+   48,
+   2311,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.816,
+  "contrast": 1.0,
+  "balance": 0.512,
+  "fill": 0.876,
+  "id": "cleveland-118414",
+  "size": [
+   2518,
+   3400
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "49694d5149094d67"
  },
  {
   "source": "cleveland",
@@ -32030,6 +34580,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "121506",
+  "title": "Family Party Playing at Fox and Geese",
+  "artist": "Winslow Homer",
+  "date": "1857",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1351.a",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1351.a/1942.1351.a_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   119,
+   3400,
+   1921
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 0.985,
+  "balance": 0.946,
+  "fill": 0.885,
+  "id": "cleveland-121506",
+  "size": [
+   3400,
+   2036
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "23a5a45455554c84"
+ },
+ {
+  "source": "cleveland",
   "source_id": "121524",
   "title": "Sleighing in Haymarket Square, Boston",
   "artist": "Winslow Homer",
@@ -34681,6 +37273,90 @@
  },
  {
   "source": "cleveland",
+  "source_id": "124437",
+  "title": "French Landscape",
+  "artist": "John Henry Twachtman",
+  "date": "ca. 1884–89",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1945.392",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1945.392/1945.392_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "America"
+  ],
+  "alt": "The extremely free handling of this composition, reminiscent of prints by Pissarro or Corot (both also\r\nin this exhibition), suggests that Twachtman made the etching from nature.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   23,
+   0,
+   2217,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.985,
+  "contrast": 1.0,
+  "balance": 0.976,
+  "fill": 0.973,
+  "id": "cleveland-124437",
+  "size": [
+   2255,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "61111109074d1d1f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "124440",
+  "title": "Old Mill, Branchville, Connecticut",
+  "artist": "John Henry Twachtman",
+  "date": "c. 1888–89",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1945.395",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1945.395/1945.395_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   94,
+   0,
+   2274,
+   3379
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 1.0,
+  "balance": 0.82,
+  "fill": 0.932,
+  "id": "cleveland-124440",
+  "size": [
+   2359,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "13674707171f5354"
+ },
+ {
+  "source": "cleveland",
   "source_id": "124714",
   "title": "It seems to me that I notice a little dog there that is not muzzled!...",
   "artist": "Honoré Daumier",
@@ -35154,6 +37830,50 @@
   "themes": [],
   "flags": [],
   "phash": "c7ce8e0fcdac065f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "125540",
+  "title": "Snowball Fight:  Quai aux Fleurs",
+  "artist": "Auguste Louis Lepère",
+  "date": "1890",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1947.471",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1947.471/1947.471_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   136,
+   3400,
+   1938
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.911,
+  "contrast": 1.0,
+  "balance": 0.838,
+  "fill": 0.866,
+  "id": "cleveland-125540",
+  "size": [
+   3400,
+   2080
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "712461cb25250717"
  },
  {
   "source": "cleveland",
@@ -37601,6 +40321,137 @@
  },
  {
   "source": "cleveland",
+  "source_id": "131992",
+  "title": "St. Christopher",
+  "artist": "Alart du Hameel",
+  "date": "1478–1506",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1954.567",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.567/1954.567_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Netherlands, 15th century"
+  ],
+  "alt": "Alart Du Hameel was a registered stonemason at Saint John’s Cathedral in s’Hertogenbosch in the southern Netherlands. For this intricately detailed engraving, he was likely inspired by a work by Hieronymus Bosch, who lived in the same city. The bold outlines, fine hatching, and nonnaturalistic water motifs suggest training in both goldsmithing and decorative stonework. The scene teems with merfolk, demons, and fantastical creatures that evoke Bosch’s paintings of hellscapes. At its center, Saint Christopher carries the Christ child across a river, following a hermit’s advice (seen at left) to serve the world’s most powerful king.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   153,
+   3400,
+   1955
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 1.0,
+  "balance": 0.812,
+  "fill": 0.863,
+  "id": "cleveland-131992",
+  "size": [
+   3400,
+   2089
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "b3e545454571333f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "131996",
+  "title": "Backyards in Winter (Castoff Christmas Tree)",
+  "artist": "Charles Burchfield",
+  "date": "January 1917",
+  "medium": "watercolor, gouache, blue and orange crayons, and black wash on wove paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1954.571",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.571/1954.571_print.jpg",
+  "keywords": [
+   "Drawing",
+   "watercolor, gouache, blue and orange crayons, and black wash on wove paper",
+   "Drawings",
+   "America"
+  ],
+  "alt": "In this drawing, the gray and brown tones of a row of houses are interrupted by the bright green and yellow of a discarded Christmas tree. The work was created in the same year as <em>Church Bells Ringing</em>, where a Christmas tree visible through a window was meant to contrast the work’s foreboding mood. This earlier image similarly suggests Burchfield’s passion for his favorite holiday, which he saw as a symbol of goodness.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2707
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.838,
+  "contrast": 1.0,
+  "balance": 0.794,
+  "fill": 0.666,
+  "id": "cleveland-131996",
+  "size": [
+   3400,
+   2707
+  ],
+  "themes": [
+   "architecture",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3d7dffdde4db6492"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "132089",
+  "title": "And Now They Never Meet in Grove or Green",
+  "artist": "Arthur Rackham",
+  "date": "1908",
+  "medium": "pen and black ink and watercolor with scraping and minute touches of white gouache on artist's illustration board",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1954.651",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1954.651/1954.651_print.jpg",
+  "keywords": [
+   "Drawing",
+   "pen and black ink and watercolor with scraping and minute touches of white gouache on artist's illustration board",
+   "Drawings",
+   "England, 20th century"
+  ],
+  "alt": "This drawing is one of 40 made by Arthur Rackham to illustrate William Shakespeare's comedy <em>A Midsummer Night's Dream</em>. It depicts the confrontation between Oberon and Titania, king and queen of the fairies, that takes place in the woods outside of Athens in act 2, scene 1. The artist painted a stormy sky looming over the magical couple to echo the story's mood. Rackham worked during a golden age of book illustration in England, around the turn of the 20th century, and the images he produced for literary works influenced future productions of Shakespeare's work.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   96,
+   0,
+   2290,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.758,
+  "contrast": 0.785,
+  "balance": 0.566,
+  "fill": 0.914,
+  "id": "cleveland-132089",
+  "size": [
+   2400,
+   3400
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "645e1f4f67776727"
+ },
+ {
+  "source": "cleveland",
   "source_id": "132098",
   "title": "Virgin and Child in the Grotto (Adoration of the Magi)",
   "artist": "Premier Engraver",
@@ -38735,6 +41586,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "133656",
+  "title": "You Will Not Escape, Plate 72",
+  "artist": "Francisco de Goya",
+  "date": "1799",
+  "medium": "etching and aquatint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1956.275",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1956.275/1956.275_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and aquatint",
+   "Prints",
+   "Spain"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   142,
+   0,
+   2336,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.836,
+  "contrast": 0.835,
+  "balance": 0.778,
+  "fill": 0.897,
+  "id": "cleveland-133656",
+  "size": [
+   2453,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "e8263f361717cae0"
+ },
+ {
+  "source": "cleveland",
   "source_id": "133662",
   "title": "Tiger in the Jungle",
   "artist": "Paul Elie Ranson",
@@ -39079,6 +41972,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "135072",
+  "title": "The Virgin with Hairband on a Crescent Moon",
+  "artist": "Albrecht Dürer",
+  "date": "1508",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1958.116",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1958.116/1958.116_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany, late 15th-early 16th century"
+  ],
+  "alt": "Dürer made four engravings of the Virgin and Child standing on a crescent moon. These devotional images link the Madonna with the pregnant woman of the apocalypse from chapter 12 of the Book of Revelation. The verse says that \"a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars . . . \" appeared in heaven, delivering a son to conquer Satan—a prefiguration of Christ. In direct contrast with the crowned <em>Virgin</em> (1934.334), whose double aureole shines extravagantly around her figure, Dürer conceived the <em>Madonna</em> (1958.116) with simplicity and humility. In each he presents the dual roles of the Virgin as the Queen of Heaven and as the humble mother of Jesus.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   57,
+   0,
+   2251,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.976,
+  "contrast": 1.0,
+  "balance": 0.964,
+  "fill": 0.956,
+  "id": "cleveland-135072",
+  "size": [
+   2294,
+   3400
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "169607273337268d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "135073",
   "title": "The Peasants at Market",
   "artist": "Albrecht Dürer",
@@ -39419,6 +42356,51 @@
   "themes": [],
   "flags": [],
   "phash": "7042030943641d0b"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "136173",
+  "title": "The Virgin on a Crescent",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1510–11",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1959.99.1",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1959.99.1/1959.99.1_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany, early 16th Century"
+  ],
+  "alt": "The frontispiece of the series is a modification of the devotional imagery Dürer used in his depictions of the Virgin and Child standing in a crescent moon. Here, he also incorporated the themes of the nursing Madonna and the Madonna of Humility, often shown seated. In doing so, Dürer fused the Virgin’s regal, motherly, and humble natures into one striking image.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2891,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.876,
+  "contrast": 1.0,
+  "balance": 0.829,
+  "fill": 0.759,
+  "id": "cleveland-136173",
+  "size": [
+   2891,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "6d060b5d1d391307"
  },
  {
   "source": "cleveland",
@@ -40787,6 +43769,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "139690",
+  "title": "The Abduction on a Unicorn",
+  "artist": "Albrecht Dürer",
+  "date": "1516",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1963.469",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1963.469/1963.469_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "The volatile mood of this etching starkly contrasts with the abduction scene in Dürer’s Sea Monster. Here, a woman struggles against her male captor as he carries her away on a menacing unicorn with a jagged horn and cloven hoofs. Although unicorns were generally associated with purity, medieval texts also identified the mythical creature as a symbol of evil or death. As with Dürer’s other puzzling scenes of women, scholars have attempted to identify these figures in relationship to classical mythology, in this instance Pluto and Proserpina. This characterization remains vague however; the ominous cloudy sky and savage nature of the event suggests far more sinister circumstances.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   95,
+   0,
+   2289,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.889,
+  "contrast": 1.0,
+  "balance": 0.707,
+  "fill": 0.924,
+  "id": "cleveland-139690",
+  "size": [
+   2375,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "3939176f5b551311"
+ },
+ {
+  "source": "cleveland",
   "source_id": "139693",
   "title": "River Landscape with Rocks at Left and Right",
   "artist": "Augustin Hirschvogel",
@@ -41521,6 +44547,48 @@
   "themes": [],
   "flags": [],
   "phash": "0865666735736d95"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "142017",
+  "title": "The Shepherds of Virgil",
+  "artist": "Honoré Daumier",
+  "date": "1842",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1965.546",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1965.546/1965.546_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "This print was published in <em>Le Charivari </em>(December 31, 1842) as plate 48 from the series <em>Ancient History</em>.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   196,
+   12,
+   2367,
+   3377
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.86,
+  "contrast": 0.933,
+  "balance": 0.719,
+  "fill": 0.906,
+  "id": "cleveland-142017",
+  "size": [
+   2561,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "5e5c323a1b1d7d8c"
  },
  {
   "source": "cleveland",
@@ -45901,6 +48969,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "155109",
+  "title": "The Four Seasons:  Winter",
+  "artist": "Wenceslaus Hollar",
+  "date": "1641",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1989.96.3",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1989.96.3/1989.96.3_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Bohemia"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   135,
+   0,
+   2329,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.875,
+  "fill": 0.891,
+  "id": "cleveland-155109",
+  "size": [
+   2461,
+   3400
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "9297b79c9da195b1"
+ },
+ {
+  "source": "cleveland",
   "source_id": "155854",
   "title": "Eve",
   "artist": "Paul Gauguin",
@@ -46738,6 +49850,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "160085",
+  "title": "A Bad Night, Plate 36",
+  "artist": "Francisco de Goya",
+  "date": "1799",
+  "medium": "etching and aquatint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1997.54",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1997.54/1997.54_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and aquatint",
+   "Prints",
+   "Spain"
+  ],
+  "alt": "<em>A Bad Night</em> is from <em>Los Caprichos</em> (Caprices), a set of 80 prints that satirize the vices and follies of contemporary Spanish society. Goya explored the themes of superstition and sensuality, greed and violence, and immorality and deceit practiced by men and women who appear alternately as aggressors and victims. He parodied ignorance and stupidity as well as the corruption of the church and government. Goya exploited aquatint to create a dramatic contrast of light and shade through the biting and burnishing of richly textured or velvet-smooth aquatint grains. He thus expressed the opposing forces of enlightenment and ignorance, reason and the irrational world, and suggested an atmosphere of violence and doom, best illustrated in the trial proofs like this one, printed before the first edition.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   14,
+   0,
+   2602,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.941,
+  "contrast": 1.0,
+  "balance": 0.955,
+  "fill": 0.848,
+  "id": "cleveland-160085",
+  "size": [
+   2602,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4003133b37370b60"
+ },
+ {
+  "source": "cleveland",
   "source_id": "160156",
   "title": "Attacking the Camp at Gatan Ola: from Battle Scenes of the Quelling of Rebellions in the Western Region, with Imperial Poems",
   "artist": "Giuseppe Castiglione",
@@ -47258,6 +50412,90 @@
   "themes": [],
   "flags": [],
   "phash": "e268647671423039"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "161793",
+  "title": "Fanciful Costumes: Costume of the Astrologer",
+  "artist": "Nicolas de Larmessin II",
+  "date": "c. 1690",
+  "medium": "etching and engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2001.13",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2001.13/2001.13_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and engraving",
+   "Prints",
+   "France"
+  ],
+  "alt": "These two prints are from a series of about 70 fanciful portrayals of various trades and skills. The astrologer is decorated with the twelve astrological signs arranged in order, while the helmet of the fireworks maker appears to spray its own tuft of pyrotechnics into the sky. The astrologer also stands before a building labeled as an observatory,  a telescope on its roof, and the costume of the fireworks maker resembles protective armor.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   70,
+   0,
+   2264,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.979,
+  "contrast": 1.0,
+  "balance": 0.983,
+  "fill": 0.946,
+  "id": "cleveland-161793",
+  "size": [
+   2319,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "89c9861494c45429"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "161814",
+  "title": "Fanciful Costumes: Costume of the Fireworks Maker",
+  "artist": "Nicolas de Larmessin II",
+  "date": "c. 1690",
+  "medium": "etching and engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2001.14",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2001.14/2001.14_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and engraving",
+   "Prints",
+   "France"
+  ],
+  "alt": "These two prints are from a series of about 70 fanciful portrayals of various trades and skills. The astrologer is decorated with the twelve astrological signs arranged in order, while the helmet of the fireworks maker appears to spray its own tuft of pyrotechnics into the sky. The astrologer also stands before a building labeled as an observatory,  a telescope on its roof, and the costume of the fireworks maker resembles protective armor.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   141,
+   196,
+   2196,
+   3381
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.95,
+  "contrast": 1.0,
+  "balance": 0.96,
+  "fill": 0.873,
+  "id": "cleveland-161814",
+  "size": [
+   2354,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "45cdcd9f474f4349"
  },
  {
   "source": "cleveland",
@@ -49286,6 +52524,52 @@
  },
  {
   "source": "cleveland",
+  "source_id": "290076",
+  "title": "Tokyo Views: Ducks",
+  "artist": "Tsuchiya Kōitsu",
+  "date": "1940",
+  "medium": "color woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2016.77",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2016.77/2016.77_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodcut",
+   "Prints",
+   "Japan"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   2240,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.939,
+  "contrast": 1.0,
+  "balance": 0.838,
+  "fill": 0.958,
+  "id": "cleveland-290076",
+  "size": [
+   2290,
+   3400
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "3149654d497d7d3d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "290135",
   "title": "Eight Scenes of Cherry Blossoms: Spring Rain (Sakura hachidai: Harusame)",
   "artist": "Yoshida Hiroshi",
@@ -49372,6 +52656,51 @@
   ],
   "flags": [],
   "phash": "3131333333355571"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "293239",
+  "title": "Dancing Fox",
+  "artist": "Ohara Koson",
+  "date": "1900–1910s",
+  "medium": "Color woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2016.546",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2016.546/2016.546_print.jpg",
+  "keywords": [
+   "Print",
+   "Color woodcut",
+   "Japanese Art",
+   "Japan, Meiji period (1868–1912) or Taishō period (1912–26)"
+  ],
+  "alt": "In this whimsical Japanese color woodcut, a fox holds a giant green leaf on its head and dances on its hind legs in the rain. A prolific printmaker, Ohara Koson created hundreds of <em>kachōga</em>, a genre encompassing images of nature. Translating characteristics of traditional Japanese painting into color woodcuts, Koson depicted flowers, insects, fish, birds, and mammals. Dancing Fox is one of a few in which he imagined a lighthearted scenario.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1773,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.941,
+  "contrast": 1.0,
+  "balance": 0.995,
+  "fill": 0.808,
+  "id": "cleveland-293239",
+  "size": [
+   1773,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "146d5d3771590f03"
  },
  {
   "source": "cleveland",
@@ -50689,6 +54018,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "536439",
+  "title": "The Devil of Money",
+  "artist": "Nicolas-François Chifflart",
+  "date": "1865",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2023.18.15",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2023.18.15/2023.18.15_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "François-Nicolas Chifflart was an important member of the etching revival in 19th-century France. This print, from his 1865 series <em>Improvisations on Copper</em>, reveals the freedom and experimentation that Chifflart found in this medium. He drew directly on prepared copper plates, sketching as he would on a sheet of paper, to create both anecdotal studies and imaginative finished compositions. Executed on an intimate scale, the prints encouraged close looking and private contemplation.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   22,
+   0,
+   2216,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.841,
+  "contrast": 0.805,
+  "balance": 0.744,
+  "fill": 0.987,
+  "id": "cleveland-536439",
+  "size": [
+   2222,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "ca9a2b0b9b3bc8a2"
+ },
+ {
+  "source": "cleveland",
   "source_id": "536589",
   "title": "The Carriages used on the Moon and which move by sails",
   "artist": "Filippo Morghen",
@@ -51175,6 +54548,48 @@
   ],
   "flags": [],
   "phash": "6169cc6c8e612bc8"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "677054",
+  "title": "Woman Sitting by a Pond",
+  "artist": "Camille Pissarro",
+  "date": "c. 1874",
+  "medium": "Pen lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2024.58",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2024.58/2024.58_print.jpg",
+  "keywords": [
+   "Print",
+   "Pen lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "Although best known for his paintings, Camille Pissarro was also an important and inventive printmaker. This work was created during a period in which he was experimenting extensively with transfer lithography. Rather than drawing directly on a stone, Pissarro produced a pen and ink study that was transferred to the printing surface, allowing the aesthetic of drawn lines and the texture of the paper to be preserved. Like many of his lithographs, Pissarro printed <em>Woman Sitting by a Pond</em> in only two impressions rather than a formal edition.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2696,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.861,
+  "contrast": 1.0,
+  "balance": 0.721,
+  "fill": 0.814,
+  "id": "cleveland-677054",
+  "size": [
+   2696,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c4b4b82cc467331f"
  },
  {
   "source": "cleveland",
@@ -53997,6 +57412,53 @@
  },
  {
   "source": "loc",
+  "source_id": "00552210",
+  "title": "Robinson's aeroplane map of Sydney",
+  "artist": "H.E.C. Robinson Pty. Ltd",
+  "date": "1909",
+  "medium": "1 map : col. ; 73 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/00552210/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8964:g8964s:ct000517/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "sydney (n.s.w.)",
+   "sydney",
+   "australia",
+   "maps",
+   "new south wales"
+  ],
+  "alt": "At head of title above neat line: Map of Sydney. Covers Sydney from Careening Cove to Redfern Park and from Glebe Island to Elzabeth Bay. Selected buildings shown pictorially. Shows pictorial views of important buildings, named roads and streets, wharves, parks and ferry routes.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   1620,
+   2419
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.896,
+  "contrast": 0.895,
+  "balance": 0.867,
+  "fill": 0.926,
+  "id": "loc-00552210",
+  "size": [
+   1686,
+   2419
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "49793153570d2c7c"
+ },
+ {
+  "source": "loc",
   "source_id": "00556408",
   "title": "Smith's new map of London",
   "artist": "C. Smith & Son",
@@ -55520,6 +58982,53 @@
  },
  {
   "source": "loc",
+  "source_id": "2006629794",
+  "title": "Plan of Canberra, the Federal Capital of the Commonwealth of Australia",
+  "artist": "Australia. Federal Capital Commission",
+  "date": "1927",
+  "medium": "1 map : col. ; 69 x 66 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006629794/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8964:g8964c:ct002010/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "australian capital territory",
+   "australia",
+   "maps",
+   "canberra",
+   "canberra (a.c.t.)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   17,
+   1686,
+   1749
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.668,
+  "contrast": 0.697,
+  "balance": 0.633,
+  "fill": 0.663,
+  "id": "loc-2006629794",
+  "size": [
+   1686,
+   1749
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2d27252d26866263"
+ },
+ {
+  "source": "loc",
   "source_id": "2006635011",
   "title": "Chinese Empire and Japan",
   "artist": "George Philip & Son",
@@ -56359,6 +59868,103 @@
  },
  {
   "source": "loc",
+  "source_id": "2012586602",
+  "title": "Nouveau Paris monumental : itinéraire pratique de l'étranger dans Paris",
+  "artist": "F. Dufour",
+  "date": "1878",
+  "medium": "1 map : color ; 43 x 65 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012586602/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003570/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "Tourist maps",
+   "paris",
+   "maps",
+   "aerial views",
+   "buildings, structures, etc",
+   "france",
+   "paris (france)"
+  ],
+  "alt": "Selected buildings shown pictorially. Bird's eye view. LC copy mounted on cloth.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1666,
+   1239
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.858,
+  "contrast": 1.0,
+  "balance": 0.815,
+  "fill": 0.713,
+  "id": "loc-2012586602",
+  "size": [
+   1686,
+   1239
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0f4d4c4f466c6919"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012586603",
+  "title": "Paris et ses environs : 1878",
+  "artist": "Ed. Dumas-Vorzet",
+  "date": "1878",
+  "medium": "1 map : hand colored ; 69 x 96 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012586603/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003569/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "paris metropolitan area (france)",
+   "maps",
+   "paris (france)",
+   "paris",
+   "street-railroads",
+   "france"
+  ],
+  "alt": "Includes insets \"Environs de Paris\" and \"Plan des tramways\". \"Imp. Becquet Paris.\" LC copy sectioned into 18 pieces and mounted on linen to fold to 25 x 17 cm.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1221
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.87,
+  "contrast": 1.0,
+  "balance": 0.835,
+  "fill": 0.732,
+  "id": "loc-2012586603",
+  "size": [
+   1686,
+   1221
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "434d65cde7578dc6"
+ },
+ {
+  "source": "loc",
   "source_id": "2012586604",
   "title": "Plan routier de la ville de Paris et des ses faubourgs, divisé en 12 arrondts. ou mairies et 48 quartiers, sur lequel sont indiqués tous les changemens et projets d'embellissemt. etc. on y remarque de plus tous les principaux hotels et edifices",
   "artist": "Collin, E., engraver",
@@ -56402,6 +60008,55 @@
   ],
   "flags": [],
   "phash": "2e2626070f050505"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012590168",
+  "title": "Planisphere celeste septentrional ; Planisphere celeste meridional",
+  "artist": "Philippe de La Hire",
+  "date": "1705",
+  "medium": "2 charts ; 2 hemispheres each 44 cm. in diameter, on sheet 52 x 96 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012590168/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003614/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Celestial charts",
+   "universe",
+   "astronomy",
+   "early works to 1800",
+   "celestial charts",
+   "constellations",
+   "charts, diagrams, etc"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   18,
+   0,
+   1675,
+   878
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.896,
+  "contrast": 0.855,
+  "balance": 0.864,
+  "fill": 0.983,
+  "id": "loc-2012590168",
+  "size": [
+   1686,
+   883
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "31652e63a3838467"
  },
  {
   "source": "loc",
@@ -57836,6 +61491,50 @@
  },
  {
   "source": "loc",
+  "source_id": "2024586203",
+  "title": "Cloth map of Switzerland",
+  "artist": "R. Leuzinger",
+  "date": "1880",
+  "medium": "1 map : cloth, color ; 41 x 42 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2024586203/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6041:g6041a:ct007581/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "switzerland"
+  ],
+  "alt": "In upper right corner: RF. In upper left corner: 2457. Includes non-Greenwich coordinates. Decorative border includes depictions of edelweisses, the national flower of Switzerland.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1692
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.866,
+  "contrast": 1.0,
+  "balance": 0.905,
+  "fill": 0.647,
+  "id": "loc-2024586203",
+  "size": [
+   1686,
+   1692
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "49d4c4c4d4d4c481"
+ },
+ {
+  "source": "loc",
   "source_id": "2024586304",
   "title": "Map of the Islamic world",
   "artist": "Unknown mapmaker",
@@ -57979,6 +61678,55 @@
   ],
   "flags": [],
   "phash": "d4c5644565e5a4f4"
+ },
+ {
+  "source": "loc",
+  "source_id": "73693417",
+  "title": "Bird's eye view of the city of Paris, Bourbon County, Kentucky 1870",
+  "artist": "A. Ruger",
+  "date": "1870",
+  "medium": "col. map 45 x 61 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/73693417/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd395:g3954:g3954p:pm002390/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "maps",
+   "paris",
+   "paris (ky.)",
+   "aerial views",
+   "kentucky",
+   "united states"
+  ],
+  "alt": "\"Looking south east.\" Indexed for points of interest. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 239",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   38,
+   13,
+   1676,
+   1384
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.828,
+  "contrast": 1.0,
+  "balance": 0.793,
+  "fill": 0.633,
+  "id": "loc-73693417",
+  "size": [
+   1686,
+   1384
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "256551414555238f"
  },
  {
   "source": "loc",
@@ -60978,6 +64726,56 @@
   ],
   "flags": [],
   "phash": "692131e868696be8"
+ },
+ {
+  "source": "loc",
+  "source_id": "99447003",
+  "title": "Bird's eye view of junction of the Ohio & Mississippi Rivers, showing Cairo and part of the southern states",
+  "artist": "John Bachmann",
+  "date": "1861",
+  "medium": "1 map col. 40 x 49 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99447003/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd404:g4041:g4041a:cw0001500/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "civil war",
+   "history",
+   "maps",
+   "aerial views",
+   "united states",
+   "middle west"
+  ],
+  "alt": "Description derived from published bibliography. Scale not given. Library of Congress. Civil War maps (2nd ed.), 1.5",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1316
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.854,
+  "contrast": 1.0,
+  "balance": 0.835,
+  "fill": 0.679,
+  "id": "loc-99447003",
+  "size": [
+   1686,
+   1316
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "6967515171418fcc"
  },
  {
   "source": "loc",
