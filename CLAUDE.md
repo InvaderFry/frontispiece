@@ -11,8 +11,8 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - **Phase 1 is built** and in device testing; notes and the owner's checklist are in
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
-  Cloudflare clock in `worker/` (owner must deploy it and set the token), art pool 72 → 226,
-  history for all 366 days (`import-history` workflow). Notes in `docs/PHASE2.md`.
+  Cloudflare clock in `worker/` (deployed Dec 19; owner still adds the `GITHUB_TOKEN` secret), art pool 72 → 226,
+  history for all 366 days (`import-history` workflow). Preset is Standard (42) from Dec 27. Notes in `docs/PHASE2.md`.
 
 ## Layout today
 

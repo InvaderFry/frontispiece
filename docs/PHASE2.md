@@ -18,28 +18,31 @@ last publish is more than 9 days old.
 
 Tests: `node --test worker/index.test.mjs`.
 
-### Setup (owner)
+### Setup
 
-1. On GitHub: Settings → Developer settings → Fine-grained tokens → new token, repository
-   access **InvaderFry/frontispiece only**, permission **Actions: Read and write**. Note the
-   expiry date and renew it before then.
-2. From `worker/`, deploy and store the token:
+*Deployed Dec 19* to the owner's Cloudflare account as `frontispiece-clock`, with both cron
+triggers: <https://frontispiece-clock.zachary-derrick.workers.dev/> shows the live pack.
+Redeploy after editing `worker/index.js` with `npx wrangler deploy` from `worker/`.
 
-   ```bash
-   npx wrangler deploy
-   ```
+Still to do (owner), the GitHub token, which is stored on the Worker, not in the repo:
 
-   ```bash
-   npx wrangler secret put GITHUB_TOKEN
-   ```
-
-3. Check: open the Worker's URL (shown by `deploy`), or trigger a cron from the Cloudflare
-   dashboard (Workers → frontispiece-clock → Settings → Triggers) and watch the Actions tab.
+1. GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens →
+   Generate new token. Repository access: **Only select repositories →
+   InvaderFry/frontispiece**. Permissions: **Actions: Read and write**. Note the expiry
+   date and renew it before then.
+2. Cloudflare dashboard → Workers & Pages → **frontispiece-clock** → Settings → Variables
+   and Secrets → Add. Type **Secret**, name `GITHUB_TOKEN`, value: the token. Deploy.
+3. Check: Settings → Trigger Events lists the two crons; after the next Thursday 5:37 pm
+   Central, the Actions tab shows a `draft-pack` run started by `workflow_dispatch`.
 
 Until the token is set, a cron firing fails in the Worker's log and the GitHub schedules
 carry on as before.
 
 ## Content added
+
+Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
+Light. At 21 art cards a week the unseen art lasts about 10 packs (into late February);
+quotes (43) and words (42) start repeating, least recently used first, in late January.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
