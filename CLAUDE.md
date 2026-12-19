@@ -4,7 +4,7 @@ Lock-screen card packs for the Xteink X4 (480×800, 4 grays) on CrossPoint 2.1.0
 The plan is `docs/SPEC.md`; Phase 0 device results are in `docs/PHASE0.md`. Read both
 before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unless asked.
 
-## Where things stand (Dec 18, 2026)
+## Where things stand (Dec 19, 2026)
 
 - **Phase 0 is done** (device results in `docs/PHASE0.md`): bundles install into `/.sleep/`,
   2-bit BMPs show four grays, 63 cards install, 64 files break the whole list.

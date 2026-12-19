@@ -4,6 +4,20 @@ Started Dec 19, 2026, while Phase 1 is in device testing. Only work that can't c
 current pack goes in before Phase 1 exits: content added to the pool and `data/` only
 reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md](SPEC.md).
 
+## Progress (Dec 19)
+
+| Item | State |
+| --- | --- |
+| Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
+| Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
+| Art | 641 works (Art Institute 196, Cleveland 337, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Jul 18, 2027 pack |
+| Themes | Every themed pack in a simulated year at Standard carries its label, except two late-December 2027 winter packs |
+| Quotes | 394, each found word for word in its Gutenberg text; last into about January 2028 |
+| Words | 456 with original CC0 definitions; last into mid-2028 |
+| History | All 366 days, 2,928 events |
+| Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
+| Still open | Words toward 1,500 and quotes toward 500+; art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
+
 ## Cloudflare clock (`worker/`)
 
 A Worker with Cron Triggers starts `draft-pack` and `publish-pack` through GitHub's
@@ -192,3 +206,12 @@ Five were already in. `verify-quotes`: 394 of 394 match.
 **Words 206 → 456.** 250 new everyday words with original CC0 definitions and examples, 222
 with a short etymology, tagged for themes where they fit (architecture, sea, winter, birds,
 maps and astronomy most). Every one fits its card with and without the etymology line.
+
+**Sample review (Dec 19).** A random 45 of the new words and 30 of the new quotes were read
+against the records. Definitions, pronunciations, examples and etymologies held up; quote
+attributions and years match their books (plays dated by first printing, Chaucer by
+approximate date). One fix came out of it: the new quotes' `shortened` flag had been set
+from closing punctuation alone, so lines lifted from longer sentences (most poem lines,
+Thoreau's "We need the tonic of wildness") read as whole. It is now worked out from each
+quote's boundaries in its Gutenberg text (80 corrected). The flag isn't shown on cards or
+pages yet; it records whether the quote is an excerpt.
