@@ -213,14 +213,24 @@ def theme_label(theme: str | None, art: list[str]) -> str | None:
 def themed_quota(candidates: list[str], usage: dict, theme: str | None, pack_id: str, n: int) -> list[str]:
     """The theme's works a themed pack may take before anything else, so the artist cap
     can't push it under its label quota: never-used ones, and once fewer than n never-used
-    works remain, ones last used THEME_REUSE_WEEKS ago or more. Candidate order is kept."""
+    works remain, as many used ones (last used THEME_REUSE_WEEKS ago or more) as the pack is
+    short of never-used works, so the quota never adds a repeat the pack could have done
+    without. Candidate order is kept."""
     if not theme:
         return []
     cutoff = (date.fromisoformat(pack_id) - timedelta(weeks=THEME_REUSE_WEEKS)).isoformat()
-    short = sum(1 for i in candidates if not last_used(usage, i)) < n
+    shortfall = n - sum(1 for i in candidates if not last_used(usage, i))
     pool = art_pool()
-    return [i for i in candidates if theme in pool[i].get("themes", [])
-            and (not last_used(usage, i) or (short and last_used(usage, i) <= cutoff))]
+    out = []
+    for i in candidates:
+        if theme not in pool[i].get("themes", []):
+            continue
+        if not last_used(usage, i):
+            out.append(i)
+        elif shortfall > 0 and last_used(usage, i) <= cutoff:
+            out.append(i)
+            shortfall -= 1
+    return out
 
 
 # ---------------------------------------------------------------- selection
@@ -283,6 +293,8 @@ def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
 def pick_art(ids: list[str], usage: dict, n: int, artists: Counter, exclude=frozenset()) -> list[str]:
     """Up to n works from `ids` (already in preference order). Never-used works always
     come before used ones; within each, at most MAX_PER_ARTIST per artist if possible."""
+    if n <= 0:
+        return []
     tiers = ([i for i in ids if last_used(usage, i) == ""], [i for i in ids if last_used(usage, i) != ""])
     out: list[str] = []
     for tier in tiers:
@@ -371,7 +383,7 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     candidates = art_candidates(cfg, pack_id, theme, art_usage, reserve)
     artists: Counter = Counter()
     art = pick_art(themed_quota(candidates, art_usage, theme, pack_id, counts["art"]), art_usage,
-                   label_quota(counts["art"]), artists)
+                   min(label_quota(counts["art"]), counts["art"]), artists)
     art += pick_art(candidates, art_usage, counts["art"] - len(art), artists, exclude=set(art))
     chosen += [("art", i) for i in art]
     label = theme_label(theme, art)
@@ -456,7 +468,15 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
             if reserve is None:
                 reserve = reserved_themes(cfg, start, earlier) - {theme}
             ids = [i for i in art_candidates(cfg, pack_id, theme, art_usage, reserve) if i not in veto]
-            repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)
+            repl = None
+            # As in select: a pack short of its label quota takes a theme work first, over
+            # the artist cap if it must, so a veto doesn't cost the label needlessly.
+            n_art = sum(k["type"] == "art" for k in record["cards"])
+            if theme and sum(theme in art_pool()[k["id"]].get("themes", []) for k in kept) < label_quota(n_art):
+                quota = themed_quota(ids, art_usage, theme, pack_id, n_art)
+                repl = next(iter(pick_art(quota, art_usage, 1, artists, exclude=in_pack)), None)
+            if repl is None:
+                repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)
         elif c["type"] == "history":
             others = [history_item(k["id"]) for k in kept]
             max_births = (sum(k["type"] == "history" for k in record["cards"]) + 1) // 2

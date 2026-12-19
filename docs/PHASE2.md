@@ -398,3 +398,23 @@ works and tries them again next time.
 A simulated 60 weeks at Standard from the Dec 27 pack labels every themed pack: both macabre
 packs 21 of 21, the December 2027 winter packs 21, 12, 6 and 6 of 21 (was 21, 7, 6, 6), the
 Jan 9, 2028 astronomy pack 20 of 21 (was 6). Art first repeats in the Mar 12, 2028 pack.
+
+**Fourth review (Dec 19).** Four findings, all accepted, each with a regression test:
+
+- *A small custom mix overflowed* (P1). A themed pack's label quota is at least three works,
+  so a custom mix of 0–2 art cards left a negative remainder and `pick_art` took the whole pool
+  (the 63-card limit stopped it at publish). The quota is now capped at the pack's art count, and
+  `pick_art` returns nothing for `n <= 0`.
+- *The quota could add avoidable repeats* (P2). Once fewer unseen works remained than a pack
+  needs, `themed_quota` offered every theme work used 6+ weeks ago; a 21-work pack with 20 unseen
+  could take 6 repeats. It now offers only as many used works as the pack is short of unseen
+  ones, so the no-repeat rule holds exactly (the label may go instead).
+- *Veto replacements ignored the quota* (P2). A replacement now takes a theme work first, over
+  the artist cap if it must, when the pack would otherwise fall below its label quota, as
+  `select` does.
+- *Local errors were swallowed in the pool build* (P3). The per-work handler caught every
+  `OSError`, so a broken cache folder or a full disk ended in a clean build that added nothing.
+  Only a failed download or an image that won't decode now skips a work (`build.Skip`); cache,
+  disk and rendering errors stop the build.
+
+The simulated 80 weeks at Standard from the Dec 27 pack come out as before.

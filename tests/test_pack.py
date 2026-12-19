@@ -202,11 +202,11 @@ def test_themed_quota_keeps_the_no_repeat_rule(cfg):
     usage = {b: ["2027-01-03"] for b in birds[:3]}
     quota = P.themed_quota(ids, usage, "birds", "2027-04-04", 21)
     assert set(quota) == set(birds[3:])
-    # Everything seen: birds used 6+ weeks ago may, last week's may not.
+    # Everything seen: birds used 6+ weeks ago may (as many as the pack's 21), last week's may not.
     usage = {i: ["2026-12-20"] for i in ids}
     usage[birds[0]] = ["2027-03-28"]
     quota = P.themed_quota(ids, usage, "birds", "2027-04-04", 21)
-    assert set(quota) == set(birds[1:])
+    assert len(quota) == 21 and set(quota) <= set(birds[1:])
     assert P.themed_quota(ids, usage, None, "2027-04-04", 21) == []
 
 
@@ -270,3 +270,50 @@ def test_veto_replacements_prefer_the_theme(cfg, state, monkeypatch):
     after, _ = P.apply_vetoes(rec, cfg)
     new = next(c["id"] for c in after["cards"] if c["type"] == "art" and c["id"] not in before)
     assert "winter" in pool[new]["themes"] and after["theme"] == "winter"
+
+
+@pytest.mark.parametrize("n_art", [0, 1, 2])
+def test_small_custom_mix_takes_exactly_its_art(cfg, state, n_art):
+    """A themed pack wants three theme works for its label, but never more art than the mix
+    asks for (a negative remainder once took the whole pool)."""
+    cfg["preset"] = "custom"
+    cfg["custom_mix_per_week"] = {"art": n_art, "quote": 1, "word": 1, "history": 1, "calendar": 1}
+    rec = P.select(cfg, START, [], date(2026, 12, 17))  # a winter pack
+    assert sum(c["type"] == "art" for c in rec["cards"]) == n_art
+    assert rec["theme"] is None and rec["theme_dropped"] == "winter"
+    assert P.pick_art(["a"], {}, 0, Counter()) == [] and P.pick_art(["a"], {}, -3, Counter()) == []
+
+
+def test_themed_quota_reuses_only_the_shortfall(cfg):
+    """With 20 unseen works for a 21-work pack, the quota may add one repeat, not more."""
+    ids = [r["id"] for r in P.eligible_art(cfg)]
+    pool = P.art_pool()
+    birds = [i for i in ids if "birds" in pool[i]["themes"]]
+    plain = [i for i in ids if "birds" not in pool[i]["themes"]]
+    usage = {i: ["2026-12-20"] for i in ids}
+    for i in plain[:20]:
+        del usage[i]  # 20 unseen works, none of them birds
+    quota = P.themed_quota(ids, usage, "birds", "2027-04-04", 21)
+    assert len(quota) == 1 and quota[0] in birds
+    for i in plain[:21]:
+        usage.pop(i, None)  # enough unseen works: no repeats at all
+    assert P.themed_quota(ids, usage, "birds", "2027-04-04", 21) == []
+
+
+def test_veto_replacement_keeps_the_label_over_the_artist_cap(cfg, state, monkeypatch):
+    """Every winter work by one artist: a veto replacement takes another winter work over the
+    cap, as select does, rather than drop the label."""
+    pool = {k: dict(v) for k, v in P.art_pool().items()}
+    for r in pool.values():
+        if "winter" in r["themes"]:
+            r["artist"] = "One Hand"
+    monkeypatch.setattr(P, "art_pool", lambda: pool)
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
+    winter = [a for a in art if "winter" in pool[a]["themes"]]
+    assert rec["theme"] == "winter" and len(winter) == P.label_quota(len(art))
+    monkeypatch.setattr(P, "vetoed", lambda: {winter[0]})
+    after, swapped = P.apply_vetoes(rec, cfg)
+    new = [c["id"] for c in after["cards"] if c["type"] == "art" and c["id"] not in art]
+    assert len(new) == 1 and "winter" in pool[new[0]]["themes"]
+    assert after["theme"] == "winter" and not any("theme label" in s for s in swapped)

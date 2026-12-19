@@ -164,18 +164,48 @@ def test_wrong_themes_stay_off():
 def test_unreadable_image_skips_but_render_bug_stops(tmp_path, monkeypatch, capsys):
     """A refused download or an unreadable file skips one work; an error while rendering
     (a bug in framing or dithering) stops the build instead of skipping every work."""
-    from PIL import UnidentifiedImageError
-    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "found", "limit": 2}], "met": []}, ["artic"])
+    import urllib.error
+    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "found", "limit": 3}], "met": []}, ["artic"])
     works = [{"source": "artic", "source_id": n, "title": f"Bridge {n}", "artist": "A", "medium": "etching",
-              "keywords": ["etching"], "alt": "", "image_url": n} for n in ("1", "2")]
+              "keywords": ["etching"], "alt": "", "image_url": n} for n in ("1", "2", "3")]
     monkeypatch.setattr(build.sources, "artic", lambda q, limit: works)
 
-    def process(rec, *a, **k):
-        if rec["source_id"] == "1":
-            raise UnidentifiedImageError("cannot identify image file")
+    def get(url):
+        if url == "1":
+            raise urllib.error.HTTPError("u", 403, "Forbidden", {}, None)
+        if url == "2":
+            return b"not an image"
+        return _png(1600, 1200)
+    monkeypatch.setattr(build.sources, "get", get)
+
+    def render(*a, **k):
         raise ZeroDivisionError("bug in render")
-    monkeypatch.setattr(build, "process", process)
+    monkeypatch.setattr(build, "render", render)
     with pytest.raises(ZeroDivisionError):
         build.main()
-    assert "skip artic-1: cannot identify" in capsys.readouterr().out
+    out = capsys.readouterr().out
+    assert "skip artic-1: HTTP Error 403" in out and "skip artic-2: cannot identify" in out
 
+
+def test_a_cache_error_stops_the_build(tmp_path, monkeypatch):
+    """A broken cache folder (here a file in its place) is a local fault, not a skipped work:
+    the build stops rather than finishing clean with nothing added."""
+    import sys
+    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "found", "limit": 1}], "met": []}, ["artic"])
+    work = {"source": "artic", "source_id": "1", "title": "Bridge", "artist": "A", "medium": "etching",
+            "keywords": ["etching"], "alt": "", "image_url": "1"}
+    monkeypatch.setattr(build.sources, "artic", lambda q, limit: [work])
+    monkeypatch.setattr(build.sources, "get", lambda url: _png(1600, 1200))
+    cache = tmp_path / "cache"
+    cache.write_text("not a folder")
+    monkeypatch.setattr(sys, "argv", ["build", "--cache", str(cache)])
+    with pytest.raises(OSError):
+        build.main()
+
+
+def _png(w: int, h: int) -> bytes:
+    import io
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.new("L", (w, h), 128).save(buf, "PNG")
+    return buf.getvalue()

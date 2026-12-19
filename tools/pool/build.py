@@ -76,12 +76,20 @@ def load_json(path: Path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+class Skip(Exception):
+    """One work can't be had this time: its download failed or its file won't decode.
+    Anything else (a cache or disk error, a rendering bug) stops the build."""
+
+
 def download(url: str, cache: Path | None) -> bytes:
     if cache:
         f = cache / (hashlib.sha1(url.encode()).hexdigest() + ".img")
         if f.exists():
             return f.read_bytes()
-    data = sources.get(url)
+    try:
+        data = sources.get(url)
+    except sources.NETWORK_ERRORS as e:
+        raise Skip(e) from e
     if cache:
         cache.mkdir(parents=True, exist_ok=True)
         f.write_bytes(data)
@@ -159,8 +167,12 @@ def render(rec: dict, img: Image.Image, cfg: dict) -> tuple[dict, Image.Image]:
 
 def process(rec: dict, cfg: dict, cache: Path | None,
             wrong: dict | None = None) -> tuple[dict, Image.Image] | None:
-    img = Image.open(io.BytesIO(download(rec["image_url"], cache)))
-    img.load()
+    data = download(rec["image_url"], cache)
+    try:  # decoding from memory: an OSError here is a bad file, not the disk
+        img = Image.open(io.BytesIO(data))
+        img.load()
+    except (OSError, Image.DecompressionBombError) as e:
+        raise Skip(e) from e
     if max(img.size) < MIN_LONG_SIDE:
         print(f"  skip {slug_id(rec)}: {img.size} too small")
         return None
@@ -250,9 +262,9 @@ def main() -> None:
             continue
         try:
             result = process({**rec, "retrieved": retrieved}, cfg, args.cache, wrong)
-        # A download refused or cut off, or a file Pillow can't read (UnidentifiedImageError is
-        # an OSError) or won't open (too many pixels), skips one work. A rendering error is a bug.
-        except (*sources.NETWORK_ERRORS, Image.DecompressionBombError) as e:
+        # A download refused or cut off, or a file Pillow can't read or won't open (too many
+        # pixels), skips one work. Cache, disk and rendering errors stop the build.
+        except Skip as e:
             print(f"  skip {rid}: {e}")
             continue
         if not result:
