@@ -363,4 +363,6 @@ caught every exception, so a malformed query (no `limit`) ended in a clean build
 nothing; and a failed Met lookup still aborted the whole run. Only network failures
 (`sources.NETWORK_ERRORS`: `OSError`, which covers HTTP errors and timeouts, and
 `http.client.HTTPException`) now skip a search or a Met object; anything else stops the build.
-Tests cover a query without its limit and a Met 429 after other works were found.
+Tests cover a query without its limit and a Met 429 after other works were found. The per-image handler is
+narrowed the same way: a refused download or a file Pillow can't read skips one work, but an
+error while framing or dithering stops the build rather than skipping every work.

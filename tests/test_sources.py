@@ -159,3 +159,23 @@ def test_wrong_themes_stay_off():
     assert build.tags_for(rec) == (["birds", "japanese-prints", "sea"], ["nudity"])
     wrong = {"cleveland-1": ["birds", "sea"], "cleveland-2": ["japanese-prints"]}
     assert build.tags_for(rec, wrong) == (["japanese-prints"], ["nudity"])
+
+
+def test_unreadable_image_skips_but_render_bug_stops(tmp_path, monkeypatch, capsys):
+    """A refused download or an unreadable file skips one work; an error while rendering
+    (a bug in framing or dithering) stops the build instead of skipping every work."""
+    from PIL import UnidentifiedImageError
+    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "found", "limit": 2}], "met": []}, ["artic"])
+    works = [{"source": "artic", "source_id": n, "title": f"Bridge {n}", "artist": "A", "medium": "etching",
+              "keywords": ["etching"], "alt": "", "image_url": n} for n in ("1", "2")]
+    monkeypatch.setattr(build.sources, "artic", lambda q, limit: works)
+
+    def process(rec, *a, **k):
+        if rec["source_id"] == "1":
+            raise UnidentifiedImageError("cannot identify image file")
+        raise ZeroDivisionError("bug in render")
+    monkeypatch.setattr(build, "process", process)
+    with pytest.raises(ZeroDivisionError):
+        build.main()
+    assert "skip artic-1: cannot identify" in capsys.readouterr().out
+

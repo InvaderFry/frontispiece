@@ -250,7 +250,9 @@ def main() -> None:
             continue
         try:
             result = process({**rec, "retrieved": retrieved}, cfg, args.cache, wrong)
-        except Exception as e:  # one bad image shouldn't stop the build
+        # A download refused or cut off, or a file Pillow can't read (UnidentifiedImageError is
+        # an OSError) or won't open (too many pixels), skips one work. A rendering error is a bug.
+        except (*sources.NETWORK_ERRORS, Image.DecompressionBombError) as e:
             print(f"  skip {rid}: {e}")
             continue
         if not result:
