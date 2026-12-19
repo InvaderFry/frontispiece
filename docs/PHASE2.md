@@ -63,3 +63,11 @@ The first maps pack (the twelfth, early March) fills its other two slots with ge
 (Wikimedia rate limits), so the rest goes through a new manual workflow:
 Actions → **import-history** → Run (defaults: all 366 days, keeping days already saved).
 `import_text check` now also validates every history day (ids, filing, attribution).
+GitHub's runners are rate-limited too: the first run went past 55 minutes. The workflow
+now stops the import at 90 minutes and commits the days it saved, so run it again until
+every day is in (`import_text check` prints the count; 366 is complete).
+
+Don't start `import-history` or `build-pool` within two hours of a Saturday or Thursday
+evening run. Every workflow shares the `frontispiece-state` group, and GitHub keeps only one
+*pending* run per group: while a long import holds the group, a newer queued run (a push's
+`deploy-site`, say) cancels a waiting `publish-pack`. The Sunday backup would still publish.
