@@ -552,5 +552,2296 @@
   "source": "Frontispiece (original definitions)",
   "license": "CC0",
   "retrieved": "2026-12-18"
+ },
+ {
+  "id": "aplomb",
+  "word": "aplomb",
+  "pronunciation": "uh-PLOM",
+  "pos": "noun",
+  "definition": "Calm self-assurance, especially in a tricky moment.",
+  "example": "She handled the heckler with complete aplomb.",
+  "etymology": "French, from à plomb, upright like a plumb line.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "amble",
+  "word": "amble",
+  "pronunciation": "AM-buhl",
+  "pos": "verb",
+  "definition": "To walk at an easy, unhurried pace.",
+  "example": "We ambled along the canal with no plan for lunch.",
+  "etymology": "From Latin ambulare, to walk.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "bask",
+  "word": "bask",
+  "pronunciation": "bask",
+  "pos": "verb",
+  "definition": "To lie in warmth and enjoy it; to enjoy praise or attention.",
+  "example": "The cat basked in the one square of winter sun.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "befuddle",
+  "word": "befuddle",
+  "pronunciation": "bih-FUD-l",
+  "pos": "verb",
+  "definition": "To confuse thoroughly.",
+  "example": "The new parking signs befuddled half the town.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "blithe",
+  "word": "blithe",
+  "pronunciation": "blyth",
+  "pos": "adjective",
+  "definition": "Cheerful and carefree, sometimes too much so.",
+  "example": "He gave a blithe wave and drove off without his bag.",
+  "etymology": "Old English blithe, joyous.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "boondoggle",
+  "word": "boondoggle",
+  "pronunciation": "BOON-dog-uhl",
+  "pos": "noun",
+  "definition": "Work or spending that wastes time and money while looking useful.",
+  "example": "The new parking garage turned out to be a boondoggle.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "brouhaha",
+  "word": "brouhaha",
+  "pronunciation": "BROO-hah-hah",
+  "pos": "noun",
+  "definition": "Noisy excitement or a fuss over something.",
+  "example": "The brouhaha over the library hours lasted all spring.",
+  "etymology": "French, of imitative origin.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "burnish",
+  "word": "burnish",
+  "pronunciation": "BUR-nish",
+  "pos": "verb",
+  "definition": "To polish until it shines; to improve.",
+  "example": "He burnished the old brass doorknob to a glow.",
+  "etymology": "From Old French brunir, to make brown or bright.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cadence",
+  "word": "cadence",
+  "pronunciation": "KAYD-ns",
+  "pos": "noun",
+  "definition": "The rise and fall of a voice or a rhythm.",
+  "example": "Her reading had the easy cadence of a bedtime story.",
+  "etymology": "From Latin cadere, to fall.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "candor",
+  "word": "candor",
+  "pronunciation": "KAN-der",
+  "pos": "noun",
+  "definition": "Open, honest frankness.",
+  "example": "I appreciated the candor of his review, ouch and all.",
+  "etymology": "From Latin candor, whiteness, brightness.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "capricious",
+  "word": "capricious",
+  "pronunciation": "kuh-PRISH-uhs",
+  "pos": "adjective",
+  "definition": "Changing suddenly and without reason.",
+  "example": "April weather is famously capricious.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cerulean",
+  "word": "cerulean",
+  "pronunciation": "suh-ROO-lee-uhn",
+  "pos": "adjective",
+  "definition": "Deep sky blue.",
+  "example": "The lake turned cerulean once the clouds lifted.",
+  "etymology": "From Latin caeruleus, dark blue, of the sky.",
+  "tags": [
+   "astronomy",
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "chiaroscuro",
+  "word": "chiaroscuro",
+  "pronunciation": "kee-ahr-uh-SKYOOR-oh",
+  "pos": "noun",
+  "definition": "Strong contrast of light and shadow, especially in art.",
+  "example": "The etching’s chiaroscuro made the candle seem to flicker.",
+  "etymology": "Italian, bright-dark.",
+  "tags": [
+   "woodcuts"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "clamber",
+  "word": "clamber",
+  "pronunciation": "KLAM-ber",
+  "pos": "verb",
+  "definition": "To climb awkwardly, using hands and feet.",
+  "example": "The kids clambered over the rocks to the tide pools.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cogent",
+  "word": "cogent",
+  "pronunciation": "KOH-juhnt",
+  "pos": "adjective",
+  "definition": "Clear and convincing.",
+  "example": "She made a cogent case for a longer lunch break.",
+  "etymology": "From Latin cogere, to drive together.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "commodious",
+  "word": "commodious",
+  "pronunciation": "kuh-MOH-dee-uhs",
+  "pos": "adjective",
+  "definition": "Roomy and comfortable.",
+  "example": "The old farmhouse had a commodious kitchen.",
+  "etymology": "From Latin commodus, convenient.",
+  "tags": [
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "conflagration",
+  "word": "conflagration",
+  "pronunciation": "kon-fluh-GRAY-shuhn",
+  "pos": "noun",
+  "definition": "A large, destructive fire.",
+  "example": "The novel opens with a conflagration at the mill.",
+  "etymology": "From Latin conflagrare, to burn up.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "conundrum",
+  "word": "conundrum",
+  "pronunciation": "kuh-NUN-druhm",
+  "pos": "noun",
+  "definition": "A confusing and difficult problem.",
+  "example": "Where to put the piano was a real conundrum.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cornucopia",
+  "word": "cornucopia",
+  "pronunciation": "kor-nuh-KOH-pee-uh",
+  "pos": "noun",
+  "definition": "An abundant supply of good things; a horn of plenty.",
+  "example": "The farmers’ market was a cornucopia of squash.",
+  "etymology": "Latin cornu copiae, horn of plenty.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cosset",
+  "word": "cosset",
+  "pronunciation": "KOS-it",
+  "pos": "verb",
+  "definition": "To care for and protect too much; to pamper.",
+  "example": "Grandma cosseted the new puppy with blankets and treats.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "dapple",
+  "word": "dapple",
+  "pronunciation": "DAP-uhl",
+  "pos": "verb",
+  "definition": "To mark with spots of color or light.",
+  "example": "Sunlight dappled the path under the maples.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "dawdle",
+  "word": "dawdle",
+  "pronunciation": "DAW-dl",
+  "pos": "verb",
+  "definition": "To move slowly and waste time.",
+  "example": "Don’t dawdle, the bus leaves in five minutes.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "debonair",
+  "word": "debonair",
+  "pronunciation": "deb-uh-NAIR",
+  "pos": "adjective",
+  "definition": "Confident, stylish and charming.",
+  "example": "He looked debonair in his grandfather’s old hat.",
+  "etymology": "From Old French de bon aire, of good disposition.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "deluge",
+  "word": "deluge",
+  "pronunciation": "DEL-yooj",
+  "pos": "noun",
+  "definition": "A heavy flood of water, or of anything.",
+  "example": "After the post, a deluge of emails arrived.",
+  "etymology": "From Latin diluvium, flood.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "diaphanous",
+  "word": "diaphanous",
+  "pronunciation": "dy-AF-uh-nuhs",
+  "pos": "adjective",
+  "definition": "So light and fine it is almost see-through.",
+  "example": "Diaphanous curtains moved in the breeze.",
+  "etymology": "From Greek diaphanes, transparent.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "discombobulate",
+  "word": "discombobulate",
+  "pronunciation": "dis-kuhm-BOB-yuh-layt",
+  "pos": "verb",
+  "definition": "To confuse or upset.",
+  "example": "The time change always discombobulates the dog.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "dulcet",
+  "word": "dulcet",
+  "pronunciation": "DUL-sit",
+  "pos": "adjective",
+  "definition": "Sweet and soothing, usually of sound.",
+  "example": "The dulcet tones of the cello filled the hall.",
+  "etymology": "From Latin dulcis, sweet.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ebb",
+  "word": "ebb",
+  "pronunciation": "eb",
+  "pos": "verb",
+  "definition": "To flow back or fade away.",
+  "example": "As the tide ebbed, the old pier posts appeared.",
+  "etymology": "Old English ebba, the low tide.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "eldritch",
+  "word": "eldritch",
+  "pronunciation": "EL-drich",
+  "pos": "adjective",
+  "definition": "Weird, eerie and unearthly.",
+  "example": "An eldritch light hung over the marsh.",
+  "etymology": "Scots, perhaps from elf.",
+  "tags": [
+   "macabre"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "embellish",
+  "word": "embellish",
+  "pronunciation": "em-BEL-ish",
+  "pos": "verb",
+  "definition": "To decorate; to add details to a story.",
+  "example": "He embellished the fish story with every telling.",
+  "etymology": "From Old French embellir, to make beautiful.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "enigma",
+  "word": "enigma",
+  "pronunciation": "uh-NIG-muh",
+  "pos": "noun",
+  "definition": "A person or thing that is hard to understand.",
+  "example": "Why the cat loves that box is an enigma.",
+  "etymology": "From Greek ainigma, a riddle.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ensconce",
+  "word": "ensconce",
+  "pronunciation": "en-SKONS",
+  "pos": "verb",
+  "definition": "To settle somewhere safe and comfortable.",
+  "example": "She ensconced herself in the window seat with a novel.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "epiphany",
+  "word": "epiphany",
+  "pronunciation": "ih-PIF-uh-nee",
+  "pos": "noun",
+  "definition": "A sudden flash of understanding.",
+  "example": "In the shower he had an epiphany about the puzzle.",
+  "etymology": "From Greek epiphaneia, appearance.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "estuary",
+  "word": "estuary",
+  "pronunciation": "ES-choo-er-ee",
+  "pos": "noun",
+  "definition": "The wide mouth of a river where it meets the sea.",
+  "example": "Herons fished the estuary at low tide.",
+  "etymology": "From Latin aestuarium, tidal channel.",
+  "tags": [
+   "sea",
+   "birds",
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "euphony",
+  "word": "euphony",
+  "pronunciation": "YOO-fuh-nee",
+  "pos": "noun",
+  "definition": "A pleasing sound, especially of words.",
+  "example": "Poets choose words for their euphony as much as their meaning.",
+  "etymology": "From Greek euphonia, good sound.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "exuberant",
+  "word": "exuberant",
+  "pronunciation": "ig-ZOO-ber-uhnt",
+  "pos": "adjective",
+  "definition": "Full of energy and excitement.",
+  "example": "The exuberant puppy knocked over the umbrella stand.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "fathom",
+  "word": "fathom",
+  "pronunciation": "FATH-uhm",
+  "pos": "verb",
+  "definition": "To understand after much thought; also, a measure of water depth, six feet.",
+  "example": "I can’t fathom why the meeting took three hours.",
+  "etymology": "Old English fæthm, outstretched arms.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "felicity",
+  "word": "felicity",
+  "pronunciation": "fih-LIS-i-tee",
+  "pos": "noun",
+  "definition": "Great happiness; a pleasing and fitting quality.",
+  "example": "She phrased the thank-you note with rare felicity.",
+  "etymology": "From Latin felix, happy.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "fervent",
+  "word": "fervent",
+  "pronunciation": "FUR-vuhnt",
+  "pos": "adjective",
+  "definition": "Having or showing strong, warm feeling.",
+  "example": "He is a fervent believer in second breakfast.",
+  "etymology": "From Latin fervere, to boil.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "finagle",
+  "word": "finagle",
+  "pronunciation": "fuh-NAY-guhl",
+  "pos": "verb",
+  "definition": "To get something by clever or tricky means.",
+  "example": "She finagled two tickets to the sold-out show.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "firmament",
+  "word": "firmament",
+  "pronunciation": "FUR-muh-muhnt",
+  "pos": "noun",
+  "definition": "The sky, seen as a vault or arch.",
+  "example": "Stars crowded the winter firmament.",
+  "etymology": "From Latin firmamentum, support.",
+  "tags": [
+   "astronomy",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "fjord",
+  "word": "fjord",
+  "pronunciation": "fyord",
+  "pos": "noun",
+  "definition": "A long, narrow inlet of the sea between steep cliffs.",
+  "example": "The ferry slid quietly down the fjord.",
+  "etymology": "Norwegian.",
+  "tags": [
+   "sea",
+   "maps",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "flabbergasted",
+  "word": "flabbergasted",
+  "pronunciation": "FLAB-er-gas-tid",
+  "pos": "adjective",
+  "definition": "Extremely surprised.",
+  "example": "I was flabbergasted to find the library open on a holiday.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "fledgling",
+  "word": "fledgling",
+  "pronunciation": "FLEJ-ling",
+  "pos": "noun",
+  "definition": "A young bird that has just learned to fly; a beginner.",
+  "example": "The fledgling robins lined up on the fence.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "flotsam",
+  "word": "flotsam",
+  "pronunciation": "FLOT-suhm",
+  "pos": "noun",
+  "definition": "Wreckage or goods found floating on the sea; odds and ends.",
+  "example": "We sorted through the flotsam on the beach after the storm.",
+  "etymology": "From Old French floter, to float.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "frisson",
+  "word": "frisson",
+  "pronunciation": "free-SOHN",
+  "pos": "noun",
+  "definition": "A sudden shiver of excitement or fear.",
+  "example": "A frisson ran through the crowd as the lights went down.",
+  "etymology": "French, a shiver.",
+  "tags": [
+   "macabre"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gallimaufry",
+  "word": "gallimaufry",
+  "pronunciation": "gal-uh-MAW-free",
+  "pos": "noun",
+  "definition": "A confused jumble or medley of things.",
+  "example": "The attic held a gallimaufry of hats, maps and lamps.",
+  "etymology": "French galimafrée, a stew.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gambol",
+  "word": "gambol",
+  "pronunciation": "GAM-buhl",
+  "pos": "verb",
+  "definition": "To run or jump about playfully.",
+  "example": "Lambs gamboled in the field behind the church.",
+  "etymology": "From Italian gamba, leg.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gloaming",
+  "word": "gloaming",
+  "pronunciation": "GLOH-ming",
+  "pos": "noun",
+  "definition": "Twilight, the time just after sunset.",
+  "example": "Bats came out in the gloaming.",
+  "etymology": "Old English glomung.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gossamer",
+  "word": "gossamer",
+  "pronunciation": "GOS-uh-mer",
+  "pos": "noun",
+  "definition": "A fine, filmy cobweb; anything very light and delicate.",
+  "example": "Gossamer glittered on the frosty hedge.",
+  "etymology": "Middle English, perhaps goose summer.",
+  "tags": [
+   "winter",
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gregarious",
+  "word": "gregarious",
+  "pronunciation": "grih-GAIR-ee-uhs",
+  "pos": "adjective",
+  "definition": "Fond of company; living in flocks.",
+  "example": "Starlings are gregarious birds.",
+  "etymology": "From Latin grex, flock.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "guffaw",
+  "word": "guffaw",
+  "pronunciation": "guh-FAW",
+  "pos": "noun",
+  "definition": "A loud, hearty laugh.",
+  "example": "His guffaw echoed down the hall.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "harbinger",
+  "word": "harbinger",
+  "pronunciation": "HAHR-bin-jer",
+  "pos": "noun",
+  "definition": "Something that announces what is coming.",
+  "example": "The first robin is a harbinger of spring.",
+  "etymology": "From Old French herbergier, one who arranges lodging ahead.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "hearth",
+  "word": "hearth",
+  "pronunciation": "harth",
+  "pos": "noun",
+  "definition": "The floor of a fireplace; the home.",
+  "example": "We gathered around the hearth on the longest night.",
+  "etymology": "Old English heorth.",
+  "tags": [
+   "winter",
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "hinterland",
+  "word": "hinterland",
+  "pronunciation": "HIN-ter-land",
+  "pos": "noun",
+  "definition": "The remote country beyond a coast or city.",
+  "example": "The map showed few roads in the hinterland.",
+  "etymology": "German, back country.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "hoarfrost",
+  "word": "hoarfrost",
+  "pronunciation": "HOR-frost",
+  "pos": "noun",
+  "definition": "White frost that forms in feathery crystals.",
+  "example": "Hoarfrost turned every twig into lace.",
+  "etymology": "Old English har, gray, and frost.",
+  "tags": [
+   "winter",
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "hubbub",
+  "word": "hubbub",
+  "pronunciation": "HUB-ub",
+  "pos": "noun",
+  "definition": "A noisy confusion of voices.",
+  "example": "The hubbub of the market died down at dusk.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "illuminate",
+  "word": "illuminate",
+  "pronunciation": "ih-LOO-muh-nayt",
+  "pos": "verb",
+  "definition": "To light up; to make clear.",
+  "example": "Lanterns illuminated the path to the boathouse.",
+  "etymology": "From Latin lumen, light.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "imbroglio",
+  "word": "imbroglio",
+  "pronunciation": "im-BROHL-yoh",
+  "pos": "noun",
+  "definition": "A complicated, embarrassing situation.",
+  "example": "The seating chart became a family imbroglio.",
+  "etymology": "Italian, a tangle.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "incandescent",
+  "word": "incandescent",
+  "pronunciation": "in-kuhn-DES-uhnt",
+  "pos": "adjective",
+  "definition": "Glowing with heat; brilliant.",
+  "example": "The sunset was incandescent over the bay.",
+  "etymology": "From Latin incandescere, to glow.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "inkling",
+  "word": "inkling",
+  "pronunciation": "INGK-ling",
+  "pos": "noun",
+  "definition": "A slight hint or suspicion.",
+  "example": "I had no inkling the party was for me.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "insouciant",
+  "word": "insouciant",
+  "pronunciation": "in-SOO-see-uhnt",
+  "pos": "adjective",
+  "definition": "Casually unconcerned.",
+  "example": "He gave an insouciant shrug at the rain.",
+  "etymology": "French, not caring.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "jocund",
+  "word": "jocund",
+  "pronunciation": "JOK-uhnd",
+  "pos": "adjective",
+  "definition": "Cheerful and lighthearted.",
+  "example": "The jocund innkeeper greeted every guest by name.",
+  "etymology": "From Latin jucundus, pleasant.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "juxtapose",
+  "word": "juxtapose",
+  "pronunciation": "JUK-stuh-pohz",
+  "pos": "verb",
+  "definition": "To place side by side to show a contrast.",
+  "example": "The gallery juxtaposed old maps with satellite photos.",
+  "etymology": "From Latin juxta, next to.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "kaleidoscope",
+  "word": "kaleidoscope",
+  "pronunciation": "kuh-LY-duh-skohp",
+  "pos": "noun",
+  "definition": "A tube of mirrors and colored glass; a changing pattern.",
+  "example": "The autumn hills were a kaleidoscope of reds and golds.",
+  "etymology": "Greek kalos, beautiful, eidos, form, and skopein, to look.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "kindred",
+  "word": "kindred",
+  "pronunciation": "KIN-drid",
+  "pos": "adjective",
+  "definition": "Similar in kind; related.",
+  "example": "They were kindred spirits from the first conversation.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "labyrinth",
+  "word": "labyrinth",
+  "pronunciation": "LAB-uh-rinth",
+  "pos": "noun",
+  "definition": "A maze of winding paths.",
+  "example": "The old town is a labyrinth of alleys.",
+  "etymology": "Greek labyrinthos.",
+  "tags": [
+   "architecture",
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "languid",
+  "word": "languid",
+  "pronunciation": "LANG-gwid",
+  "pos": "adjective",
+  "definition": "Slow, relaxed and lacking energy.",
+  "example": "It was a languid August afternoon on the porch.",
+  "etymology": "From Latin languere, to be faint.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "lassitude",
+  "word": "lassitude",
+  "pronunciation": "LAS-i-tood",
+  "pos": "noun",
+  "definition": "Tiredness and lack of energy.",
+  "example": "A pleasant lassitude follows a big holiday meal.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "leeward",
+  "word": "leeward",
+  "pronunciation": "LEE-werd",
+  "pos": "adjective",
+  "definition": "On the side sheltered from the wind.",
+  "example": "We anchored on the leeward side of the island.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "lilt",
+  "word": "lilt",
+  "pronunciation": "lilt",
+  "pos": "noun",
+  "definition": "A pleasant rise and fall in a voice or tune.",
+  "example": "Her accent had a gentle lilt.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "loquacious",
+  "word": "loquacious",
+  "pronunciation": "loh-KWAY-shuhs",
+  "pos": "adjective",
+  "definition": "Talkative.",
+  "example": "The loquacious cab driver told us his life story.",
+  "etymology": "From Latin loqui, to speak.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "lucid",
+  "word": "lucid",
+  "pronunciation": "LOO-sid",
+  "pos": "adjective",
+  "definition": "Clear and easy to understand.",
+  "example": "The guide gave a lucid account of the cathedral’s history.",
+  "etymology": "From Latin lucidus, bright.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "lullaby",
+  "word": "lullaby",
+  "pronunciation": "LUL-uh-by",
+  "pos": "noun",
+  "definition": "A soft song to put a child to sleep.",
+  "example": "The rain on the roof was a lullaby.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "magnanimous",
+  "word": "magnanimous",
+  "pronunciation": "mag-NAN-uh-muhs",
+  "pos": "adjective",
+  "definition": "Generous and forgiving, especially to a rival.",
+  "example": "The champion was magnanimous in victory.",
+  "etymology": "Latin magnus, great, and animus, mind.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "maelstrom",
+  "word": "maelstrom",
+  "pronunciation": "MAYL-struhm",
+  "pos": "noun",
+  "definition": "A powerful whirlpool; a scene of confusion.",
+  "example": "The kitchen was a maelstrom before the guests arrived.",
+  "etymology": "Early Dutch, grinding stream.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "marginalia",
+  "word": "marginalia",
+  "pronunciation": "mahr-juh-NAY-lee-uh",
+  "pos": "noun",
+  "definition": "Notes written in the margins of a book.",
+  "example": "The used copy came with delightful marginalia.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "meander",
+  "word": "meander",
+  "pronunciation": "mee-AN-der",
+  "pos": "verb",
+  "definition": "To follow a winding course; to wander.",
+  "example": "The river meanders through the valley.",
+  "etymology": "From the Maeander, a winding river in Turkey.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "mercurial",
+  "word": "mercurial",
+  "pronunciation": "mer-KYOOR-ee-uhl",
+  "pos": "adjective",
+  "definition": "Changing mood quickly and unpredictably.",
+  "example": "Our mercurial cat purrs, then bites.",
+  "etymology": "From Mercury, the quick messenger god.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "miasma",
+  "word": "miasma",
+  "pronunciation": "my-AZ-muh",
+  "pos": "noun",
+  "definition": "An unpleasant or unhealthy cloud; a heavy atmosphere.",
+  "example": "A miasma of burnt toast hung in the kitchen.",
+  "etymology": "Greek, pollution.",
+  "tags": [
+   "macabre"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "mollify",
+  "word": "mollify",
+  "pronunciation": "MOL-uh-fy",
+  "pos": "verb",
+  "definition": "To calm someone’s anger.",
+  "example": "A free dessert mollified the grumpy diner.",
+  "etymology": "From Latin mollis, soft.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "murmuration",
+  "word": "murmuration",
+  "pronunciation": "mur-muh-RAY-shuhn",
+  "pos": "noun",
+  "definition": "A huge flock of starlings swirling together in the sky.",
+  "example": "We stopped the car to watch the murmuration over the marsh.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "myriad",
+  "word": "myriad",
+  "pronunciation": "MIR-ee-uhd",
+  "pos": "adjective",
+  "definition": "Countless; very many.",
+  "example": "The night sky held myriad stars.",
+  "etymology": "Greek myrias, ten thousand.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "nebulous",
+  "word": "nebulous",
+  "pronunciation": "NEB-yuh-luhs",
+  "pos": "adjective",
+  "definition": "Vague and unclear; cloudy.",
+  "example": "His plans for the weekend were nebulous.",
+  "etymology": "From Latin nebula, mist.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "nocturne",
+  "word": "nocturne",
+  "pronunciation": "NOK-turn",
+  "pos": "noun",
+  "definition": "A dreamy piece of music or a painting of night.",
+  "example": "Whistler painted nocturnes of the Thames at night.",
+  "etymology": "French, of the night.",
+  "tags": [
+   "astronomy",
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "nook",
+  "word": "nook",
+  "pronunciation": "nook",
+  "pos": "noun",
+  "definition": "A small, sheltered corner.",
+  "example": "The house has a reading nook under the stairs.",
+  "tags": [
+   "architecture",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "oasis",
+  "word": "oasis",
+  "pronunciation": "oh-AY-sis",
+  "pos": "noun",
+  "definition": "A fertile place in a desert; a peaceful refuge.",
+  "example": "The library garden is an oasis in the busy city.",
+  "etymology": "Greek, from Egyptian.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "obfuscate",
+  "word": "obfuscate",
+  "pronunciation": "OB-fuh-skayt",
+  "pos": "verb",
+  "definition": "To make something unclear on purpose.",
+  "example": "The fine print seemed designed to obfuscate.",
+  "etymology": "From Latin obfuscare, to darken.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "opulent",
+  "word": "opulent",
+  "pronunciation": "OP-yuh-luhnt",
+  "pos": "adjective",
+  "definition": "Rich and luxurious.",
+  "example": "The hotel lobby was opulent with marble and velvet.",
+  "etymology": "From Latin opulentus, wealthy.",
+  "tags": [
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "orrery",
+  "word": "orrery",
+  "pronunciation": "OR-uh-ree",
+  "pos": "noun",
+  "definition": "A clockwork model of the planets moving around the sun.",
+  "example": "The museum’s brass orrery still turns once a day.",
+  "etymology": "Named for the Earl of Orrery, for whom one was made.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "panache",
+  "word": "panache",
+  "pronunciation": "puh-NASH",
+  "pos": "noun",
+  "definition": "Confident flair and style.",
+  "example": "She wore the yellow raincoat with panache.",
+  "etymology": "French, a plume of feathers.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "pandemonium",
+  "word": "pandemonium",
+  "pronunciation": "pan-duh-MOH-nee-uhm",
+  "pos": "noun",
+  "definition": "Wild, noisy disorder.",
+  "example": "Pandemonium broke out when the dog found the cake.",
+  "etymology": "Coined by John Milton for the capital of Hell in Paradise Lost.",
+  "tags": [
+   "macabre"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "pastoral",
+  "word": "pastoral",
+  "pronunciation": "PAS-ter-uhl",
+  "pos": "adjective",
+  "definition": "Of peaceful country life and landscape.",
+  "example": "The painting shows a pastoral scene of sheep and willows.",
+  "etymology": "From Latin pastor, shepherd.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "pellucid",
+  "word": "pellucid",
+  "pronunciation": "puh-LOO-sid",
+  "pos": "adjective",
+  "definition": "Very clear, as water or writing.",
+  "example": "Trout hung in the pellucid stream.",
+  "etymology": "From Latin pellucidus, see-through.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "penumbra",
+  "word": "penumbra",
+  "pronunciation": "pih-NUM-bruh",
+  "pos": "noun",
+  "definition": "The partly shaded outer edge of a shadow, as in an eclipse.",
+  "example": "The moon slipped into Earth’s penumbra.",
+  "etymology": "Latin paene, almost, and umbra, shadow.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "peregrinate",
+  "word": "peregrinate",
+  "pronunciation": "PER-ih-gruh-nayt",
+  "pos": "verb",
+  "definition": "To travel or wander from place to place.",
+  "example": "They peregrinated through Italy with one small bag.",
+  "etymology": "From Latin peregrinus, foreign.",
+  "tags": [
+   "maps",
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "perspicacious",
+  "word": "perspicacious",
+  "pronunciation": "pur-spih-KAY-shuhs",
+  "pos": "adjective",
+  "definition": "Quick to notice and understand.",
+  "example": "A perspicacious reader spotted the clue on page three.",
+  "etymology": "From Latin perspicere, to see through.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "plethora",
+  "word": "plethora",
+  "pronunciation": "PLETH-er-uh",
+  "pos": "noun",
+  "definition": "Too much of something; a large amount.",
+  "example": "The menu offered a plethora of pies.",
+  "etymology": "Greek plethore, fullness.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "plucky",
+  "word": "plucky",
+  "pronunciation": "PLUK-ee",
+  "pos": "adjective",
+  "definition": "Brave and determined.",
+  "example": "The plucky little tugboat pulled the freighter free.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "pristine",
+  "word": "pristine",
+  "pronunciation": "PRIS-teen",
+  "pos": "adjective",
+  "definition": "In its original, unspoiled condition.",
+  "example": "The snow was pristine until the dog ran out.",
+  "etymology": "From Latin pristinus, former.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "quaint",
+  "word": "quaint",
+  "pronunciation": "kwaynt",
+  "pos": "adjective",
+  "definition": "Attractively old-fashioned.",
+  "example": "The village has quaint stone cottages.",
+  "etymology": "From Old French cointe, clever.",
+  "tags": [
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "quell",
+  "word": "quell",
+  "pronunciation": "kwel",
+  "pos": "verb",
+  "definition": "To put an end to; to calm.",
+  "example": "A cup of tea quelled her nerves.",
+  "etymology": "Old English cwellan, to kill.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "quibble",
+  "word": "quibble",
+  "pronunciation": "KWIB-uhl",
+  "pos": "noun",
+  "definition": "A small, petty objection.",
+  "example": "My only quibble with the film is its length.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "raconteur",
+  "word": "raconteur",
+  "pronunciation": "rak-on-TUR",
+  "pos": "noun",
+  "definition": "A person who tells stories well.",
+  "example": "Our uncle is a born raconteur.",
+  "etymology": "French, from raconter, to tell.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ramble",
+  "word": "ramble",
+  "pronunciation": "RAM-buhl",
+  "pos": "verb",
+  "definition": "To walk for pleasure without a set route; to talk aimlessly.",
+  "example": "We rambled across the moor until teatime.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "reverie",
+  "word": "reverie",
+  "pronunciation": "REV-uh-ree",
+  "pos": "noun",
+  "definition": "A pleasant daydream.",
+  "example": "The kettle’s whistle broke her reverie.",
+  "etymology": "French rêverie, from rêver, to dream.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "rhapsodic",
+  "word": "rhapsodic",
+  "pronunciation": "rap-SOD-ik",
+  "pos": "adjective",
+  "definition": "Full of extravagant praise or delight.",
+  "example": "He grew rhapsodic about his grandmother’s pie.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "rime",
+  "word": "rime",
+  "pronunciation": "rym",
+  "pos": "noun",
+  "definition": "Frost formed when freezing fog touches cold surfaces.",
+  "example": "Rime coated the fence wires on the hill.",
+  "etymology": "Old English hrim.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ruddy",
+  "word": "ruddy",
+  "pronunciation": "RUD-ee",
+  "pos": "adjective",
+  "definition": "Reddish, especially of a healthy face.",
+  "example": "They came in from sledding with ruddy cheeks.",
+  "etymology": "Old English rudig.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "rustic",
+  "word": "rustic",
+  "pronunciation": "RUS-tik",
+  "pos": "adjective",
+  "definition": "Simple and country-like.",
+  "example": "The cabin had a rustic charm and no Wi-Fi.",
+  "etymology": "From Latin rus, countryside.",
+  "tags": [
+   "architecture",
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "sagacious",
+  "word": "sagacious",
+  "pronunciation": "suh-GAY-shuhs",
+  "pos": "adjective",
+  "definition": "Wise and shrewd.",
+  "example": "The sagacious old ferryman knew every sandbar.",
+  "etymology": "From Latin sagax, keen.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "saunter",
+  "word": "saunter",
+  "pronunciation": "SAWN-ter",
+  "pos": "verb",
+  "definition": "To walk in a slow, relaxed way.",
+  "example": "We sauntered down to the harbor for ice cream.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "scrumptious",
+  "word": "scrumptious",
+  "pronunciation": "SKRUMP-shuhs",
+  "pos": "adjective",
+  "definition": "Delicious.",
+  "example": "The scones were scrumptious with plum jam.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "sempiternal",
+  "word": "sempiternal",
+  "pronunciation": "sem-pih-TUR-nl",
+  "pos": "adjective",
+  "definition": "Everlasting.",
+  "example": "The sempiternal stars wheeled over the mountain.",
+  "etymology": "From Latin semper, always.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "shenanigans",
+  "word": "shenanigans",
+  "pronunciation": "shuh-NAN-ih-guhnz",
+  "pos": "noun",
+  "definition": "Mischief or silly tricks.",
+  "example": "No shenanigans during the school photo, please.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "sidereal",
+  "word": "sidereal",
+  "pronunciation": "sy-DEER-ee-uhl",
+  "pos": "adjective",
+  "definition": "Measured by or relating to the stars.",
+  "example": "A sidereal day is about four minutes shorter than a solar day.",
+  "etymology": "From Latin sidus, star.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "skedaddle",
+  "word": "skedaddle",
+  "pronunciation": "skih-DAD-l",
+  "pos": "verb",
+  "definition": "To run away quickly.",
+  "example": "The squirrels skedaddled when the dog appeared.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "sojourn",
+  "word": "sojourn",
+  "pronunciation": "SOH-jurn",
+  "pos": "noun",
+  "definition": "A short stay somewhere.",
+  "example": "After a sojourn in Lisbon, they sailed home.",
+  "etymology": "From Old French sojorner, to stay.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "solstice",
+  "word": "solstice",
+  "pronunciation": "SOL-stis",
+  "pos": "noun",
+  "definition": "The longest or shortest day of the year.",
+  "example": "We lit candles on the winter solstice.",
+  "etymology": "Latin sol, sun, and sistere, to stand still.",
+  "tags": [
+   "winter",
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "spindrift",
+  "word": "spindrift",
+  "pronunciation": "SPIN-drift",
+  "pos": "noun",
+  "definition": "Spray blown from the tops of waves, or fine snow blown off a ridge.",
+  "example": "Spindrift streamed off the summit in the wind.",
+  "tags": [
+   "sea",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "stalwart",
+  "word": "stalwart",
+  "pronunciation": "STAWL-wert",
+  "pos": "adjective",
+  "definition": "Loyal, reliable and hardworking.",
+  "example": "She has been a stalwart volunteer for twenty years.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "sublime",
+  "word": "sublime",
+  "pronunciation": "suh-BLYM",
+  "pos": "adjective",
+  "definition": "So beautiful or grand that it inspires awe.",
+  "example": "The view from the pass was sublime.",
+  "etymology": "From Latin sublimis, lofty.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "svelte",
+  "word": "svelte",
+  "pronunciation": "svelt",
+  "pos": "adjective",
+  "definition": "Slender and elegant.",
+  "example": "The svelte greyhound curled up on the sofa.",
+  "etymology": "French, from Italian svelto.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "syzygy",
+  "word": "syzygy",
+  "pronunciation": "SIZ-uh-jee",
+  "pos": "noun",
+  "definition": "The lining up of three heavenly bodies, as the sun, Earth and moon in an eclipse.",
+  "example": "An eclipse is the most dramatic kind of syzygy.",
+  "etymology": "Greek syzygia, yoked together.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "talisman",
+  "word": "talisman",
+  "pronunciation": "TAL-is-muhn",
+  "pos": "noun",
+  "definition": "An object thought to bring good luck.",
+  "example": "He kept the smooth stone as a talisman.",
+  "etymology": "From Greek telesma, a consecrated object.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "tempestuous",
+  "word": "tempestuous",
+  "pronunciation": "tem-PES-choo-uhs",
+  "pos": "adjective",
+  "definition": "Stormy; full of strong emotion.",
+  "example": "The crossing was tempestuous and green-faced.",
+  "etymology": "From Latin tempestas, storm.",
+  "tags": [
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "threshold",
+  "word": "threshold",
+  "pronunciation": "THRESH-ohld",
+  "pos": "noun",
+  "definition": "The strip under a doorway; the point of beginning.",
+  "example": "She paused on the threshold of the new house.",
+  "etymology": "Old English therscold.",
+  "tags": [
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "tranquil",
+  "word": "tranquil",
+  "pronunciation": "TRANG-kwil",
+  "pos": "adjective",
+  "definition": "Calm and peaceful.",
+  "example": "The pond was tranquil at dawn.",
+  "etymology": "From Latin tranquillus.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "trundle",
+  "word": "trundle",
+  "pronunciation": "TRUN-dl",
+  "pos": "verb",
+  "definition": "To move slowly on wheels.",
+  "example": "The old tram trundled up the hill.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "tryst",
+  "word": "tryst",
+  "pronunciation": "trist",
+  "pos": "noun",
+  "definition": "A private, romantic meeting.",
+  "example": "The bench by the fountain was their usual tryst.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "twilight",
+  "word": "twilight",
+  "pronunciation": "TWY-lyt",
+  "pos": "noun",
+  "definition": "The soft light between sunset and dark.",
+  "example": "Owls began calling at twilight.",
+  "etymology": "Middle English, two-light.",
+  "tags": [
+   "astronomy",
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ubiquitous",
+  "word": "ubiquitous",
+  "pronunciation": "yoo-BIK-wi-tuhs",
+  "pos": "adjective",
+  "definition": "Found everywhere.",
+  "example": "Pigeons are ubiquitous in city squares.",
+  "etymology": "From Latin ubique, everywhere.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "unfurl",
+  "word": "unfurl",
+  "pronunciation": "un-FURL",
+  "pos": "verb",
+  "definition": "To spread out from a rolled or folded state.",
+  "example": "The ferns unfurled in the spring rain.",
+  "tags": [
+   "botanical",
+   "sea"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "vagabond",
+  "word": "vagabond",
+  "pronunciation": "VAG-uh-bond",
+  "pos": "noun",
+  "definition": "A person who wanders from place to place.",
+  "example": "He spent a summer as a vagabond, sleeping in barns.",
+  "etymology": "From Latin vagari, to wander.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "verdigris",
+  "word": "verdigris",
+  "pronunciation": "VUR-dih-grees",
+  "pos": "noun",
+  "definition": "The green crust that forms on old copper and brass.",
+  "example": "Verdigris streaked the statue’s shoulders.",
+  "etymology": "Old French vert de Grece, green of Greece.",
+  "tags": [
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "vernal",
+  "word": "vernal",
+  "pronunciation": "VUR-nl",
+  "pos": "adjective",
+  "definition": "Of or in the spring.",
+  "example": "The vernal equinox brings equal day and night.",
+  "etymology": "From Latin ver, spring.",
+  "tags": [
+   "botanical",
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "vestibule",
+  "word": "vestibule",
+  "pronunciation": "VES-tuh-byool",
+  "pos": "noun",
+  "definition": "An entrance hall inside a front door.",
+  "example": "We shook the snow off in the vestibule.",
+  "etymology": "From Latin vestibulum.",
+  "tags": [
+   "architecture",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "vim",
+  "word": "vim",
+  "pronunciation": "vim",
+  "pos": "noun",
+  "definition": "Energy and enthusiasm.",
+  "example": "She tackled the garden with vim.",
+  "etymology": "Latin vis, force.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "vista",
+  "word": "vista",
+  "pronunciation": "VIS-tuh",
+  "pos": "noun",
+  "definition": "A pleasing, wide view.",
+  "example": "The ridge opened onto a vista of the whole valley.",
+  "etymology": "Italian, a view.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "wassail",
+  "word": "wassail",
+  "pronunciation": "WOS-uhl",
+  "pos": "noun",
+  "definition": "A spiced drink, and the old custom of singing door to door with it.",
+  "example": "Neighbors went wassailing on Twelfth Night.",
+  "etymology": "Old Norse ves heill, be healthy.",
+  "tags": [
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "whimsical",
+  "word": "whimsical",
+  "pronunciation": "WIM-zih-kuhl",
+  "pos": "adjective",
+  "definition": "Playful and fanciful.",
+  "example": "The shop sold whimsical teapots shaped like cats.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "winsome",
+  "word": "winsome",
+  "pronunciation": "WIN-suhm",
+  "pos": "adjective",
+  "definition": "Charming and appealing.",
+  "example": "The puppy had a winsome tilt of the head.",
+  "etymology": "Old English wynsum, pleasant.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "wistful",
+  "word": "wistful",
+  "pronunciation": "WIST-fuhl",
+  "pos": "adjective",
+  "definition": "Gently sad and longing.",
+  "example": "She gave a wistful look at the departing train.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "woebegone",
+  "word": "woebegone",
+  "pronunciation": "WOH-bih-gon",
+  "pos": "adjective",
+  "definition": "Looking sad and miserable.",
+  "example": "The dog looked woebegone in its rain jacket.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "wunderkammer",
+  "word": "wunderkammer",
+  "pronunciation": "VOON-der-kah-mer",
+  "pos": "noun",
+  "definition": "A cabinet of curiosities, a room of strange and wonderful objects.",
+  "example": "His study is a wunderkammer of shells, maps and skulls.",
+  "etymology": "German, wonder room.",
+  "tags": [
+   "macabre",
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "yonder",
+  "word": "yonder",
+  "pronunciation": "YON-der",
+  "pos": "adverb",
+  "definition": "Over there, at a distance.",
+  "example": "The farmhouse stands yonder, beyond the creek.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "zeal",
+  "word": "zeal",
+  "pronunciation": "zeel",
+  "pos": "noun",
+  "definition": "Great energy for a cause.",
+  "example": "He raked the leaves with surprising zeal.",
+  "etymology": "From Greek zelos.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "zenith",
+  "word": "zenith",
+  "pronunciation": "ZEE-nith",
+  "pos": "noun",
+  "definition": "The point in the sky directly overhead; the highest point.",
+  "example": "At noon the sun stood near its zenith.",
+  "etymology": "From Arabic samt ar-ra’s, path over the head.",
+  "tags": [
+   "astronomy"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "aurora",
+  "word": "aurora",
+  "pronunciation": "uh-ROR-uh",
+  "pos": "noun",
+  "definition": "Curtains of colored light in the night sky near the poles.",
+  "example": "The aurora rippled green over the frozen lake.",
+  "etymology": "Latin, the dawn.",
+  "tags": [
+   "astronomy",
+   "winter"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "bibliophile",
+  "word": "bibliophile",
+  "pronunciation": "BIB-lee-uh-fyl",
+  "pos": "noun",
+  "definition": "A person who loves books.",
+  "example": "The bibliophile left the shop with an armful of paperbacks.",
+  "etymology": "Greek biblion, book, and philos, loving.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "caravel",
+  "word": "caravel",
+  "pronunciation": "KAR-uh-vel",
+  "pos": "noun",
+  "definition": "A small, fast sailing ship of the 1400s and 1500s.",
+  "example": "Caravels carried early explorers down the African coast.",
+  "etymology": "Portuguese caravela.",
+  "tags": [
+   "sea",
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "cartography",
+  "word": "cartography",
+  "pronunciation": "kahr-TOG-ruh-fee",
+  "pos": "noun",
+  "definition": "The art and science of making maps.",
+  "example": "Old cartography often filled blank seas with monsters.",
+  "etymology": "French carte, map, and Greek graphia, writing.",
+  "tags": [
+   "maps"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "filigree",
+  "word": "filigree",
+  "pronunciation": "FIL-ih-gree",
+  "pos": "noun",
+  "definition": "Delicate ornamental work of fine wire or lines.",
+  "example": "Frost drew filigree across the window.",
+  "etymology": "From Italian filigrana, thread and grain.",
+  "tags": [
+   "winter",
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "gargoyle",
+  "word": "gargoyle",
+  "pronunciation": "GAHR-goyl",
+  "pos": "noun",
+  "definition": "A carved stone creature that spouts rainwater from a roof.",
+  "example": "A grinning gargoyle spat rain onto the square.",
+  "etymology": "From Old French gargouille, throat.",
+  "tags": [
+   "architecture",
+   "macabre"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "mizzle",
+  "word": "mizzle",
+  "pronunciation": "MIZ-uhl",
+  "pos": "noun",
+  "definition": "Fine, misty rain.",
+  "example": "We walked to the pub through a gentle mizzle.",
+  "tags": [],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "ukiyo",
+  "word": "ukiyo",
+  "pronunciation": "oo-KEE-yoh",
+  "pos": "noun",
+  "definition": "The floating world: in Japanese prints, the passing pleasures of city life.",
+  "example": "Ukiyo-e prints show actors, teahouses and travelers on the road.",
+  "etymology": "Japanese, floating world.",
+  "tags": [
+   "japanese-prints"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "wabi-sabi",
+  "word": "wabi-sabi",
+  "pronunciation": "WAH-bee SAH-bee",
+  "pos": "noun",
+  "definition": "Beauty found in things that are simple, worn and imperfect.",
+  "example": "The cracked tea bowl had a quiet wabi-sabi.",
+  "etymology": "Japanese.",
+  "tags": [
+   "japanese-prints"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "woodcut",
+  "word": "woodcut",
+  "pronunciation": "WOOD-kuht",
+  "pos": "noun",
+  "definition": "A print made from a design carved into a block of wood.",
+  "example": "Dürer’s woodcuts were sold at fairs across Europe.",
+  "tags": [
+   "woodcuts"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "xylography",
+  "word": "xylography",
+  "pronunciation": "zy-LOG-ruh-fee",
+  "pos": "noun",
+  "definition": "The art of engraving on wood, or printing from wood blocks.",
+  "example": "Xylography spread across Europe before movable type.",
+  "etymology": "Greek xylon, wood, and graphia, writing.",
+  "tags": [
+   "woodcuts"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "burin",
+  "word": "burin",
+  "pronunciation": "BYOOR-in",
+  "pos": "noun",
+  "definition": "A steel tool used to cut lines into wood or metal for engraving.",
+  "example": "The engraver sharpened her burin before each block.",
+  "etymology": "French.",
+  "tags": [
+   "woodcuts"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "plumage",
+  "word": "plumage",
+  "pronunciation": "PLOO-mij",
+  "pos": "noun",
+  "definition": "A bird’s feathers.",
+  "example": "The heron’s plumage turned silver in the rain.",
+  "etymology": "French, from plume, feather.",
+  "tags": [
+   "birds"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "aviary",
+  "word": "aviary",
+  "pronunciation": "AY-vee-er-ee",
+  "pos": "noun",
+  "definition": "A large cage or building for keeping birds.",
+  "example": "Finches flitted around the old aviary.",
+  "etymology": "From Latin avis, bird.",
+  "tags": [
+   "birds",
+   "architecture"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "arboretum",
+  "word": "arboretum",
+  "pronunciation": "ar-buh-REE-tuhm",
+  "pos": "noun",
+  "definition": "A garden of trees grown for study and display.",
+  "example": "The arboretum’s maples blaze each October.",
+  "etymology": "From Latin arbor, tree.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "herbarium",
+  "word": "herbarium",
+  "pronunciation": "her-BAIR-ee-uhm",
+  "pos": "noun",
+  "definition": "A collection of dried, pressed plants.",
+  "example": "The herbarium holds ferns collected two hundred years ago.",
+  "etymology": "From Latin herba, grass.",
+  "tags": [
+   "botanical"
+  ],
+  "source": "Frontispiece (original definitions)",
+  "license": "CC0",
+  "retrieved": "2026-12-19"
  }
 ]

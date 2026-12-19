@@ -60,7 +60,8 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/history
+          python -m tools.credits
+          git add data/history CREDITS.md
           git diff --cached --quiet && exit 0
           git commit -m "History: import from Wikipedia On this day"
           git pull --rebase origin main

@@ -600,5 +600,2676 @@
   "shortened": false,
   "tags": [],
   "retrieved": "2026-12-18"
+ },
+ {
+  "id": "q-austen-4",
+  "text": "You pierce my soul. I am half agony, half hope.",
+  "author": "Jane Austen",
+  "work": "Persuasion",
+  "year": 1817,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 105,
+  "source_url": "https://www.gutenberg.org/ebooks/105",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-austen-5",
+  "text": "We have all a better guide in ourselves, if we would attend to it, than any other person can be.",
+  "author": "Jane Austen",
+  "work": "Mansfield Park",
+  "year": 1814,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 141,
+  "source_url": "https://www.gutenberg.org/ebooks/141",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-austen-6",
+  "text": "I wish, as well as every body else, to be perfectly happy; but, like every body else, it must be in my own way.",
+  "author": "Jane Austen",
+  "work": "Sense and Sensibility",
+  "year": 1811,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 161,
+  "source_url": "https://www.gutenberg.org/ebooks/161",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-5",
+  "text": "Time is but the stream I go a-fishing in.",
+  "author": "Henry David Thoreau",
+  "work": "Walden",
+  "year": 1854,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 205,
+  "source_url": "https://www.gutenberg.org/ebooks/205",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-6",
+  "text": "I would rather sit on a pumpkin and have it all to myself, than be crowded on a velvet cushion.",
+  "author": "Henry David Thoreau",
+  "work": "Walden",
+  "year": 1854,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 205,
+  "source_url": "https://www.gutenberg.org/ebooks/205",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-7",
+  "text": "In wildness is the preservation of the world.",
+  "author": "Henry David Thoreau",
+  "work": "Walking",
+  "year": 1862,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1022,
+  "source_url": "https://www.gutenberg.org/ebooks/1022",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-emerson-4",
+  "text": "The only way to have a friend is to be one.",
+  "author": "Ralph Waldo Emerson",
+  "work": "Friendship",
+  "year": 1841,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2944,
+  "source_url": "https://www.gutenberg.org/ebooks/2944",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-emerson-5",
+  "text": "Nothing great was ever achieved without enthusiasm.",
+  "author": "Ralph Waldo Emerson",
+  "work": "Circles",
+  "year": 1841,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2944,
+  "source_url": "https://www.gutenberg.org/ebooks/2944",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-5",
+  "text": "There is nothing either good or bad, but thinking makes it so.",
+  "author": "William Shakespeare",
+  "work": "Hamlet",
+  "year": 1603,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-6",
+  "text": "Now is the winter of our discontent made glorious summer by this son of York.",
+  "author": "William Shakespeare",
+  "work": "Richard III",
+  "year": 1597,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-7",
+  "text": "The course of true love never did run smooth.",
+  "author": "William Shakespeare",
+  "work": "A Midsummer Night's Dream",
+  "year": 1600,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-8",
+  "text": "At Christmas I no more desire a rose than wish a snow in May’s new-fangled shows, but like of each thing that in season grows.",
+  "author": "William Shakespeare",
+  "work": "Love's Labour's Lost",
+  "year": 1598,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": false,
+  "tags": [
+   "winter",
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-9",
+  "text": "Blow, blow, thou winter wind, thou art not so unkind as man's ingratitude.",
+  "author": "William Shakespeare",
+  "work": "As You Like It",
+  "year": 1623,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-10",
+  "text": "Shall I compare thee to a summer's day? Thou art more lovely and more temperate.",
+  "author": "William Shakespeare",
+  "work": "Sonnet 18",
+  "year": 1609,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-11",
+  "text": "A sad tale's best for winter. I have one of sprites and goblins.",
+  "author": "William Shakespeare",
+  "work": "The Winter's Tale",
+  "year": 1623,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": false,
+  "tags": [
+   "winter",
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-12",
+  "text": "Double, double toil and trouble; fire burn, and cauldron bubble.",
+  "author": "William Shakespeare",
+  "work": "Macbeth",
+  "year": 1623,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-13",
+  "text": "The fault, dear Brutus, is not in our stars, but in ourselves.",
+  "author": "William Shakespeare",
+  "work": "Julius Caesar",
+  "year": 1623,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-14",
+  "text": "What's in a name? That which we call a rose by any other name would smell as sweet.",
+  "author": "William Shakespeare",
+  "work": "Romeo and Juliet",
+  "year": 1597,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shakespeare-15",
+  "text": "Full fathom five thy father lies; of his bones are coral made.",
+  "author": "William Shakespeare",
+  "work": "The Tempest",
+  "year": 1611,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 100,
+  "source_url": "https://www.gutenberg.org/ebooks/100",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-wilde-4",
+  "text": "The only way to get rid of a temptation is to yield to it.",
+  "author": "Oscar Wilde",
+  "work": "The Picture of Dorian Gray",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 174,
+  "source_url": "https://www.gutenberg.org/ebooks/174",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-wilde-5",
+  "text": "I never travel without my diary. One should always have something sensational to read in the train.",
+  "author": "Oscar Wilde",
+  "work": "The Importance of Being Earnest",
+  "year": 1895,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 844,
+  "source_url": "https://www.gutenberg.org/ebooks/844",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-wilde-6",
+  "text": "There is only one thing in the world worse than being talked about, and that is not being talked about.",
+  "author": "Oscar Wilde",
+  "work": "The Picture of Dorian Gray",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 174,
+  "source_url": "https://www.gutenberg.org/ebooks/174",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-3",
+  "text": "Few things are harder to put up with than the annoyance of a good example.",
+  "author": "Mark Twain",
+  "work": "Pudd'nhead Wilson",
+  "year": 1894,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 102,
+  "source_url": "https://www.gutenberg.org/ebooks/102",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-4",
+  "text": "Work consists of whatever a body is obliged to do, and that Play consists of whatever a body is not obliged to do.",
+  "author": "Mark Twain",
+  "work": "The Adventures of Tom Sawyer",
+  "year": 1876,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 74,
+  "source_url": "https://www.gutenberg.org/ebooks/74",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-5",
+  "text": "Travel is fatal to prejudice, bigotry, and narrow-mindedness.",
+  "author": "Mark Twain",
+  "work": "The Innocents Abroad",
+  "year": 1869,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3176,
+  "source_url": "https://www.gutenberg.org/ebooks/3176",
+  "shortened": true,
+  "tags": [
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-6",
+  "text": "We had the sky up there, all speckled with stars, and we used to lay on our backs and look up at them.",
+  "author": "Mark Twain",
+  "work": "Adventures of Huckleberry Finn",
+  "year": 1884,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 76,
+  "source_url": "https://www.gutenberg.org/ebooks/76",
+  "shortened": true,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-2",
+  "text": "I will honour Christmas in my heart, and try to keep it all the year.",
+  "author": "Charles Dickens",
+  "work": "A Christmas Carol",
+  "year": 1843,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 46,
+  "source_url": "https://www.gutenberg.org/ebooks/46",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-3",
+  "text": "External heat and cold had little influence on Scrooge. No warmth could warm, no wintry weather chill him.",
+  "author": "Charles Dickens",
+  "work": "A Christmas Carol",
+  "year": 1843,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 46,
+  "source_url": "https://www.gutenberg.org/ebooks/46",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-4",
+  "text": "Heaven knows we need never be ashamed of our tears, for they are rain upon the blinding dust of earth.",
+  "author": "Charles Dickens",
+  "work": "Great Expectations",
+  "year": 1861,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1400,
+  "source_url": "https://www.gutenberg.org/ebooks/1400",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-5",
+  "text": "Procrastination is the thief of time. Collar him!",
+  "author": "Charles Dickens",
+  "work": "David Copperfield",
+  "year": 1850,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 766,
+  "source_url": "https://www.gutenberg.org/ebooks/766",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-6",
+  "text": "Happy, happy Christmas, that can win us back to the delusions of our childish days.",
+  "author": "Charles Dickens",
+  "work": "The Pickwick Papers",
+  "year": 1837,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 580,
+  "source_url": "https://www.gutenberg.org/ebooks/580",
+  "shortened": true,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-7",
+  "text": "Fog everywhere. Fog up the river, where it flows among green aits and meadows; fog down the river.",
+  "author": "Charles Dickens",
+  "work": "Bleak House",
+  "year": 1853,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1023,
+  "source_url": "https://www.gutenberg.org/ebooks/1023",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-carroll-3",
+  "text": "Begin at the beginning, and go on till you come to the end: then stop.",
+  "author": "Lewis Carroll",
+  "work": "Alice's Adventures in Wonderland",
+  "year": 1865,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 35688,
+  "source_url": "https://www.gutenberg.org/ebooks/35688",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-carroll-4",
+  "text": "The time has come, the Walrus said, to talk of many things: of shoes and ships and sealing-wax, of cabbages and kings.",
+  "author": "Lewis Carroll",
+  "work": "Through the Looking-Glass",
+  "year": 1871,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 12,
+  "source_url": "https://www.gutenberg.org/ebooks/12",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-melville-2",
+  "text": "Meditation and water are wedded for ever.",
+  "author": "Herman Melville",
+  "work": "Moby-Dick",
+  "year": 1851,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2489,
+  "source_url": "https://www.gutenberg.org/ebooks/2489",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-melville-3",
+  "text": "There is a wisdom that is woe; but there is a woe that is madness.",
+  "author": "Herman Melville",
+  "work": "Moby-Dick",
+  "year": 1851,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2489,
+  "source_url": "https://www.gutenberg.org/ebooks/2489",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-bront--2",
+  "text": "I would always rather be happy than dignified.",
+  "author": "Charlotte Brontë",
+  "work": "Jane Eyre",
+  "year": 1847,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1260,
+  "source_url": "https://www.gutenberg.org/ebooks/1260",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-bront--3",
+  "text": "Whatever our souls are made of, his and mine are the same.",
+  "author": "Emily Brontë",
+  "work": "Wuthering Heights",
+  "year": 1847,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 768,
+  "source_url": "https://www.gutenberg.org/ebooks/768",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-bront--4",
+  "text": "I wish I were a girl again, half savage and hardy, and free.",
+  "author": "Emily Brontë",
+  "work": "Wuthering Heights",
+  "year": 1847,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 768,
+  "source_url": "https://www.gutenberg.org/ebooks/768",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-eliot-2",
+  "text": "Our deeds determine us, as much as we determine our deeds.",
+  "author": "George Eliot",
+  "work": "Adam Bede",
+  "year": 1859,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 507,
+  "source_url": "https://www.gutenberg.org/ebooks/507",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-montgomery-1",
+  "text": "I'm so glad I live in a world where there are Octobers.",
+  "author": "L. M. Montgomery",
+  "work": "Anne of Green Gables",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 45,
+  "source_url": "https://www.gutenberg.org/ebooks/45",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-montgomery-2",
+  "text": "Isn't it nice to think that tomorrow is a new day with no mistakes in it yet?",
+  "author": "L. M. Montgomery",
+  "work": "Anne of Green Gables",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 45,
+  "source_url": "https://www.gutenberg.org/ebooks/45",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-grahame-1",
+  "text": "There is nothing—absolute nothing—half so much worth doing as simply messing about in boats.",
+  "author": "Kenneth Grahame",
+  "work": "The Wind in the Willows",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 289,
+  "source_url": "https://www.gutenberg.org/ebooks/289",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-burnett-1",
+  "text": "Where you tend a rose, my lad, a thistle cannot grow.",
+  "author": "Frances Hodgson Burnett",
+  "work": "The Secret Garden",
+  "year": 1911,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 113,
+  "source_url": "https://www.gutenberg.org/ebooks/113",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-barrie-1",
+  "text": "The moment you doubt whether you can fly, you cease for ever to be able to do it.",
+  "author": "J. M. Barrie",
+  "work": "Peter Pan",
+  "year": 1911,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1332,
+  "source_url": "https://www.gutenberg.org/ebooks/1332",
+  "shortened": true,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-alcott-1",
+  "text": "I'm not afraid of storms, for I'm learning how to sail my ship.",
+  "author": "Louisa May Alcott",
+  "work": "Little Women",
+  "year": 1868,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 514,
+  "source_url": "https://www.gutenberg.org/ebooks/514",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-alcott-2",
+  "text": "Christmas won't be Christmas without any presents.",
+  "author": "Louisa May Alcott",
+  "work": "Little Women",
+  "year": 1868,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 514,
+  "source_url": "https://www.gutenberg.org/ebooks/514",
+  "shortened": true,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shelley-2",
+  "text": "Beware; for I am fearless, and therefore powerful.",
+  "author": "Mary Shelley",
+  "work": "Frankenstein",
+  "year": 1818,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 84,
+  "source_url": "https://www.gutenberg.org/ebooks/84",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shelley-3",
+  "text": "Nothing is so painful to the human mind as a great and sudden change.",
+  "author": "Mary Shelley",
+  "work": "Frankenstein",
+  "year": 1818,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 84,
+  "source_url": "https://www.gutenberg.org/ebooks/84",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-stoker-1",
+  "text": "Listen to them—the children of the night. What music they make!",
+  "author": "Bram Stoker",
+  "work": "Dracula",
+  "year": 1897,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 345,
+  "source_url": "https://www.gutenberg.org/ebooks/345",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-poe-1",
+  "text": "Deep into that darkness peering, long I stood there wondering, fearing, doubting, dreaming dreams no mortal ever dared to dream before.",
+  "author": "Edgar Allan Poe",
+  "work": "The Raven",
+  "year": 1845,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 17192,
+  "source_url": "https://www.gutenberg.org/ebooks/17192",
+  "shortened": true,
+  "tags": [
+   "macabre",
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-poe-2",
+  "text": "All that we see or seem is but a dream within a dream.",
+  "author": "Edgar Allan Poe",
+  "work": "A Dream Within a Dream",
+  "year": 1849,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 10031,
+  "source_url": "https://www.gutenberg.org/ebooks/10031",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-irving-1",
+  "text": "The dominant spirit, however, that haunts this enchanted region, and seems to be commander-in-chief of all the powers of the air, is the apparition of a figure on horseback without a head.",
+  "author": "Washington Irving",
+  "work": "The Legend of Sleepy Hollow",
+  "year": 1820,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 41,
+  "source_url": "https://www.gutenberg.org/ebooks/41",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-coleridge-1",
+  "text": "Water, water, every where, nor any drop to drink.",
+  "author": "Samuel Taylor Coleridge",
+  "work": "The Rime of the Ancient Mariner",
+  "year": 1798,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 151,
+  "source_url": "https://www.gutenberg.org/ebooks/151",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-coleridge-2",
+  "text": "He prayeth best, who loveth best all things both great and small.",
+  "author": "Samuel Taylor Coleridge",
+  "work": "The Rime of the Ancient Mariner",
+  "year": 1798,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 151,
+  "source_url": "https://www.gutenberg.org/ebooks/151",
+  "shortened": true,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-stevenson-2",
+  "text": "Fifteen men on the dead man's chest—Yo-ho-ho, and a bottle of rum!",
+  "author": "Robert Louis Stevenson",
+  "work": "Treasure Island",
+  "year": 1883,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 120,
+  "source_url": "https://www.gutenberg.org/ebooks/120",
+  "shortened": true,
+  "tags": [
+   "sea",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-stevenson-3",
+  "text": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+  "author": "Robert Louis Stevenson",
+  "work": "Virginibus Puerisque",
+  "year": 1881,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 386,
+  "source_url": "https://www.gutenberg.org/ebooks/386",
+  "shortened": true,
+  "tags": [
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-verne-1",
+  "text": "The sea is everything. It covers seven tenths of the terrestrial globe.",
+  "author": "Jules Verne",
+  "work": "Twenty Thousand Leagues under the Sea",
+  "year": 1870,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 164,
+  "source_url": "https://www.gutenberg.org/ebooks/164",
+  "shortened": false,
+  "tags": [
+   "sea",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-whitman-2",
+  "text": "I believe a leaf of grass is no less than the journey-work of the stars.",
+  "author": "Walt Whitman",
+  "work": "Song of Myself",
+  "year": 1855,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1322,
+  "source_url": "https://www.gutenberg.org/ebooks/1322",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-whitman-3",
+  "text": "Look'd up in perfect silence at the stars.",
+  "author": "Walt Whitman",
+  "work": "When I Heard the Learn'd Astronomer",
+  "year": 1865,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1322,
+  "source_url": "https://www.gutenberg.org/ebooks/1322",
+  "shortened": true,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickinson-2",
+  "text": "There's a certain slant of light, on winter afternoons, that oppresses, like the weight of cathedral tunes.",
+  "author": "Emily Dickinson",
+  "work": "There's a certain Slant of light",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2678,
+  "source_url": "https://www.gutenberg.org/ebooks/2678",
+  "shortened": false,
+  "tags": [
+   "winter",
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shelley-4",
+  "text": "O Wind, if Winter comes, can Spring be far behind?",
+  "author": "Percy Bysshe Shelley",
+  "work": "Ode to the West Wind",
+  "year": 1820,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 4798,
+  "source_url": "https://www.gutenberg.org/ebooks/4798",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shelley-5",
+  "text": "Hail to thee, blithe Spirit! Bird thou never wert.",
+  "author": "Percy Bysshe Shelley",
+  "work": "To a Skylark",
+  "year": 1820,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 4798,
+  "source_url": "https://www.gutenberg.org/ebooks/4798",
+  "shortened": true,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-keats-3",
+  "text": "Season of mists and mellow fruitfulness, close bosom-friend of the maturing sun.",
+  "author": "John Keats",
+  "work": "To Autumn",
+  "year": 1820,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 23684,
+  "source_url": "https://www.gutenberg.org/ebooks/23684",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-wordsworth-3",
+  "text": "Come forth into the light of things, let Nature be your teacher.",
+  "author": "William Wordsworth",
+  "work": "The Tables Turned",
+  "year": 1798,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8905,
+  "source_url": "https://www.gutenberg.org/ebooks/8905",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-tennyson-1",
+  "text": "To strive, to seek, to find, and not to yield.",
+  "author": "Alfred, Lord Tennyson",
+  "work": "Ulysses",
+  "year": 1842,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8601,
+  "source_url": "https://www.gutenberg.org/ebooks/8601",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-tennyson-2",
+  "text": "Ring out, wild bells, to the wild sky, the flying cloud, the frosty light.",
+  "author": "Alfred, Lord Tennyson",
+  "work": "In Memoriam A. H. H.",
+  "year": 1850,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 70950,
+  "source_url": "https://www.gutenberg.org/ebooks/70950",
+  "shortened": true,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-blake-1",
+  "text": "Tiger, tiger, burning bright in the forests of the night, what immortal hand or eye could frame thy fearful symmetry?",
+  "author": "William Blake",
+  "work": "The Tyger",
+  "year": 1794,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1934,
+  "source_url": "https://www.gutenberg.org/ebooks/1934",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-rossetti-1",
+  "text": "In the bleak mid-winter frosty wind made moan, earth stood hard as iron, water like a stone.",
+  "author": "Christina Rossetti",
+  "work": "A Christmas Carol",
+  "year": 1872,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 19188,
+  "source_url": "https://www.gutenberg.org/ebooks/19188",
+  "shortened": true,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-rossetti-2",
+  "text": "Who has seen the wind? Neither I nor you: but when the leaves hang trembling the wind is passing thro’.",
+  "author": "Christina Rossetti",
+  "work": "Who Has Seen the Wind?",
+  "year": 1872,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 76703,
+  "source_url": "https://www.gutenberg.org/ebooks/76703",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-frost-1",
+  "text": "Something there is that doesn't love a wall.",
+  "author": "Robert Frost",
+  "work": "Mending Wall",
+  "year": 1914,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3026,
+  "source_url": "https://www.gutenberg.org/ebooks/3026",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-frost-2",
+  "text": "Good fences make good neighbours.",
+  "author": "Robert Frost",
+  "work": "Mending Wall",
+  "year": 1914,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3026,
+  "source_url": "https://www.gutenberg.org/ebooks/3026",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-longfellow-1",
+  "text": "Lives of great men all remind us we can make our lives sublime, and, departing, leave behind us footprints on the sands of time.",
+  "author": "Henry Wadsworth Longfellow",
+  "work": "A Psalm of Life",
+  "year": 1838,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1365,
+  "source_url": "https://www.gutenberg.org/ebooks/1365",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-longfellow-2",
+  "text": "And the night shall be filled with music, and the cares, that infest the day, shall fold their tents, like the Arabs, and as silently steal away.",
+  "author": "Henry Wadsworth Longfellow",
+  "work": "The Day Is Done",
+  "year": 1844,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1365,
+  "source_url": "https://www.gutenberg.org/ebooks/1365",
+  "shortened": false,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-pope-3",
+  "text": "Hope springs eternal in the human breast.",
+  "author": "Alexander Pope",
+  "work": "An Essay on Man",
+  "year": 1734,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2428,
+  "source_url": "https://www.gutenberg.org/ebooks/2428",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-bacon-3",
+  "text": "God Almighty first planted a garden. And indeed it is the purest of human pleasures.",
+  "author": "Francis Bacon",
+  "work": "Of Gardens",
+  "year": 1625,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 575,
+  "source_url": "https://www.gutenberg.org/ebooks/575",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-franklin-2",
+  "text": "Lost time is never found again.",
+  "author": "Benjamin Franklin",
+  "work": "The Way to Wealth",
+  "year": 1758,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 20203,
+  "source_url": "https://www.gutenberg.org/ebooks/20203",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-johnson-1",
+  "text": "Human life is everywhere a state in which much is to be endured, and little to be enjoyed.",
+  "author": "Samuel Johnson",
+  "work": "Rasselas",
+  "year": 1759,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 652,
+  "source_url": "https://www.gutenberg.org/ebooks/652",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-swift-1",
+  "text": "Whoever could make two ears of corn, or two blades of grass, to grow upon a spot of ground where only one grew before, would deserve better of mankind.",
+  "author": "Jonathan Swift",
+  "work": "Gulliver's Travels",
+  "year": 1726,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 829,
+  "source_url": "https://www.gutenberg.org/ebooks/829",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-voltaire-1",
+  "text": "“All that is very well,” answered Candide, “but let us cultivate our garden.”",
+  "author": "Voltaire",
+  "work": "Candide",
+  "year": 1759,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 19942,
+  "source_url": "https://www.gutenberg.org/ebooks/19942",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-cervantes-1",
+  "text": "Each of us is as God made him, aye, and often worse.",
+  "author": "Miguel de Cervantes",
+  "work": "Don Quixote",
+  "year": 1605,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 996,
+  "source_url": "https://www.gutenberg.org/ebooks/996",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-paine-1",
+  "text": "These are the times that try men's souls.",
+  "author": "Thomas Paine",
+  "work": "The American Crisis",
+  "year": 1776,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3741,
+  "source_url": "https://www.gutenberg.org/ebooks/3741",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-darwin-2",
+  "text": "It is the fate of most voyagers, no sooner to discover what is most interesting in any locality, than they are hurried from it.",
+  "author": "Charles Darwin",
+  "work": "The Voyage of the Beagle",
+  "year": 1839,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 944,
+  "source_url": "https://www.gutenberg.org/ebooks/944",
+  "shortened": true,
+  "tags": [
+   "sea",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-white-1",
+  "text": "The most insignificant insects and reptiles are of much more consequence, and have much more influence in the economy of nature, than the incurious are aware of.",
+  "author": "Gilbert White",
+  "work": "The Natural History of Selborne",
+  "year": 1789,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 20934,
+  "source_url": "https://www.gutenberg.org/ebooks/20934",
+  "shortened": true,
+  "tags": [
+   "birds",
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-muir-1",
+  "text": "When we try to pick out anything by itself, we find it hitched to everything else in the Universe.",
+  "author": "John Muir",
+  "work": "My First Summer in the Sierra",
+  "year": 1911,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 32540,
+  "source_url": "https://www.gutenberg.org/ebooks/32540",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-walton-1",
+  "text": "We may say of angling as Dr. Boteler said of strawberries: Doubtless God could have made a better berry, but doubtless God never did.",
+  "author": "Izaak Walton",
+  "work": "The Compleat Angler",
+  "year": 1653,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 683,
+  "source_url": "https://www.gutenberg.org/ebooks/683",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-galilei-1",
+  "text": "I have been led to that opinion which I have expressed, namely, that I feel sure that the surface of the Moon is not perfectly smooth.",
+  "author": "Galileo Galilei",
+  "work": "Sidereus Nuncius",
+  "year": 1610,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 46036,
+  "source_url": "https://www.gutenberg.org/ebooks/46036",
+  "shortened": true,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-andersen-1",
+  "text": "“Rejoice in thy growth!” said the Sunbeams. “Rejoice in thy vigorous growth, and in the fresh life that moveth within thee!”",
+  "author": "Hans Christian Andersen",
+  "work": "The Fir Tree",
+  "year": 1844,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1597,
+  "source_url": "https://www.gutenberg.org/ebooks/1597",
+  "shortened": false,
+  "tags": [
+   "botanical",
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hardy-1",
+  "text": "It is difficult for a woman to define her feelings in language which is chiefly made by men to express theirs.",
+  "author": "Thomas Hardy",
+  "work": "Far from the Madding Crowd",
+  "year": 1874,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 27,
+  "source_url": "https://www.gutenberg.org/ebooks/27",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-kipling-1",
+  "text": "Now this is the Law of the Jungle—as old and as true as the sky.",
+  "author": "Rudyard Kipling",
+  "work": "The Jungle Book",
+  "year": 1894,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1937,
+  "source_url": "https://www.gutenberg.org/ebooks/1937",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-conrad-1",
+  "text": "We live, as we dream—alone.",
+  "author": "Joseph Conrad",
+  "work": "Heart of Darkness",
+  "year": 1899,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 219,
+  "source_url": "https://www.gutenberg.org/ebooks/219",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-conrad-2",
+  "text": "The sea has never been friendly to man. At most it has been the accomplice of human restlessness.",
+  "author": "Joseph Conrad",
+  "work": "The Mirror of the Sea",
+  "year": 1906,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1058,
+  "source_url": "https://www.gutenberg.org/ebooks/1058",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-okakura-1",
+  "text": "Tea began as a medicine and grew into a beverage.",
+  "author": "Kakuzo Okakura",
+  "work": "The Book of Tea",
+  "year": 1906,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 769,
+  "source_url": "https://www.gutenberg.org/ebooks/769",
+  "shortened": false,
+  "tags": [
+   "japanese-prints"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-okakura-2",
+  "text": "Those who cannot feel the littleness of great things in themselves are apt to overlook the greatness of little things in others.",
+  "author": "Kakuzo Okakura",
+  "work": "The Book of Tea",
+  "year": 1906,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 769,
+  "source_url": "https://www.gutenberg.org/ebooks/769",
+  "shortened": false,
+  "tags": [
+   "japanese-prints"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-okakura-3",
+  "text": "In the trembling grey of a spring dawn, when the birds were whispering in mysterious cadence among the trees, have you not felt that they were talking to their mates about the flowers?",
+  "author": "Kakuzo Okakura",
+  "work": "The Book of Tea",
+  "year": 1906,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 769,
+  "source_url": "https://www.gutenberg.org/ebooks/769",
+  "shortened": false,
+  "tags": [
+   "japanese-prints",
+   "birds",
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hearn-1",
+  "text": "The first charm of Japan is intangible and volatile as a perfume.",
+  "author": "Lafcadio Hearn",
+  "work": "Glimpses of Unfamiliar Japan",
+  "year": 1894,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8130,
+  "source_url": "https://www.gutenberg.org/ebooks/8130",
+  "shortened": false,
+  "tags": [
+   "japanese-prints"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-nitobe-1",
+  "text": "Chivalry is a flower no less indigenous to the soil of Japan than its emblem, the cherry blossom.",
+  "author": "Inazo Nitobe",
+  "work": "Bushido, the Soul of Japan",
+  "year": 1900,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 12096,
+  "source_url": "https://www.gutenberg.org/ebooks/12096",
+  "shortened": true,
+  "tags": [
+   "japanese-prints",
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shackleton-1",
+  "text": "We had seen God in His splendours, heard the text that Nature renders. We had reached the naked soul of man.",
+  "author": "Ernest Shackleton",
+  "work": "South",
+  "year": 1919,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 5199,
+  "source_url": "https://www.gutenberg.org/ebooks/5199",
+  "shortened": false,
+  "tags": [
+   "winter",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-scott-1",
+  "text": "Great God! this is an awful place.",
+  "author": "Robert Falcon Scott",
+  "work": "Scott's Last Expedition",
+  "year": 1913,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 11579,
+  "source_url": "https://www.gutenberg.org/ebooks/11579",
+  "shortened": true,
+  "tags": [
+   "winter",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-defoe-1",
+  "text": "Thus fear of danger is ten thousand times more terrifying than danger itself.",
+  "author": "Daniel Defoe",
+  "work": "Robinson Crusoe",
+  "year": 1719,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 521,
+  "source_url": "https://www.gutenberg.org/ebooks/521",
+  "shortened": true,
+  "tags": [
+   "sea",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dana-1",
+  "text": "There is a witchery in the sea, its songs and stories, and in the mere sight of a ship.",
+  "author": "Richard Henry Dana",
+  "work": "Two Years Before the Mast",
+  "year": 1840,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2055,
+  "source_url": "https://www.gutenberg.org/ebooks/2055",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-london-1",
+  "text": "There is an ecstasy that marks the summit of life, and beyond which life cannot rise.",
+  "author": "Jack London",
+  "work": "The Call of the Wild",
+  "year": 1903,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 215,
+  "source_url": "https://www.gutenberg.org/ebooks/215",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-london-2",
+  "text": "The cold of space smote the unprotected tip of the planet.",
+  "author": "Jack London",
+  "work": "To Build a Fire",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2429,
+  "source_url": "https://www.gutenberg.org/ebooks/2429",
+  "shortened": true,
+  "tags": [
+   "winter",
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hazlitt-1",
+  "text": "One of the pleasantest things in the world is going a journey; but I like to go by myself.",
+  "author": "William Hazlitt",
+  "work": "On Going a Journey",
+  "year": 1822,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3020,
+  "source_url": "https://www.gutenberg.org/ebooks/3020",
+  "shortened": false,
+  "tags": [
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-faraday-1",
+  "text": "There is not a law under which any part of this universe is governed which does not come into play, and is touched upon in these phenomena.",
+  "author": "Michael Faraday",
+  "work": "The Chemical History of a Candle",
+  "year": 1861,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 14474,
+  "source_url": "https://www.gutenberg.org/ebooks/14474",
+  "shortened": false,
+  "tags": [
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-stevenson-4",
+  "text": "The world is so full of a number of things, I'm sure we should all be as happy as kings.",
+  "author": "Robert Louis Stevenson",
+  "work": "A Child's Garden of Verses",
+  "year": 1885,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 136,
+  "source_url": "https://www.gutenberg.org/ebooks/136",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-stevenson-5",
+  "text": "In winter I get up at night and dress by yellow candle-light.",
+  "author": "Robert Louis Stevenson",
+  "work": "A Child's Garden of Verses",
+  "year": 1885,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 136,
+  "source_url": "https://www.gutenberg.org/ebooks/136",
+  "shortened": false,
+  "tags": [
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-lear-1",
+  "text": "The Owl and the Pussy-cat went to sea in a beautiful pea-green boat.",
+  "author": "Edward Lear",
+  "work": "The Owl and the Pussy-cat",
+  "year": 1871,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 13647,
+  "source_url": "https://www.gutenberg.org/ebooks/13647",
+  "shortened": true,
+  "tags": [
+   "birds",
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-lear-2",
+  "text": "They dined on mince, and slices of quince, which they ate with a runcible spoon; and hand in hand, on the edge of the sand, they danced by the light of the moon.",
+  "author": "Edward Lear",
+  "work": "The Owl and the Pussy-cat",
+  "year": 1871,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 13647,
+  "source_url": "https://www.gutenberg.org/ebooks/13647",
+  "shortened": true,
+  "tags": [
+   "astronomy",
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hopkins-1",
+  "text": "Glory be to God for dappled things.",
+  "author": "Gerard Manley Hopkins",
+  "work": "Pied Beauty",
+  "year": 1918,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 22403,
+  "source_url": "https://www.gutenberg.org/ebooks/22403",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hopkins-2",
+  "text": "I caught this morning morning's minion, kingdom of daylight's dauphin, dapple-dawn-drawn Falcon.",
+  "author": "Gerard Manley Hopkins",
+  "work": "The Windhover",
+  "year": 1918,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 22403,
+  "source_url": "https://www.gutenberg.org/ebooks/22403",
+  "shortened": true,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hardy-2",
+  "text": "An aged thrush, frail, gaunt, and small, in blast-beruffled plume, had chosen thus to fling his soul upon the growing gloom.",
+  "author": "Thomas Hardy",
+  "work": "The Darkling Thrush",
+  "year": 1902,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 3168,
+  "source_url": "https://www.gutenberg.org/ebooks/3168",
+  "shortened": false,
+  "tags": [
+   "birds",
+   "winter"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-tennyson-3",
+  "text": "He clasps the crag with hooked hands; close to the sun in lonely lands, ring’d with the azure world, he stands.",
+  "author": "Alfred, Lord Tennyson",
+  "work": "The Eagle",
+  "year": 1851,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8601,
+  "source_url": "https://www.gutenberg.org/ebooks/8601",
+  "shortened": false,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-masefield-1",
+  "text": "I must down to the seas again, to the lonely sea and the sky, and all I ask is a tall ship and a star to steer her by.",
+  "author": "John Masefield",
+  "work": "Sea-Fever",
+  "year": 1902,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 52761,
+  "source_url": "https://www.gutenberg.org/ebooks/52761",
+  "shortened": true,
+  "tags": [
+   "sea",
+   "astronomy"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-yeats-1",
+  "text": "I will arise and go now, and go to Innisfree, and a small cabin build there, of clay and wattles made.",
+  "author": "W. B. Yeats",
+  "work": "The Lake Isle of Innisfree",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 38877,
+  "source_url": "https://www.gutenberg.org/ebooks/38877",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-housman-1",
+  "text": "Loveliest of trees, the cherry now is hung with bloom along the bough.",
+  "author": "A. E. Housman",
+  "work": "A Shropshire Lad",
+  "year": 1896,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 5720,
+  "source_url": "https://www.gutenberg.org/ebooks/5720",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-burns-2",
+  "text": "O my Luve's like a red, red rose, that's newly sprung in June.",
+  "author": "Robert Burns",
+  "work": "A Red, Red Rose",
+  "year": 1794,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1279,
+  "source_url": "https://www.gutenberg.org/ebooks/1279",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-coleridge-3",
+  "text": "In Xanadu did Kubla Khan a stately pleasure-dome decree.",
+  "author": "Samuel Taylor Coleridge",
+  "work": "Kubla Khan",
+  "year": 1816,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8208,
+  "source_url": "https://www.gutenberg.org/ebooks/8208",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickinson-3",
+  "text": "Because I could not stop for Death, he kindly stopped for me; the carriage held but just ourselves and Immortality.",
+  "author": "Emily Dickinson",
+  "work": "Because I could not stop for Death",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2678,
+  "source_url": "https://www.gutenberg.org/ebooks/2678",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickinson-4",
+  "text": "A bird came down the walk: he did not know I saw; he bit an angle-worm in halves and ate the fellow, raw.",
+  "author": "Emily Dickinson",
+  "work": "A Bird came down the Walk",
+  "year": 1891,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2679,
+  "source_url": "https://www.gutenberg.org/ebooks/2679",
+  "shortened": false,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickinson-5",
+  "text": "I never saw a moor, I never saw the sea; yet know I how the heather looks, and what a wave must be.",
+  "author": "Emily Dickinson",
+  "work": "I never saw a Moor",
+  "year": 1890,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2678,
+  "source_url": "https://www.gutenberg.org/ebooks/2678",
+  "shortened": false,
+  "tags": [
+   "sea",
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-shelley-6",
+  "text": "Music, when soft voices die, vibrates in the memory.",
+  "author": "Percy Bysshe Shelley",
+  "work": "Music, when soft voices die",
+  "year": 1824,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 4798,
+  "source_url": "https://www.gutenberg.org/ebooks/4798",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-whitman-4",
+  "text": "I celebrate myself, and sing myself.",
+  "author": "Walt Whitman",
+  "work": "Song of Myself",
+  "year": 1855,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1322,
+  "source_url": "https://www.gutenberg.org/ebooks/1322",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-whitman-5",
+  "text": "O Captain! my Captain! our fearful trip is done, the ship has weather'd every rack, the prize we sought is won.",
+  "author": "Walt Whitman",
+  "work": "O Captain! My Captain!",
+  "year": 1865,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1322,
+  "source_url": "https://www.gutenberg.org/ebooks/1322",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-rossetti-3",
+  "text": "For there is no friend like a sister in calm or stormy weather.",
+  "author": "Christina Rossetti",
+  "work": "Goblin Market",
+  "year": 1862,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 16950,
+  "source_url": "https://www.gutenberg.org/ebooks/16950",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-kipling-2",
+  "text": "If you can dream—and not make dreams your master; if you can think—and not make thoughts your aim.",
+  "author": "Rudyard Kipling",
+  "work": "If—",
+  "year": 1910,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 556,
+  "source_url": "https://www.gutenberg.org/ebooks/556",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-ruskin-1",
+  "text": "Therefore, when we build, let us think that we build for ever.",
+  "author": "John Ruskin",
+  "work": "The Seven Lamps of Architecture",
+  "year": 1849,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 35898,
+  "source_url": "https://www.gutenberg.org/ebooks/35898",
+  "shortened": false,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-longfellow-3",
+  "text": "All are architects of Fate, working in these walls of Time.",
+  "author": "Henry Wadsworth Longfellow",
+  "work": "The Builders",
+  "year": 1849,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1365,
+  "source_url": "https://www.gutenberg.org/ebooks/1365",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-longfellow-4",
+  "text": "I shot an arrow into the air, it fell to earth, I knew not where.",
+  "author": "Henry Wadsworth Longfellow",
+  "work": "The Arrow and the Song",
+  "year": 1845,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1365,
+  "source_url": "https://www.gutenberg.org/ebooks/1365",
+  "shortened": true,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-longfellow-5",
+  "text": "Into each life some rain must fall, some days must be dark and dreary.",
+  "author": "Henry Wadsworth Longfellow",
+  "work": "The Rainy Day",
+  "year": 1842,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1365,
+  "source_url": "https://www.gutenberg.org/ebooks/1365",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-austen-7",
+  "text": "I declare after all there is no enjoyment like reading!",
+  "author": "Jane Austen",
+  "work": "Pride and Prejudice",
+  "year": 1813,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1342,
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-austen-8",
+  "text": "Think only of the past as its remembrance gives you pleasure.",
+  "author": "Jane Austen",
+  "work": "Pride and Prejudice",
+  "year": 1813,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1342,
+  "source_url": "https://www.gutenberg.org/ebooks/1342",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-austen-9",
+  "text": "Silly things do cease to be silly if they are done by sensible people in an impudent way.",
+  "author": "Jane Austen",
+  "work": "Emma",
+  "year": 1815,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 158,
+  "source_url": "https://www.gutenberg.org/ebooks/158",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-8",
+  "text": "Suffering has been stronger than all other teaching.",
+  "author": "Charles Dickens",
+  "work": "Great Expectations",
+  "year": 1861,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1400,
+  "source_url": "https://www.gutenberg.org/ebooks/1400",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-dickens-9",
+  "text": "Please, sir, I want some more.",
+  "author": "Charles Dickens",
+  "work": "Oliver Twist",
+  "year": 1838,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 730,
+  "source_url": "https://www.gutenberg.org/ebooks/730",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-eliot-3",
+  "text": "It is a narrow mind which cannot look at a subject from various points of view.",
+  "author": "George Eliot",
+  "work": "Middlemarch",
+  "year": 1872,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 145,
+  "source_url": "https://www.gutenberg.org/ebooks/145",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-gaskell-1",
+  "text": "Reason always means what someone else has got to say.",
+  "author": "Elizabeth Gaskell",
+  "work": "Cranford",
+  "year": 1853,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 394,
+  "source_url": "https://www.gutenberg.org/ebooks/394",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hawthorne-1",
+  "text": "No man, for any considerable period, can wear one face to himself and another to the multitude, without finally getting bewildered as to which may be the true.",
+  "author": "Nathaniel Hawthorne",
+  "work": "The Scarlet Letter",
+  "year": 1850,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 33,
+  "source_url": "https://www.gutenberg.org/ebooks/33",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-hawthorne-2",
+  "text": "Life is made up of marble and mud.",
+  "author": "Nathaniel Hawthorne",
+  "work": "The House of the Seven Gables",
+  "year": 1851,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 77,
+  "source_url": "https://www.gutenberg.org/ebooks/77",
+  "shortened": false,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-cather-1",
+  "text": "There are only two or three human stories, and they go on repeating themselves as fiercely as if they had never happened before.",
+  "author": "Willa Cather",
+  "work": "O Pioneers!",
+  "year": 1913,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 24,
+  "source_url": "https://www.gutenberg.org/ebooks/24",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-cather-2",
+  "text": "The land wanted to be let alone, to preserve its own fierce strength, its peculiar, savage kind of beauty, its uninterrupted mournfulness.",
+  "author": "Willa Cather",
+  "work": "O Pioneers!",
+  "year": 1913,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 24,
+  "source_url": "https://www.gutenberg.org/ebooks/24",
+  "shortened": true,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-grahame-2",
+  "text": "The Mole had been working very hard all the morning, spring-cleaning his little home.",
+  "author": "Kenneth Grahame",
+  "work": "The Wind in the Willows",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 289,
+  "source_url": "https://www.gutenberg.org/ebooks/289",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-grahame-3",
+  "text": "After all, the best part of a holiday is perhaps not so much to be resting yourself, as to see all the other fellows busy working.",
+  "author": "Kenneth Grahame",
+  "work": "The Wind in the Willows",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 289,
+  "source_url": "https://www.gutenberg.org/ebooks/289",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-carroll-5",
+  "text": "Curiouser and curiouser!",
+  "author": "Lewis Carroll",
+  "work": "Alice's Adventures in Wonderland",
+  "year": 1865,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 11,
+  "source_url": "https://www.gutenberg.org/ebooks/11",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-carroll-6",
+  "text": "Who in the world am I? Ah, that's the great puzzle!",
+  "author": "Lewis Carroll",
+  "work": "Alice's Adventures in Wonderland",
+  "year": 1865,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 11,
+  "source_url": "https://www.gutenberg.org/ebooks/11",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-carroll-7",
+  "text": "Now, here, you see, it takes all the running you can do, to keep in the same place.",
+  "author": "Lewis Carroll",
+  "work": "Through the Looking-Glass",
+  "year": 1871,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 12,
+  "source_url": "https://www.gutenberg.org/ebooks/12",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-barrie-2",
+  "text": "Second to the right, and straight on till morning.",
+  "author": "J. M. Barrie",
+  "work": "Peter Pan",
+  "year": 1911,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 16,
+  "source_url": "https://www.gutenberg.org/ebooks/16",
+  "shortened": false,
+  "tags": [
+   "astronomy",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-melville-4",
+  "text": "Call me Ishmael.",
+  "author": "Herman Melville",
+  "work": "Moby-Dick",
+  "year": 1851,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2489,
+  "source_url": "https://www.gutenberg.org/ebooks/2489",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-conrad-3",
+  "text": "It is my belief no man ever understands quite his own artful dodges to escape from the grim shadow of self-knowledge.",
+  "author": "Joseph Conrad",
+  "work": "Lord Jim",
+  "year": 1900,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 5658,
+  "source_url": "https://www.gutenberg.org/ebooks/5658",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-7",
+  "text": "When angry, count four; when very angry, swear.",
+  "author": "Mark Twain",
+  "work": "Pudd'nhead Wilson",
+  "year": 1894,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 102,
+  "source_url": "https://www.gutenberg.org/ebooks/102",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-8",
+  "text": "Each person is born to one possession which outvalues all his others—his last breath.",
+  "author": "Mark Twain",
+  "work": "Following the Equator",
+  "year": 1897,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2895,
+  "source_url": "https://www.gutenberg.org/ebooks/2895",
+  "shortened": false,
+  "tags": [
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-twain-9",
+  "text": "The face of the water, in time, became a wonderful book.",
+  "author": "Mark Twain",
+  "work": "Life on the Mississippi",
+  "year": 1883,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 245,
+  "source_url": "https://www.gutenberg.org/ebooks/245",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-plato-1",
+  "text": "The unexamined life is not worth living.",
+  "author": "Plato",
+  "work": "Apology",
+  "year": -399,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1656,
+  "source_url": "https://www.gutenberg.org/ebooks/1656",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-epictetus-1",
+  "text": "Men are disturbed not by things, but by the views which they take of things.",
+  "author": "Epictetus",
+  "work": "The Enchiridion",
+  "year": 135,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 45109,
+  "source_url": "https://www.gutenberg.org/ebooks/45109",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-aurelius-1",
+  "text": "Remember that all is but opinion and conceit.",
+  "author": "Marcus Aurelius",
+  "work": "Meditations",
+  "year": 180,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2680,
+  "source_url": "https://www.gutenberg.org/ebooks/2680",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-8",
+  "text": "Any man more right than his neighbors constitutes a majority of one already.",
+  "author": "Henry David Thoreau",
+  "work": "Civil Disobedience",
+  "year": 1849,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 71,
+  "source_url": "https://www.gutenberg.org/ebooks/71",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-9",
+  "text": "Our life is frittered away by detail.",
+  "author": "Henry David Thoreau",
+  "work": "Walden",
+  "year": 1854,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 205,
+  "source_url": "https://www.gutenberg.org/ebooks/205",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-10",
+  "text": "I never found the companion that was so companionable as solitude.",
+  "author": "Henry David Thoreau",
+  "work": "Walden",
+  "year": 1854,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 205,
+  "source_url": "https://www.gutenberg.org/ebooks/205",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-thoreau-11",
+  "text": "A lake is the landscape's most beautiful and expressive feature. It is earth's eye.",
+  "author": "Henry David Thoreau",
+  "work": "Walden",
+  "year": 1854,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 205,
+  "source_url": "https://www.gutenberg.org/ebooks/205",
+  "shortened": true,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-emerson-6",
+  "text": "To finish the moment, to find the journey's end in every step of the road, to live the greatest number of good hours, is wisdom.",
+  "author": "Ralph Waldo Emerson",
+  "work": "Experience",
+  "year": 1844,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2945,
+  "source_url": "https://www.gutenberg.org/ebooks/2945",
+  "shortened": false,
+  "tags": [
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-emerson-7",
+  "text": "The day, immeasurably long, sleeps over the broad hills and warm wide fields.",
+  "author": "Ralph Waldo Emerson",
+  "work": "Nature",
+  "year": 1844,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2945,
+  "source_url": "https://www.gutenberg.org/ebooks/2945",
+  "shortened": false,
+  "tags": [
+   "botanical"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-emerson-8",
+  "text": "Trust thyself: every heart vibrates to that iron string.",
+  "author": "Ralph Waldo Emerson",
+  "work": "Self-Reliance",
+  "year": 1841,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 2944,
+  "source_url": "https://www.gutenberg.org/ebooks/2944",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-lamb-1",
+  "text": "I am, in plainer words, a bundle of prejudices—made up of likings and dislikings.",
+  "author": "Charles Lamb",
+  "work": "Essays of Elia",
+  "year": 1823,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 10343,
+  "source_url": "https://www.gutenberg.org/ebooks/10343",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-johnson-2",
+  "text": "Every man is, or hopes to be, an Idler.",
+  "author": "Samuel Johnson",
+  "work": "The Idler",
+  "year": 1758,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 12050,
+  "source_url": "https://www.gutenberg.org/ebooks/12050",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-johnson-3",
+  "text": "When a man is tired of London, he is tired of life; for there is in London all that life can afford.",
+  "author": "Samuel Johnson",
+  "work": "Boswell's Life of Johnson",
+  "year": 1791,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1564,
+  "source_url": "https://www.gutenberg.org/ebooks/1564",
+  "shortened": true,
+  "tags": [
+   "architecture"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-browne-1",
+  "text": "Life is a pure flame, and we live by an invisible Sun within us.",
+  "author": "Thomas Browne",
+  "work": "Hydriotaphia, Urn Burial",
+  "year": 1658,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 586,
+  "source_url": "https://www.gutenberg.org/ebooks/586",
+  "shortened": false,
+  "tags": [
+   "astronomy",
+   "macabre"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-burton-1",
+  "text": "Be not solitary, be not idle.",
+  "author": "Robert Burton",
+  "work": "The Anatomy of Melancholy",
+  "year": 1621,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 10800,
+  "source_url": "https://www.gutenberg.org/ebooks/10800",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-franklin-3",
+  "text": "Dost thou love life, then do not squander time, for that's the stuff life is made of.",
+  "author": "Benjamin Franklin",
+  "work": "The Way to Wealth",
+  "year": 1758,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 20203,
+  "source_url": "https://www.gutenberg.org/ebooks/20203",
+  "shortened": true,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-chesterton-1",
+  "text": "Angels can fly because they can take themselves lightly.",
+  "author": "G. K. Chesterton",
+  "work": "Orthodoxy",
+  "year": 1908,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 130,
+  "source_url": "https://www.gutenberg.org/ebooks/130",
+  "shortened": false,
+  "tags": [
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-chesterton-2",
+  "text": "The world will never starve for want of wonders; but only for want of wonder.",
+  "author": "G. K. Chesterton",
+  "work": "Tremendous Trifles",
+  "year": 1909,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 8092,
+  "source_url": "https://www.gutenberg.org/ebooks/8092",
+  "shortened": false,
+  "tags": [],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-walton-2",
+  "text": "Study to be quiet.",
+  "author": "Izaak Walton",
+  "work": "The Compleat Angler",
+  "year": 1653,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 683,
+  "source_url": "https://www.gutenberg.org/ebooks/683",
+  "shortened": false,
+  "tags": [
+   "sea"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-muir-2",
+  "text": "Thousands of tired, nerve-shaken, over-civilized people are beginning to find out that going to the mountains is going home.",
+  "author": "John Muir",
+  "work": "Our National Parks",
+  "year": 1901,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 60929,
+  "source_url": "https://www.gutenberg.org/ebooks/60929",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "maps"
+  ],
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "q-darwin-3",
+  "text": "It is interesting to contemplate an entangled bank, clothed with many plants of many kinds, with birds singing on the bushes.",
+  "author": "Charles Darwin",
+  "work": "On the Origin of Species",
+  "year": 1859,
+  "license": "Public domain",
+  "source": "Project Gutenberg",
+  "gutenberg_id": 1228,
+  "source_url": "https://www.gutenberg.org/ebooks/1228",
+  "shortened": true,
+  "tags": [
+   "botanical",
+   "birds"
+  ],
+  "retrieved": "2026-12-19"
  }
 ]

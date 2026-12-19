@@ -45,12 +45,15 @@ the status page turns 503 when it stops working.
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
 Light. At 21 art cards a week the unseen art lasts about 10 packs (into late February);
-quotes (43) and words (42) start repeating, least recently used first, in late January.
+quotes (216, 7 a week) and words (206, 6 a week) last until about July 2027 before they
+repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
 | Art | 72 works | 226 works |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
+| Quotes | 43 | 216 |
+| Words | 42 | 206 |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
@@ -59,6 +62,20 @@ Vallotton, Winslow Homer, Kuniyoshi, Kunisada). Of 196 works fetched, 15 were ob
 (very dark paintings, near-blank sketches, framed photos, thin strips); those are in
 `pool/skip.json`. The Art Institute's search returns every kind of object, so `build.py`
 now keeps only flat works there (prints, drawings, paintings) by classification.
+
+**Quotes.** 173 new, all public domain (authors from Plato to Thoreau, Emerson, Dickinson,
+Austen, Twain, Wilde). Each was checked word for word against a Project Gutenberg text
+(`python -m tools.import_text verify-quotes`: 216 of 216 match), with the book's Gutenberg
+number and link on the record. Lines quoted by others, such as Johnson's via Boswell, are
+credited to the book they appear in. Each fits its card at 220 characters or less.
+
+**Words.** 164 new everyday words with original CC0 definitions, examples and short
+etymologies; every one fits its card with and without the etymology line.
+
+**Credits.** `python -m tools.credits` writes `CREDITS.md` from the records (every work
+with its museum link, every quote with its Gutenberg book, the CC0 words, Wikipedia history
+under CC BY-SA 4.0, the OFL fonts). `build-pool` and `import-history` rewrite it when they
+commit; run it by hand after editing quotes or words (`--check` reports a stale file).
 
 Themes: japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27,
 woodcuts 25, winter 23, birds 20, macabre 18, maps 10 (several are 1909 Plan of Chicago
@@ -101,9 +118,8 @@ An outside review of `042035b` raised these; all were checked against the code.
 
 Agreed but left for later, with reasons:
 
-- **Quotes and words** (43 and 42) are now the bottleneck: at Standard they repeat from late
-  January. Each quote is checked word for word against Gutenberg, so adding them is careful
-  work; next on the content list, with `CREDITS.md`.
+- **Quotes and words** reach SPEC's targets (500+ and 1,500) in later batches; at 216 and
+  206 they cover about seven months at Standard.
 - **dHash, not pHash.** The `phash` field holds a 64-bit difference hash. It has caught the
   duplicates seen so far; renaming 226 records isn't worth it until the hash changes.
 - **Scoring** is contrast, tone balance and fill. Contact-sheet review stays until a better

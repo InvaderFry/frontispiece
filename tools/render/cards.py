@@ -26,7 +26,7 @@ TEXT_W = W - 2 * M
 FOOTER_BASE = H - 30  # footer baseline
 FOOTER_RULE = H - 58
 HEADER_BASE = 58
-RENDERER_VERSION = "1.1"  # 1.1: BCE years print as "44 BC"
+RENDERER_VERSION = "1.1"  # 1.1: BCE years print as "44 BC" (history and quote cards)
 MONTHS = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST",
           "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
 POOL_ART = Path(__file__).resolve().parent.parent.parent / "pool" / "art"
@@ -188,7 +188,7 @@ def quote_card(rec: dict, ctx: Context) -> Image.Image:
     d.rectangle([M, y, M + 40, y + 1], fill=ctx.fg)
     who = F.supported(rec["author"], "label")
     d.text((M, y + 34), F.ellipsize(who, F.font("label", 20), TEXT_W), font=F.font("label", 20), fill=ctx.fg, anchor="ls")
-    work = F.supported(f"{rec['work']}, {rec['year']}", "body-italic")
+    work = F.supported(f"{rec['work']}, {year_label(rec['year'])}", "body-italic")
     d.text((M, y + 60), F.ellipsize(work, F.font("body-italic", 18), TEXT_W), font=F.font("body-italic", 18),
            fill=ctx.fg, anchor="ls")
     footer(d, ctx)

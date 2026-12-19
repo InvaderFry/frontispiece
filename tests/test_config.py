@@ -58,3 +58,12 @@ def test_bad_json(tmp_path):
 def test_history_covers_every_day_and_validates():
     from tools import import_text
     import_text.check(complete=True)
+
+
+def test_credits_cover_every_record():
+    import json
+    from tools import credits
+    text = credits.build()
+    for q in json.loads((credits.ROOT / "data" / "quotes.json").read_text()):
+        assert f"Gutenberg #{q['gutenberg_id']}" in text
+    assert text.count("\n| [") == len(json.loads((credits.ROOT / "pool" / "art.json").read_text()))

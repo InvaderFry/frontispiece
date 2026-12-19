@@ -13,7 +13,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
   Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
   its URL reports `"token"`), art pool 72 → 226,
-  history for all 366 days (`import-history` workflow). Fresh-card-per-lock over Wi-Fi
+  history for all 366 days (`import-history` workflow), quotes 216 and words 206 (Dec 19), `CREDITS.md`. Fresh-card-per-lock over Wi-Fi
   is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27.
   An outside review's fixes are listed in `docs/PHASE2.md` (Review response). Notes in `docs/PHASE2.md`.
 
@@ -31,6 +31,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - `tools/pool/`: museum sources and `build.py`; `pool/art.json`, `pool/art/*.png` (dithered
   regions, a cache), `pool/queries.json`, `pool/skip.json`, `pool/veto.json`.
 - `tools/import_text.py`: Wikipedia history import, quote checks against Gutenberg.
+- `tools/credits.py`: writes `CREDITS.md` from the records; rerun after editing quotes or words.
 - `data/`: quotes, words, `history/MM-DD.json`. `state/`: usage, `draft.json`, `packs.json`.
 - `worker/`: Cloudflare Worker that dispatches draft/publish on Chicago time (`node --test worker/index.test.mjs`).
 - Workflows: `draft-pack`, `publish-pack`, `deploy-site` share the `frontispiece-state`
