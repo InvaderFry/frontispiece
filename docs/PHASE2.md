@@ -36,9 +36,10 @@ Still to do (owner), the GitHub token, which is stored on the Worker, not in the
 3. Check: open the Worker's URL and look for `"token": "ok"`. After the next Thursday
    5:37 pm Central, the Actions tab shows a `draft-pack` run started by `workflow_dispatch`.
 
-Dec 19: the secret is set, but GitHub answers **401 Bad credentials** for it (a 40-character
-classic `ghp_` token, no stray whitespace), so it is wrong, expired or revoked. Until a working
-token is in, a cron firing fails in the Worker's log and the GitHub schedules carry on as before.
+Dec 19: working. The first token got a 401; after the owner replaced it, the status page shows
+`"token": "ok"` and a test dispatch through the Worker's own code started `draft-pack`
+(run 50435082906), which reconciled and skipped as expected. Renew the token before it expires;
+the status page turns 503 when it stops working.
 
 ## Content added
 

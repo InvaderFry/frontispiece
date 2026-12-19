@@ -511,7 +511,7 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 
 **Phase 2 — Content automation**
 
-- [ ] *(Dec 19: deployed from `worker/`, waiting on the owner's GitHub token; see [PHASE2.md](PHASE2.md).)* Cloudflare cron trigger as the main clock: a small Worker with Cron Triggers (Thursday and Saturday evenings, plus the backup mornings) calls GitHub's `workflow_dispatch` API for `draft-pack` and `publish-pack`. Dispatch runs start within seconds and aren't subject to the 60-day pause. The Worker holds a fine-grained GitHub token limited to this repo with Actions: write, stored as a Worker secret (renew it before it expires). The GitHub schedules stay as a backup; every run is idempotent, so a double trigger does nothing. The Worker can also read `status.json` and flag an overdue pack.
+- [ ] *(Dec 19: done, deployed from `worker/` and tested with a real dispatch; see [PHASE2.md](PHASE2.md).)* Cloudflare cron trigger as the main clock: a small Worker with Cron Triggers (Thursday and Saturday evenings, plus the backup mornings) calls GitHub's `workflow_dispatch` API for `draft-pack` and `publish-pack`. Dispatch runs start within seconds and aren't subject to the 60-day pause. The Worker holds a fine-grained GitHub token limited to this repo with Actions: write, stored as a Worker secret (renew it before it expires). The GitHub schedules stay as a backup; every run is idempotent, so a double trigger does nothing. The Worker can also read `status.json` and flag an overdue pack.
 
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
 - [ ] *(Dec 19: all 366 history days done; words and quotes still hand-curated.)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
@@ -533,6 +533,8 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 Timed rotation, quiet hours, charging-only refresh, a live clock, a favorite button. Only considered after a month of daily use shows they’re missed.
 
 **Later ideas, not scheduled:** favorites collection (built on the gallery), QR code linking to the museum page, a monthly stats page (packs, artists, pool remaining).
+
+**Possible later, decided against for now (Dec 19, 2026): a fresh card on every lock.** CrossPoint 2.1.0 plugins can declare a `sleep.enter` event handler with a `download` action ([plugin-events.md](https://github.com/crosspoint-reader/crosspoint-reader/blob/2.1.0/docs/plugin-events.md)): on each sleep the reader joins a saved Wi-Fi network (battery at least 20%), downloads one file of up to 1 MB to a fixed path, and shows it on that same sleep. Pointed at `/sleep.bmp` and a Worker URL that serves a different card from the current pack each time, it would remove the weekly install. Costs: a Wi-Fi join and popup (about 10 s) on every sleep and the battery that takes; with no Wi-Fi the last downloaded card repeats, because root `/sleep.bmp` overrides the `/.sleep/` rotation; and it gives up the mostly-offline design. It could only ever be an optional mode next to the weekly pack. Weekly packs still can't install themselves: the catalog installs only when the owner picks a pack.
 
 **One-time setup on your side**
 

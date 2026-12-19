@@ -11,9 +11,10 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - **Phase 1 is built** and in device testing; notes and the owner's checklist are in
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
-  Cloudflare clock in `worker/` (deployed Dec 19; its URL reports `"token"`: the first
-  secret got a 401 from GitHub, owner is replacing it), art pool 72 → 226,
-  history for all 366 days (`import-history` workflow). Preset is Standard (42) from Dec 27.
+  Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
+  its URL reports `"token"`), art pool 72 → 226,
+  history for all 366 days (`import-history` workflow). Fresh-card-per-lock over Wi-Fi
+  is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27.
   An outside review's fixes are listed in `docs/PHASE2.md` (Review response). Notes in `docs/PHASE2.md`.
 
 ## Layout today
