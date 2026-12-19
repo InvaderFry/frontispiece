@@ -1,0 +1,143 @@
+[
+ {
+  "id": "03-20-1928-fred-rogers",
+  "month": 3,
+  "day": 20,
+  "year": 1928,
+  "kind": "birth",
+  "heading": "Fred Rogers",
+  "text": "Fred McFeely Rogers, also known professionally as Mister Rogers, was an American television personality, Presbyterian minister, and author. He was the creator, showrunner, and host of the preschool television series Mister Rogers' Neighborhood, which ran from 1968 to 2001.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fred_Rogers",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Fred Rogers” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20--43-ovid",
+  "month": 3,
+  "day": 20,
+  "year": -43,
+  "kind": "birth",
+  "heading": "Ovid",
+  "text": "Publius Ovidius Naso, known in English as Ovid, was a Roman poet who lived during the reign of Augustus. He was a younger contemporary of Virgil and Horace, with whom he is often ranked as one of the three canonical poets of Latin literature.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ovid",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ovid” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1612-anne-bradstreet",
+  "month": 3,
+  "day": 20,
+  "year": 1612,
+  "kind": "birth",
+  "heading": "Anne Bradstreet",
+  "text": "Anne Bradstreet was among the most prominent of early English poets of North America and the first writer in England's North American colonies to be published. She is the first Puritan figure in American literature and notable for her large corpus of poetry, as well as personal writings published posthumously.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anne_Bradstreet",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Anne Bradstreet” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1680-emanuele-d-astorga",
+  "month": 3,
+  "day": 20,
+  "year": 1680,
+  "kind": "birth",
+  "heading": "Emanuele d'Astorga",
+  "text": "Emanuele Gioacchino Cesare Rincon, baron of Astorga was an Italian composer known mainly for his Stabat Mater.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Emanuele_d'Astorga",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Emanuele d'Astorga” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1852-uncle-tom-s-cabin",
+  "month": 3,
+  "day": 20,
+  "year": 1852,
+  "kind": "event",
+  "heading": "Uncle Tom's Cabin",
+  "text": "Harriet Beecher Stowe's novel Uncle Tom's Cabin, which had a profound effect on attitudes toward African Americans and slavery in the United States, was published. Uncle Tom's Cabin; or, Life Among the Lowly is an anti-slavery novel by American author Harriet Beecher Stowe.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Uncle_Tom's_Cabin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Uncle Tom's Cabin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1922-united-states-navy",
+  "month": 3,
+  "day": 20,
+  "year": 1922,
+  "kind": "event",
+  "heading": "United States Navy",
+  "text": "The United States Navy commissioned its first aircraft carrier, USS Langley. The United States Navy is the maritime service branch of the United States Armed Forces and is designated as the navy of the United States in the Constitution.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/United_States_Navy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “United States Navy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1602-dutch-east-india-company",
+  "month": 3,
+  "day": 20,
+  "year": 1602,
+  "kind": "event",
+  "heading": "Dutch East India Company",
+  "text": "The Dutch East India Company, the first company to issue stock, was established. The United East India Company, commonly known as the Dutch East India Company, was a chartered trading company and one of the first joint-stock companies in the world.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dutch East India Company” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-20-1854-republican-party-united-states",
+  "month": 3,
+  "day": 20,
+  "year": 1854,
+  "kind": "event",
+  "heading": "Republican Party",
+  "text": "The Republican Party was founded in Ripon, Wisconsin, by politicians opposing the Kansas–Nebraska Act and the expansion of slavery in the United States. The Republican Party, also known as the Grand Old Party, is a political party in the United States, sitting on the right-wing to far-right of the political spectrum.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Republican_Party_(United_States)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Republican Party (United States)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

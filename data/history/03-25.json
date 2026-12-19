@@ -1,0 +1,147 @@
+[
+ {
+  "id": "03-25-1934-nobel-prize-in-physics",
+  "month": 3,
+  "day": 25,
+  "year": 1934,
+  "kind": "event",
+  "heading": "Nobel Prize in Physics",
+  "text": "Enrico Fermi published his discovery of neutron-induced radioactivity, for which he was awarded the Nobel Prize in Physics. The Nobel Prize in Physics is an annual award given by the Royal Swedish Academy of Sciences for those who have made the most outstanding contributions to humankind in the field of physics.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nobel_Prize_in_Physics",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nobel Prize in Physics” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1546-giacomo-castelvetro",
+  "month": 3,
+  "day": 25,
+  "year": 1546,
+  "kind": "birth",
+  "heading": "Giacomo Castelvetro",
+  "text": "Giacomo Castelvetro was an Italian expatriate in Europe and England, humanist, teacher and travel writer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giacomo_Castelvetro",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giacomo Castelvetro” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1611-evliya-elebi",
+  "month": 3,
+  "day": 25,
+  "year": 1611,
+  "kind": "birth",
+  "heading": "Evliya Çelebi",
+  "text": "Dervish Mehmed Zillî, known as Evliya Çelebi, was an Ottoman Turkish explorer who traveled through his home country during its cultural zenith as well as neighboring lands. He travelled for over 40 years, recording his commentary in a travelogue called the Seyahatnâme.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Evliya_%C3%87elebi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Evliya Çelebi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1655-titan-moon",
+  "month": 3,
+  "day": 25,
+  "year": 1655,
+  "kind": "event",
+  "heading": "Titan",
+  "text": "Dutch astronomer Christiaan Huygens discovered Titan, the largest natural satellite of Saturn. Titan is the largest moon of Saturn and the second largest in the Solar System after Jupiter's moon Ganymede.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Titan_(moon)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Titan (moon)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1699-johann-adolph-hasse",
+  "month": 3,
+  "day": 25,
+  "year": 1699,
+  "kind": "birth",
+  "heading": "Johann Adolph Hasse",
+  "text": "Johann Adolph Hasse was an 18th-century German composer, singer and teacher of music. Immensely popular in his time, Hasse was best known for his prolific operatic output, though he also composed a considerable quantity of sacred music.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Adolph_Hasse",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Adolph Hasse” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1741-jean-antoine-houdon",
+  "month": 3,
+  "day": 25,
+  "year": 1741,
+  "kind": "birth",
+  "heading": "Jean-Antoine Houdon",
+  "text": "Jean-Antoine, chevalier Houdon was a French neoclassical sculptor.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Antoine_Houdon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Antoine Houdon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1903-scottish-national-antarctic-expedition",
+  "month": 3,
+  "day": 25,
+  "year": 1903,
+  "kind": "event",
+  "heading": "Scottish National Antarctic Expedition",
+  "text": "The Scottish National Antarctic Expedition (ship pictured) anchored in the South Orkney Islands with the intention of establishing the first weather station in Antarctic territory.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Scottish_National_Antarctic_Expedition",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Scottish National Antarctic Expedition” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-25-1995-wiki",
+  "month": 3,
+  "day": 25,
+  "year": 1995,
+  "kind": "event",
+  "heading": "Wiki",
+  "text": "American computer programmer Ward Cunningham established the first wiki site, the WikiWikiWeb. A wiki is a form of hypertext publication on the internet which is collaboratively edited and managed by its audience directly through a web browser.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wiki",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wiki” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

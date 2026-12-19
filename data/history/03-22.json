@@ -1,0 +1,140 @@
+[
+ {
+  "id": "03-22-1394-ulugh-beg",
+  "month": 3,
+  "day": 22,
+  "year": 1394,
+  "kind": "birth",
+  "heading": "Ulugh Beg",
+  "text": "Mīrzā Muhammad Tarāghāy bin Shāhrukh, better known as Ulugh Beg, was a Timurid sultan, as well as an astronomer and mathematician.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ulugh_Beg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ulugh Beg” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1503-antonio-francesco-grazzini",
+  "month": 3,
+  "day": 22,
+  "year": 1503,
+  "kind": "birth",
+  "heading": "Antonio Francesco Grazzini",
+  "text": "Antonio Francesco Grazzini or Antonfrancesco Grazzini was an Italian Renaissance author.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antonio_Francesco_Grazzini",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Antonio Francesco Grazzini” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1517-gioseffo-zarlino",
+  "month": 3,
+  "day": 22,
+  "year": 1517,
+  "kind": "birth",
+  "heading": "Gioseffo Zarlino",
+  "text": "Gioseffo Zarlino was an Italian music theorist and composer of the Renaissance. He made a large contribution to the theory of counterpoint as well as to musical tuning.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gioseffo_Zarlino",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Gioseffo Zarlino” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1599-anthony-van-dyck",
+  "month": 3,
+  "day": 22,
+  "year": 1599,
+  "kind": "birth",
+  "heading": "Anthony van Dyck",
+  "text": "Sir Anthony van Dyck was a Flemish Baroque artist, who became the leading court painter in England after success in the Spanish Netherlands and Italy.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Anthony van Dyck” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1997-comet-hale-bopp",
+  "month": 3,
+  "day": 22,
+  "year": 1997,
+  "kind": "event",
+  "heading": "Comet Hale–Bopp",
+  "text": "Comet Hale–Bopp reached its closest approach to Earth at 1.315 AU. Comet Hale–Bopp is a long-period comet that was one of the most widely observed of the 20th century and one of the brightest seen for many decades.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Comet_Hale%E2%80%93Bopp",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Comet Hale–Bopp” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-106-roman-province",
+  "month": 3,
+  "day": 22,
+  "year": 106,
+  "kind": "event",
+  "heading": "Roman province",
+  "text": "The Bostran era, the official era of the Roman province of Arabia Petraea, began. The Roman provinces were the administrative regions of Ancient Rome outside Roman Italy that were controlled by the Romans under the Roman Republic and later the Roman Empire.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Roman_province",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Roman province” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1765-parliament-of-great-britain",
+  "month": 3,
+  "day": 22,
+  "year": 1765,
+  "kind": "event",
+  "heading": "Parliament of Great Britain",
+  "text": "The Parliament of Great Britain passed the Stamp Act, requiring that many printed materials in the Thirteen Colonies in British America carry a tax stamp.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Parliament_of_Great_Britain",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Parliament of Great Britain” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-22-1794-george-washington",
+  "month": 3,
+  "day": 22,
+  "year": 1794,
+  "kind": "event",
+  "heading": "George Washington",
+  "text": "The Slave Trade Act, which banned the export of slaves from the United States, was signed by George Washington. George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/George_Washington",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “George Washington” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

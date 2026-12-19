@@ -1,0 +1,141 @@
+[
+ {
+  "id": "03-11-1915-j-c-r-licklider",
+  "month": 3,
+  "day": 11,
+  "year": 1915,
+  "kind": "birth",
+  "heading": "J. C. R. Licklider",
+  "text": "Joseph Carl Robnett Licklider, known simply as J. C. R. or \"Lick\", was an American psychologist and computer scientist who is considered to be among the most prominent figures in computer science development and general computing history.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/J._C._R._Licklider",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “J. C. R. Licklider” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1544-torquato-tasso",
+  "month": 3,
+  "day": 11,
+  "year": 1544,
+  "kind": "birth",
+  "heading": "Torquato Tasso",
+  "text": "Torquato Tasso was an Italian poet of the 16th century, known for his 1581 poem Gerusalemme liberata, in which he depicts a highly imaginative version of the combats between Christians and Muslims at the end of the First Crusade, during the Siege of Jerusalem of 1099.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Torquato_Tasso",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Torquato Tasso” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1806-louis-boulanger",
+  "month": 3,
+  "day": 11,
+  "year": 1806,
+  "kind": "birth",
+  "heading": "Louis Boulanger",
+  "text": "Louis Candide Boulanger was a French Romantic painter, pastellist, lithographer and a poet, known for his religious and allegorical subjects, portraits, genre scenes.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Louis_Boulanger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Louis Boulanger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1811-urbain-le-verrier",
+  "month": 3,
+  "day": 11,
+  "year": 1811,
+  "kind": "birth",
+  "heading": "Urbain Le Verrier",
+  "text": "Urbain Jean Joseph Le Verrier was a French astronomer and celestial mechanician. and is best known for predicting the existence and position of Neptune using only mathematics.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Urbain_Le_Verrier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Urbain Le Verrier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1851-rigoletto",
+  "month": 3,
+  "day": 11,
+  "year": 1851,
+  "kind": "event",
+  "heading": "Rigoletto",
+  "text": "The first performance of Verdi's Rigoletto took place at La Fenice in Venice (poster pictured). Rigoletto is an opera in three acts by Giuseppe Verdi.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rigoletto",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Rigoletto” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1708-scottish-militia-bill",
+  "month": 3,
+  "day": 11,
+  "year": 1708,
+  "kind": "event",
+  "heading": "Scottish Militia Bill",
+  "text": "Queen Anne withheld royal assent from the Scottish Militia Bill, in the most recent veto by a British monarch of a bill that had been passed by Parliament. The Scottish Militia Bill 1708 was a bill that was passed by the House of Commons and House of Lords of the Parliament of Great Britain in early 1708.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Scottish_Militia_Bill",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Scottish Militia Bill” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-1984-nausica-of-the-valley-of-the-wind-film",
+  "month": 3,
+  "day": 11,
+  "year": 1984,
+  "kind": "event",
+  "heading": "Nausicaä of the Valley of the Wind",
+  "text": "The anime film Nausicaä of the Valley of the Wind by Hayao Miyazaki was released.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nausica%C3%A4_of_the_Valley_of_the_Wind_(film)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nausicaä of the Valley of the Wind (film)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-11-2020-covid-19",
+  "month": 3,
+  "day": 11,
+  "year": 2020,
+  "kind": "event",
+  "heading": "COVID-19",
+  "text": "The World Health Organization (WHO) officialy declared the COVID-19 outbreak as a pandemic. The coronavirus disease 2019 is a contagious disease caused by the coronavirus SARS-CoV-2.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/COVID-19",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “COVID-19” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

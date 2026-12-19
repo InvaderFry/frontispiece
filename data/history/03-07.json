@@ -1,0 +1,143 @@
+[
+ {
+  "id": "03-07-1765-nic-phore-ni-pce",
+  "month": 3,
+  "day": 7,
+  "year": 1765,
+  "kind": "birth",
+  "heading": "Nicéphore Niépce",
+  "text": "Joseph Nicéphore Niépce was a French inventor and one of the pioneers of photography. Niépce developed heliography, a technique he used to create the world's oldest surviving products of a photographic process.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nic%C3%A9phore_Ni%C3%A9pce",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nicéphore Niépce” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-1556-guillaume-du-vair",
+  "month": 3,
+  "day": 7,
+  "year": 1556,
+  "kind": "birth",
+  "heading": "Guillaume du Vair",
+  "text": "Guillaume du Vair was a French bishop, author, lawyer, Magistrate of the Parliament and Keeper of the Seals of France under French king Louis XIII.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guillaume_du_Vair",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Guillaume du Vair” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-1678-filippo-juvarra",
+  "month": 3,
+  "day": 7,
+  "year": 1678,
+  "kind": "birth",
+  "heading": "Filippo Juvarra",
+  "text": "Filippo Juvarra or Juvara was an Italian architect, scenographer, engraver and goldsmith. He was active in a late-Baroque architecture style, working primarily in Italy, Spain, and Portugal.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Filippo_Juvarra",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Filippo Juvarra” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-1785-alessandro-manzoni",
+  "month": 3,
+  "day": 7,
+  "year": 1785,
+  "kind": "birth",
+  "heading": "Alessandro Manzoni",
+  "text": "Alessandro Francesco Tommaso Antonio Manzoni was an Italian philosopher, poet, playwright, and novelist. He is best known for the novel The Betrothed, generally ranked among the masterpieces of world literature.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alessandro_Manzoni",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alessandro Manzoni” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-1900-ocean-liner",
+  "month": 3,
+  "day": 7,
+  "year": 1900,
+  "kind": "event",
+  "heading": "Ocean liner",
+  "text": "The German ocean liner SS Kaiser Wilhelm der Grosse became the first ship to send a wireless telegraph message to an onshore receiver. An ocean liner is a type of passenger ship that was primarily used for transportation across seas or oceans.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ocean_liner",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ocean liner” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-2009-kepler-space-telescope",
+  "month": 3,
+  "day": 7,
+  "year": 2009,
+  "kind": "event",
+  "heading": "Kepler space telescope",
+  "text": "The Kepler space telescope, designed to discover Earth-like planets orbiting other stars, was launched. The Kepler space telescope was a space telescope launched by NASA in 2009 to discover Earth-sized planets orbiting other stars.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kepler_space_telescope",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kepler space telescope” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-321-sol-invictus",
+  "month": 3,
+  "day": 7,
+  "year": 321,
+  "kind": "event",
+  "heading": "Sol Invictus",
+  "text": "Emperor Constantine I decreed that Sunday, the day honoring the sun god Sol Invictus (disc pictured), would be the Roman day of rest. Sol Invictus was the official sun god of the late Roman Empire and a later aspect of, or replacement for, the old Latin god Sol.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sol_Invictus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Sol Invictus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-07-1277-tienne-tempier",
+  "month": 3,
+  "day": 7,
+  "year": 1277,
+  "kind": "event",
+  "heading": "Étienne Tempier",
+  "text": "Bishop Étienne Tempier promulgated a condemnation of 219 heretical propositions that were being discussed at the University of Paris. Étienne Tempier was a French bishop of Paris during the 13th century.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Tempier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Étienne Tempier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

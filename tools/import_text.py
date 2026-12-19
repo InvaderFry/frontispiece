@@ -213,7 +213,7 @@ def import_day(mm: int, dd: int, retrieved: str) -> list[dict]:
 
 
 def check() -> None:
-    """Check the hand-curated quote and word files."""
+    """Check the quote and word files and every saved history day."""
     quotes = json.loads((ROOT / "data" / "quotes.json").read_text())
     words = json.loads((ROOT / "data" / "words.json").read_text())
     for kind, items, req in (("quote", quotes, ("id", "text", "author", "work", "year", "license", "source_url")),
@@ -223,7 +223,20 @@ def check() -> None:
         for i in items:
             missing = [k for k in req if not i.get(k)]
             assert not missing, f"{kind} {i.get('id')}: missing {missing}"
-    print(f"{len(quotes)} quotes, {len(words)} words OK")
+    days = sorted(HISTORY_DIR.glob("*.json"))
+    events = 0
+    for f in days:
+        recs = json.loads(f.read_text())
+        assert recs, f"{f.name}: no events"
+        ids = [r["id"] for r in recs]
+        assert len(ids) == len(set(ids)), f"{f.name}: duplicate ids"
+        for r in recs:
+            missing = [k for k in ("id", "year", "kind", "heading", "text", "url", "license", "attribution")
+                       if not r.get(k)]
+            assert not missing, f"history {r.get('id')}: missing {missing}"
+            assert r["id"].startswith(f.stem + "-"), f"{r['id']} filed under {f.name}"
+        events += len(recs)
+    print(f"{len(quotes)} quotes, {len(words)} words, {events} history events over {len(days)} days OK")
 
 
 def letters(text: str) -> str:

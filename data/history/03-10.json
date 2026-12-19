@@ -1,0 +1,144 @@
+[
+ {
+  "id": "03-10-1604-johann-rudolf-glauber",
+  "month": 3,
+  "day": 10,
+  "year": 1604,
+  "kind": "birth",
+  "heading": "Johann Rudolf Glauber",
+  "text": "Johann Rudolf Glauber was a German-Dutch alchemist and chemist. Some historians of science have described him as one of the first chemical engineers.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Rudolf_Glauber",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Rudolf Glauber” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1628-fran-ois-girardon",
+  "month": 3,
+  "day": 10,
+  "year": 1628,
+  "kind": "birth",
+  "heading": "François Girardon",
+  "text": "François Girardon was a French sculptor of the Louis XIV style or French Baroque, best known for his statues and busts of Louis XIV and for his statuary in the gardens of the Palace of Versailles.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Girardon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “François Girardon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1656-giacomo-serpotta",
+  "month": 3,
+  "day": 10,
+  "year": 1656,
+  "kind": "birth",
+  "heading": "Giacomo Serpotta",
+  "text": "Giacomo Serpotta was an Italian sculptor, active in a Rococo style and mainly working in stucco.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giacomo_Serpotta",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giacomo Serpotta” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1709-georg-wilhelm-steller",
+  "month": 3,
+  "day": 10,
+  "year": 1709,
+  "kind": "birth",
+  "heading": "Georg Wilhelm Steller",
+  "text": "Georg Wilhelm Steller was a German-born naturalist and explorer who contributed to the fields of biology, zoology, and ethnography. He participated in the Great Northern Expedition and his observations of the natural world helped the exploration and documentation of the flora and fauna of the North Pacific region.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Georg_Wilhelm_Steller",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Georg Wilhelm Steller” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1977-kuiper-airborne-observatory",
+  "month": 3,
+  "day": 10,
+  "year": 1977,
+  "kind": "event",
+  "heading": "Kuiper Airborne Observatory",
+  "text": "Astronomers using NASA's Kuiper Airborne Observatory discovered a faint ring system around Uranus. The Gerard P. Kuiper Airborne Observatory was a national facility operated by NASA to support research in infrared astronomy.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kuiper_Airborne_Observatory",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kuiper Airborne Observatory” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-2006-mars-reconnaissance-orbiter",
+  "month": 3,
+  "day": 10,
+  "year": 2006,
+  "kind": "event",
+  "heading": "Mars Reconnaissance Orbiter",
+  "text": "NASA's Mars Reconnaissance Orbiter (artist's impression pictured) reached and entered orbit around Mars. The Mars Reconnaissance Orbiter is a spacecraft designed to search for the existence of water on Mars and provide support for missions to Mars, as part of NASA's Mars Exploration Program.",
+  "categories": [
+   "science",
+   "art",
+   "disaster"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mars_Reconnaissance_Orbiter",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mars Reconnaissance Orbiter” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1965-premier-of-south-australia",
+  "month": 3,
+  "day": 10,
+  "year": 1965,
+  "kind": "event",
+  "heading": "Premier of South Australia",
+  "text": "Thomas Playford, Premier of South Australia, left office after 27 years, the longest term of any democratically elected leader in the history of Australia. The premier of South Australia is the head of government in the Australian state of South Australia.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Premier_of_South_Australia",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Premier of South Australia” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-10-1967-pink-floyd",
+  "month": 3,
+  "day": 10,
+  "year": 1967,
+  "kind": "event",
+  "heading": "Pink Floyd",
+  "text": "British progressive-rock band Pink Floyd released their first single, \"Arnold Layne\". Pink Floyd are an English rock band formed in London in 1965 by Syd Barrett, Nick Mason, Roger Waters and Richard Wright.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pink_Floyd",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pink Floyd” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

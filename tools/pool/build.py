@@ -38,6 +38,10 @@ Image.MAX_IMAGE_PIXELS = 400_000_000
 
 REJECT = re.compile(r"\b(fragment|binding|book ?cover|label|textile sample|photograph of|verso|"
                     r"wallpaper|playing card|bookplate|trade card|ticket)\b", re.I)
+# The Art Institute's search returns every kind of object; only flat works read as a card.
+ARTIC_FLAT = re.compile(r"print|etching|engraving|woodcut|lithograph|drawing|painting|oil on|"
+                        r"watercolor|gouache|pastel|chalk|graphite|\bink\b|aquatint|mezzotint|"
+                        r"drypoint|screen|reproduction|\bpaper\b", re.I)
 THEMES = {
     "winter": r"\bsnow|winter|\bice\b|skat|sleigh|frost|christmas|yule|blizzard",
     "botanical": r"botan|flower|\bplant|\brose|lily|lilies|tulip|fruit|\bleaf|leaves|blossom|iris|peony|chrysanthemum",
@@ -85,6 +89,13 @@ def dhash(img: Image.Image) -> str:
 
 def hamming(a: str, b: str) -> int:
     return bin(int(a, 16) ^ int(b, 16)).count("1")
+
+
+def is_flat(rec: dict) -> bool:
+    """Prints, drawings and paintings; not vessels, coins, sculpture or textiles."""
+    if rec["source"] != "artic":
+        return True  # Cleveland is searched by type; Met works are chosen by hand
+    return bool(ARTIC_FLAT.search((rec.get("keywords") or [""])[0]))
 
 
 def tags_for(rec: dict) -> tuple[list[str], list[str]]:
@@ -191,6 +202,9 @@ def main() -> None:
             continue
         if REJECT.search(rec["title"] + " " + rec["medium"]):
             print(f"  skip {rid}: rejected by title/medium")
+            continue
+        if not is_flat(rec):
+            print(f"  skip {rid}: not a flat work ({rec['keywords'][0]})")
             continue
         try:
             result = process({**rec, "retrieved": retrieved}, cfg, args.cache)

@@ -10,7 +10,9 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   2-bit BMPs show four grays, 63 cards install, 64 files break the whole list.
 - **Phase 1 is built** and in device testing; notes and the owner's checklist are in
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
-- **Next: Phase 2** (content automation) once Phase 1 passes on the device.
+- **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
+  Cloudflare clock in `worker/` (owner must deploy it and set the token), art pool 72 → 221,
+  history import workflow. Notes in `docs/PHASE2.md`.
 
 ## Layout today
 
@@ -27,7 +29,8 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   regions, a cache), `pool/queries.json`, `pool/skip.json`, `pool/veto.json`.
 - `tools/import_text.py`: Wikipedia history import, quote checks against Gutenberg.
 - `data/`: quotes, words, `history/MM-DD.json`. `state/`: usage, `draft.json`, `packs.json`.
-- Workflows: `draft-pack`, `publish-pack`, `deploy-site`, `build-pool`, all in the
+- `worker/`: Cloudflare Worker that dispatches draft/publish on Chicago time (`node --test worker/index.test.mjs`).
+- Workflows: `draft-pack`, `publish-pack`, `deploy-site`, `build-pool`, `import-history`, all in the
   `frontispiece-state` concurrency group. Usage is recorded only after a verified deploy.
 
 ## Commands
@@ -50,6 +53,9 @@ python -m tools.site --base-url https://invaderfry.github.io/frontispiece/ out/s
 - The reader's file viewer hides dot-folders. Pillow's default font is ASCII-only.
 - GitHub Pages sometimes returns a 503; the reader doesn't retry, the owner just reinstalls.
 - The Met's search API is behind bot protection since Oct 2026; object lookups by ID work.
-- Wikimedia rate-limits this session's proxy (429s); `import_text` waits and honors Retry-After.
+- Wikimedia rate-limits this session's proxy (429s, about one history day a minute);
+  `import_text` waits and honors Retry-After. Bulk imports belong in the `import-history` workflow.
+- Art Institute searches return objects (coins, vessels); `build.py` keeps flat works only.
+  Review new works on a contact sheet and add bad ones to `pool/skip.json`.
 - The session proxy blocks some GitHub API paths (enabling Pages failed); ask the owner
   to change repository settings.

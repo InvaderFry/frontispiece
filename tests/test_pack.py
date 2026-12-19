@@ -108,10 +108,11 @@ def test_forced_theme_applies_once_per_setting(cfg, state):
 
 
 def test_unseen_art_comes_before_the_artist_spread(cfg, state):
-    """Six packs of 12 from 72 works: no work repeats while unseen ones remain."""
+    """Six packs of 12: no work repeats while unseen ones remain."""
     from tools import publish
     published, seen, start = [], set(), START
-    for _ in range(len(P.eligible_art(cfg)) // 12):
+    assert len(P.eligible_art(cfg)) >= 72
+    for _ in range(6):
         rec = P.select(cfg, start, published, start)
         art = {c["id"] for c in rec["cards"] if c["type"] == "art"}
         assert not art & seen, start

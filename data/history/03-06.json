@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03-06-1475-michelangelo",
+  "month": 3,
+  "day": 6,
+  "year": 1475,
+  "kind": "birth",
+  "heading": "Michelangelo",
+  "text": "Michelangelo di Lodovico Buonarroti Simoni, known mononymously as Michelangelo, was an Italian sculptor, painter, architect, and poet of the High Renaissance. He was born in the Republic of Florence but was mostly active in Rome from his 30s onwards.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michelangelo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michelangelo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1495-luigi-alamanni",
+  "month": 3,
+  "day": 6,
+  "year": 1495,
+  "kind": "birth",
+  "heading": "Luigi Alamanni",
+  "text": "Luigi Alamanni was an Italian poet and statesman. He was regarded as a prolific and versatile poet.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luigi_Alamanni",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luigi Alamanni” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1619-cyrano-de-bergerac",
+  "month": 3,
+  "day": 6,
+  "year": 1619,
+  "kind": "birth",
+  "heading": "Cyrano de Bergerac",
+  "text": "Savinien de Cyrano de Bergerac was a French novelist, playwright, epistolarian, and duelist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Cyrano de Bergerac” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1716-pehr-kalm",
+  "month": 3,
+  "day": 6,
+  "year": 1716,
+  "kind": "birth",
+  "heading": "Pehr Kalm",
+  "text": "Pehr Kalm, also known as Peter Kalm, was a Swedish-Finnish explorer, botanist, naturalist, and agricultural economist. He was one of the most important apostles of Carl Linnaeus.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pehr_Kalm",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pehr Kalm” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1853-la-traviata",
+  "month": 3,
+  "day": 6,
+  "year": 1853,
+  "kind": "event",
+  "heading": "La traviata",
+  "text": "Giuseppe Verdi's La traviata premiered at La Fenice in Venice, but the performance was considered so bad that it caused him to revise portions of the opera. La traviata is an opera in three acts by Giuseppe Verdi set to an Italian libretto by Francesco Maria Piave.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/La_traviata",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “La traviata” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1904-scottish-national-antarctic-expedition",
+  "month": 3,
+  "day": 6,
+  "year": 1904,
+  "kind": "event",
+  "heading": "Scottish National Antarctic Expedition",
+  "text": "Scottish National Antarctic Expedition: Led by William Speirs Bruce, the Antarctic region of Coats Land was discovered by the Scotia. The Scottish National Antarctic Expedition, 1902–1904, was organised and led by William Speirs Bruce, a natural scientist and former medical student from the University of Edinburgh.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Scottish_National_Antarctic_Expedition",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Scottish National Antarctic Expedition” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1447-1447-conclave",
+  "month": 3,
+  "day": 6,
+  "year": 1447,
+  "kind": "event",
+  "heading": "1447 conclave",
+  "text": "Tommaso Parentucelli was elected as Pope Nicholas V in Rome. The 1447 papal conclave, meeting in the Roman basilica of Santa Maria sopra Minerva, elected Pope Nicholas V to succeed Pope Eugene IV.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1447_conclave",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “1447 conclave” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-06-1930-great-depression",
+  "month": 3,
+  "day": 6,
+  "year": 1930,
+  "kind": "event",
+  "heading": "Great Depression",
+  "text": "Organized by the Communist International, hundreds of thousands of people in major cities around the world marched to protest mass unemployment associated with the Great Depression. The Great Depression was a severe global economic downturn from 1929 to 1939.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Great_Depression",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Great Depression” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

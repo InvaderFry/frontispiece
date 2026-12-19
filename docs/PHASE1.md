@@ -41,10 +41,8 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
 - **Words:** 42, with definitions and examples written for Frontispiece (CC0).
 - **History:** Wikipedia "On this day" (selected events plus births of artists, writers,
   scientists and inventors born before 1936), 8 per day, Dec 19 to Mar 4 (Feb 4 onward added
-  Dec 19). The Feb 28 pack needs Mar 6, so extend it by Thursday Feb 25 with
-  `import_text history --from 03-05 --days 30` (Phase 2 imports all 366 days).
-  The 72 works last six packs without a repeat (through Jan 24); grow the pool with
-  `build-pool` before then, or from Jan 31 every art card is a repeat.
+  Dec 19). Phase 2 work has since extended history and grown the pool to 221 works; see
+  [PHASE2.md](PHASE2.md).
 
 ## How it differs from the spec
 

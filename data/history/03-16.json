@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03-16-1799-anna-atkins",
+  "month": 3,
+  "day": 16,
+  "year": 1799,
+  "kind": "birth",
+  "heading": "Anna Atkins",
+  "text": "Anna Atkins was an English botanist and photographer. She is often considered the first person to publish a book illustrated with photographic images.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Anna_Atkins",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Anna Atkins” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-1859-aleksandr-popov-physicist",
+  "month": 3,
+  "day": 16,
+  "year": 1859,
+  "kind": "birth",
+  "heading": "Alexander Stepanovich Popov",
+  "text": "Alexander Stepanovich Popov was a Russian physicist who was one of the first people to invent a radio receiving device.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aleksandr_Popov_(physicist)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Aleksandr Popov (physicist)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-1925-luis-e-miramontes",
+  "month": 3,
+  "day": 16,
+  "year": 1925,
+  "kind": "birth",
+  "heading": "Luis E. Miramontes",
+  "text": "Luis Ernesto Miramontes Cárdenas was a Mexican chemist known as co-inventor and the first to synthesize an oral contraceptive, progestin norethisterone.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luis_E._Miramontes",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luis E. Miramontes” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-1581-pieter-corneliszoon-hooft",
+  "month": 3,
+  "day": 16,
+  "year": 1581,
+  "kind": "birth",
+  "heading": "Pieter Corneliszoon Hooft",
+  "text": "Pieter Corneliszoon Hooft - Knight in the Order of Saint Michael - was a Dutch historian, poet and playwright who lived during the Dutch Golden Age in literature.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pieter_Corneliszoon_Hooft",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pieter Corneliszoon Hooft” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-1872-fa-cup",
+  "month": 3,
+  "day": 16,
+  "year": 1872,
+  "kind": "event",
+  "heading": "FA Cup",
+  "text": "In the inaugural final of the FA Cup Wanderers defeated Royal Engineers 1–0 in London. The Football Association Challenge Cup, more commonly known as the FA Cup, is an annual knockout football competition in domestic English football.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/FA_Cup",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “FA Cup” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-2002-johannes-ostern",
+  "month": 3,
+  "day": 16,
+  "year": 2002,
+  "kind": "event",
+  "heading": "Johannes-Ostern",
+  "text": "Sofia Gubaidulina's Johannes-Ostern was premiered in Hamburg, together with her Johannes-Passion, by soloists, choirs and orchestras from the Mariinsky Theatre and the NDR. Johannes-Ostern is a sacred oratorio by Sofia Gubaidulina, composed in 2001, continuing her Johannes-Passion written to commemorate Johann Sebastian Bach in 2000.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johannes-Ostern",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johannes-Ostern” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16-1802-military-peace-establishment-act",
+  "month": 3,
+  "day": 16,
+  "year": 1802,
+  "kind": "event",
+  "heading": "Military Peace Establishment Act",
+  "text": "Congress passed the Military Peace Establishment Act, authorizing the establishment of the U.S. Army Corps of Engineers to operate the U.S. Military Academy at West Point, New York.",
+  "categories": [
+   "art",
+   "invention",
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Military_Peace_Establishment_Act",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Military Peace Establishment Act” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-16--597-zedekiah",
+  "month": 3,
+  "day": 16,
+  "year": -597,
+  "kind": "event",
+  "heading": "Zedekiah",
+  "text": "Babylonian king Nebuchadnezzar II captured Jerusalem and installed Zedekiah as King of Judah. Zedekiah was the twentieth and final King of Judah before the destruction of Jerusalem by Nebuchadnezzar II of Babylon.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zedekiah",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Zedekiah” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

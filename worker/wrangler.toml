@@ -1,0 +1,11 @@
+# Deploy: npx wrangler deploy   (from this folder)
+# Token:  npx wrangler secret put GITHUB_TOKEN
+#         a fine-grained token for InvaderFry/frontispiece only, Actions: Read and write.
+name = "frontispiece-clock"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+# UTC. Each Central slot is listed at both offsets; the Worker ignores the wrong one.
+# Thu/Sat 17:37 Chicago = 22:37 (CDT) or 23:37 (CST); Fri/Sun 09:17 = 14:17 or 15:17.
+crons = ["37 22,23 * * THU,SAT", "17 14,15 * * FRI,SUN"]

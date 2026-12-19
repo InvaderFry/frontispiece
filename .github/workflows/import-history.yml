@@ -1,0 +1,47 @@
+name: import-history
+
+# Manual: import Wikipedia "On this day" history for days not saved yet (all 366 by
+# default) and commit data/history/. Days already saved are kept unless "force" is set.
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'First day, MM-DD'
+        default: '01-01'
+      days:
+        description: 'How many days'
+        default: '366'
+      force:
+        description: 'Re-import days already saved'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: frontispiece-state
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - run: |
+          python -m tools.import_text history --from "${{ inputs.from }}" --days "${{ inputs.days }}" ${{ inputs.force && '--force' || '' }}
+      - run: python -m tools.import_text check
+      - run: python -m pytest -q
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/history
+          git diff --cached --quiet && exit 0
+          git commit -m "History: import from Wikipedia On this day"
+          git pull --rebase origin main
+          git push origin HEAD:main
