@@ -12,7 +12,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
   Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
-  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 with Library of Congress maps (contact-sheet reviewed; `build --retag` reapplies theme tags),
+  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 → 803 with Library of Congress maps (contact-sheet reviewed; `build --retag` reapplies theme tags),
   history for all 366 days (`import-history` workflow), quotes 539 (each checked against Gutenberg) and words 1,500 (Dec 19), `CREDITS.md`. Fresh-card-per-lock over Wi-Fi
   is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27.
   Two outside reviews' fixes are listed in `docs/PHASE2.md` (Review response, Second review response). Notes in `docs/PHASE2.md`.

@@ -56,7 +56,7 @@ THEMES = {
              r"peacock|peahen|egret|stork|magpie|finch|pigeon|\bdoves?\b|kingfisher|\bwren|\bswans?\b|night.?jar|"
              r"\bgulls?\b|falcon|\bkites?\b|pelican|ostrich|flamingo|cuckoo|bunting|warbler|\bjay\b|\bcrows?\b|\braven",
     "woodcuts": r"woodcut",
-    "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet(?!\))|celestial|\bsun\b|night",
+    "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet(?!\))|celestial|\bsun\b|\bnight\b(?! ?(?:scenes|life))",
     "architecture": r"cathedral|church|temple|palace|bridge|\bview of|architect|ruins|basilica|piazza|tower",
     "sea": r"\bships?\b|\bsea\b|harbou?r|\bboats?\b|coast|\bwaves?\b|sail|shore|ocean|fishing",
     "macabre": r"skelet|death|devil|witch|ghost|demon|skull|macabre|grave",

@@ -10,7 +10,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 641 works (Art Institute 196, Cleveland 337, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Jul 18, 2027 pack |
+| Art | 803 works (Art Institute 254, Cleveland 441, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Sep 12, 2027 pack |
 | Themes | Every themed pack in a simulated year at Standard carries its label, except two late-December 2027 winter packs |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
@@ -60,14 +60,14 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (641 works with the maps) lasts about
-29 packs (art first repeats in the Jul 18, 2027 pack); quotes (539, 7 a week) last
+Light. At 21 art cards a week the unseen art (803 works) lasts about
+37 packs (art first repeats in the Sep 12, 2027 pack); quotes (539, 7 a week) last
 about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
@@ -259,3 +259,31 @@ every museum search had been made, so nothing was kept. `build.py` now logs a fa
 ("failed (…); skipped this time") and carries on with the rest, as SPEC's failure table
 expects of a museum that's down; the next run tries that search again. Tested with a fake
 source that refuses one search.
+
+## Art, third batch (Dec 19)
+
+105 new searches aimed at the thinner themes and the printmakers not yet in: winter
+(skating, sleighs, snowstorms, frost, Christmas), the macabre (Redon, Klinger, Ensor, Rops,
+Bresdin, vanitas, the dance of death, Piranesi's *Prisons*), botanical plates (Besler,
+Merian, Ehret, Redouté, Thornton's *Temple of Flora*, herbals), the sky (Beham's and
+Aldegrever's planets, the Tarocchi spheres, zodiacs), the sea (shipwrecks, storms, fishing
+boats), Japanese printmakers (Utamaro, Harunobu, Hiroshige's Edo, Hokusai's Fuji) and
+Henri Rivière, Gauguin's woodcuts, Venice. 257 works came in. The broader Art Institute
+searches pulled in many oil paintings, and the contact-sheet review dropped 95: dark
+paintings (most of them), small images on wide margins, pillar prints, near-blank sketches
+(Whistler's sparser Venice plates), a book cover, a newspaper page, a sheet-music cover,
+photographs, the Art Institute's copies of three Homer wood engravings that Cleveland also
+has, a second impression of Meryon's *Mortuary*, three Chinese prints that the
+`japanese-prints` pattern ("woodblock print") would have mislabelled, and works whose theme
+tag was wrong (Degas's ballet *Star* as astronomy). **803 works** now. Themes: japanese-prints
+148, maps 115, architecture 91, sea 90, astronomy 78, botanical 74, macabre 70, birds 64,
+woodcuts 57, winter 52.
+
+The `astronomy` pattern matched "night" inside "knights" and the Art Institute's "night
+scenes" and "nightlife" keywords on café paintings; it now needs "night" as a word and not
+followed by those. `--retag` changed two older works (Dürer's *Knight, Death, and the
+Devil* and the Maximilian arch), both rightly.
+
+A simulated year at Standard from the Dec 27 pack labels every themed pack (botanical 18 of
+21 in August, the rest 21 of 21) except, as before, the third and fourth winter packs of
+December 2027 (four winter packs in one month); art first repeats in the Sep 12, 2027 pack.
