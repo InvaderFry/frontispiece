@@ -10,7 +10,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,176 works (Art Institute 323, Cleveland 713, Library of Congress 134 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Jan 16, 2028 pack |
+| Art | 1,350 works (Art Institute 385, Cleveland 800, Library of Congress 159 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Mar 12, 2028 pack |
 | Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the spring botanical holiday included; holiday works are kept in reserve all year |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
@@ -60,14 +60,14 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (897 works) lasts about
-42 packs (art first repeats in the Oct 17, 2027 pack); quotes (539, 7 a week) last
+Light. At 21 art cards a week the unseen art (1,350 works) lasts about
+63 packs (art first repeats in the Mar 12, 2028 pack); quotes (539, 7 a week) last
 about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
@@ -366,3 +366,35 @@ nothing; and a failed Met lookup still aborted the whole run. Only network failu
 Tests cover a query without its limit and a Met 429 after other works were found. The per-image handler is
 narrowed the same way: a refused download or a file Pillow can't read skips one work, but an
 error while framing or dithering stops the build rather than skipping every work.
+
+## Art, fifth batch (Dec 19)
+
+195 new searches, mostly for the thinnest themes: birds (crows, ravens, magpies, kingfishers,
+storks, falcons, Audubon, Bewick), the macabre (dances of death, memento mori, Baldung, Urs Graf,
+tombs, the Apocalypse, the Last Judgment), the sky (constellations, Saturn, moonlight, night
+scenes), woodcuts (chiaroscuro, Ugo da Carpi, the *Nuremberg Chronicle*, Vallotton, Munch,
+Feininger), winter and the sea; printmakers not yet in (Frank Benson, John Taylor Arms, Childe
+Hassam, Martin Lewis, Thomas Moran, McBey, Brangwyn, Bracquemond, Kunichika, Hiroshige's
+*Kisokaidō*, Hiroshi Yoshida); and 20 Library of Congress map searches (star charts, European
+countries, American cities, Hawaii, the West Indies). Only works the museums mark public domain
+or CC0 come in, as before. 353 works came in; the contact-sheet review dropped 177: images small
+on wide margins (the most common reason), faint washes and sketches, dark paintings and
+mezzotints, photographs, unflagged nudes (Beham's *Hercules* again, Baldung's *Death and the
+Maiden*, Munch), pages of text from the *Nuremberg Chronicle*, posters and covers that are
+mostly lettering, sheets holding several images, color bars left at a scan's edge, a lynching
+and a child under a car (Bellows, Vallotton), and from the Library of Congress county,
+railroad and fire-insurance maps, dark or faint scans and multi-sheet sets. Two more were
+second copies of works already in the pool (Baldung's *Bewitched Groom*, Dürer's southern star
+chart), and four duplicated another new work (a second Tarocchi *Saturn*, Legros's *Pigeon
+Tower*, Hiroshige's *Nagakubo*, a *Sibyl* from both museums). 22 works keep their place with wrong theme tags listed in
+`wrong_themes` (Holbein's *Dance of Death* plates as architecture, Suzhou prints as
+japanese-prints, "star" redoubts and kabuki "stars" as astronomy). No older work changed.
+**1,350 works**: japanese-prints 236, maps 173, architecture 128, botanical 122, sea 111,
+woodcuts 107, birds 84, astronomy 80, winter 79, macabre 72.
+
+The Art Institute refused 32 image downloads with a 403 during the run; the build skips those
+works and tries them again next time.
+
+A simulated 60 weeks at Standard from the Dec 27 pack labels every themed pack: both macabre
+packs 21 of 21, the December 2027 winter packs 21, 12, 6 and 6 of 21 (was 21, 7, 6, 6), the
+Jan 9, 2028 astronomy pack 20 of 21 (was 6). Art first repeats in the Mar 12, 2028 pack.
