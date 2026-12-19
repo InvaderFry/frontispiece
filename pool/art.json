@@ -2621,6 +2621,52 @@
  },
  {
   "source": "artic",
+  "source_id": "13202",
+  "title": "The Gion Shrine in Snow (Gionsha setchu), from the series \"Famous Places in Kyoto (Kyoto meisho no uchi)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1834",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/13202",
+  "image_url": "https://www.artic.edu/iiif/2/ca64e416-f382-8f9e-adc5-b9b65eb11ed0/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1152
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.897,
+  "contrast": 1.0,
+  "balance": 0.883,
+  "fill": 0.776,
+  "id": "artic-13202",
+  "size": [
+   1686,
+   1152
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "714d6c5c1991c9e0"
+ },
+ {
+  "source": "artic",
   "source_id": "13216",
   "title": "No. 58: Tarui, from the series \"Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)\"",
   "artist": "Utagawa Hiroshige",
@@ -2760,6 +2806,94 @@
   ],
   "flags": [],
   "phash": "a03c4ecb9d272763"
+ },
+ {
+  "source": "artic",
+  "source_id": "133319",
+  "title": "Happy New Year",
+  "artist": "Théophile-Alexandre Pierre Steinlen",
+  "date": "December 1893",
+  "medium": "Lithograph in black on cream wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/133319",
+  "image_url": "https://www.artic.edu/iiif/2/acbd4a3b-a423-c121-bb18-ef9ba7369c88/full/1686,/0/default.jpg",
+  "keywords": [
+   "lithograph",
+   "lithograph",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of lithograph in black on cream wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   89,
+   0,
+   1393,
+   2021
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.948,
+  "contrast": 1.0,
+  "balance": 0.945,
+  "fill": 0.881,
+  "id": "artic-133319",
+  "size": [
+   1686,
+   2061
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "ec03393f232323f8"
+ },
+ {
+  "source": "artic",
+  "source_id": "13351",
+  "title": "The Actor Arashi Hinasuke I as Watanabe Choshichi Tonau in the Play Tokimekuya O-Edo no Hatsuyuki (Thriving Now: The First Snow of Edo), Performed at the Morita Theater from the First Day of the Eleventh Month, 1780",
+  "artist": "Katsukawa Shunsho",
+  "date": "c. 1780",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/13351",
+  "image_url": "https://www.artic.edu/iiif/2/0077c71b-a503-2720-05d6-b3ec508d2586/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   110,
+   0,
+   1584,
+   2284
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.881,
+  "contrast": 0.892,
+  "balance": 0.872,
+  "fill": 0.874,
+  "id": "artic-13351",
+  "size": [
+   1686,
+   2284
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "134c4e8686263595"
  },
  {
   "source": "artic",
@@ -3785,6 +3919,56 @@
   ],
   "flags": [],
   "phash": "9b5a756d56524c64"
+ },
+ {
+  "source": "artic",
+  "source_id": "149112",
+  "title": "Child's nightmare of ghosts",
+  "artist": "Kitagawa Utamaro",
+  "date": "c. 1800/01",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/149112",
+  "image_url": "https://www.artic.edu/iiif/2/fc809a23-19d8-3508-550b-a2d87b77113a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "edo (japanese period)",
+   "Japanism",
+   "East Asian",
+   "asian",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   25,
+   0,
+   1648,
+   2516
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.957,
+  "contrast": 0.971,
+  "balance": 0.933,
+  "fill": 0.963,
+  "id": "artic-149112",
+  "size": [
+   1686,
+   2516
+  ],
+  "themes": [
+   "japanese-prints",
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "679b3c676969c4e4"
  },
  {
   "source": "artic",
@@ -7182,6 +7366,51 @@
  },
  {
   "source": "artic",
+  "source_id": "19205",
+  "title": "Crossing the Frozen Suwa Lake in Shinano Province (Shinshu Suwa kosui kori watari)",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1833/34",
+  "medium": "Color woodblock print; vertical nagaban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19205",
+  "image_url": "https://www.artic.edu/iiif/2/7a224412-ef95-75d1-d8ec-15fe723a6f64/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; vertical nagaban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1822
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.885,
+  "contrast": 1.0,
+  "balance": 0.898,
+  "fill": 0.717,
+  "id": "artic-19205",
+  "size": [
+   843,
+   1822
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "71c870701d376fb7"
+ },
+ {
+  "source": "artic",
   "source_id": "19233",
   "title": "Susaki, from the series \"New Perspective Pictures (Shin uki-e)\"",
   "artist": "Shotei Hokuju",
@@ -8002,6 +8231,51 @@
   ],
   "flags": [],
   "phash": "47943d8e4f336b95"
+ },
+ {
+  "source": "artic",
+  "source_id": "19915",
+  "title": "New Year's entertainers before standing screen of tiger",
+  "artist": "Torii Kiyomitsu I",
+  "date": "18th century",
+  "medium": "Color woodblock print; o-hosoban, benizuri-e",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19915",
+  "image_url": "https://www.artic.edu/iiif/2/80b7f3fb-4cdf-2e55-9ac0-79139a9475f1/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; o-hosoban, benizuri-e.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   4,
+   0,
+   843,
+   1847
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.895,
+  "contrast": 1.0,
+  "balance": 0.946,
+  "fill": 0.704,
+  "id": "artic-19915",
+  "size": [
+   843,
+   1847
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "1f39716931331347"
  },
  {
   "source": "artic",
@@ -9434,6 +9708,98 @@
  },
  {
   "source": "artic",
+  "source_id": "22017",
+  "title": "Young Couple Under an Umbrella in the Snow",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1770",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22017",
+  "image_url": "https://www.artic.edu/iiif/2/0b8071fa-88a8-1852-55be-049730fead15/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   2,
+   0,
+   843,
+   1106
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.875,
+  "contrast": 0.9,
+  "balance": 0.867,
+  "fill": 0.848,
+  "id": "artic-22017",
+  "size": [
+   843,
+   1106
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "641d360d0d292c1c"
+ },
+ {
+  "source": "artic",
+  "source_id": "22181",
+  "title": "The Actor Yoshizawa Ayame IV as Yadorigi, the Sister of Nikaido Shinanosuke, Disguised as Orie, the Wife of Aoto Magosaburo, in Part Two of the Play Motomishi Yuki Sakae Hachi no Ki (Looking up at Falling Snow: Thriving Potted Trees), Performed at the Nakamura Theater from the First Day of the Eleventh Month, 1778",
+  "artist": "Katsukawa Shunkо̄",
+  "date": "c. 1778",
+  "medium": "Color woodblock print; hosoban; probably right sheet of diptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22181",
+  "image_url": "https://www.artic.edu/iiif/2/d0ebbe5b-352e-b961-977e-3fc134fb6624/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; hosoban; probably right sheet of diptych.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1677
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.855,
+  "contrast": 0.928,
+  "balance": 0.832,
+  "fill": 0.779,
+  "id": "artic-22181",
+  "size": [
+   843,
+   1677
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "b08c8f072d240737"
+ },
+ {
+  "source": "artic",
   "source_id": "223507",
   "title": "Escape of Emperor Godaigo, from the series \"The Unofficial History of Japan (Nihon gaishi no uchi)\"",
   "artist": "Kobayashi Kiyochika",
@@ -9977,6 +10343,52 @@
   ],
   "flags": [],
   "phash": "341d072b37672323"
+ },
+ {
+  "source": "artic",
+  "source_id": "22745",
+  "title": "Women Viewing a Snowy Garden from a Parlor",
+  "artist": "Torii Kiyonaga",
+  "date": "c. 1786",
+  "medium": "Color woodblock print; right sheet of oban diptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22745",
+  "image_url": "https://www.artic.edu/iiif/2/defc9c7f-8923-c2a8-8117-b216e2310e90/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; right sheet of oban diptych.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   1642,
+   2466
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 0.96,
+  "balance": 0.923,
+  "fill": 0.944,
+  "id": "artic-22745",
+  "size": [
+   1686,
+   2466
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4c4cad2937471111"
  },
  {
   "source": "artic",
@@ -10821,6 +11233,53 @@
  },
  {
   "source": "artic",
+  "source_id": "25023",
+  "title": "Kinryuzan Temple in Asakusa in Falling Snow (Asakusa Kinryuzan setchu no zu), from the series \"Famous Views of the Eastern Capital (Toto meisho no uchi)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840",
+  "medium": "Color woodblock print; tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25023",
+  "image_url": "https://www.artic.edu/iiif/2/6d13de1f-783c-afd8-d67d-8991b92d9f49/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2465
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.778,
+  "contrast": 1.0,
+  "balance": 0.73,
+  "fill": 0.53,
+  "id": "artic-25023",
+  "size": [
+   843,
+   2465
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4547662878591956"
+ },
+ {
+  "source": "artic",
   "source_id": "25110",
   "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
   "artist": "Katsushika Hokusai",
@@ -10911,6 +11370,53 @@
   ],
   "flags": [],
   "phash": "ce49498f4e0e5b5b"
+ },
+ {
+  "source": "artic",
+  "source_id": "25183",
+  "title": "Ono Falls on the Kisokaidō Road (Kisokaidō Ono no bakufu), from the series Tour of the Waterfalls in Various Provinces (Shokoku taki meguri)",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1833",
+  "medium": "Color woodblock print; ōban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25183",
+  "image_url": "https://www.artic.edu/iiif/2/6610ddf3-b8d5-a8fa-5a03-a803e7e76042/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art",
+   "landscapes"
+  ],
+  "alt": "A color woodblock print of a white and blue waterfall on the left side, a river, bridge and house in the foreground, trees and mountains on the right side",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1642,
+   2480
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.939,
+  "contrast": 1.0,
+  "balance": 0.846,
+  "fill": 0.949,
+  "id": "artic-25183",
+  "size": [
+   1686,
+   2480
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "5dedf5f33c3f1a19"
  },
  {
   "source": "artic",
@@ -11071,6 +11577,52 @@
  },
  {
   "source": "artic",
+  "source_id": "25978",
+  "title": "Shinobazu Pond in Falling Snow (Shinobazu ike setchu no zu), section of a sheet from the series \"Famous Views in the Eastern Capital (Toto meisho)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1840s",
+  "medium": "Color woodblock print; section of harimaze sheet",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25978",
+  "image_url": "https://www.artic.edu/iiif/2/8d7e07c3-68b2-fa04-6d6b-180ff4ddb0b5/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; section of harimaze sheet.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1752
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.877,
+  "contrast": 1.0,
+  "balance": 0.921,
+  "fill": 0.67,
+  "id": "artic-25978",
+  "size": [
+   1686,
+   1752
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "0d4d65711f01415d"
+ },
+ {
+  "source": "artic",
   "source_id": "25986",
   "title": "Kingfisher and roses",
   "artist": "Utagawa Hiroshige",
@@ -11118,6 +11670,53 @@
  },
  {
   "source": "artic",
+  "source_id": "26019",
+  "title": "Sparrows Flitting about Snow-covered Nandina as More Snow Falls",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1840",
+  "medium": "Color woodblock print; chu-tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/26019",
+  "image_url": "https://www.artic.edu/iiif/2/b4c60664-3628-8e3d-d282-6c4badd35b89/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chu-tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2301
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.794,
+  "contrast": 1.0,
+  "balance": 0.744,
+  "fill": 0.568,
+  "id": "artic-26019",
+  "size": [
+   843,
+   2301
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "11774e3934897131"
+ },
+ {
+  "source": "artic",
   "source_id": "26219",
   "title": "A Golden Pheasant amid Snow-Covered Bamboo on a Steep Hillside",
   "artist": "Utagawa Hiroshige",
@@ -11162,6 +11761,53 @@
   ],
   "flags": [],
   "phash": "5841a40c2c3c11c1"
+ },
+ {
+  "source": "artic",
+  "source_id": "26283",
+  "title": "Pheasant on a Snow-Covered Pine Tree",
+  "artist": "Utagawa Hiroshige",
+  "date": "mid–1830s",
+  "medium": "Color woodblock print; chu-tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/26283",
+  "image_url": "https://www.artic.edu/iiif/2/33b0acbe-c948-98ba-01d9-30ca78e87f7a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chu-tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2418
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.729,
+  "contrast": 0.921,
+  "balance": 0.661,
+  "fill": 0.54,
+  "id": "artic-26283",
+  "size": [
+   843,
+   2418
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3c3317168fa5e6cc"
  },
  {
   "source": "artic",
@@ -12979,6 +13625,52 @@
  },
  {
   "source": "artic",
+  "source_id": "3554",
+  "title": "Chizuka no Fumi no Bosetsu (The Evening Snow of a Thousand Bundles of Love-Letters), the Lovers Ohatsu and Tokubei, from the series \"Sugata Hakkei (Eight Views of Lovers)\"",
+  "artist": "Ippitsusai Buncho",
+  "date": "c. 1772",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/3554",
+  "image_url": "https://www.artic.edu/iiif/2/8220fc84-60c9-bcee-1987-cb58a0af387f/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   55,
+   0,
+   794,
+   1145
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.953,
+  "contrast": 0.986,
+  "balance": 0.985,
+  "fill": 0.876,
+  "id": "artic-3554",
+  "size": [
+   843,
+   1145
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "a0315c9821616111"
+ },
+ {
+  "source": "artic",
   "source_id": "3609",
   "title": "Kaoru of the Shin-Kanaya, from the series \"Models for Fashion: New Designs as Fresh as Young Leaves (Hinagata wakana no hatsu moyo)\"",
   "artist": "Isoda Koryusai",
@@ -13021,6 +13713,100 @@
   ],
   "flags": [],
   "phash": "c525252519192f55"
+ },
+ {
+  "source": "artic",
+  "source_id": "36287",
+  "title": "Evening Snow at Sensoji Temple (Sensoji no bosetsu), from the series \"Eight Fashionable View of Edo (Furyu Edo hakkei)\"",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1776/81",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/36287",
+  "image_url": "https://www.artic.edu/iiif/2/d3905639-999f-2725-488c-26f1724b7bb3/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1647,
+   2487
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 0.912,
+  "balance": 0.979,
+  "fill": 0.952,
+  "id": "artic-36287",
+  "size": [
+   1686,
+   2487
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4c72db2f27519329"
+ },
+ {
+  "source": "artic",
+  "source_id": "36315",
+  "title": "A Bridge in a Snowy Landscape, from the series \"A Collection of Japanese and Chinese Poems for Recitation (Wakan roeishu)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1842/43",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/36315",
+  "image_url": "https://www.artic.edu/iiif/2/0e2720e9-7291-7d08-db26-56ec5c733800/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color woodblock print of two figures crossing a bridge over a blue river that cuts through a snowy mountain range",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   21,
+   0,
+   819,
+   1237
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.901,
+  "contrast": 0.977,
+  "balance": 0.753,
+  "fill": 0.947,
+  "id": "artic-36315",
+  "size": [
+   843,
+   1237
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5058f2e410230e8e"
  },
  {
   "source": "artic",
@@ -15256,6 +16042,49 @@
  },
  {
   "source": "artic",
+  "source_id": "49858",
+  "title": "Reaper",
+  "artist": "Jacques Adrien Lavieille",
+  "date": "1853, after drawing made in 1852",
+  "medium": "Wood engraving in black on gray China paper, laid down on ivory wove paper (chine collé)",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/49858",
+  "image_url": "https://www.artic.edu/iiif/2/3eded90a-f4d4-5edb-4299-d2142d4882d8/full/1686,/0/default.jpg",
+  "keywords": [
+   "wood engraving",
+   "wood engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of wood engraving in black on gray china paper, laid down on ivory wove paper (chine collé).",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   75,
+   59,
+   781,
+   1428
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.903,
+  "contrast": 1.0,
+  "balance": 0.877,
+  "fill": 0.799,
+  "id": "artic-49858",
+  "size": [
+   843,
+   1470
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c33e3f73534b495d"
+ },
+ {
+  "source": "artic",
   "source_id": "51417",
   "title": "The Dead Mother and Her Child",
   "artist": "Edvard Munch",
@@ -16798,6 +17627,74 @@
  },
  {
   "source": "artic",
+  "source_id": "62460",
+  "title": "The Terrace",
+  "artist": "Dutch",
+  "date": "c. 1660",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/62460",
+  "image_url": "https://www.artic.edu/iiif/2/086f1a92-1a07-1805-3321-d238009fcda0/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "oil paint (paint)",
+   "oil painting",
+   "17th Century",
+   "exterior",
+   "vines",
+   "love",
+   "women",
+   "men",
+   "tablecloth",
+   "table",
+   "clouds",
+   "trees",
+   "servingware",
+   "paint",
+   "canvas",
+   "paint",
+   "painting",
+   "painting",
+   "painting (image making)",
+   "painting techniques",
+   "figures",
+   "instruments",
+   "interior",
+   "man",
+   "sculpture",
+   "woman",
+   "painting",
+   "european painting"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   61,
+   0,
+   1686,
+   2078
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.87,
+  "contrast": 1.0,
+  "balance": 0.742,
+  "fill": 0.825,
+  "id": "artic-62460",
+  "size": [
+   1686,
+   2078
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "ba91c1cd8dc2aacb"
+ },
+ {
+  "source": "artic",
   "source_id": "62560",
   "title": "Francisco Goya y Lucientes, Painter, plate one from Los Caprichos",
   "artist": "Francisco José de Goya y Lucientes",
@@ -18278,6 +19175,52 @@
   ],
   "flags": [],
   "phash": "27055586c6632b0f"
+ },
+ {
+  "source": "artic",
+  "source_id": "77574",
+  "title": "In the Snow at Tokyo",
+  "artist": "Helen Hyde",
+  "date": "1900",
+  "medium": "Color soft ground etching on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/77574",
+  "image_url": "https://www.artic.edu/iiif/2/c04a3173-cad1-b01d-af2e-d31b6d59704b/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "ground (material)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of color soft ground etching on paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   100,
+   100,
+   1536,
+   2326
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.837,
+  "contrast": 0.843,
+  "balance": 0.73,
+  "fill": 0.937,
+  "id": "artic-77574",
+  "size": [
+   1686,
+   2326
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "43737b2d3e3761e2"
  },
  {
   "source": "artic",
@@ -20077,6 +21020,53 @@
  },
  {
   "source": "artic",
+  "source_id": "88830",
+  "title": "A Mandarin Duck on a Snowy Bank",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s",
+  "medium": "Color woodblock print; ko-tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/88830",
+  "image_url": "https://www.artic.edu/iiif/2/f9af2518-8ff7-e4ee-e114-3d2bfcf0d55c/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; ko-tanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2557
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.747,
+  "contrast": 0.983,
+  "balance": 0.667,
+  "fill": 0.511,
+  "id": "artic-88830",
+  "size": [
+   843,
+   2557
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "41b17d33070f27d1"
+ },
+ {
+  "source": "artic",
   "source_id": "88836",
   "title": "Kingfisher and hydrangea",
   "artist": "Utagawa Hiroshige II (Shigenobu)",
@@ -20530,6 +21520,51 @@
  },
  {
   "source": "artic",
+  "source_id": "89685",
+  "title": "New Year’s Sake",
+  "artist": "Yashima Gakutei",
+  "date": "c. 1810-20 (Meiji Facsimilie)",
+  "medium": "Color woodblock print with metallic pigments; surimono shikishiban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/89685",
+  "image_url": "https://www.artic.edu/iiif/2/a742b866-e0b0-5ced-c02c-23f089213311/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print with metallic pigments; surimono shikishiban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   13,
+   1686,
+   1951
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.834,
+  "contrast": 0.948,
+  "balance": 0.774,
+  "fill": 0.742,
+  "id": "artic-89685",
+  "size": [
+   1686,
+   1951
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "b02d93ce07315be4"
+ },
+ {
+  "source": "artic",
   "source_id": "89740",
   "title": "A Cauldron on a Moonlit Night (Tsukiyo no kama), from the series \"One Hundred Aspects of the Moon (Tsuki hyakushi)\"",
   "artist": "Tsukioka Yoshitoshi",
@@ -20757,6 +21792,52 @@
   ],
   "flags": [],
   "phash": "2711190947070303"
+ },
+ {
+  "source": "artic",
+  "source_id": "89976",
+  "title": "The Temple and Pond in Falling Snow",
+  "artist": "Utagawa Hiroshige",
+  "date": "1852 (Rat year) 10th month; 1852, Ne (Rat year) 10th Month.; 1852, Ne (Rat year) 10th Month",
+  "medium": "Color woodblock print",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/89976",
+  "image_url": "https://www.artic.edu/iiif/2/f23c43d3-fde7-1767-05bb-2c1f1d0c9030/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   26,
+   1648,
+   1057
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.844,
+  "fill": 0.847,
+  "id": "artic-89976",
+  "size": [
+   1686,
+   1084
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "fe666636c61639d9"
  },
  {
   "source": "artic",
@@ -21018,6 +22099,49 @@
   "themes": [],
   "flags": [],
   "phash": "c290110303074cc1"
+ },
+ {
+  "source": "artic",
+  "source_id": "94093",
+  "title": "La Danse Russe (The Russian Dance)",
+  "artist": "Jean Baptiste Le Prince",
+  "date": "1769",
+  "medium": "Aquatint with etching on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/94093",
+  "image_url": "https://www.artic.edu/iiif/2/b71260d5-f13d-fb15-81b3-9a84710830df/full/1686,/0/default.jpg",
+  "keywords": [
+   "aquatint",
+   "aquatint",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of aquatint with etching on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   1641,
+   2465
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.838,
+  "contrast": 0.822,
+  "balance": 0.753,
+  "fill": 0.943,
+  "id": "artic-94093",
+  "size": [
+   1686,
+   2465
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c4393315073b1de1"
  },
  {
   "source": "artic",
@@ -22466,6 +23590,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "102822",
+  "title": "The Repast",
+  "artist": "Charles-Émile Jacque",
+  "date": "1864",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.1459",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.1459/1921.1459_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   206,
+   0,
+   2400,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.854,
+  "contrast": 1.0,
+  "balance": 0.644,
+  "fill": 0.87,
+  "id": "cleveland-102822",
+  "size": [
+   2738,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "471d6f6565696b47"
+ },
+ {
+  "source": "cleveland",
   "source_id": "102823",
   "title": "Share Mill Pond",
   "artist": "Francis Seymour Haden",
@@ -22901,6 +24067,51 @@
   ],
   "flags": [],
   "phash": "7939491ca9c18505"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "103296",
+  "title": "The Courtesan Takihime and Attendants (from the series New Patterns of Young Greens)",
+  "artist": "Chōbunsai Eishi",
+  "date": "1795",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.363",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.363/1921.363_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "The designs on Takihime’s outer robe describes fragments of scenery—bridge, castle, wind-filled sails amid clouds—while her attendants’ robes are more conventionally decorated with scattered flowers. The tassels on their sleeves were worn only by young girls. All three wear the triple-fan crest of the Ogiya (\"House of Fans\") tea house on the shoulders of their kimono. The cartouche in the upper-right corner of the print identifies the series title and time of year. It is New Year, the same season depicted in Engetsudo’s scroll <em>Courtesan and Attendants </em>(see 1985.255). Courtesans strolling through the streets with their attendants were common sights during evening hours in the Yoshiwara.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   58,
+   0,
+   2252,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.87,
+  "contrast": 0.749,
+  "balance": 0.953,
+  "fill": 0.949,
+  "id": "cleveland-103296",
+  "size": [
+   2312,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "0d2d15051703434d"
  },
  {
   "source": "cleveland",
@@ -28449,6 +29660,189 @@
  },
  {
   "source": "cleveland",
+  "source_id": "110578",
+  "title": "The Creation",
+  "artist": "Hans Holbein the Younger",
+  "date": "c. 1526",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1929.144",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1929.144/1929.144_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "Hans Holbein’s <em>Dance of Death</em> series, a collection of 41 prints, begins with this scene of the sixth day of Creation, when, according to Genesis, humankind was made. Here, a menagerie of animals crowd around in awe as God stoops to pull Eve from Adam’s side. From above, the moon, sun, and winds witness the birth. Eve is figured in this print as a fully formed, adult woman, though, much like the tree limbs behind her, she branches off from her partner, suggesting her origin from Adam’s rib. The pair is unaware of their nakedness, a sign of humanity’s then sinless state.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   82,
+   0,
+   2276,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.946,
+  "contrast": 1.0,
+  "balance": 0.889,
+  "fill": 0.931,
+  "id": "cleveland-110578",
+  "size": [
+   2356,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "macabre",
+   "woodcuts"
+  ],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "0a251d352969357a"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "110583",
+  "title": "Dance of Death:  The Cardinal",
+  "artist": "Hans Holbein the Younger",
+  "date": "c. 1526",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1929.149",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1929.149/1929.149_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   96,
+   0,
+   2290,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.953,
+  "contrast": 1.0,
+  "balance": 0.924,
+  "fill": 0.918,
+  "id": "cleveland-110583",
+  "size": [
+   2389,
+   3400
+  ],
+  "themes": [
+   "macabre",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "06313dd149276163"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "110585",
+  "title": "Dance of Death:  The Bishop",
+  "artist": "Hans Holbein the Younger",
+  "date": "c. 1526",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1929.150",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1929.150/1929.150_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   107,
+   0,
+   2301,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.964,
+  "contrast": 1.0,
+  "balance": 0.967,
+  "fill": 0.913,
+  "id": "cleveland-110585",
+  "size": [
+   2413,
+   3400
+  ],
+  "themes": [
+   "macabre",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "0c324c2d2d351b5f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "110586",
+  "title": "Dance of Death:  The Abbot",
+  "artist": "Hans Holbein the Younger",
+  "date": "c. 1526",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1929.151",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1929.151/1929.151_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   127,
+   0,
+   2321,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.955,
+  "contrast": 1.0,
+  "balance": 0.945,
+  "fill": 0.906,
+  "id": "cleveland-110586",
+  "size": [
+   2426,
+   3400
+  ],
+  "themes": [
+   "macabre",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "2c4a0e251934585a"
+ },
+ {
+  "source": "cleveland",
   "source_id": "110597",
   "title": "Dance of Death:  The Miser",
   "artist": "Hans Holbein the Younger",
@@ -29119,6 +30513,51 @@
   ],
   "flags": [],
   "phash": "25f4fd4d614347b9"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "111651",
+  "title": "Seki, from the series The Fifty-Three Stations of the Tōkaidō",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1848–49",
+  "medium": "Color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1930.186",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.186/1930.186_print.jpg",
+  "keywords": [
+   "Print",
+   "Color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "This print from one of Hiroshige’s later Tōkaidō series completely reconceives the scene at Seki. An earlier series showed an entourage of a daimyō, preparing to leave an inn, but this view plunges the station into the depths of a dark winter. Daimyō were regional military rulers during Japan’s Edo period. As the central government required them to live in the capital, Edo, in alternating years, daimyō processions along the Tōkaidō thoroughfare were a frequent sight. This print, however, emphasizes the pilgrimage route to Japan’s principal site of religious worship, the Ise Shrine, indicated by the traditional red gate to the shrine.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2275
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 1.0,
+  "balance": 0.961,
+  "fill": 0.792,
+  "id": "cleveland-111651",
+  "size": [
+   3400,
+   2275
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "51758583b11f4ecd"
  },
  {
   "source": "cleveland",
@@ -31968,6 +33407,51 @@
  },
  {
   "source": "cleveland",
+  "source_id": "118592",
+  "title": "Dance of Death:  Death as a Friend",
+  "artist": "Alfred Rethel",
+  "date": "1850",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.619",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.619/1939.619_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany, 19th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3076,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.905,
+  "contrast": 1.0,
+  "balance": 0.97,
+  "fill": 0.713,
+  "id": "cleveland-118592",
+  "size": [
+   3076,
+   3400
+  ],
+  "themes": [
+   "macabre",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "2533337379256171"
+ },
+ {
+  "source": "cleveland",
   "source_id": "118594",
   "title": "Dance of Death:  Death the Strangler",
   "artist": "Alfred Rethel",
@@ -33113,6 +34597,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "120377",
+  "title": "Hamlet:  Hamlet and the Corpse of Polonius",
+  "artist": "Eugène Delacroix",
+  "date": "1835",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1941.215.11",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1941.215.11/1941.215.11_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   138,
+   15,
+   2318,
+   3394
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.945,
+  "contrast": 1.0,
+  "balance": 0.896,
+  "fill": 0.922,
+  "id": "cleveland-120377",
+  "size": [
+   2446,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "7c71252733333b71"
+ },
+ {
+  "source": "cleveland",
   "source_id": "120380",
   "title": "Hamlet:  Hamlet and Horatio with the Grave Diggers",
   "artist": "Eugène Delacroix",
@@ -33242,6 +34768,48 @@
   ],
   "flags": [],
   "phash": "596d491503456561"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "120384",
+  "title": "Hamlet:  The Phantom on the Terrace",
+  "artist": "Eugène Delacroix",
+  "date": "1843",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1941.215.3",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1941.215.3/1941.215.3_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   49,
+   37,
+   2540,
+   3347
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.938,
+  "contrast": 1.0,
+  "balance": 0.935,
+  "fill": 0.857,
+  "id": "cleveland-120384",
+  "size": [
+   2629,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "617925213323230f"
  },
  {
   "source": "cleveland",
@@ -44681,6 +46249,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "142625",
+  "title": "Church of St. Nicholas, Rouen",
+  "artist": "Charles Louis Lesaint",
+  "date": "1823",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1966.351",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1966.351/1966.351_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   80,
+   5,
+   2270,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.878,
+  "contrast": 1.0,
+  "balance": 0.66,
+  "fill": 0.933,
+  "id": "cleveland-142625",
+  "size": [
+   2390,
+   3400
+  ],
+  "themes": [
+   "architecture"
+  ],
+  "flags": [],
+  "phash": "71797171c1c17371"
+ },
+ {
+  "source": "cleveland",
   "source_id": "142676",
   "title": "The Book of Job:  Pl. 16, Thou hast fulfilled the judgment of the wicked",
   "artist": "William Blake",
@@ -44894,6 +46506,50 @@
   "themes": [],
   "flags": [],
   "phash": "0d1d0d0d4d4f5351"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "143986",
+  "title": "The Ravisher",
+  "artist": "Albrecht Dürer",
+  "date": "c. 1495",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1968.36",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1968.36/1968.36_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Germany, late 15th Century"
+  ],
+  "alt": "The Ravisher portrays a chaotic struggle between a woman and Death, personified here as a wild-eyed corpse-like man. Having mistaken Death as her lover, she attempts to flee, but is thwarted by his firm grip. Images that feature Death often communicated moralizing messages about the dangers of sin and the fleeting nature of life. Had Dürer thought it necessary, he would have included an inscription in the scroll above. However, this could have been redundant since the horror of the scene clearly indicates that Death was exacting payment for the woman’s life of sin.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   18,
+   0,
+   3034,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.878,
+  "contrast": 1.0,
+  "balance": 0.867,
+  "fill": 0.727,
+  "id": "cleveland-143986",
+  "size": [
+   3034,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "d231255b532d5f66"
  },
  {
   "source": "cleveland",
@@ -49804,6 +51460,51 @@
  },
  {
   "source": "cleveland",
+  "source_id": "159750",
+  "title": "Umbrellas in Snow",
+  "artist": "Ohara Shoson",
+  "date": "1931",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1997.121",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1997.121/1997.121_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Prints",
+   "Japan"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   2240,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.843,
+  "contrast": 0.758,
+  "balance": 0.843,
+  "fill": 0.958,
+  "id": "cleveland-159750",
+  "size": [
+   2289,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5151252539314d5d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "160065",
   "title": "Woman Bathing Her Feet in a Brook",
   "artist": "Rembrandt van Rijn",
@@ -49977,6 +51678,52 @@
    "violence"
   ],
   "phash": "6692db8d4fcc3777"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "160194",
+  "title": "Scherzi di Fantasia: Magician Pointing Out a Burning Head to Two Youths",
+  "artist": "Giovanni Battista Tiepolo",
+  "date": "1750–60",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1998.113",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1998.113/1998.113_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Italy"
+  ],
+  "alt": "A scherzo is a musical composition made up of little phrases, with implications of playfulness. Tiepolo's <em>Scherzi</em> are improvised scenes of magicians, philosophers, soldiers, old men in turbans, and shepherds who consult horoscopes, skulls, skeletons, and snakes among altars, ruins, and ancient bas-reliefs. The transitory nature of life, the vanity of human pursuits, and direct confrontation with death, are the recurring themes. The eerie mood of the prints reflect the preoccupation of 18th-century Venice with magic, superstition, and witchcraft. Light was Tiepolo's essential means of expression and the basic element of his style. The sensation of sunlight bathing each scene is an illusion created by the contrast of the nervous, broken lines against white paper. Shade is obliterated; even the darkest areas are transparent as they, too, are created out of light.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   96,
+   0,
+   2290,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.843,
+  "contrast": 0.874,
+  "balance": 0.726,
+  "fill": 0.918,
+  "id": "cleveland-160194",
+  "size": [
+   2389,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "e09a9e2e1a32e0c0"
  },
  {
   "source": "cleveland",

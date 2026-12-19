@@ -10,7 +10,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,433 works (Art Institute 428, Cleveland 832, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Apr 9, 2028 pack |
+| Art | 1,471 works (Art Institute 452, Cleveland 846, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Apr 23, 2028 pack |
 | Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the spring botanical holiday included; holiday works are kept in reserve all year |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
@@ -60,14 +60,14 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (1,433 works) lasts about
-67 packs (art first repeats in the Apr 9, 2028 pack); quotes (539, 7 a week) last
+Light. At 21 art cards a week the unseen art (1,471 works) lasts about
+69 packs (art first repeats in the Apr 23, 2028 pack); quotes (539, 7 a week) last
 about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch), then 1,433 (sixth batch) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch), then 1,433 (sixth batch), then 1,471 (seventh batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
@@ -440,3 +440,18 @@ A simulated 80 weeks at Standard from the Dec 27 pack labels every themed pack; 
 2027 winter packs come out 21, 20, 6 and 6 of 21 (were 21, 12, 6, 6) and the Jan 9, 2028
 astronomy pack 21 of 21. Art first repeats in the Apr 9, 2028 pack. Filling the last two
 December packs would take about 30 more winter works.
+
+## Art, seventh batch (Dec 19)
+
+82 searches for winter and the macabre only: snow at temples, shrines, bridges and villages,
+falling snow, snow at night, New Year prints, Dutch winter scenes, Kiyochika, Yoshitoshi and
+Koson in snow, Holbein's *Dance of Death*, Rethel, ghosts and nightmares. 71 works came in; the
+review dropped 33 (small images on wide margins, dark paintings, a textile, a five-panel print,
+a nearly black moon, a nude painting, a second impression of Hiroshige's *Gion Shrine in Snow*)
+and lists 3 works' wrong theme tags. **1,471 works**; winter 109 (was 93), macabre 86 (was 78).
+
+A simulated 80 weeks at Standard from the Dec 27 pack: the December 2027 winter packs come out
+21, 21, 11 and 6 of 21 (were 21, 20, 6, 6); every pack in the first 60 weeks keeps its label.
+The Apr 16, 2028 botanical pack, one week before art first repeats (Apr 23, 2028), comes out 5 of
+21 and loses its label: its unseen botanical works are gone, and since the fourth review the
+quota no longer adds a repeat while unseen works remain. More art pushes that week later.
