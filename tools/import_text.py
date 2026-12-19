@@ -296,7 +296,9 @@ def main() -> None:
         out = HISTORY_DIR / f"{d.month:02d}-{d.day:02d}.json"
         if args.force or not out.exists():
             recs = import_day(d.month, d.day, retrieved)
-            out.write_text(json.dumps(recs, indent=1, ensure_ascii=False) + "\n")
+            tmp = out.with_suffix(".tmp")  # whole files only, even if the import is stopped
+            tmp.write_text(json.dumps(recs, indent=1, ensure_ascii=False) + "\n")
+            tmp.replace(out)
             print(out.name, len(recs))
         d += timedelta(days=1)
         if d.year > 2024:

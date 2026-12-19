@@ -33,8 +33,11 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
+      # Days are saved one file at a time; if Wikimedia rate limits make the import slow,
+      # stop after 90 minutes and commit what was saved. Run again to continue.
       - run: |
-          python -m tools.import_text history --from "${{ inputs.from }}" --days "${{ inputs.days }}" ${{ inputs.force && '--force' || '' }}
+          timeout 90m python -m tools.import_text history --from "${{ inputs.from }}" --days "${{ inputs.days }}" ${{ inputs.force && '--force' || '' }} \
+            || echo "::warning::import stopped early (status $?); run the workflow again to continue"
       - run: python -m tools.import_text check
       - run: python -m pytest -q
       - run: |
