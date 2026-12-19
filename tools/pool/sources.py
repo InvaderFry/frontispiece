@@ -14,6 +14,7 @@ largest practical JPEG. Only public-domain / CC0 works are returned.
 """
 from __future__ import annotations
 
+import http.client
 import json
 import re
 import time
@@ -23,6 +24,11 @@ import urllib.request
 USER_AGENT = "card-pack-builder/0.1 (python urllib)"
 ARTIC_FIELDS = ["id", "title", "image_id", "is_public_domain", "artist_title", "date_display",
                 "medium_display", "classification_title", "term_titles", "thumbnail"]
+
+
+# What a museum refusing or dropping a request raises (HTTP 429/503, timeouts, resets, a
+# truncated body). Anything else is a bug or a bad query, and should stop the build.
+NETWORK_ERRORS = (OSError, http.client.HTTPException)
 
 
 def get(url: str, data: bytes | None = None, tries: int = 4) -> bytes:

@@ -357,3 +357,10 @@ Ordinary packs now leave the unseen works of every holiday theme for last all ye
 unchanged. Simulated 60 weeks at Standard from the Dec 27 pack: every themed pack labelled,
 both macabre packs 21 of 21, the December 2027 winter packs 21, 7, 6 and 6 of 21, the Jan 9,
 2028 astronomy pack 6 of 21; art first repeats in the Jan 16, 2028 pack.
+
+**Third review (Dec 19).** Two findings on the pool build, both accepted: the per-search handler
+caught every exception, so a malformed query (no `limit`) ended in a clean build that added
+nothing; and a failed Met lookup still aborted the whole run. Only network failures
+(`sources.NETWORK_ERRORS`: `OSError`, which covers HTTP errors and timeouts, and
+`http.client.HTTPException`) now skip a search or a Met object; anything else stops the build.
+Tests cover a query without its limit and a Met 429 after other works were found.

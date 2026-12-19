@@ -221,14 +221,18 @@ def main() -> None:
                     found = sources.loc(q["q"], q["limit"], known=have | skip)
                 else:
                     found = getattr(sources, source)(q["q"], q["limit"])
-            except Exception as e:  # a museum refusing one search (429, 503) mustn't sink the run
+            except sources.NETWORK_ERRORS as e:  # a museum refusing one search mustn't sink the run
                 print(f"{source} “{q['q']}”: failed ({e}); skipped this time")
                 continue
             print(f"{source} “{q['q']}”: {len(found)}")
             candidates += found
     if "met" in cfg["art"].get("sources", ["met"]):
         for oid in queries.get("met", []):
-            r = sources.met(oid)
+            try:
+                r = sources.met(oid)
+            except sources.NETWORK_ERRORS as e:
+                print(f"met {oid}: failed ({e}); skipped this time")
+                continue
             if r:
                 candidates.append(r)
     added = 0

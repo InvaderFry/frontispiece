@@ -1,6 +1,8 @@
 """Library of Congress map source: rights, date and single-image filters, without the network."""
 import json
 
+import pytest
+
 from tools.pool import sources
 
 IIIF = "https://tile.loc.gov/image-services/iiif/service:gmd:x:{n}"
@@ -98,6 +100,54 @@ def test_a_failed_search_is_skipped_not_fatal(tmp_path, monkeypatch, capsys):
     build.main()
     out = capsys.readouterr().out
     assert "“bad”: failed" in out and "“good”: 0" in out and "added 0" in out
+
+
+def _build_in(tmp_path, monkeypatch, queries, sources_on):
+    """Point the pool build at an empty pool in tmp_path with these queries."""
+    import sys
+    from tools.pool import build
+    from tests.conftest import FIXTURE_CONFIG
+    from tools import config as cfgmod
+
+    pool_dir = tmp_path / "pool"
+    pool_dir.mkdir()
+    (pool_dir / "queries.json").write_text(json.dumps(queries))
+    for name, path in (("POOL", pool_dir), ("ART_DIR", pool_dir / "art"),
+                       ("ART_JSON", pool_dir / "art.json"), ("SKIP_JSON", pool_dir / "skip.json")):
+        monkeypatch.setattr(build, name, path)
+    cfg = cfgmod.load(FIXTURE_CONFIG)
+    cfg["art"]["sources"] = sources_on
+    monkeypatch.setattr(build.cfgmod, "load", lambda *a, **k: cfg)
+    monkeypatch.setattr(sys, "argv", ["build"])
+    return build
+
+
+def test_a_bad_query_fails_the_build(tmp_path, monkeypatch):
+    """Only network failures are skipped: a query without its limit is a mistake to fix."""
+    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "no limit"}], "met": []}, ["artic"])
+    monkeypatch.setattr(build.sources, "artic", lambda q, limit: [])
+    with pytest.raises(KeyError):
+        build.main()
+
+
+def test_a_failed_met_lookup_is_skipped_not_fatal(tmp_path, monkeypatch, capsys):
+    """A Met 429 skips that object; works found before it are still processed."""
+    import urllib.error
+    build = _build_in(tmp_path, monkeypatch,
+                      {"artic": [{"q": "found", "limit": 1}], "met": [1, 2]}, ["artic", "met"])
+    work = {"source": "artic", "source_id": "7", "title": "Bridge", "artist": "A", "medium": "etching",
+            "keywords": ["etching"], "alt": "", "image_url": "x"}
+    monkeypatch.setattr(build.sources, "artic", lambda q, limit: [work])
+
+    def met(oid):
+        if oid == 1:
+            raise urllib.error.HTTPError("u", 429, "Too Many Requests", {}, None)
+        return None
+    monkeypatch.setattr(build.sources, "met", met)
+    processed = []
+    monkeypatch.setattr(build, "process", lambda rec, *a, **k: processed.append(rec["source_id"]))
+    build.main()
+    assert "met 1: failed" in capsys.readouterr().out and processed == ["7"]
 
 
 def test_wrong_themes_stay_off():
