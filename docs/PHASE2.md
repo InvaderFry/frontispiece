@@ -44,7 +44,7 @@ carry on as before.
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
 | Art | 72 works | 226 works |
-| History | Dec 19 – Mar 4 | Dec 19 – Mar 25; the rest by the `import-history` workflow |
+| History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
@@ -65,7 +65,7 @@ Actions → **import-history** → Run (defaults: all 366 days, keeping days alr
 `import_text check` now also validates every history day (ids, filing, attribution).
 GitHub's runners are rate-limited too: the first run went past 55 minutes. The workflow
 now stops the import at 90 minutes and commits the days it saved, so run it again until
-every day is in (`import_text check` prints the count; 366 is complete).
+every day is in (`import_text check` prints the count). The second run finished all 366.
 
 Don't start `import-history` or `build-pool` within two hours of a Saturday or Thursday
 evening run. Every workflow shares the `frontispiece-state` group, and GitHub keeps only one

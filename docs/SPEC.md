@@ -514,7 +514,7 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 - [ ] *(Dec 19: built in `worker/`, waiting on the owner's deploy and token; see [PHASE2.md](PHASE2.md).)* Cloudflare cron trigger as the main clock: a small Worker with Cron Triggers (Thursday and Saturday evenings, plus the backup mornings) calls GitHub's `workflow_dispatch` API for `draft-pack` and `publish-pack`. Dispatch runs start within seconds and aren't subject to the 60-day pause. The Worker holds a fine-grained GitHub token limited to this repo with Actions: write, stored as a Worker secret (renew it before it expires). The GitHub schedules stay as a backup; every run is idempotent, so a double trigger does nothing. The Worker can also read `status.json` and flag an overdue pack.
 
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
-- [ ] Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
+- [ ] *(Dec 19: all 366 history days done; words and quotes still hand-curated.)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
 - [ ] Themes and holiday overrides.
 - [ ] Grow the pool to 500, then 2,000. *(Dec 19: 226.)*
 
