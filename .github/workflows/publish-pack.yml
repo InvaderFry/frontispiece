@@ -72,7 +72,7 @@ jobs:
         if: steps.stage.outputs.action == 'staged'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: .github/scripts/save-live-site.sh "${{ github.repository }}" "${{ github.run_id }}" out/rollback
+        run: .github/scripts/save-live-site.sh "${{ github.repository }}" "${{ github.run_id }}" "${{ steps.pages.outputs.base_url }}/" out/rollback
       - if: steps.stage.outputs.action == 'staged'
         uses: actions/upload-pages-artifact@v3
         with:

@@ -287,3 +287,87 @@ def test_backup_draft_run_deploys_a_missing_preview(cfg, state, tmp_path, monkey
     monkeypatch.setattr(publish, "fetch", FakeSite(new))
     publish.cmd_preview(r, cfg)
     assert "deploy=false" in capsys.readouterr().out
+
+
+def lost_revision(cfg, state, tmp_path):
+    """r2 deployed and verified, its state commit lost; returns the live site dir."""
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")
+    r1 = (state / "packs.json").read_text()
+    out = tmp_path / "b"
+    publish_week(cfg, state, out, "2026-12-19", revise=True)
+    (state / "packs.json").write_text(r1)
+    return out
+
+
+def edit_manifest(out: Path, change) -> None:
+    f = out / "packs/2026-12-20/frontispiece.json"
+    meta = json.loads(f.read_text())
+    change(meta)
+    f.write_text(json.dumps(meta))
+
+
+def test_lost_revision_with_an_incomplete_manifest_isnt_repaired(cfg, state, tmp_path, monkeypatch, capsys):
+    out = lost_revision(cfg, state, tmp_path)
+    monkeypatch.setattr(publish, "fetch", FakeSite(out))
+    r = args(base_url=BASE)
+    good = (out / "packs/2026-12-20/frontispiece.json").read_text()
+
+    edit_manifest(out, lambda m: m["cards"].pop())  # declares 28, lists 27
+    assert publish.cmd_reconcile(r, cfg) == 1
+    assert "declares 28 cards but lists 27" in capsys.readouterr().err
+
+    def short(m):  # consistent with itself, but a card fewer than the record
+        m["cards"].pop()
+        m["card_count"] = 27
+    (out / "packs/2026-12-20/frontispiece.json").write_text(good)
+    edit_manifest(out, short)
+    assert publish.cmd_reconcile(r, cfg) == 1
+    assert "27 cards where the record has 28" in capsys.readouterr().err
+
+    def swapped(m):  # two slots exchanged
+        m["cards"][0]["file"], m["cards"][1]["file"] = m["cards"][1]["file"], m["cards"][0]["file"]
+    (out / "packs/2026-12-20/frontispiece.json").write_text(good)
+    edit_manifest(out, swapped)
+    assert publish.cmd_reconcile(r, cfg) == 1
+
+    (out / "packs/2026-12-20/frontispiece.json").write_text(good)
+    assert publish.cmd_reconcile(r, cfg) == 0  # whole again: repaired
+    assert json.loads((state / "packs.json").read_text())[0]["revision"] == 2
+
+
+def test_unrecorded_live_pack_is_checked_before_repair(cfg, state, tmp_path, monkeypatch, capsys):
+    out = tmp_path / "site"
+    publish_week(cfg, state, out, "2026-12-19")
+    (state / "packs.json").unlink()
+    monkeypatch.setattr(publish, "fetch", FakeSite(out))
+    card = out / "packs/2026-12-20/fp-007.bmp"
+    card.write_bytes(card.read_bytes()[:-1] + b"x")
+    assert publish.cmd_reconcile(args(base_url=BASE), cfg) == 1
+    assert "fp-007.bmp is missing or differs" in capsys.readouterr().err
+    assert not (state / "packs.json").exists()
+
+    catalog = json.loads((out / "catalog.json").read_text())
+    catalog["items"][0]["files"].remove("fp-003.bmp")
+    (out / "catalog.json").write_text(json.dumps(catalog))
+    assert any("catalog lists other files" in p
+               for p in publish.manifest_problems(BASE, publish.live_pack(BASE)))
+
+
+def test_rollback_copy_must_match_the_live_site(cfg, state, tmp_path, monkeypatch):
+    """The saved artifact for a rollback is chosen by content, not by run conclusion."""
+    r1 = tmp_path / "r1"
+    publish_week(cfg, state, r1, "2026-12-19")
+    r2 = tmp_path / "r2"
+    publish_week(cfg, state, r2, "2026-12-19", revise=True)  # live; its run may read "failed"
+    monkeypatch.setattr(publish, "fetch", FakeSite(r2))
+    assert publish.cmd_matches_live(args(base_url=BASE, site=r1), cfg) == 1
+    assert publish.cmd_matches_live(args(base_url=BASE, site=r2), cfg) == 0
+    assert publish.cmd_matches_live(args(base_url=BASE, site=tmp_path / "none"), cfg) == 1
+
+
+def test_draft_marker_follows_render_settings(cfg, state):
+    assert publish.cmd_draft(args(today="2026-12-17"), cfg) == 0
+    draft = json.loads(publish.DRAFT.read_text())
+    before = P.draft_marker(draft)
+    draft["render"]["etymology"] = not draft["render"]["etymology"]  # same cards, other look
+    assert P.draft_marker(draft) != before

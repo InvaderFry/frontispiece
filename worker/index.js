@@ -56,10 +56,17 @@ export async function dispatch(workflow, token, fetcher = fetch) {
   }
 }
 
-/** Whether GitHub accepts the token for this repo's workflows (a read; dispatch needs write). */
-export async function tokenStatus(token, fetcher = fetch) {
-  if (!token) return "missing: add the GITHUB_TOKEN secret";
-  const r = await fetcher(`https://api.github.com/repos/${REPO}/actions/workflows/draft-pack.yml`, {
+export const CHECK_TTL_MS = 10 * 60 * 1000;
+let checkCache = null; // { at, token, value }: one GitHub call per isolate per 10 minutes
+
+/** Whether GitHub accepts the token, and the newest workflow_dispatch run it can see.
+ * A read proves the token is accepted, not that it may dispatch (that needs write): the
+ * last dispatched run is the evidence that dispatching works. Status-page hits share one
+ * cached answer, so public traffic doesn't spend the scheduler's API quota. */
+export async function githubStatus(token, ms = Date.now(), fetcher = fetch) {
+  if (!token) return { token: "missing: add the GITHUB_TOKEN secret", last_dispatch: null };
+  if (checkCache && checkCache.token === token && ms - checkCache.at < CHECK_TTL_MS) return checkCache.value;
+  const r = await fetcher(`https://api.github.com/repos/${REPO}/actions/runs?event=workflow_dispatch&per_page=1`, {
     headers: {
       Authorization: `Bearer ${String(token).trim()}`,
       Accept: "application/vnd.github+json",
@@ -67,11 +74,26 @@ export async function tokenStatus(token, fetcher = fetch) {
       "User-Agent": "frontispiece-clock",
     },
   });
-  if (r.ok) return "ok";
-  if (r.status === 401) return "rejected (401): wrong, expired or revoked; make a new one";
-  if (r.status === 403 || r.status === 404) return `no access (${r.status}): give it this repo with Actions: Read and write`;
-  return `GitHub answered ${r.status}`;
+  let value;
+  if (r.ok) {
+    const run = ((await r.json()).workflow_runs || [])[0];
+    value = {
+      token: "ok",
+      last_dispatch: run ? { workflow: run.path || run.name, at: run.created_at, conclusion: run.conclusion } : null,
+    };
+  } else if (r.status === 401) {
+    value = { token: "rejected (401): wrong, expired or revoked; make a new one", last_dispatch: null };
+  } else if (r.status === 403 || r.status === 404) {
+    value = { token: `no access (${r.status}): give it this repo with Actions: Read and write`, last_dispatch: null };
+  } else {
+    value = { token: `GitHub answered ${r.status}`, last_dispatch: null };
+  }
+  checkCache = { at: ms, token, value };
+  return value;
 }
+
+/** Forget the cached check (tests, and after a dispatch so the page shows it). */
+export function clearCheck() { checkCache = null; }
 
 /** Last publish from the live status.json, and whether it is overdue. */
 export async function packStatus(ms, fetcher = fetch) {
@@ -96,17 +118,22 @@ export default {
       return;
     }
     await dispatch(workflow, env.GITHUB_TOKEN);
+    clearCheck();
     console.log(`dispatched ${workflow}`);
     const status = await packStatus(event.scheduledTime);
     if (status.overdue) console.warn("pack overdue", JSON.stringify(status));
   },
 
-  // GET the Worker's URL to see the live pack, whether it is overdue, and whether the token works.
+  // GET the Worker's URL to see the live pack, whether it is overdue, whether GitHub accepts
+  // the token, and the last dispatched run (proof that dispatching works).
   async fetch(request, env, ctx) {
-    const status = await packStatus(Date.now());
-    status.token = await tokenStatus(env.GITHUB_TOKEN);
+    const now = Date.now();
+    const status = await packStatus(now);
+    Object.assign(status, await githubStatus(env.GITHUB_TOKEN, now));
+    const d = status.last_dispatch;
+    status.dispatch_overdue = !(d && (now - Date.parse(d.at)) / 86400000 <= OVERDUE_DAYS);
     return new Response(JSON.stringify(status, null, 1) + "\n", {
-      status: status.ok && !status.overdue && status.token === "ok" ? 200 : 503,
+      status: status.ok && !status.overdue && status.token === "ok" && !status.dispatch_overdue ? 200 : 503,
       headers: { "Content-Type": "application/json" },
     });
   },

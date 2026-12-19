@@ -1,7 +1,7 @@
 // node --test worker/index.test.mjs
 import assert from "node:assert/strict";
 import test from "node:test";
-import { dispatch, packStatus, slotFor, tokenStatus } from "./index.js";
+import { CHECK_TTL_MS, clearCheck, dispatch, githubStatus, packStatus, slotFor } from "./index.js";
 
 const utc = (s) => Date.parse(s);
 
@@ -43,11 +43,29 @@ test("overdue after nine days", async () => {
   assert.equal((await packStatus(utc("2026-12-29T00:00:00Z"), f)).overdue, true);
 });
 
-test("token is trimmed and checked", async () => {
+test("token is trimmed and checked; the last dispatch is reported", async () => {
+  clearCheck();
   let auth;
-  const ok = async (url, init) => { auth = init.headers.Authorization; return new Response("{}", { status: 200 }); };
-  assert.equal(await tokenStatus(" t0k\n", ok), "ok");
+  const runs = { workflow_runs: [{ path: ".github/workflows/draft-pack.yml", created_at: "2026-12-19T20:00:00Z", conclusion: "success" }] };
+  const ok = async (url, init) => { auth = init.headers.Authorization; return Response.json(runs); };
+  const s = await githubStatus(" t0k\n", 0, ok);
+  assert.equal(s.token, "ok");
   assert.equal(auth, "Bearer t0k");
-  assert.match(await tokenStatus("x", async () => new Response("", { status: 401 })), /^rejected/);
-  assert.match(await tokenStatus("", ok), /^missing/);
+  assert.equal(s.last_dispatch.workflow, ".github/workflows/draft-pack.yml");
+  clearCheck();
+  assert.match((await githubStatus("x", 0, async () => new Response("", { status: 401 }))).token, /^rejected/);
+  assert.match((await githubStatus("", 0, ok)).token, /^missing/);
+});
+
+test("the GitHub check is cached for ten minutes", async () => {
+  clearCheck();
+  let calls = 0;
+  const f = async () => { calls += 1; return Response.json({ workflow_runs: [] }); };
+  await githubStatus("t", 0, f);
+  await githubStatus("t", CHECK_TTL_MS - 1, f);
+  assert.equal(calls, 1);
+  await githubStatus("t", CHECK_TTL_MS, f);
+  assert.equal(calls, 2);
+  await githubStatus("other", CHECK_TTL_MS, f); // a replaced token is checked at once
+  assert.equal(calls, 3);
 });

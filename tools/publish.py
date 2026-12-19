@@ -6,6 +6,7 @@
     python -m tools.publish verify --base-url URL --site out/site
     python -m tools.publish record                     # after a verified deploy
     python -m tools.publish preview --base-url URL     # is the draft's preview live?
+    python -m tools.publish matches-live --base-url URL --site DIR  # is DIR the live site?
 
 Usage history (state/art_usage.json, state/text_usage.json) and state/packs.json
 change only in `record` (after verification) or in a reconcile repair.
@@ -211,6 +212,7 @@ def live_pack(base: str) -> dict | None:
     meta = json.loads(meta_raw)
     if meta.get("schema_version", 1) < 2:
         return None
+    meta["_catalog_files"] = items[0].get("files")  # for manifest_problems; not part of the manifest
     return meta
 
 
@@ -252,6 +254,54 @@ def live_file_mismatches(base: str, meta: dict) -> list[str]:
     return bad
 
 
+def manifest_problems(base: str, meta: dict, expected_cards: int | None = None) -> list[str]:
+    """Why a live pack can't be trusted as a whole pack (empty when it can): its declared
+    count, slots fp-001 to fp-NNN in order, the catalog's file list, the expected card
+    count, and every card file against its sha256. Both repair paths use this."""
+    cards = meta.get("cards") or []
+    probs = []
+    if not cards:
+        probs.append("the manifest lists no cards")
+    if meta.get("card_count") != len(cards):
+        probs.append(f"the manifest declares {meta.get('card_count')} cards but lists {len(cards)}")
+    if expected_cards is not None and len(cards) != expected_cards:
+        probs.append(f"{len(cards)} cards where the record has {expected_cards}")
+    if any(not all(c.get(k) for k in ("file", "sha256", "type", "id")) for c in cards):
+        probs.append("a card entry lacks its file, sha256, type or id")
+        return probs
+    files = [c["file"] for c in cards]
+    if files != [f"fp-{n:03d}.bmp" for n in range(1, len(cards) + 1)]:
+        probs.append("the cards aren't fp-001 to fp-%03d, each once and in order" % len(cards))
+    if meta.get("_catalog_files") != files + ["frontispiece.json"]:
+        probs.append("the catalog lists other files than the manifest")
+    if not probs:
+        probs += [f"{f} is missing or differs from its sha256" for f in live_file_mismatches(base, meta)]
+    return probs
+
+
+def cmd_matches_live(args, cfg) -> int:
+    """Exit 0 if a saved site is the one live now: same status.json (it carries the build
+    time), catalog.json and current pack manifest. publish-pack's rollback uses this to
+    pick the saved artifact; a run's conclusion doesn't say what is live."""
+    base = args.base_url.rstrip("/") + "/"
+    paths = ["status.json", "catalog.json"]
+    try:
+        items = json.loads((args.site / "catalog.json").read_text()).get("items") or []
+    except (OSError, ValueError):
+        print(f"{args.site} has no readable catalog.json")
+        return 1
+    if items:
+        paths.append(f"packs/{items[0]['id']}/frontispiece.json")
+    for path in paths:
+        local = args.site / path
+        live = fetch(base + path, tries=3)
+        if live is None or not local.is_file() or local.read_bytes() != live:
+            print(f"{args.site}: {path} differs from the live site")
+            return 1
+    print(f"{args.site} is the live site ({', '.join(paths)} match)")
+    return 0
+
+
 def revised_record(rec: dict, meta: dict, published: str | None) -> dict:
     """The recorded pack moved on to the live revision (theme, force and history kept)."""
     live = repaired_record(meta, published)
@@ -273,6 +323,12 @@ def cmd_reconcile(args, cfg) -> int:
         return 0
     rec = next((p for p in packs if p["pack_id"] == meta["pack_id"]), None)
     if rec is None:
+        probs = manifest_problems(base, meta)
+        if probs:
+            output(action="stop", live=meta["pack_id"])
+            print(f"live pack {meta['pack_id']} isn't recorded and isn't whole ({'; '.join(probs)}); "
+                  "not repairing", file=sys.stderr)
+            return 1
         r = repaired_record(meta, live_published(base, meta))
         add_pack(r)
         record_usage(r)
@@ -281,12 +337,12 @@ def cmd_reconcile(args, cfg) -> int:
         return 0
     if meta["revision"] == rec["revision"] + 1 and rec is packs[-1]:
         # A revision deployed and verified, but its state commit was lost. Repair only if
-        # every live card matches the live manifest, i.e. the revision is whole.
-        bad = live_file_mismatches(base, meta)
-        if bad:
+        # the revision is whole: as many cards as the record, every one matching.
+        probs = manifest_problems(base, meta, expected_cards=len(rec["cards"]))
+        if probs:
             output(action="stop", live=meta["pack_id"])
-            print(f"live pack {meta['pack_id']} r{meta['revision']} isn't recorded and its files don't "
-                  f"match its manifest ({', '.join(bad)}); not repairing", file=sys.stderr)
+            print(f"live pack {meta['pack_id']} r{meta['revision']} isn't recorded and isn't whole "
+                  f"({'; '.join(probs)}); not repairing", file=sys.stderr)
             return 1
         r = revised_record(rec, meta, live_published(base, meta))
         add_pack(r)
@@ -356,6 +412,9 @@ def main() -> int:
     r.add_argument("--base-url", required=True)
     pv = sub.add_parser("preview")
     pv.add_argument("--base-url", required=True)
+    ml = sub.add_parser("matches-live")
+    ml.add_argument("--base-url", required=True)
+    ml.add_argument("--site", type=lambda s: __import__("pathlib").Path(s), required=True)
     args = ap.parse_args()
     try:
         cfg = cfgmod.load()
@@ -363,7 +422,7 @@ def main() -> int:
         print(f"config error: {e}", file=sys.stderr)
         return 2
     try:
-        return globals()[f"cmd_{args.cmd}"](args, cfg)
+        return globals()[f"cmd_{args.cmd.replace('-', '_')}"](args, cfg)
     except P.PackError as e:
         print(f"pack error: {e}", file=sys.stderr)
         return 2

@@ -157,7 +157,7 @@ def test_standard_preset_year_keeps_theme_labels_honest(cfg, state):
         assert len(rec["cards"]) == 42
         art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
         if rec["theme"]:
-            assert sum(rec["theme"] in pool[a]["themes"] for a in art) >= len(art) // 4
+            assert 4 * sum(rec["theme"] in pool[a]["themes"] for a in art) >= len(art)
         published.append(rec)
         publish.record_usage(rec)
         start = date.fromordinal(start.toordinal() + 7)
@@ -190,3 +190,31 @@ def test_theme_label_needs_a_quarter_of_the_art():
     assert P.theme_label("birds", birds + plain) == "birds"
     assert P.theme_label("birds", birds[:2] + plain) is None
     assert P.theme_label(None, plain) is None
+    # Standard's 21 works: a quarter is 6 (5 is 23.8%).
+    birds = [i for i in pool if "birds" in pool[i]["themes"]][:6]
+    plain = [i for i in pool if not pool[i]["themes"]][:16]
+    assert P.theme_label("birds", birds[:5] + plain) is None
+    assert P.theme_label("birds", birds + plain[:15]) == "birds"
+
+
+def test_vetoes_recheck_the_theme_label(cfg, state, monkeypatch):
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    assert rec["theme"] == "winter"
+    winter = {i for i, r in P.art_pool().items() if "winter" in r["themes"]}
+    monkeypatch.setattr(P, "vetoed", lambda: winter)  # every winter work vetoed
+    after, swapped = P.apply_vetoes(rec, cfg)
+    art = [c["id"] for c in after["cards"] if c["type"] == "art"]
+    assert not set(art) & winter
+    assert after["theme"] is None and after["theme_dropped"] == "winter"
+    assert any(line.startswith("theme label winter → none") for line in swapped)
+
+
+def test_veto_replacements_prefer_the_theme(cfg, state, monkeypatch):
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    pool = P.art_pool()
+    first = next(c["id"] for c in rec["cards"] if c["type"] == "art" and "winter" in pool[c["id"]]["themes"])
+    before = {k["id"] for k in rec["cards"]}
+    monkeypatch.setattr(P, "vetoed", lambda: {first})
+    after, _ = P.apply_vetoes(rec, cfg)
+    new = next(c["id"] for c in after["cards"] if c["type"] == "art" and c["id"] not in before)
+    assert "winter" in pool[new]["themes"] and after["theme"] == "winter"

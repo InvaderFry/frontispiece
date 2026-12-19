@@ -179,16 +179,19 @@ def draft_marker(draft: dict | None) -> dict | None:
     """Identifies a draft's preview in status.json, so a backup run can tell whether it went live."""
     if not draft:
         return None
-    digest = hashlib.sha256(json.dumps(draft["cards"], sort_keys=True).encode()).hexdigest()[:16]
-    return {"pack_id": draft["pack_id"], "cards": digest}
+    # The whole record (cards, render settings, theme, build date) plus today's renderer:
+    # anything that changes how the preview looks changes the marker.
+    blob = json.dumps({"draft": draft, "renderer": C.RENDERER_VERSION}, sort_keys=True)
+    return {"pack_id": draft["pack_id"], "cards": hashlib.sha256(blob.encode()).hexdigest()[:16]}
 
 
 def theme_label(theme: str | None, art: list[str]) -> str | None:
-    """A pack is labelled with its theme only if enough of its art carries it."""
+    """A pack is labelled with its theme only if at least a quarter of its art (and at
+    least three works) carries it."""
     if not theme:
         return None
     n = sum(theme in art_pool()[a].get("themes", []) for a in art)
-    return theme if n >= max(3, len(art) // 4) else None
+    return theme if n >= max(3, (len(art) + 3) // 4) else None
 
 
 # ---------------------------------------------------------------- selection
@@ -384,14 +387,19 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
 
 
 def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
-    """Swap vetoed or missing items for the next candidates; nothing else changes.
-    Replacements follow the same rules as selection: unused art first and the artist
-    spread, text that fits, one history card per day and the births limit."""
+    """Swap vetoed or missing items for the next candidates; nothing else changes except
+    the theme label, which is checked again against the art the pack ends up with.
+    Replacements follow the same rules as selection: unused art first (themed first, works
+    kept for an upcoming theme last) and the artist spread, text that fits, one history
+    card per day and the births limit."""
     veto = vetoed()
     pack_id = record["pack_id"]
     start, end = date.fromisoformat(record["start"]), date.fromisoformat(record["end"])
     s = settings(record, cfg)
-    probe = probe_context(start, end, record.get("theme"), s)
+    theme = record.get("theme") or record.get("theme_dropped")  # the theme it was drafted for
+    probe = probe_context(start, end, theme, s)
+    earlier = [p for p in read_json(STATE / "packs.json", []) if p["pack_id"] < pack_id]
+    reserve = None  # worked out only if an art card needs replacing
     art_usage = read_json(STATE / "art_usage.json", {})
     text_usage = read_json(STATE / "text_usage.json", {})
     weeks = (end - start).days // 7 + 1
@@ -412,7 +420,9 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
         in_pack = {k["id"] for k in kept} | {p["id"] for p in pending}
         if c["type"] == "art":
             artists = Counter(art_pool()[k["id"]]["artist"] for k in kept)
-            ids = [i for i in art_candidates(cfg, pack_id, record.get("theme"), art_usage) if i not in veto]
+            if reserve is None:
+                reserve = upcoming_themes(cfg, start, earlier) - {theme}
+            ids = [i for i in art_candidates(cfg, pack_id, theme, art_usage, reserve) if i not in veto]
             repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)
         elif c["type"] == "history":
             others = [history_item(k["id"]) for k in kept]
@@ -422,7 +432,7 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
                          and history_mix_ok(history_item(i), others, max_births)
                          and fits("history", history_item(i), probe, s)), None)
         else:
-            repl = next((i for i in text_candidates(c["type"], cfg, pack_id, record.get("theme"),
+            repl = next((i for i in text_candidates(c["type"], cfg, pack_id, theme,
                                                     text_usage.get(c["type"], {}))
                          if i not in in_pack and i not in veto and fits(c["type"], item(c["type"], i), probe, s)),
                         None)
@@ -432,6 +442,15 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
         c["id"] = repl
         c.pop("sha256", None)
         pending = [p for p in pending if p is not c]
+    if swapped and theme:
+        label = theme_label(theme, [c["id"] for c in record["cards"] if c["type"] == "art"])
+        if label != record.get("theme"):
+            swapped.append(f"theme label {record.get('theme') or 'none'} → {label or 'none'} "
+                           "(a quarter of the art must have the theme)")
+        record["theme"] = label
+        record.pop("theme_dropped", None)
+        if not label:
+            record["theme_dropped"] = theme
     return record, swapped
 
 

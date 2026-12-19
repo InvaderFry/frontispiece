@@ -13,9 +13,11 @@ listed at both Central offsets and the Worker dispatches only when the Chicago c
 matches; daylight saving needs no edits. GitHub's schedules stay as the backup, and a double
 start does nothing (the second run finds the draft made or the pack published).
 
-Opening the Worker's URL shows the live pack from `status.json` and whether GitHub accepts
-the token (`"token": "ok"`); it answers 503 when the last publish is more than 9 days old or
-the token doesn't work. The Worker trims stray whitespace from the token.
+Opening the Worker's URL shows the live pack from `status.json`, whether GitHub accepts
+the token (`"token": "ok"`), and the last accepted dispatch (`last_dispatch`, the proof that
+the token can start runs). It answers 503 when the last publish or the last dispatch is more
+than 9 days old, or the token doesn't work. The GitHub check is cached for 10 minutes, so
+page visits don't spend the scheduler's API quota. The Worker trims stray whitespace from the token.
 
 Tests: `node --test worker/index.test.mjs`.
 
@@ -129,3 +131,16 @@ Agreed but left for later, with reasons:
   (there are none yet). Phase 4.
 - **Gallery** previews are re-rendered on every build (about 2,200 a year at Standard).
   Fine for now; storing them at publish time is the fix when builds get slow.
+
+## Second review response (Dec 19)
+
+A follow-up review of `a50ed16` found these; each was reproduced in a test before fixing.
+
+| Finding | Done |
+| --- | --- |
+| H1 The rollback copy is picked by run conclusion, so after a lost state commit it can be an older revision than the live one | `save-live-site.sh` now takes artifacts from any run (newest first, up to 10) and keeps the first whose `status.json`, `catalog.json` and current pack manifest are byte-identical to the live ones (`python -m tools.publish matches-live`). `status.json` carries the build time, so only the deployed build matches |
+| H2 Revision repair accepted a manifest missing a card; the unrecorded-pack repair checked no files | One validator (`manifest_problems`) for both repair paths: declared count equals the cards listed, slots are `fp-001`…`fp-NNN` once and in order, the catalog lists the same files, a revision has as many cards as its record, and every live card matches its sha256 |
+| M1 The draft marker hashed only the cards | It hashes the whole draft record plus the renderer version, so a render-setting or renderer change shows as a new preview. (The first Friday after this lands, the backup redeploys the preview once, since the marker format changed) |
+| M2 Vetoes could leave a theme label with none of the theme | `apply_vetoes` rechecks the label after replacements (and may restore one dropped at drafting); replacement art prefers the drafted theme and keeps upcoming themes' works in reserve, as selection does |
+| M3 Every status-page hit spent a GitHub API call; a read token doesn't prove dispatch works | The Worker caches its GitHub check for 10 minutes per instance and shows `last_dispatch` (the newest `workflow_dispatch` run: workflow, time, conclusion). The page answers 503 when no dispatch was accepted in 9 days, as well as for a bad token or an overdue pack. Manual "Run workflow" clicks count as dispatches too |
+| L1 A quarter rounded down (5 of 21) | `max(3, ceil(n / 4))`: 6 of 21 at Standard |
