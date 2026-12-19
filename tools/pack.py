@@ -185,13 +185,31 @@ def draft_marker(draft: dict | None) -> dict | None:
     return {"pack_id": draft["pack_id"], "cards": hashlib.sha256(blob.encode()).hexdigest()[:16]}
 
 
+def label_quota(n_art: int) -> int:
+    """Theme works a pack of n_art works needs for its label: a quarter, and at least three."""
+    return max(3, (n_art + 3) // 4)
+
+
 def theme_label(theme: str | None, art: list[str]) -> str | None:
     """A pack is labelled with its theme only if at least a quarter of its art (and at
     least three works) carries it."""
     if not theme:
         return None
     n = sum(theme in art_pool()[a].get("themes", []) for a in art)
-    return theme if n >= max(3, (len(art) + 3) // 4) else None
+    return theme if n >= label_quota(len(art)) else None
+
+
+def themed_quota(candidates: list[str], usage: dict, theme: str | None, pack_id: str, n: int) -> list[str]:
+    """The theme's works a themed pack may take before anything else, so the artist cap
+    can't push it under its label quota: never-used ones, and once fewer than n never-used
+    works remain, ones last used THEME_REUSE_WEEKS ago or more. Candidate order is kept."""
+    if not theme:
+        return []
+    cutoff = (date.fromisoformat(pack_id) - timedelta(weeks=THEME_REUSE_WEEKS)).isoformat()
+    short = sum(1 for i in candidates if not last_used(usage, i)) < n
+    pool = art_pool()
+    return [i for i in candidates if theme in pool[i].get("themes", [])
+            and (not last_used(usage, i) or (short and last_used(usage, i) <= cutoff))]
 
 
 # ---------------------------------------------------------------- selection
@@ -234,7 +252,7 @@ def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
     """Never-used works first: themed, then general, then those tagged with an upcoming
     theme (`reserve`), so ordinary packs don't use up a themed pack's works. Then works
     used before, least recently first, except that a themed pack takes its theme's works
-    first once they are THEME_REUSE_WEEKS old."""
+    first once they are THEME_REUSE_WEEKS old, and reserved works again come last."""
     pool = eligible_art(cfg)
     rng = seeded(pack_id, "art")
     ids = [r["id"] for r in pool]
@@ -247,7 +265,7 @@ def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
         themed = bool(theme) and theme in tags[i]
         if not last:
             return (0, not themed, bool(tags[i] & reserve), "")
-        return (1, not (themed and last <= cutoff), False, last)
+        return (1, not (themed and last <= cutoff), bool(tags[i] & reserve), last)
     return sorted(ids, key=key)
 
 
@@ -339,7 +357,11 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     chosen: list[tuple[str, str]] = []
 
     reserve = upcoming_themes(cfg, start, published) - {theme}
-    art = pick_art(art_candidates(cfg, pack_id, theme, art_usage, reserve), art_usage, counts["art"], Counter())
+    candidates = art_candidates(cfg, pack_id, theme, art_usage, reserve)
+    artists: Counter = Counter()
+    art = pick_art(themed_quota(candidates, art_usage, theme, pack_id, counts["art"]), art_usage,
+                   label_quota(counts["art"]), artists)
+    art += pick_art(candidates, art_usage, counts["art"] - len(art), artists, exclude=set(art))
     chosen += [("art", i) for i in art]
     label = theme_label(theme, art)
 

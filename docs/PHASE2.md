@@ -10,8 +10,8 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 803 works (Art Institute 254, Cleveland 441, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Sep 12, 2027 pack |
-| Themes | Every themed pack in a simulated year at Standard carries its label, except two late-December 2027 winter packs |
+| Art | 897 works (Art Institute 287, Cleveland 502, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Oct 17, 2027 pack |
+| Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the new spring botanical holiday (Apr 15–30) included |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
@@ -60,14 +60,14 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (803 works) lasts about
-37 packs (art first repeats in the Sep 12, 2027 pack); quotes (539, 7 a week) last
+Light. At 21 art cards a week the unseen art (897 works) lasts about
+42 packs (art first repeats in the Oct 17, 2027 pack); quotes (539, 7 a week) last
 about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
@@ -287,3 +287,36 @@ Devil* and the Maximilian arch), both rightly.
 A simulated year at Standard from the Dec 27 pack labels every themed pack (botanical 18 of
 21 in August, the rest 21 of 21) except, as before, the third and fourth winter packs of
 December 2027 (four winter packs in one month); art first repeats in the Sep 12, 2027 pack.
+
+## Winter and spring (Dec 19)
+
+The last simulation left two December 2027 winter packs unlabelled, and SPEC's spring
+botanical holiday wasn't in `config.json`. Changes:
+
+- **Spring holiday.** `config.json` (and SPEC's example) now has `botanical` from Apr 15 to
+  Apr 30, before macabre and winter. The Dec 27 pack isn't affected (holidays are matched by a
+  pack's start date).
+- **More winter and botanical art.** Higher limits and new searches in `pool/queries.json`
+  (snow and winter prints from Hiroshige, Hasui, Harunobu, the Dutch winter landscapes, Homer's
+  sleighing engravings; Redouté, Fletcher's *Twelve Months of Flowers*, Holsteyn's tulips,
+  irises, peonies, chrysanthemums). 152 works came in; the review dropped 58: dark oils (Monet's
+  wheat stacks, Renoir, Brueghel's bouquet), images too small for their margins, a Stieglitz
+  photograph, newspaper pages (Daumier, Harper's), Chinese prints the `japanese-prints` pattern
+  would mislabel, and works whose theme tags were wrong (portraits and battle scenes tagged
+  botanical, Thornton plates tagged architecture or macabre, actor prints tagged botanical by
+  their play's title, a Bellows self-portrait tagged winter). **897 works**: japanese-prints 173,
+  botanical 120, maps 115, architecture 93, sea 91, astronomy 80, winter 77, macabre 70, birds
+  68, woodcuts 59.
+- **Reserve after the pool cycles.** Ordinary packs kept an upcoming theme's works in reserve
+  only while they were unseen; once every work had been used, the October and November packs
+  took winter works back. The reserve now also applies to reused works (`art_candidates`).
+- **Artist cap vs. theme.** Winter art is concentrated (Hiroshige 12, Homer 12), and the cap of
+  two works per artist made the fourth December pack fill with general art (5 of 21). A themed
+  pack now first takes its label quota (a quarter of its art) from its theme, under the cap if
+  it can and over it if it must (`themed_quota`). It still never takes a used work over an unseen
+  one, and only reuses theme works at least 6 weeks old. Packs before October 2027 come out
+  exactly as before (checked by simulation with the old and new code); tests cover both changes.
+
+A simulated 60 weeks at Standard from the Dec 27 pack labels every themed pack: the Apr 18 and
+Apr 25 botanical packs 21 of 21, botanical in August 21 of 21, the December 2027 winter packs
+21, 21, 19 and 6 of 21. Art first repeats in the Oct 17, 2027 pack.

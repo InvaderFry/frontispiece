@@ -173,6 +173,47 @@ def test_upcoming_theme_works_are_kept_in_reserve(cfg, state):
     assert len(eligible) == len(order)
 
 
+def test_reserve_holds_once_every_work_has_been_used(cfg):
+    # After the pool cycles, ordinary packs still leave an upcoming theme's works alone.
+    pool = P.eligible_art(cfg)
+    tags = {r["id"]: r["themes"] for r in pool}
+    usage = {r["id"]: ["2026-12-20"] for r in pool}
+    order = P.art_candidates(cfg, "2027-06-06", None, usage, reserve={"maps"})
+    maps = [i for i, a in enumerate(order) if "maps" in tags[a]]
+    others = [i for i, a in enumerate(order) if "maps" not in tags[a]]
+    assert maps and min(maps) > max(others)
+
+
+def test_themed_quota_keeps_the_no_repeat_rule(cfg):
+    ids = [r["id"] for r in P.eligible_art(cfg)]
+    birds = [i for i in ids if "birds" in P.art_pool()[i]["themes"]]
+    # Plenty of unseen art: only unseen birds may jump the queue.
+    usage = {b: ["2027-01-03"] for b in birds[:3]}
+    quota = P.themed_quota(ids, usage, "birds", "2027-04-04", 21)
+    assert set(quota) == set(birds[3:])
+    # Everything seen: birds used 6+ weeks ago may, last week's may not.
+    usage = {i: ["2026-12-20"] for i in ids}
+    usage[birds[0]] = ["2027-03-28"]
+    quota = P.themed_quota(ids, usage, "birds", "2027-04-04", 21)
+    assert set(quota) == set(birds[1:])
+    assert P.themed_quota(ids, usage, None, "2027-04-04", 21) == []
+
+
+def test_artist_cap_does_not_cost_a_theme_its_label(cfg, state, monkeypatch):
+    # Every bird is by one artist: the cap of two would leave a birds pack unlabelled.
+    pool = {k: dict(v) for k, v in P.art_pool().items()}
+    for r in pool.values():
+        if "birds" in r["themes"]:
+            r["artist"] = "One Hand"
+    monkeypatch.setattr(P, "art_pool", lambda: pool)
+    cfg["themes"]["holidays"] = []
+    cfg["themes"]["force"] = "birds"
+    rec = P.select(cfg, START, [], date(2026, 12, 17))
+    art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
+    assert rec["theme"] == "birds"
+    assert sum("birds" in pool[a]["themes"] for a in art) == P.label_quota(len(art))
+
+
 def test_themed_pack_reuses_its_theme_first(cfg):
     ids = [r["id"] for r in P.eligible_art(cfg)]
     birds = [i for i in ids if "birds" in P.art_pool()[i]["themes"]]

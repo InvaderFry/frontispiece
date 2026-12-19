@@ -173,6 +173,8 @@ Render 10 sample images four ways and compare them on the device: 4-gray without
   1. Eligible, never-used art matching the pack’s theme.
   2. Eligible, never-used general art.
   3. Eligible art used before, least recently first.
+
+  Within steps 2 and 3, works tagged with a theme due in the next 8 packs come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old.
 - “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
 - New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
 - **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards. Each record also snapshots its render settings, and a published one each card’s sha256; a rebuild that would change a published card needs a new revision.
@@ -281,6 +283,7 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
     "every_n_packs": 4,
     "rotation": ["woodcuts", "maps", "botanical", "japanese-prints", "birds", "astronomy", "architecture", "sea"],
     "holidays": [
+      { "name": "botanical", "from": "04-15", "to": "04-30" },
       { "name": "macabre", "from": "10-20", "to": "10-31" },
       { "name": "winter", "from": "12-01", "to": "12-31" }
     ],
@@ -515,8 +518,8 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
 - [x] *(Dec 19: all 366 history days, 539 checked quotes, 1,500 original CC0 words, `CREDITS.md` generated; see [PHASE2.md](PHASE2.md).)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
-- [ ] Themes and holiday overrides.
-- [ ] Grow the pool to 500, then 2,000. *(Dec 19: 803, with 115 maps from the Library of Congress; 500 reached.)*
+- [x] *(Dec 19: rotation, `themes.force`, holidays for winter, macabre and spring botanical; labels need a quarter of the art; simulated 60 weeks all labelled; see [PHASE2.md](PHASE2.md).)* Themes and holiday overrides.
+- [ ] Grow the pool to 500, then 2,000. *(Dec 19: 897, with 115 maps from the Library of Congress; 500 reached.)*
 
 **Phase 3 — Companion pages**
 

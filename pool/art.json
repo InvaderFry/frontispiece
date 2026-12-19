@@ -605,6 +605,51 @@
  },
  {
   "source": "artic",
+  "source_id": "10922",
+  "title": "Macaw on a pine branch",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1835",
+  "medium": "Color woodblock print; otanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/10922",
+  "image_url": "https://www.artic.edu/iiif/2/124c27c6-2889-e012-6566-006f81a390d9/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; otanzaku.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1873
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.819,
+  "contrast": 0.951,
+  "balance": 0.763,
+  "fill": 0.698,
+  "id": "artic-10922",
+  "size": [
+   843,
+   1873
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "736421a1e67a7965"
+ },
+ {
+  "source": "artic",
   "source_id": "10926",
   "title": "Mishima: Morning Mist (Mishima, asagiri), from the series \"Fifty-three Stations of the Tokaido Road (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -758,6 +803,54 @@
   ],
   "flags": [],
   "phash": "2c8c8c9c96b61938"
+ },
+ {
+  "source": "artic",
+  "source_id": "11039",
+  "title": "Sparrows and Camellia in Snow",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1831-33",
+  "medium": "Color woodblock print; ōtanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/11039",
+  "image_url": "https://www.artic.edu/iiif/2/2270b017-fe5a-fe7a-ed50-911fde5bf644/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color woodblock print of a single branch of camellia flowers and two sparrows set against a white and blue background with snow falling",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1787
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.893,
+  "contrast": 1.0,
+  "balance": 0.913,
+  "fill": 0.731,
+  "id": "artic-11039",
+  "size": [
+   843,
+   1787
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4155666f5337256d"
  },
  {
   "source": "artic",
@@ -1042,6 +1135,53 @@
   "themes": [],
   "flags": [],
   "phash": "2f53717155474979"
+ },
+ {
+  "source": "artic",
+  "source_id": "11106",
+  "title": "Bowl of Fruit",
+  "artist": "Marsden Hartley",
+  "date": "1923",
+  "medium": "Lithograph on white wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/11106",
+  "image_url": "https://www.artic.edu/iiif/2/632a37ca-e571-efb2-f52a-14b5e5e11fa1/full/1686,/0/default.jpg",
+  "keywords": [
+   "lithograph",
+   "lithograph",
+   "lithography",
+   "paper (fiber product)",
+   "printing",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of lithograph on white wove paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   9,
+   4,
+   1442,
+   1591
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.812,
+  "contrast": 1.0,
+  "balance": 0.66,
+  "fill": 0.714,
+  "id": "artic-11106",
+  "size": [
+   1686,
+   1910
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "59072b6b2fb24f39"
  },
  {
   "source": "artic",
@@ -1436,6 +1576,54 @@
  },
  {
   "source": "artic",
+  "source_id": "113759",
+  "title": "Tulip",
+  "artist": "Pierre Antoine Mongin",
+  "date": "n.d.",
+  "medium": "Brush and black ink and gray wash, over graphite, on cream laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/113759",
+  "image_url": "https://www.artic.edu/iiif/2/b479f6eb-c2c1-01ba-5341-b33bd2fbacdc/full/1686,/0/default.jpg",
+  "keywords": [
+   "ink or chalk wash",
+   "ink or chalk wash",
+   "paper (fiber product)",
+   "ink",
+   "wash",
+   "graphite",
+   "drawings (visual works)",
+   "prints and drawing"
+  ],
+  "alt": "A work made of brush and black ink and gray wash, over graphite, on cream laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   8,
+   0,
+   1676,
+   2585
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.782,
+  "contrast": 0.746,
+  "balance": 0.62,
+  "fill": 0.992,
+  "id": "artic-113759",
+  "size": [
+   1686,
+   2585
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "e82647979dd84961"
+ },
+ {
+  "source": "artic",
   "source_id": "121377",
   "title": "Boats at Rest",
   "artist": "Arthur Wesley Dow",
@@ -1573,6 +1761,52 @@
  },
  {
   "source": "artic",
+  "source_id": "13154",
+  "title": "Bingo Province: Kannon Temple at Abuto (Bingo, Abuto, Kannondo), from the series \"Famous Places in the Sixty-odd Provinces (Rokujuyoshu meisho zue)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1853",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/13154",
+  "image_url": "https://www.artic.edu/iiif/2/72dcd316-b688-aeac-549f-95749f0eb609/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   21,
+   0,
+   821,
+   1240
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.922,
+  "contrast": 1.0,
+  "balance": 0.791,
+  "fill": 0.949,
+  "id": "artic-13154",
+  "size": [
+   843,
+   1240
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "6544c74fc5950545"
+ },
+ {
+  "source": "artic",
   "source_id": "131713",
   "title": "Illustration of products in Yoshida",
   "artist": "Katsushika Hokusai",
@@ -1618,6 +1852,51 @@
  },
  {
   "source": "artic",
+  "source_id": "13192",
+  "title": "Asakusa Rice Fields and Torinomachi Festival (Asakusa tanbo Torinomachi mode), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "Color woodblock print; ōban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/13192",
+  "image_url": "https://www.artic.edu/iiif/2/72b3d0cf-f10b-3679-cf9f-b7fc211766fa/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color woodblock print of a white cat with it’s back to us, stares out a window, looking over rooftops, green fields, toward Mt Fuji in the distance. A blue and white bowl and towel sit on the windowsill , on the floor are decorative hair pins.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   25,
+   0,
+   816,
+   1226
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.927,
+  "contrast": 1.0,
+  "balance": 0.819,
+  "fill": 0.938,
+  "id": "artic-13192",
+  "size": [
+   843,
+   1226
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "07c5db1b6b7b0d41"
+ },
+ {
+  "source": "artic",
   "source_id": "13405",
   "title": "Goldfish, from the series \"Elegant Comparison of Little Treasures (Furyu kodakara awase)\"",
   "artist": "Kitagawa Utamaro",
@@ -1660,6 +1939,57 @@
   ],
   "flags": [],
   "phash": "80606068a4989949"
+ },
+ {
+  "source": "artic",
+  "source_id": "13506",
+  "title": "Woman Bathing",
+  "artist": "Mary Cassatt",
+  "date": "1890–91",
+  "medium": "Color aquatint and drypoint on off-white laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/13506",
+  "image_url": "https://www.artic.edu/iiif/2/9e90fbeb-bd55-7921-26e4-dde3470c5bd9/full/1686,/0/default.jpg",
+  "keywords": [
+   "drypoint",
+   "Impressionism",
+   "drypoint",
+   "women",
+   "paper (fiber product)",
+   "interior",
+   "print",
+   "prints and drawing",
+   "domestic scenes",
+   "water",
+   "everyday life (genre)"
+  ],
+  "alt": "Half-disrobed woman viewed from behind washes in a basin in front of a vanity mirror. The rug and pitcher to her left both have a graphic floral motif.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   76,
+   0,
+   1614,
+   2384
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.963,
+  "contrast": 1.0,
+  "balance": 0.963,
+  "fill": 0.912,
+  "id": "artic-13506",
+  "size": [
+   1686,
+   2384
+  ],
+  "themes": [],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "6559596559594d05"
  },
  {
   "source": "artic",
@@ -2036,6 +2366,49 @@
   "themes": [],
   "flags": [],
   "phash": "d93f72d93d71737f"
+ },
+ {
+  "source": "artic",
+  "source_id": "145",
+  "title": "Louis Phélypeaux de la Vrillière",
+  "artist": "Robert Nanteuil",
+  "date": "1662",
+  "medium": "Engraving in black on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/145",
+  "image_url": "https://www.artic.edu/iiif/2/7fe1cf87-87d0-70b6-af43-c105da516ebf/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving in black on paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2140
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.932,
+  "contrast": 1.0,
+  "balance": 0.955,
+  "fill": 0.819,
+  "id": "artic-145",
+  "size": [
+   1686,
+   2140
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4e87131313964c11"
  },
  {
   "source": "artic",
@@ -3944,6 +4317,186 @@
  },
  {
   "source": "artic",
+  "source_id": "18278",
+  "title": "Hodogaya: Katabira River and Katabira Brige (Hodogaya, Katabiragawa Katabirabashi)—No. 5, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1847/52",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18278",
+  "image_url": "https://www.artic.edu/iiif/2/6fe1cd27-c1d2-fce2-2571-99cc2cd91b57/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1150
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.883,
+  "contrast": 1.0,
+  "balance": 0.833,
+  "fill": 0.777,
+  "id": "artic-18278",
+  "size": [
+   1686,
+   1150
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "c1e17876c1cf0f6d"
+ },
+ {
+  "source": "artic",
+  "source_id": "18287",
+  "title": "Mishima—No. 12, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1847/52",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18287",
+  "image_url": "https://www.artic.edu/iiif/2/60044429-1607-0dbe-8991-027bcf02de81/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   79,
+   1678,
+   1135
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.948,
+  "contrast": 1.0,
+  "balance": 0.986,
+  "fill": 0.842,
+  "id": "artic-18287",
+  "size": [
+   1686,
+   1135
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "dc9c187666464b4b"
+ },
+ {
+  "source": "artic",
+  "source_id": "18329",
+  "title": "Kuwana: Ferryboat at Shichiri Crossing (Kuwana, Shichiri no watashibune)—No. 43, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1847/52",
+  "medium": "Color woodblcok print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18329",
+  "image_url": "https://www.artic.edu/iiif/2/210043f4-3073-21d8-bf8b-ea2069fdaa37/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblcok print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   51,
+   1686,
+   1103
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.909,
+  "contrast": 0.993,
+  "balance": 0.858,
+  "fill": 0.849,
+  "id": "artic-18329",
+  "size": [
+   1686,
+   1103
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "f8e8f0d2da51b1d1"
+ },
+ {
+  "source": "artic",
+  "source_id": "18366",
+  "title": "Oumayagashi, from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+  "artist": "Utagawa Hiroshige",
+  "date": "1857",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18366",
+  "image_url": "https://www.artic.edu/iiif/2/d8930f0d-428c-5bac-718a-060daf54261c/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   17,
+   0,
+   822,
+   1247
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.92,
+  "contrast": 1.0,
+  "balance": 0.778,
+  "fill": 0.954,
+  "id": "artic-18366",
+  "size": [
+   843,
+   1247
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "7503034169610779"
+ },
+ {
+  "source": "artic",
   "source_id": "184992",
   "title": "Moon, plate seven from The Seven Planets with the Zodiacs",
   "artist": "Hans Sebald Beham",
@@ -4464,6 +5017,52 @@
   ],
   "flags": [],
   "phash": "716559616d6d4d51"
+ },
+ {
+  "source": "artic",
+  "source_id": "19018",
+  "title": "Japanese white-eye on flowering branch",
+  "artist": "Utagawa Hiroshige",
+  "date": "1830s–1840s",
+  "medium": "Color woodblock print; yotsugiriban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19018",
+  "image_url": "https://www.artic.edu/iiif/2/19c28462-767d-b09b-f560-b4572406696a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; yotsugiriban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   76,
+   0,
+   1602,
+   2365
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.917,
+  "contrast": 1.0,
+  "balance": 0.819,
+  "fill": 0.905,
+  "id": "artic-19018",
+  "size": [
+   1686,
+   2365
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "4c35746cd9999919"
  },
  {
   "source": "artic",
@@ -5477,6 +6076,75 @@
  },
  {
   "source": "artic",
+  "source_id": "20530",
+  "title": "Rabbit Warren at Pontoise, Snow",
+  "artist": "Camille Pissarro",
+  "date": "1879",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/20530",
+  "image_url": "https://www.artic.edu/iiif/2/053f9be8-3617-c4ef-36cd-1deb5e13b288/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "oil painting",
+   "hunting",
+   "Impressionism",
+   "oil paint (paint)",
+   "nineteenth century",
+   "19th century",
+   "painting techniques",
+   "painting (image making)",
+   "painting",
+   "painting",
+   "paint",
+   "canvas",
+   "paint",
+   "oil paintings (visual works)",
+   "french",
+   "snow",
+   "trees",
+   "building",
+   "man",
+   "figure",
+   "hunter",
+   "rabbits",
+   "animals",
+   "painting",
+   "european painting",
+   "weather/seasons",
+   "landscapes"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1372
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.86,
+  "contrast": 1.0,
+  "balance": 0.883,
+  "fill": 0.651,
+  "id": "artic-20530",
+  "size": [
+   1686,
+   1372
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "606c6c68666659f0"
+ },
+ {
+  "source": "artic",
   "source_id": "20684",
   "title": "Paris Street; Rainy Day",
   "artist": "Gustave Caillebotte",
@@ -5545,6 +6213,99 @@
   "themes": [],
   "flags": [],
   "phash": "a8b830968284a5e1"
+ },
+ {
+  "source": "artic",
+  "source_id": "20823",
+  "title": "Chrysanthemums and the Rising Moon",
+  "artist": "Suzuki Harunobu",
+  "date": "c. 1766",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/20823",
+  "image_url": "https://www.artic.edu/iiif/2/80af9395-053d-d644-1492-1e9519211c34/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   782,
+   1120
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.752,
+  "contrast": 0.613,
+  "balance": 0.828,
+  "fill": 0.86,
+  "id": "artic-20823",
+  "size": [
+   843,
+   1120
+  ],
+  "themes": [
+   "astronomy",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "c0c07c4803036929"
+ },
+ {
+  "source": "artic",
+  "source_id": "20960",
+  "title": "The Snow-Clogged Geta",
+  "artist": "Suzuki Harunobu",
+  "date": "c. 1767/68",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/20960",
+  "image_url": "https://www.artic.edu/iiif/2/d66e2270-9d1a-aae7-8832-30fb04185119/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1090
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.77,
+  "contrast": 0.748,
+  "balance": 0.734,
+  "fill": 0.834,
+  "id": "artic-20960",
+  "size": [
+   843,
+   1090
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "c01c0d189b1a9a5a"
  },
  {
   "source": "artic",
@@ -5728,6 +6489,53 @@
  },
  {
   "source": "artic",
+  "source_id": "21202",
+  "title": "Cranes in an Iris Pond at Sunrise",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1774",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21202",
+  "image_url": "https://www.artic.edu/iiif/2/b73c54ae-66f6-4722-1718-4c3f3b077c9b/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   118,
+   0,
+   1573,
+   2255
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.792,
+  "contrast": 0.679,
+  "balance": 0.871,
+  "fill": 0.863,
+  "id": "artic-21202",
+  "size": [
+   1686,
+   2255
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "61614343471901e3"
+ },
+ {
+  "source": "artic",
   "source_id": "2158",
   "title": "Noah Smith",
   "artist": "Ralph Earl",
@@ -5775,6 +6583,52 @@
   ],
   "flags": [],
   "phash": "91ccadc9cd54d8b2"
+ },
+ {
+  "source": "artic",
+  "source_id": "21607",
+  "title": "By an Iris Pond",
+  "artist": "Torii Kiyonaga",
+  "date": "c. 1785",
+  "medium": "Color woodblock print; oban diptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21607",
+  "image_url": "https://www.artic.edu/iiif/2/f054ca14-5153-8400-f9f9-80a4c0b0ce27/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban diptych.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1278
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.862,
+  "contrast": 1.0,
+  "balance": 0.84,
+  "fill": 0.699,
+  "id": "artic-21607",
+  "size": [
+   1686,
+   1278
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "54d6b4b43533e364"
  },
  {
   "source": "artic",
@@ -5868,6 +6722,52 @@
   ],
   "flags": [],
   "phash": "6c696529345c5267"
+ },
+ {
+  "source": "artic",
+  "source_id": "21746",
+  "title": "Iris Garden",
+  "artist": "Katsukawa Shunchô",
+  "date": "c. 1781/89",
+  "medium": "Color woodblock print; oban triptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21746",
+  "image_url": "https://www.artic.edu/iiif/2/976ebe0d-c0a0-82aa-7909-51d837799a36/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban triptych.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   34,
+   1,
+   1643,
+   854
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.891,
+  "contrast": 0.777,
+  "balance": 0.977,
+  "fill": 0.955,
+  "id": "artic-21746",
+  "size": [
+   1686,
+   854
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "3e1637112d0d4d4f"
  },
  {
   "source": "artic",
@@ -6711,6 +7611,52 @@
  },
  {
   "source": "artic",
+  "source_id": "25110",
+  "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1831–33",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25110",
+  "image_url": "https://www.artic.edu/iiif/2/e81e632c-2e27-d79c-527d-365519796f9f/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A color woodblock print of pink, orange and yellow chrysanthemums. In the upper rihgt a tiny bee flies above the flowers. Signature and seals in the lower left corner.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1159
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.894,
+  "contrast": 1.0,
+  "balance": 0.874,
+  "fill": 0.771,
+  "id": "artic-25110",
+  "size": [
+   1686,
+   1159
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "c8c6d74f1b271e0c"
+ },
+ {
+  "source": "artic",
   "source_id": "25613",
   "title": "Kanbara: Evening Snow (Kanbara, yoru no yuki), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
   "artist": "Utagawa Hiroshige",
@@ -6821,6 +7767,51 @@
  },
  {
   "source": "artic",
+  "source_id": "267871",
+  "title": "Winter Landscape with Ice Skaters, from Landscapes",
+  "artist": "Jacques de Gheyn, II",
+  "date": "c. 1610",
+  "medium": "Engraving on laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/267871",
+  "image_url": "https://www.artic.edu/iiif/2/3de3f874-2724-9733-8683-685a7a9f71b3/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   8,
+   1686,
+   1049
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.911,
+  "contrast": 0.979,
+  "balance": 0.873,
+  "fill": 0.858,
+  "id": "artic-267871",
+  "size": [
+   1686,
+   1059
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5969257d6766d2d2"
+ },
+ {
+  "source": "artic",
   "source_id": "267910",
   "title": "Bird’s-eye view of a town with a street going uphill from bottom right to top left",
   "artist": "Johannes van Doetecum",
@@ -6864,6 +7855,141 @@
   ],
   "flags": [],
   "phash": "64031307270b0bc1"
+ },
+ {
+  "source": "artic",
+  "source_id": "268058",
+  "title": "Winter Landscape, from Six Landscapes",
+  "artist": "Jan van de Velde, II",
+  "date": "c. 1613-1640",
+  "medium": "Etching on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/268058",
+  "image_url": "https://www.artic.edu/iiif/2/a9499ed7-e763-bf77-522e-c4f27b6409b3/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   143,
+   30,
+   1650,
+   829
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.887,
+  "contrast": 0.973,
+  "balance": 0.708,
+  "fill": 0.952,
+  "id": "artic-268058",
+  "size": [
+   1686,
+   1040
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "30716975797363c8"
+ },
+ {
+  "source": "artic",
+  "source_id": "268677",
+  "title": "Winter Landscape, from Landscapes (Playsante Lantschappen)",
+  "artist": "Claes Jansz. Visscher, II",
+  "date": "c. 1641",
+  "medium": "Etching, with engraving, on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/268677",
+  "image_url": "https://www.artic.edu/iiif/2/e0e93b2c-db9f-8db4-5bf7-ef914f9ca6d4/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching, with engraving, on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   10,
+   17,
+   1685,
+   905
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.974,
+  "contrast": 1.0,
+  "balance": 0.95,
+  "fill": 0.964,
+  "id": "artic-268677",
+  "size": [
+   1686,
+   932
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "7c2c3c2c6c4b13b1"
+ },
+ {
+  "source": "artic",
+  "source_id": "268693",
+  "title": "Winter Landscape with Skaters Along a Town-Wall, from Landscapes (Playsante Lantschappen)",
+  "artist": "Claes Jansz. Visscher, II",
+  "date": "c. 1641",
+  "medium": "Etching, with engraving, on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/268693",
+  "image_url": "https://www.artic.edu/iiif/2/ece5d1a7-fe82-661c-9ccb-78478860afcf/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching, with engraving, on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   17,
+   1686,
+   911
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.96,
+  "contrast": 1.0,
+  "balance": 0.894,
+  "fill": 0.971,
+  "id": "artic-268693",
+  "size": [
+   1686,
+   932
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "5c7942646486e581"
  },
  {
   "source": "artic",
@@ -7493,6 +8619,51 @@
  },
  {
   "source": "artic",
+  "source_id": "3035",
+  "title": "Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1806",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/3035",
+  "image_url": "https://www.artic.edu/iiif/2/8123af5d-17ec-dcef-5db8-7ed61fc45bb7/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   76,
+   0,
+   1608,
+   2374
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.948,
+  "contrast": 1.0,
+  "balance": 0.919,
+  "fill": 0.908,
+  "id": "artic-3035",
+  "size": [
+   1686,
+   2374
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "84fe68d8c86b1e88"
+ },
+ {
+  "source": "artic",
   "source_id": "30361",
   "title": "Entrance to the Port of Honfleur",
   "artist": "Johan Barthold Jongkind",
@@ -7606,6 +8777,52 @@
   ],
   "flags": [],
   "phash": "69cc86175d594999"
+ },
+ {
+  "source": "artic",
+  "source_id": "32276",
+  "title": "Iris and Grasshopper, from an untitled series of large flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1833/34",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/32276",
+  "image_url": "https://www.artic.edu/iiif/2/5d26ec26-2cb5-fbe8-ff34-acc4a9b5765b/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1153
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.885,
+  "contrast": 1.0,
+  "balance": 0.842,
+  "fill": 0.775,
+  "id": "artic-32276",
+  "size": [
+   1686,
+   1153
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "c8a82c3e2f6f2fa9"
  },
  {
   "source": "artic",
@@ -8488,6 +9705,93 @@
  },
  {
   "source": "artic",
+  "source_id": "45613",
+  "title": "The Frozen Pond",
+  "artist": "Charles Émile Jacque",
+  "date": "1845",
+  "medium": "Etching on cream laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/45613",
+  "image_url": "https://www.artic.edu/iiif/2/237d0754-e2fc-e54a-302d-ff398766d05e/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on cream laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   25,
+   1686,
+   919
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.965,
+  "contrast": 0.972,
+  "balance": 0.975,
+  "fill": 0.946,
+  "id": "artic-45613",
+  "size": [
+   1686,
+   945
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "5051b3794d591911"
+ },
+ {
+  "source": "artic",
+  "source_id": "45775",
+  "title": "Landscape in Winter",
+  "artist": "Charles Émile Jacque",
+  "date": "1846",
+  "medium": "Etching on buff chine",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/45775",
+  "image_url": "https://www.artic.edu/iiif/2/e9121854-a63c-7cd2-db97-97217b92dcfc/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on buff chine.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1313
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.854,
+  "contrast": 1.0,
+  "balance": 0.833,
+  "fill": 0.681,
+  "id": "artic-45775",
+  "size": [
+   1686,
+   1313
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "593b753969654764"
+ },
+ {
+  "source": "artic",
   "source_id": "45838",
   "title": "Snow at Louveciennes",
   "artist": "Camille Pissarro",
@@ -8685,6 +9989,52 @@
   ],
   "flags": [],
   "phash": "35074d276d757327"
+ },
+ {
+  "source": "artic",
+  "source_id": "47675",
+  "title": "Chrysanthemums",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1840s",
+  "medium": "Color woodblock print; uchiwa-e",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47675",
+  "image_url": "https://www.artic.edu/iiif/2/aed78ce0-72a8-021c-5acf-8d014b0f1ef1/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; uchiwa-e.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1292
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.835,
+  "contrast": 1.0,
+  "balance": 0.759,
+  "fill": 0.692,
+  "id": "artic-47675",
+  "size": [
+   1686,
+   1298
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "6325375b54467169"
  },
  {
   "source": "artic",
@@ -9399,6 +10749,109 @@
   ],
   "flags": [],
   "phash": "cfc74595556b4771"
+ },
+ {
+  "source": "artic",
+  "source_id": "55477",
+  "title": "Mr. and Mrs. Atherton Curtis",
+  "artist": "Anders Zorn",
+  "date": "1906",
+  "medium": "Etching on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/55477",
+  "image_url": "https://www.artic.edu/iiif/2/1dd3940c-ac9c-b8b0-456b-facaaed92b23/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on ivory laid paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2132
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 1.0,
+  "balance": 0.858,
+  "fill": 0.816,
+  "id": "artic-55477",
+  "size": [
+   1686,
+   2181
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "cc33030323232bd0"
+ },
+ {
+  "source": "artic",
+  "source_id": "57191",
+  "title": "On the Nile",
+  "artist": "Eugène Fromentin",
+  "date": "1871",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/57191",
+  "image_url": "https://www.artic.edu/iiif/2/0eb5b4c2-517a-cd17-bca8-ff290e90059c/full/1686,/0/default.jpg",
+  "keywords": [
+   "oil on canvas",
+   "oil on canvas",
+   "painting",
+   "painting",
+   "19th century",
+   "landscape",
+   "painting",
+   "paint",
+   "canvas",
+   "oil",
+   "oil paint (paint)",
+   "oil painting",
+   "painting (image making)",
+   "painting techniques",
+   "boatman",
+   "boats",
+   "people",
+   "rivers",
+   "european painting",
+   "river"
+  ],
+  "alt": "A work made of oil on canvas.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   34,
+   1686,
+   928
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.933,
+  "contrast": 0.997,
+  "balance": 0.854,
+  "fill": 0.927,
+  "id": "artic-57191",
+  "size": [
+   1686,
+   964
+  ],
+  "themes": [
+   "sea"
+  ],
+  "flags": [],
+  "phash": "f4fededcbe2c0854"
  },
  {
   "source": "artic",
@@ -12276,6 +13729,49 @@
  },
  {
   "source": "artic",
+  "source_id": "8650",
+  "title": "Landscape with Flora and Rustic Fence near Roadside",
+  "artist": "Lorenz Ekemann Alesson",
+  "date": "n.d.",
+  "medium": "Lithograph on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/8650",
+  "image_url": "https://www.artic.edu/iiif/2/50f94789-594d-5017-b626-e3db0f67d714/full/1686,/0/default.jpg",
+  "keywords": [
+   "lithograph",
+   "lithograph",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of lithograph on paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1545,
+   1408
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.773,
+  "contrast": 0.955,
+  "balance": 0.714,
+  "fill": 0.588,
+  "id": "artic-8650",
+  "size": [
+   1686,
+   1408
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "6167634345074f6d"
+ },
+ {
+  "source": "artic",
   "source_id": "86998",
   "title": "Sandvika, Norway",
   "artist": "Claude Monet",
@@ -12648,6 +14144,52 @@
   ],
   "flags": [],
   "phash": "4d090d459f9d414d"
+ },
+ {
+  "source": "artic",
+  "source_id": "8913",
+  "title": "Lovers Beneath an Umbrella in the Snow",
+  "artist": "Suzuki Harunobu",
+  "date": "c. 1767",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/8913",
+  "image_url": "https://www.artic.edu/iiif/2/7d228ee4-834e-9519-84ca-c8ed1b1c4f95/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   789,
+   1132
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.933,
+  "contrast": 0.988,
+  "balance": 0.925,
+  "fill": 0.866,
+  "id": "artic-8913",
+  "size": [
+   843,
+   1132
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "2568989a9a980a4c"
  },
  {
   "source": "artic",
@@ -13299,6 +14841,97 @@
  },
  {
   "source": "cleveland",
+  "source_id": "102605",
+  "title": "Ichikawa Danjuro V as a Traveller Beside a Clump of Iris",
+  "artist": "Katsukawa Shunshō",
+  "date": "c. 1780",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.1271",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.1271/1921.1271_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Shunsho was a well-known painter and printmaker in Edo who dominated the actor print field in his time.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1653,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.907,
+  "contrast": 1.0,
+  "balance": 0.937,
+  "fill": 0.754,
+  "id": "cleveland-102605",
+  "size": [
+   1664,
+   3400
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "711d170b6f5d1333"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "102611",
+  "title": "Wren and Chrysanthemums",
+  "artist": "Utagawa Hiroshige",
+  "date": "mid 1830s",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.1277",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.1277/1921.1277_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   726,
+   2048
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.81,
+  "contrast": 1.0,
+  "balance": 0.816,
+  "fill": 0.549,
+  "id": "cleveland-102611",
+  "size": [
+   726,
+   2048
+  ],
+  "themes": [
+   "birds",
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "3d624150c5493b05"
+ },
+ {
+  "source": "cleveland",
   "source_id": "102615",
   "title": "Onoe Matsusuke I as Ebisu, from The Stand-In Seven Gods of Good Fortune",
   "artist": "Katsukawa Shunshō",
@@ -13385,6 +15018,50 @@
   ],
   "flags": [],
   "phash": "8713636363535b0f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "102820",
+  "title": "Winter",
+  "artist": "Charles-Émile Jacque",
+  "date": "1864",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.1457",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.1457/1921.1457_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   55,
+   54,
+   3338,
+   2245
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.933,
+  "contrast": 1.0,
+  "balance": 0.981,
+  "fill": 0.794,
+  "id": "cleveland-102820",
+  "size": [
+   3400,
+   2245
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3d7f5c7e6f5773e1"
  },
  {
   "source": "cleveland",
@@ -15088,6 +16765,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "106812",
+  "title": "The Four Seasons: Winter",
+  "artist": "Abraham Bosse",
+  "date": "1635",
+  "medium": "engraving and etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1924.830.4",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1924.830.4/1924.830.4_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving and etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2729
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.884,
+  "contrast": 1.0,
+  "balance": 0.952,
+  "fill": 0.66,
+  "id": "cleveland-106812",
+  "size": [
+   3400,
+   2729
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "606a785ddadbc9d6"
+ },
+ {
+  "source": "cleveland",
   "source_id": "106962",
   "title": "Eight Views of Kanazawa at Night",
   "artist": "Utagawa Hiroshige",
@@ -16707,6 +18428,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "111618",
+  "title": "The Annunciation, Christmas Card for 1929",
+  "artist": "Charles Frederick Ramus",
+  "date": "1929",
+  "medium": "linoleum cut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1930.170",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.170/1930.170_print.jpg",
+  "keywords": [
+   "Print",
+   "linoleum cut",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   95,
+   233,
+   2016,
+   3211
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.905,
+  "contrast": 1.0,
+  "balance": 0.792,
+  "fill": 0.89,
+  "id": "cleveland-111618",
+  "size": [
+   2094,
+   3400
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "0959736b5b4f0f71"
+ },
+ {
+  "source": "cleveland",
   "source_id": "111624",
   "title": "Passing the Bamboo Grove",
   "artist": "Suzuki Harunobu",
@@ -17346,6 +19111,51 @@
  },
  {
   "source": "cleveland",
+  "source_id": "111693",
+  "title": "Woman Holding a Wooden Cup Stand Decorated with Chrysanthemums (from the series Elegant Pictures of the Five Seasonal Festivals)",
+  "artist": "Chōbunsai Eishi",
+  "date": "mid 1790s",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1930.221",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.221/1930.221_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   2240,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.874,
+  "contrast": 0.735,
+  "balance": 0.976,
+  "fill": 0.958,
+  "id": "cleveland-111693",
+  "size": [
+   2290,
+   3400
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "313667260c290541"
+ },
+ {
+  "source": "cleveland",
   "source_id": "112058",
   "title": "Ornamental Foliage, with an Owl and other Birds",
   "artist": "Unknown artist",
@@ -17479,6 +19289,52 @@
    "nudity"
   ],
   "phash": "1f3a1c6d6be3b365"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "112900",
+  "title": "Return from Russia",
+  "artist": "Théodore Géricault",
+  "date": "c. 1818",
+  "medium": "lithograph printed in black and ochre with watercolor added by hand",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1931.48",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1931.48/1931.48_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph printed in black and ochre with watercolor added by hand",
+   "Prints",
+   "France"
+  ],
+  "alt": "Géricault was an accomplished lithographer who realized the potential of the medium. Two stones were used to print this image—one for the design printed in black and the other to create the broad areas of tone printed in ochre. This is one of the earliest French lithographs in which a second color is somewhat integrated into the image instead of just being used for the overall background. Géricault added white watercolor to indicate snow on the lower portion of the scene. Unlike other artists who glorified the Napoleonic Wars (1792–1815), Gericault portrayed a realistic image of the misery and horrors of combat. This scene of two wounded soldiers and exhausted, starving animals is a powerful statement of the pitiful conditions following Napoleon's defeat by the Russians.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   18,
+   0,
+   2802,
+   3399
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.912,
+  "contrast": 1.0,
+  "balance": 0.919,
+  "fill": 0.788,
+  "id": "cleveland-112900",
+  "size": [
+   2802,
+   3400
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "1e688d970d0d192c"
  },
  {
   "source": "cleveland",
@@ -18042,6 +19898,51 @@
  },
  {
   "source": "cleveland",
+  "source_id": "117925",
+  "title": "Swan and Iris",
+  "artist": "James McNeill Whistler",
+  "date": "1883",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1938.76",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1938.76/1938.76_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   0,
+   2194,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.844,
+  "contrast": 0.792,
+  "balance": 0.765,
+  "fill": 0.993,
+  "id": "cleveland-117925",
+  "size": [
+   2210,
+   3400
+  ],
+  "themes": [
+   "birds",
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "1d3b2f3b27272328"
+ },
+ {
+  "source": "cleveland",
   "source_id": "118043",
   "title": "Village Wedding",
   "artist": "Charles-Melchior Descourtis",
@@ -18126,6 +20027,225 @@
  },
  {
   "source": "cleveland",
+  "source_id": "118173",
+  "title": "Apple with Leaf and Fruit Blossom",
+  "artist": "Henri Louis Duhamel du Monceau",
+  "date": "1768",
+  "medium": "etching and engraving, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.279",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.279/1939.279_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and engraving, hand colored",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   1,
+   23,
+   2776,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.901,
+  "contrast": 1.0,
+  "balance": 0.885,
+  "fill": 0.785,
+  "id": "cleveland-118173",
+  "size": [
+   2776,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "6c12022e061737c8"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118176",
+  "title": "Japanese Iris (Large Blue Iris)",
+  "artist": "John Edwards",
+  "date": "1801",
+  "medium": "etching, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.281",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.281/1939.281_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, hand colored",
+   "Prints",
+   "England, late 18th-early 19th Century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   161,
+   51,
+   2289,
+   3350
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.818,
+  "contrast": 0.88,
+  "balance": 0.651,
+  "fill": 0.901,
+  "id": "cleveland-118176",
+  "size": [
+   2443,
+   3400
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "da8686d23f9e98d0"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118180",
+  "title": "Gold-banded Iris",
+  "artist": "Henri Joseph Redouté",
+  "date": "1812",
+  "medium": "stipple, roulette and line engraving with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.285",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.285/1939.285_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple, roulette and line engraving with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   248,
+   365,
+   2119,
+   3265
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.8,
+  "contrast": 0.835,
+  "balance": 0.63,
+  "fill": 0.924,
+  "id": "cleveland-118180",
+  "size": [
+   2170,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "8c1a0a9a4e0d4dac"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118182",
+  "title": "Crown Imperial Fritillary",
+  "artist": "Henri Joseph Redouté",
+  "date": "1827",
+  "medium": "stipple, roulette and line engraving with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.287",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.287/1939.287_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple, roulette and line engraving with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   116,
+   2451,
+   3367
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.925,
+  "contrast": 1.0,
+  "balance": 0.893,
+  "fill": 0.856,
+  "id": "cleveland-118182",
+  "size": [
+   2675,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "ce0f870707ce8627"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118183",
+  "title": "Chinese Tree Peony (Paeonia suffruticosa)",
+  "artist": "Smith",
+  "date": "c. 1820",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.288",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.288/1939.288_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   317,
+   22,
+   2479,
+   3373
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.942,
+  "contrast": 1.0,
+  "balance": 0.823,
+  "fill": 0.982,
+  "id": "cleveland-118183",
+  "size": [
+   2755,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "e4361393172e8f90"
+ },
+ {
+  "source": "cleveland",
   "source_id": "118187",
   "title": "The Dragon Arum, Black Calla or Solomon's Lily",
   "artist": "Robert John Thornton",
@@ -18168,6 +20288,50 @@
   ],
   "flags": [],
   "phash": "61311d0d0f1f1511"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118188",
+  "title": "Star-glory Morning-glory",
+  "artist": "Henri Joseph Redouté",
+  "date": "1827",
+  "medium": "stipple, roulette and line engraving with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.292",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.292/1939.292_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple, roulette and line engraving with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   117,
+   57,
+   2225,
+   3325
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.915,
+  "contrast": 1.0,
+  "balance": 0.819,
+  "fill": 0.898,
+  "id": "cleveland-118188",
+  "size": [
+   2698,
+   3400
+  ],
+  "themes": [
+   "astronomy"
+  ],
+  "flags": [],
+  "phash": "c6864f1a37139bdc"
  },
  {
   "source": "cleveland",
@@ -18389,6 +20553,51 @@
   ],
   "flags": [],
   "phash": "5f5f67331359416d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118870",
+  "title": "Peonies",
+  "artist": "Yoshijiro Urushibara",
+  "date": "c 1900s ",
+  "medium": "color woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1940.1075",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1940.1075/1940.1075_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodcut",
+   "Prints",
+   "Japan"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2694,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.919,
+  "contrast": 1.0,
+  "balance": 0.914,
+  "fill": 0.814,
+  "id": "cleveland-118870",
+  "size": [
+   2694,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "4d7163671d474f29"
  },
  {
   "source": "cleveland",
@@ -19692,6 +21901,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "121359",
+  "title": "Christmas Out of Doors",
+  "artist": "Winslow Homer",
+  "date": "1858",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1220",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1220/1942.1220_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2273
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 1.0,
+  "balance": 0.989,
+  "fill": 0.793,
+  "id": "cleveland-121359",
+  "size": [
+   3400,
+   2276
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "2f6d6d652734746c"
+ },
+ {
+  "source": "cleveland",
   "source_id": "121360",
   "title": "Skating at Boston",
   "artist": "Winslow Homer",
@@ -19733,6 +21986,94 @@
   ],
   "flags": [],
   "phash": "76d6592d2b29211d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121371",
+  "title": "The Sleighing Season - The Upset",
+  "artist": "Winslow Homer",
+  "date": "1860",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1230",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1230/1942.1230_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2278
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.904,
+  "contrast": 1.0,
+  "balance": 0.891,
+  "fill": 0.791,
+  "id": "cleveland-121371",
+  "size": [
+   3400,
+   2280
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "6f372dad331f594a"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121372",
+  "title": "A Snow Slide in the City",
+  "artist": "Winslow Homer",
+  "date": "1860",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1231",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1231/1942.1231_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2296
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.909,
+  "contrast": 1.0,
+  "balance": 0.911,
+  "fill": 0.785,
+  "id": "cleveland-121372",
+  "size": [
+   3400,
+   2296
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "925313577975546a"
  },
  {
   "source": "cleveland",
@@ -19956,6 +22297,94 @@
  },
  {
   "source": "cleveland",
+  "source_id": "121524",
+  "title": "Sleighing in Haymarket Square, Boston",
+  "artist": "Winslow Homer",
+  "date": "1859",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1365.a",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1365.a/1942.1365.a_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   5,
+   38,
+   3381,
+   1827
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 0.962,
+  "balance": 0.895,
+  "fill": 0.971,
+  "id": "cleveland-121524",
+  "size": [
+   3400,
+   1864
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "79b1755d6432392d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121525",
+  "title": "Sleighing on the Road, Brighton, near Boston",
+  "artist": "Winslow Homer",
+  "date": "1859",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1365.b",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1365.b/1942.1365.b_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   51,
+   3400,
+   1853
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.957,
+  "contrast": 0.989,
+  "balance": 0.912,
+  "fill": 0.959,
+  "id": "cleveland-121525",
+  "size": [
+   3400,
+   1880
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "85062b4b2766c4cc"
+ },
+ {
+  "source": "cleveland",
   "source_id": "121553",
   "title": "Deer Stalking in the Adirondacks in Winter",
   "artist": "Winslow Homer",
@@ -20086,6 +22515,94 @@
   ],
   "flags": [],
   "phash": "11204a73314d031f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121952",
+  "title": "Twelve Months of Flowers:  July",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.252",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.252/1942.252_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2617,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 1.0,
+  "balance": 0.944,
+  "fill": 0.838,
+  "id": "cleveland-121952",
+  "size": [
+   2617,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "59191b1f1d0f1b4d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121954",
+  "title": "Twelve Months of Flowers:  December",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.254",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.254/1942.254_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2636,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.928,
+  "contrast": 1.0,
+  "balance": 0.927,
+  "fill": 0.832,
+  "id": "cleveland-121954",
+  "size": [
+   2636,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "4d4f6b37371f490d"
  },
  {
   "source": "cleveland",
@@ -20435,6 +22952,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "122873",
+  "title": "Cours d'Histoire Naturelle, contenant les principales espèces du règne animal, classées methodiquemenet:  Iris, African-hemp and Ketmia",
+  "artist": "Godefroy Engelmann",
+  "date": "1825",
+  "medium": "lithograph, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1943.136",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1943.136/1943.136_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph, hand colored",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   196,
+   106,
+   2297,
+   3363
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.968,
+  "contrast": 1.0,
+  "balance": 1.0,
+  "fill": 0.895,
+  "id": "cleveland-122873",
+  "size": [
+   2550,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "923b37377f370bc9"
+ },
+ {
+  "source": "cleveland",
   "source_id": "122875",
   "title": "The Roses: China or Bengal Rose",
   "artist": "Henri Joseph Redouté",
@@ -20567,6 +23128,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "122880",
+  "title": "Pompon Rose",
+  "artist": "Pierre-Joseph Redouté",
+  "date": "1817–24",
+  "medium": "stipple and line engraving, with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1943.142",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1943.142/1943.142_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple and line engraving, with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   265,
+   492,
+   2141,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.909,
+  "contrast": 1.0,
+  "balance": 0.699,
+  "fill": 0.997,
+  "id": "cleveland-122880",
+  "size": [
+   2573,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "1b6587960e4f0815"
+ },
+ {
+  "source": "cleveland",
   "source_id": "123101",
   "title": "Mount Haruna in Kozuke Province",
   "artist": "Kikukawa Eizan",
@@ -20654,6 +23259,94 @@
   ],
   "flags": [],
   "phash": "c1903143528f8160"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123312",
+  "title": "The Skaters",
+  "artist": "Peeter Bout",
+  "date": "1673–1719",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1943.555",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1943.555/1943.555_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Flanders"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2396
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.889,
+  "contrast": 1.0,
+  "balance": 0.879,
+  "fill": 0.752,
+  "id": "cleveland-123312",
+  "size": [
+   3400,
+   2396
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "71313c7af5c97351"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123313",
+  "title": "The Sleigh",
+  "artist": "Peeter Bout",
+  "date": "1673–1719",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1943.556",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1943.556/1943.556_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Flanders"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2404
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.877,
+  "contrast": 1.0,
+  "balance": 0.841,
+  "fill": 0.75,
+  "id": "cleveland-123313",
+  "size": [
+   3400,
+   2404
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "e1e1d9f179614781"
  },
  {
   "source": "cleveland",
@@ -20914,6 +23607,226 @@
  },
  {
   "source": "cleveland",
+  "source_id": "123502",
+  "title": "Twelve Months of Flowers:  January",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1944.10",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1944.10/1944.10_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2588,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.937,
+  "contrast": 1.0,
+  "balance": 0.944,
+  "fill": 0.848,
+  "id": "cleveland-123502",
+  "size": [
+   2588,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "680b152f160f290c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123515",
+  "title": "Twelve Months of Flowers:  April",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1944.11",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1944.11/1944.11_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2574,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.946,
+  "contrast": 1.0,
+  "balance": 0.968,
+  "fill": 0.852,
+  "id": "cleveland-123515",
+  "size": [
+   2574,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "50132b27370f0b0c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123524",
+  "title": "Twelve Months of Flowers:  May",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1944.12",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1944.12/1944.12_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2595,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.943,
+  "contrast": 1.0,
+  "balance": 0.965,
+  "fill": 0.845,
+  "id": "cleveland-123524",
+  "size": [
+   2595,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "13072d3f331f4d0c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123536",
+  "title": "Twelve Months of Flowers:  October",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1944.13",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1944.13/1944.13_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   5,
+   0,
+   2592,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.954,
+  "contrast": 1.0,
+  "balance": 0.999,
+  "fill": 0.848,
+  "id": "cleveland-123536",
+  "size": [
+   2592,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "99172f2b371f4b4d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "123548",
+  "title": "Flowers and Vegetables",
+  "artist": "Anton Carl Rahn",
+  "date": "1800s",
+  "medium": "Color lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1944.14",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1944.14/1944.14_print.jpg",
+  "keywords": [
+   "Print",
+   "Color lithograph",
+   "Prints",
+   "America"
+  ],
+  "alt": "This lithograph served as an advertisement for the seeds sold at James Vick in Rochester, New York, a leading American nursery center in the latter half of the 19th century. An auxiliary business, the production of fruit and flower prints aided nurserymen and their travelling salesmen. At first the lithographs were hand colored, but in 1871 a local company began to print in color. Lithographs are made by drawing a design onto a stone with a greasy crayon; water adheres to the bare stone while the printing ink sticks to the greasy areas. The process was invented at the end of the 18th century and was often used after about 1820 because it is a speedy and inexpensive medium, producing more impressions compared to other tonal techniques such as mezzotint, aquatint, and stipple.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   4,
+   0,
+   2607,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.897,
+  "contrast": 1.0,
+  "balance": 0.813,
+  "fill": 0.843,
+  "id": "cleveland-123548",
+  "size": [
+   2613,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "5d15274d71756509"
+ },
+ {
+  "source": "cleveland",
   "source_id": "123730",
   "title": "Lot and His Daughters",
   "artist": "Lucas van Leyden",
@@ -21041,6 +23954,50 @@
   "themes": [],
   "flags": [],
   "phash": "383e7d7565c5723d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "124249",
+  "title": "Twelve Months of Fruit:  August",
+  "artist": "Henry Fletcher",
+  "date": "1732",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1945.243",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1945.243/1945.243_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "Robert Furber, one of the best-known plant dealers in London, published <em>Twelve Months of Flowers</em> and <em>Twelve Months of Fruit</em> in 1730 and 1732, respectively. These deluxe sales catalogues, the first ever produced in England, display some 400 flowers and 370 fruits arranged according to the months in which the flowers and fruit bloom or ripen. At least two dozen American plants are pictured, as the flora of the colonies quickly became available in Europe.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2713,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.877,
+  "contrast": 0.994,
+  "balance": 0.789,
+  "fill": 0.809,
+  "id": "cleveland-124249",
+  "size": [
+   2713,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "4d6d6d556d58494d"
  },
  {
   "source": "cleveland",
@@ -21427,6 +24384,50 @@
   ],
   "flags": [],
   "phash": "39711d362f151dcd"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "124768",
+  "title": "A Selection of Hexandrian Plants, belonging to the natural order of Amaryllidae and Liliacae:  Tiger Lily",
+  "artist": "Robert Havell",
+  "date": "1831–32",
+  "medium": "aquatint",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1946.252",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1946.252/1946.252_print.jpg",
+  "keywords": [
+   "Print",
+   "aquatint",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "The late 18th century saw the development of color printing, a laborious process in which the image is built up from separate plates for each color. Applying Newton’s theory of color, a plate was prepared for each of the three primary colors (blue, yellow, and red) as well as for a darker color (usually black, to provide a unifying background tone). These plates, too, were often embellished with hand work in watercolor",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   132,
+   161,
+   2116,
+   3236
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.927,
+  "contrast": 1.0,
+  "balance": 0.792,
+  "fill": 0.964,
+  "id": "cleveland-124768",
+  "size": [
+   2243,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "a40d0b0516560d2c"
  },
  {
   "source": "cleveland",
@@ -21904,6 +24905,94 @@
  },
  {
   "source": "cleveland",
+  "source_id": "127082",
+  "title": "Plantae et Papiliones rariores:  Martynia",
+  "artist": "Georg Dionysius Ehret",
+  "date": "1748",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1949.414",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1949.414/1949.414_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "Germany, 18th century"
+  ],
+  "alt": "Georg Ehret met Carolus Linnaeus in 1736. The dominant botanical artist in the mid-18th century, Ehret settled in England where the nobility clamored to receive his instruction. He commented in his autobiography, “If I could have divided myself into twenty parts I could still have had my hands full.” Ehret struck a fine compromise between the artist and the scientist. “While he did not slavishly imitate what he saw, neither did he allow his feeling for the color and design of flowers distract him from the fundamentals of plant structure,” confirms Wilfrid Blunt, author of <em>The Art of Botanical Illustration.</em> Ehret’s crisp forms betray a sureness of touch, vigor of handling, and unerring instinct for design.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   58,
+   0,
+   2252,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.97,
+  "contrast": 1.0,
+  "balance": 0.949,
+  "fill": 0.949,
+  "id": "cleveland-127082",
+  "size": [
+   2311,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "249f133f2d0f7b65"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "127191",
+  "title": "Icones Plantarum Medicinalium:  Dog Rose",
+  "artist": "Joseph Jacob Plenck",
+  "date": "1788–1812",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1949.510",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1949.510/1949.510_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "Germany, late 18th-early 19th Century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   201,
+   24,
+   2379,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.872,
+  "contrast": 0.985,
+  "balance": 0.713,
+  "fill": 0.882,
+  "id": "cleveland-127191",
+  "size": [
+   2522,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "9933650d25270d90"
+ },
+ {
+  "source": "cleveland",
   "source_id": "127207",
   "title": "The Breaking Waves, Tide of September 1901",
   "artist": "Auguste Louis Lepère",
@@ -22125,6 +25214,50 @@
    "nudity"
   ],
   "phash": "4ecaaba86eecadc4"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "128484",
+  "title": "Collection of Flowers and Fruits Painted after Nature:  Bouquet of Foxglove, Clematis, Pansy, Peony, Poppy, and Yellow Day Lily",
+  "artist": "Louis Charles Ruotte",
+  "date": "1805",
+  "medium": "color stipple with watercolor added by hand",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1951.419",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1951.419/1951.419_print.jpg",
+  "keywords": [
+   "Print",
+   "color stipple with watercolor added by hand",
+   "Prints",
+   "France, late 18th-early 19th Century"
+  ],
+  "alt": "By the mid-17th century, there was a surge of interest in beautiful, exotic plants and formal royal gardens. At Fountainebleau and the Louvre, the gardens were filled with flowers from far-away places, such as the Near East, India, the East and West Indies, and South America. In 1735 Carl Linnaeus (1707-1778) invented the first scientific classification system for 7,700 plants. As a result, accuracy as well as artistic skill were required for the numerous portfolios of botanical prints popular with gardeners and those involved with the decorative arts. In these lavish productions, some of the color is printed but the remainder is added with watercolor, giving the illusion of transparency, luminosity, and the delicacy characteristic of flowers. Stipple was a technique developed in England from the 1760s. A point is used to build up a mass of flicks and dots to create a wide range of tones.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   88,
+   0,
+   2280,
+   3398
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.94,
+  "contrast": 1.0,
+  "balance": 0.804,
+  "fill": 0.996,
+  "id": "cleveland-128484",
+  "size": [
+   2337,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "8c8c0d0f1b07e4ec"
  },
  {
   "source": "cleveland",
@@ -22700,6 +25833,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "130621",
+  "title": "A Collection of Flowers Drawn after Nature - Cabbage Province Rose",
+  "artist": "John Edwards",
+  "date": "1801",
+  "medium": "etching, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1953.342",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1953.342/1953.342_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, hand colored",
+   "Prints",
+   "England, late 18th-early 19th Century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   228,
+   0,
+   2422,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.816,
+  "contrast": 0.849,
+  "balance": 0.69,
+  "fill": 0.899,
+  "id": "cleveland-130621",
+  "size": [
+   2566,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "16b2d2972f26cc98"
+ },
+ {
+  "source": "cleveland",
   "source_id": "130938",
   "title": "Landscape with Two Pines",
   "artist": "Albrecht Altdorfer",
@@ -23059,6 +26236,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "132624",
+  "title": "Belladonna Lily:  Amaryllis belladonna",
+  "artist": "Jane Loudon",
+  "date": "1822–58",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.148",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.148/1955.148_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2630,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.869,
+  "contrast": 0.913,
+  "balance": 0.844,
+  "fill": 0.834,
+  "id": "cleveland-132624",
+  "size": [
+   2631,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "9437716b2b07128a"
+ },
+ {
+  "source": "cleveland",
   "source_id": "132643",
   "title": "Arabesque with Peacock, Parakeet, Dogs and Insects",
   "artist": "Valentin Sezenius",
@@ -23190,6 +26411,92 @@
  },
  {
   "source": "cleveland",
+  "source_id": "132868",
+  "title": "Les Liliacées:  Ornithogalum longibracteatum",
+  "artist": "Pierre-Joseph Redouté",
+  "date": "1802–16",
+  "medium": "stipple and line engraving, with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.327",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.327/1955.327_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple and line engraving, with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "Although best known for <em>Les Roses</em>, perhaps Redouté’s most beautiful work is <em>Les Liliacées</em>, which is devoted to the lily family—plants that grow from bulbs, corms, or tubers.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   182,
+   279,
+   2116,
+   3277
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.893,
+  "contrast": 1.0,
+  "balance": 0.721,
+  "fill": 0.923,
+  "id": "cleveland-132868",
+  "size": [
+   2369,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "14965397155746b9"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "132870",
+  "title": "Les Liliacées:  Tradescantia discolor",
+  "artist": "Henri Joseph Redouté",
+  "date": "1802–1816",
+  "medium": "stipple and line engraving, with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.329",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.329/1955.329_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple and line engraving, with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   344,
+   664,
+   2054,
+   3315
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.896,
+  "contrast": 1.0,
+  "balance": 0.769,
+  "fill": 0.883,
+  "id": "cleveland-132870",
+  "size": [
+   2342,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "9a442d0b070f4836"
+ },
+ {
+  "source": "cleveland",
   "source_id": "132874",
   "title": "Plantae Selectae:  No. 11 - Lily",
   "artist": "Georg Dionysius Ehret",
@@ -23317,6 +26624,138 @@
   ],
   "flags": [],
   "phash": "c5656d6911331309"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "133036",
+  "title": "A Collection of Flowers Drawn from Nature:  Large Double China Aster",
+  "artist": "John Edwards",
+  "date": "1798",
+  "medium": "etching, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.460",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.460/1955.460_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, hand colored",
+   "Prints",
+   "England, late 18th-early 19th Century"
+  ],
+  "alt": "Edwards was one of the best botanical draftsmen of the 18th century.<em> Large Double China Aster </em>is from a superb and extremely rare book with 77 plates illustrating a variety of beautiful flowers. The coloring is particularly fine owing to the use of pale printer’s ink that does not interfere with the delicacy of the watercolor.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   139,
+   0,
+   2333,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.831,
+  "contrast": 0.862,
+  "balance": 0.732,
+  "fill": 0.888,
+  "id": "cleveland-133036",
+  "size": [
+   2473,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "332965171e45259a"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "133040",
+  "title": "A Collection of Roses from Nature:  Dark China Rose",
+  "artist": "Mary Lawrance",
+  "date": "1799",
+  "medium": "etching, hand colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.464",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.464/1955.464_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, hand colored",
+   "Prints",
+   "England, late 18th Century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   472,
+   104,
+   2545,
+   3317
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.927,
+  "contrast": 1.0,
+  "balance": 0.761,
+  "fill": 0.995,
+  "id": "cleveland-133040",
+  "size": [
+   3040,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "324e9b1b13930c00"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "133045",
+  "title": "Les Roses:  Rosa alpina pendulina",
+  "artist": "Henri Joseph Redouté",
+  "date": "1817–1824",
+  "medium": "stipple and line engraving, with hand coloring",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1955.469",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1955.469/1955.469_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple and line engraving, with hand coloring",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   199,
+   114,
+   2318,
+   3398
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.891,
+  "contrast": 0.979,
+  "balance": 0.772,
+  "fill": 0.892,
+  "id": "cleveland-133045",
+  "size": [
+   2443,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "4927271633310448"
  },
  {
   "source": "cleveland",
@@ -23712,6 +27151,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "135761",
+  "title": "Eruption of Mount Aetna in 1669",
+  "artist": "Thomas Sutherland",
+  "date": "1809",
+  "medium": "aquatint with engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1959.295",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1959.295/1959.295_print.jpg",
+  "keywords": [
+   "Print",
+   "aquatint with engraving",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "With the eruptions of Mount Etna and Mount Vesuvius in the 1700s, volcanoes entered the scientific and popular imagination of Enlightenment Europe. Scientists and philosophers theorized the origins of these spectacular displays; curious tourists visiting Italy wrote home with accounts of burning rivers and destroyed towns. The rediscovery of the ancient sites of Herculaneum and Pompeii, buried by Mount Vesuvius’s eruption in 79 CE, added further fuel to the fire. Attempting to capture the drama of these cataclysmic events, artists innovatively used the tonal range of aquatint and the white of the paper to evoke the dramatic effects of spewing hot lava and burning clouds of volcanic ash.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   164,
+   0,
+   2358,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.841,
+  "contrast": 1.0,
+  "balance": 0.6,
+  "fill": 0.869,
+  "id": "cleveland-135761",
+  "size": [
+   2524,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "7171f3752d017171"
+ },
+ {
+  "source": "cleveland",
   "source_id": "135791",
   "title": "The Seasons:  Spring",
   "artist": "Wenceslaus Hollar",
@@ -24064,6 +27545,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "136254",
+  "title": "The Twelve Months:  January",
+  "artist": "Jan van de Velde II",
+  "date": "1608–18",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1960.143.2",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1960.143.2/1960.143.2_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Netherlands"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2566
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.875,
+  "contrast": 1.0,
+  "balance": 0.88,
+  "fill": 0.702,
+  "id": "cleveland-136254",
+  "size": [
+   3400,
+   2566
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "61583c9c9c34475d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "136389",
   "title": "Four Landscapes: The Pierced Rock",
   "artist": "Anthonie Waterloo",
@@ -24147,6 +27670,52 @@
   ],
   "flags": [],
   "phash": "7349497155335965"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "136439",
+  "title": "How the French King made war on the King of Feuereisen in his realm and how the King of Feuereisen died in the battle",
+  "artist": "Hans Burgkmair",
+  "date": "1512–16",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1960.30",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1960.30/1960.30_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "The Battle of Nancy on January 7, 1477, between the forces of the king of France (Louis XI) and the king of Feuereisen (Charles the Bold, Duke of Burgundy) involved early artillery, visible in the distant background. The heavily armored cavalry fight with lances and swords. Of particular interest is the unarmored infantry's use of the pike, a long, small-headed spear, as a lethal hedge against cavalry charges.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3043,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.904,
+  "contrast": 1.0,
+  "balance": 0.959,
+  "fill": 0.721,
+  "id": "cleveland-136439",
+  "size": [
+   3043,
+   3400
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "2e2a326712d33564"
  },
  {
   "source": "cleveland",
@@ -24728,6 +28297,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "141153",
+  "title": "Primula auricula",
+  "artist": "Henri Joseph Redouté",
+  "date": "1827",
+  "medium": "stipple and roulette",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1964.407",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1964.407/1964.407_print.jpg",
+  "keywords": [
+   "Print",
+   "stipple and roulette",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   461,
+   2382,
+   3311
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.879,
+  "contrast": 1.0,
+  "balance": 0.825,
+  "fill": 0.772,
+  "id": "cleveland-141153",
+  "size": [
+   2682,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "f08e8c86078fcee1"
+ },
+ {
+  "source": "cleveland",
   "source_id": "141208",
   "title": "First frontispiece for Fables and Fairy-Tales by Thierry-Faletans",
   "artist": "Rodolphe Bresdin",
@@ -24853,6 +28464,94 @@
   "themes": [],
   "flags": [],
   "phash": "b4b8181b7cb11133"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "141702",
+  "title": "Twelve Months of Flowers:  March",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1965.288",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1965.288/1965.288_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2596,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.915,
+  "contrast": 1.0,
+  "balance": 0.87,
+  "fill": 0.845,
+  "id": "cleveland-141702",
+  "size": [
+   2596,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "1693133f3f0f0f4c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "141703",
+  "title": "Twelve Months of Flowers:  September",
+  "artist": "Henry Fletcher",
+  "date": "1730",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1965.289",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1965.289/1965.289_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "England, 18th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   201,
+   0,
+   2395,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.954,
+  "contrast": 1.0,
+  "balance": 0.969,
+  "fill": 0.877,
+  "id": "cleveland-141703",
+  "size": [
+   2551,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "b63667213f0f4d0d"
  },
  {
   "source": "cleveland",
@@ -25763,6 +29462,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "148805",
+  "title": "Christmas (Folding the Last Sheep)",
+  "artist": "Samuel Palmer",
+  "date": "1850",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1976.55",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1976.55/1976.55_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "England, 19th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   164,
+   16,
+   2347,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.818,
+  "contrast": 1.0,
+  "balance": 0.527,
+  "fill": 0.866,
+  "id": "cleveland-148805",
+  "size": [
+   2522,
+   3400
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "7c74716d135547c7"
+ },
+ {
+  "source": "cleveland",
   "source_id": "148923",
   "title": "Sardinian Officer",
   "artist": "Gustave Doré",
@@ -26277,6 +30020,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "151199",
+  "title": "The Risen Christ",
+  "artist": "Jacopo de' Barbari",
+  "date": "c. 1503–4",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1983.11",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1983.11/1983.11_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Italy"
+  ],
+  "alt": "Venetian painter and printmaker Jacopo de’ Barbari became the court artist to Emperor Maximilian I in Nuremberg, Albrecht Dürer’s hometown, around 1500. Dürer later credited De’ Barbari with awakening his interest in the study of human proportions. De’ Barbari made several engravings while in German lands, including the <em>Risen Christ</em>, whose dates coincide with Dürer’s <em>Adam and Eve</em>. The nude men that appear in both compositions suggest an exchange of ideas. Dürer’s figure of Adam features the proportions of Italian art, and De’ Barbari’s long, crossed lines punctuated with dots are similar to Dürer’s modeling technique.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   7,
+   0,
+   1675,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.847,
+  "contrast": 0.959,
+  "balance": 0.785,
+  "fill": 0.76,
+  "id": "cleveland-151199",
+  "size": [
+   1707,
+   3400
+  ],
+  "themes": [],
+  "flags": [
+   "nudity"
+  ],
+  "phash": "4d971313b5170f2d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "152474",
   "title": "Segawa Kikunojo II as the Heron Maiden (from the series Ichimura Theater)",
   "artist": "Ippitsusai Bunchō",
@@ -26365,6 +30152,51 @@
   ],
   "flags": [],
   "phash": "410273751b232321"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "152483",
+  "title": "Young Woman Admiring a Snow Rabbit",
+  "artist": "Suzuki Harunobu",
+  "date": "late 1760s",
+  "medium": "Woodblock print; ink, color, and embossing on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1985.306",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1985.306/1985.306_print.jpg",
+  "keywords": [
+   "Print",
+   "Woodblock print; ink, color, and embossing on paper",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2561,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.92,
+  "contrast": 0.951,
+  "balance": 0.942,
+  "fill": 0.857,
+  "id": "cleveland-152483",
+  "size": [
+   2561,
+   3400
+  ],
+  "themes": [
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4f0d43232b0b3733"
  },
  {
   "source": "cleveland",
@@ -28728,6 +32560,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "163853",
+  "title": "Winter",
+  "artist": "Félix Bracquemond",
+  "date": "1862",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2005.251",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2005.251/2005.251_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2339
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.918,
+  "contrast": 1.0,
+  "balance": 0.956,
+  "fill": 0.77,
+  "id": "cleveland-163853",
+  "size": [
+   3400,
+   2339
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4d59195979b994c8"
+ },
+ {
+  "source": "cleveland",
   "source_id": "164752",
   "title": "Ecce Homo. Christ Presented to the People",
   "artist": "Rembrandt van Rijn",
@@ -28983,6 +32859,48 @@
   "themes": [],
   "flags": [],
   "phash": "6853050d19434359"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "168543",
+  "title": "Six Views of Heidelberg Castle: Towards Northeast ",
+  "artist": "Ernst Fries",
+  "date": "1820",
+  "medium": "lithograph printed in black with two tint stones: deep ochre overall and gray selectively",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2010.280.4",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2010.280.4/2010.280.4_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph printed in black with two tint stones: deep ochre overall and gray selectively",
+   "Prints",
+   "Germany, 19th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   31,
+   36,
+   3400,
+   2622
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.875,
+  "contrast": 1.0,
+  "balance": 0.893,
+  "fill": 0.69,
+  "id": "cleveland-168543",
+  "size": [
+   3400,
+   2647
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "746c389cde5c7955"
  },
  {
   "source": "cleveland",
@@ -29646,6 +33564,139 @@
  },
  {
   "source": "cleveland",
+  "source_id": "329318",
+  "title": "Study of a Tulip (Ammirael Winckel)",
+  "artist": "Pieter Holsteyn II",
+  "date": "c. 1645",
+  "medium": "brush and watercolors in crimson, grey and green over traces of charcoal on antique laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2019.4",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2019.4/2019.4_print.jpg",
+  "keywords": [
+   "Drawing",
+   "brush and watercolors in crimson, grey and green over traces of charcoal on antique laid paper",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "This image of a tulip was made as part of a tulip book used as a grower’s marketing tool during the so-called tulip mania, a speculative bubble in 17th-century Holland when ten tulip bulbs could cost more than a stately Amsterdam canal house. The striations on the tulip, which were caused by a virus in the bulb, made it especially valuable. Pieter Holsteyn II was one of many artists in the Netherlands at the time who specialized in botanical illustration. This tulip's Dutch name, inscribed on the sheet, translates to \"Admiral Winckel.\" Winckel was the family name of one of the largest growers of tulips in the period.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   63,
+   0,
+   2257,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.783,
+  "contrast": 0.743,
+  "balance": 0.662,
+  "fill": 0.958,
+  "id": "cleveland-329318",
+  "size": [
+   2306,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "4e4684ce8a4a2787"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "329319",
+  "title": "Study of a Tulip (Gemarmerde van Jasper)",
+  "artist": "Pieter Holsteyn II",
+  "date": "c. 1645",
+  "medium": "brush and watercolor in crimson, gray, and green over traces of charcoal on antique laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2019.5",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2019.5/2019.5_print.jpg",
+  "keywords": [
+   "Drawing",
+   "brush and watercolor in crimson, gray, and green over traces of charcoal on antique laid paper",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "This image of a tulip was made as part of a tulip book used as a grower’s marketing tool during the so-called tulip mania, a speculative bubble in 17th-century Holland, when ten tulip bulbs could cost more than a stately Amsterdam canal house. The striations on the tulip, which were caused by a virus in the bulb, made it especially valuable. Pieter Holsteyn II was one of many artists in the Netherlands at the time who specialized in botanical illustration. This tulip's Dutch name, inscribed on the sheet, translates roughly to \"marriage of jasper stone.\"",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   70,
+   0,
+   2264,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.812,
+  "contrast": 0.785,
+  "balance": 0.697,
+  "fill": 0.964,
+  "id": "cleveland-329319",
+  "size": [
+   2327,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "1e9c4d28a89c1b0f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "329324",
+  "title": "Winter Landscape with Skater",
+  "artist": "Jan van Kessel",
+  "date": "1662",
+  "medium": "brush and black ink and grey wash over black chalk on cream laid paper; brown ink framing line",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2019.7",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2019.7/2019.7_print.jpg",
+  "keywords": [
+   "Drawing",
+   "brush and black ink and grey wash over black chalk on cream laid paper; brown ink framing line",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "In this drawing, the Dutch landscape painter Jan van Kessel depicted a rustic rural scene showing rundown sheds beside a frozen canal with a small village church beyond. A skater glides under an overgrown stone bridge. Such rural landscape scenes, considered fundamentally Dutch, became the focus of the Dutch landscape school in the 17th century. Van Kessel was also noted for his trees; the central tree in this image was rendered with black chalk and grey ink wash to create a gently shimmering effect.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   13,
+   3400,
+   2402
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.845,
+  "contrast": 0.939,
+  "balance": 0.811,
+  "fill": 0.754,
+  "id": "cleveland-329324",
+  "size": [
+   3400,
+   2402
+  ],
+  "themes": [
+   "architecture",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "d096cec666f6ee6e"
+ },
+ {
+  "source": "cleveland",
   "source_id": "329329",
   "title": "Convolvulus and Metamorphosis of the Convolvulus Hawk Moth",
   "artist": "Maria Sibylla Merian",
@@ -29733,6 +33784,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "380061",
+  "title": "Study of a Tulip (Anvaers)",
+  "artist": "Pieter Holsteyn II",
+  "date": "c. 1645",
+  "medium": "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2020.131",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2020.131/2020.131_print.jpg",
+  "keywords": [
+   "Drawing",
+   "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "This image of a tulip was made as part of a tulip book used as a grower’s marketing tool during the so-called tulip mania, a speculative bubble in 17th-century Holland, when ten tulip bulbs could cost more than a stately Amsterdam canal house. The striations on the tulip, which were caused by a virus in the bulb, made it especially valuable. Pieter Holsteyn II was one of many artists in the Netherlands at the time who specialized in botanical illustration.This tulip's name, inscribed on the sheet, is the French word for the city of Antwerp.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   79,
+   0,
+   2273,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.751,
+  "contrast": 0.641,
+  "balance": 0.692,
+  "fill": 0.955,
+  "id": "cleveland-380061",
+  "size": [
+   2323,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "0a4c4d29494d0d0c"
+ },
+ {
+  "source": "cleveland",
   "source_id": "380062",
   "title": "Study of a Tulip ('t roosje)",
   "artist": "Pieter Holsteyn II",
@@ -29774,6 +33869,50 @@
   ],
   "flags": [],
   "phash": "4a4d652b6625180c"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "380063",
+  "title": "Study of a Tulip (Perregoen Machieu)",
+  "artist": "Pieter Holsteyn II",
+  "date": "c. 1645",
+  "medium": "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2020.133",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2020.133/2020.133_print.jpg",
+  "keywords": [
+   "Drawing",
+   "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "This image of a tulip was made as part of a tulip book used as a grower’s marketing tool during the so-called tulip mania, a speculative bubble in 17th-century Holland, when ten tulip bulbs could cost more than a stately Amsterdam canal house. The striations on the tulip, which were caused by a virus in the bulb, made it especially valuable. Pieter Holsteyn II was one of many artists in the Netherlands at the time who specialized in botanical illustration.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2600,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.811,
+  "contrast": 0.76,
+  "balance": 0.846,
+  "fill": 0.844,
+  "id": "cleveland-380063",
+  "size": [
+   2600,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "b28eccca9a9eceb6"
  },
  {
   "source": "cleveland",
@@ -31661,6 +35800,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "80646",
+  "title": "Study of a Tulip (Wit en root boode)",
+  "artist": "Pieter Holsteyn II",
+  "date": "c. 1645",
+  "medium": "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2020.130",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2020.130/2020.130_print.jpg",
+  "keywords": [
+   "Drawing",
+   "Point of brush and transparent and opaque watercolors with traces of graphite and gum glazing on antique laid paper",
+   "Drawings",
+   "Netherlands"
+  ],
+  "alt": "This image of a tulip was made as part of a tulip book used as a grower’s marketing tool during the so-called tulip mania, a speculative bubble in 17th-century Holland, when ten tulip bulbs could cost more than a stately Amsterdam canal house. The striations on the tulip, which were caused by a virus in the bulb, made it especially valuable. Pieter Holsteyn II was one of many artists in the Netherlands at the time who specialized in botanical illustration.This tulip's Dutch name, inscribed on the sheet, means \"white and red messenger.\"",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   63,
+   0,
+   2257,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.718,
+  "contrast": 0.59,
+  "balance": 0.648,
+  "fill": 0.959,
+  "id": "cleveland-80646",
+  "size": [
+   2324,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "924c6c6a25652e0d"
+ },
+ {
+  "source": "cleveland",
   "source_id": "85043",
   "title": "Beaufort House, Chelsea",
   "artist": "Johannes Kip",
@@ -32066,6 +36249,50 @@
   ],
   "flags": [],
   "phash": "a4dcdeae79594545"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "97634",
+  "title": "An Old Man Had Come out of One of the Houses, from \"Not Honorably Discharged\"",
+  "artist": "William Leroy Jacobs",
+  "date": "1904",
+  "medium": "Black and white gouache and black chalk on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1917.277",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1917.277/1917.277_print.jpg",
+  "keywords": [
+   "Drawing",
+   "Black and white gouache and black chalk on paper",
+   "Drawings",
+   "America"
+  ],
+  "alt": "William Leroy Jacobs created this image for a short\rstory by Alice French (writing under the pen name\rOctave Thanet), “Not Honorably Discharged,”\rpublished in <em>Collier’s Fiction Number</em> for May\r14, 1904. Magazines like <em>Collier’s</em> offered new\ropportunities and a ready source of income for\remerging and lesser-known writers and artists. In\rhis depiction of this story inspired by contemporary\rlife, Jacobs focused on the protagonist, an older\rsoldier whose black coat creates a dark silhouette\rin the snowy landscape, highlighting both his\rrespectability and his isolation from the other\rcharacters in the scene.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   2228,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.968,
+  "contrast": 1.0,
+  "balance": 0.924,
+  "fill": 0.969,
+  "id": "cleveland-97634",
+  "size": [
+   2263,
+   3400
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "17575b676673561e"
  },
  {
   "source": "cleveland",

@@ -33,6 +33,7 @@
     "every_n_packs": 4,
     "rotation": ["botanical", "japanese-prints", "maps", "birds", "woodcuts", "astronomy", "architecture", "sea"],
     "holidays": [
+      { "name": "botanical", "from": "04-15", "to": "04-30" },
       { "name": "macabre", "from": "10-20", "to": "10-31" },
       { "name": "winter", "from": "12-01", "to": "12-31" }
     ],
