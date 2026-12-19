@@ -89,9 +89,9 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
 | # | Check | Result |
 | --- | --- | --- |
 | 1 | Install the current pack from the reader | |
-| 2 | Text cards: sizes readable, no light-gray noise, footer number visible | |
-| 3 | Wide art: rotated counter-clockwise (art's top on the left) reads well when the reader is turned; try `art.wide_rotation: "cw"` if not | |
-| 4 | Captions sit clear of the bezel | |
+| 2 | Text cards: sizes readable, no light-gray noise, footer number visible | ✅ Dec 19: fine so far |
+| 3 | Wide art: rotated counter-clockwise (art's top on the left) reads well when the reader is turned; try `art.wide_rotation: "cw"` if not | ✅ Dec 19: ccw reads fine |
+| 4 | Captions sit clear of the bezel | ✅ Dec 19: looks clear |
 | 5 | Phone page (file-transfer mode): shows installed vs live pack | |
 | 6 | Card number on a lock screen matches the gallery | |
 | 7 | Next Saturday: new pack appears with the old one listed as "previous pack" | |
