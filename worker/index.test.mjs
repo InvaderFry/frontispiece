@@ -1,7 +1,7 @@
 // node --test worker/index.test.mjs
 import assert from "node:assert/strict";
 import test from "node:test";
-import { dispatch, packStatus, slotFor } from "./index.js";
+import { dispatch, packStatus, slotFor, tokenStatus } from "./index.js";
 
 const utc = (s) => Date.parse(s);
 
@@ -41,4 +41,13 @@ test("overdue after nine days", async () => {
   const f = async () => Response.json({ last_published: "2026-12-18T23:26:51Z", current: {} });
   assert.equal((await packStatus(utc("2026-12-27T00:00:00Z"), f)).overdue, false);
   assert.equal((await packStatus(utc("2026-12-29T00:00:00Z"), f)).overdue, true);
+});
+
+test("token is trimmed and checked", async () => {
+  let auth;
+  const ok = async (url, init) => { auth = init.headers.Authorization; return new Response("{}", { status: 200 }); };
+  assert.equal(await tokenStatus(" t0k\n", ok), "ok");
+  assert.equal(auth, "Bearer t0k");
+  assert.match(await tokenStatus("x", async () => new Response("", { status: 401 })), /^rejected/);
+  assert.match(await tokenStatus("", ok), /^missing/);
 });

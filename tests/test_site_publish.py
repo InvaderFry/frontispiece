@@ -217,3 +217,73 @@ def test_overdue_warning_is_checked_in_the_browser(cfg, state, tmp_path):
     assert "id=overdue" in page and " hidden>" in page and "Date.now()" in page
     site.build(tmp_path / "b", BASE, now=datetime(2027, 1, 20, tzinfo=timezone.utc), cfg=cfg)
     assert " hidden>" not in (tmp_path / "b/index.html").read_text()
+
+
+def test_smaller_previous_pack_is_not_a_rollback(cfg, state, tmp_path):
+    """Bundles only add and replace files: a 28-card pack over a 42-card one leaves 14."""
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")  # Light, 28
+    cfg["preset"] = "standard"
+    out = tmp_path / "b"
+    publish_week(cfg, state, out, "2026-12-26")  # Standard, 42
+    items = json.loads((out / "catalog.json").read_text())["items"]
+    assert [i["id"] for i in items] == ["2026-12-27"]
+    assert len(items[0]["files"]) == 43 and "delete" not in items[0]["description"]
+
+    cfg["preset"] = "light"
+    out = tmp_path / "c"
+    publish_week(cfg, state, out, "2027-01-02")  # back to 28 after 42
+    items = json.loads((out / "catalog.json").read_text())["items"]
+    assert [i["id"] for i in items] == ["2027-01-03", "2026-12-27"]
+    assert "delete fp-029 to fp-042" in items[0]["description"]
+    assert "delete" not in items[1]["description"]
+
+
+def test_reconcile_checks_checksums(cfg, state, tmp_path, monkeypatch):
+    out = tmp_path / "site"
+    publish_week(cfg, state, out, "2026-12-19")
+    monkeypatch.setattr(publish, "fetch", FakeSite(out))
+    r = args(base_url=BASE)
+    packs = json.loads((state / "packs.json").read_text())
+    packs[0]["cards"][3]["sha256"] = "0" * 64
+    (state / "packs.json").write_text(json.dumps(packs))
+    assert publish.cmd_reconcile(r, cfg) == 1
+
+
+def test_lost_revision_commit_is_repaired(cfg, state, tmp_path, monkeypatch, capsys):
+    publish_week(cfg, state, tmp_path / "a", "2026-12-19")
+    r1 = (state / "packs.json").read_text()
+    out = tmp_path / "b"
+    publish_week(cfg, state, out, "2026-12-19", revise=True)
+    r2 = json.loads((state / "packs.json").read_text())
+    (state / "packs.json").write_text(r1)  # r2 deployed, its state commit lost
+    monkeypatch.setattr(publish, "fetch", FakeSite(out))
+    r = args(base_url=BASE)
+
+    # A damaged live card: don't trust the revision.
+    card = out / "packs/2026-12-20/fp-005.bmp"
+    good = card.read_bytes()
+    card.write_bytes(good[:-1] + b"x")
+    assert publish.cmd_reconcile(r, cfg) == 1
+    card.write_bytes(good)
+
+    assert publish.cmd_reconcile(r, cfg) == 0
+    assert "action=repaired" in capsys.readouterr().out
+    fixed = json.loads((state / "packs.json").read_text())
+    assert fixed[0]["revision"] == 2 and fixed[0]["cards"] == r2[0]["cards"]
+    assert fixed[0]["theme"] == r2[0]["theme"]
+    assert publish.cmd_reconcile(r, cfg) == 0  # now in sync
+
+
+def test_backup_draft_run_deploys_a_missing_preview(cfg, state, tmp_path, monkeypatch, capsys):
+    r = args(base_url=BASE)
+    old = tmp_path / "old"
+    site.build(old, BASE, cfg=cfg)  # the live site before Thursday
+    assert publish.cmd_draft(args(today="2026-12-17"), cfg) == 0
+    monkeypatch.setattr(publish, "fetch", FakeSite(old))  # Thursday's deploy failed
+    publish.cmd_preview(r, cfg)
+    assert "deploy=true" in capsys.readouterr().out
+    new = tmp_path / "new"
+    site.build(new, BASE, cfg=cfg)
+    monkeypatch.setattr(publish, "fetch", FakeSite(new))
+    publish.cmd_preview(r, cfg)
+    assert "deploy=false" in capsys.readouterr().out

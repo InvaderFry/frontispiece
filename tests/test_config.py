@@ -53,3 +53,8 @@ def test_bad_json(tmp_path):
     p.write_text("{ nope")
     with pytest.raises(cfgmod.ConfigError, match="not valid JSON"):
         cfgmod.load(p)
+
+
+def test_history_covers_every_day_and_validates():
+    from tools import import_text
+    import_text.check(complete=True)

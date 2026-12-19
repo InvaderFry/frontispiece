@@ -11,8 +11,10 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - **Phase 1 is built** and in device testing; notes and the owner's checklist are in
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
-  Cloudflare clock in `worker/` (deployed Dec 19; owner still adds the `GITHUB_TOKEN` secret), art pool 72 → 226,
-  history for all 366 days (`import-history` workflow). Preset is Standard (42) from Dec 27. Notes in `docs/PHASE2.md`.
+  Cloudflare clock in `worker/` (deployed Dec 19; its URL reports `"token"`: the first
+  secret got a 401 from GitHub, owner is replacing it), art pool 72 → 226,
+  history for all 366 days (`import-history` workflow). Preset is Standard (42) from Dec 27.
+  An outside review's fixes are listed in `docs/PHASE2.md` (Review response). Notes in `docs/PHASE2.md`.
 
 ## Layout today
 
@@ -30,8 +32,12 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - `tools/import_text.py`: Wikipedia history import, quote checks against Gutenberg.
 - `data/`: quotes, words, `history/MM-DD.json`. `state/`: usage, `draft.json`, `packs.json`.
 - `worker/`: Cloudflare Worker that dispatches draft/publish on Chicago time (`node --test worker/index.test.mjs`).
-- Workflows: `draft-pack`, `publish-pack`, `deploy-site`, `build-pool`, `import-history`, all in the
-  `frontispiece-state` concurrency group. Usage is recorded only after a verified deploy.
+- Workflows: `draft-pack`, `publish-pack`, `deploy-site` share the `frontispiece-state`
+  concurrency group; `build-pool` and `import-history` use `frontispiece-content`. All check out
+  `main`. Usage is recorded only after a verified deploy. Pages artifacts are kept 90 days:
+  a failed publish redeploys the saved live site (`.github/scripts/save-live-site.sh`).
+- A previous pack with fewer cards than the current one is never offered as a rollback
+  (bundles can't delete files). Themed packs are labelled only if a quarter of the art matches.
 
 ## Commands
 

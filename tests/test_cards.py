@@ -70,3 +70,9 @@ def test_caption_title_drops_series_and_alternates():
 
 def test_smart_quotes():
     assert F.smarten('He said "it\'s fine."') == "He said “it’s fine.”"
+
+
+def test_bce_years_print_as_bc():
+    from tools.render import cards as C
+    assert C.year_label(-3102) == "3102 BC"
+    assert C.year_label(1903) == "1903"

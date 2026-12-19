@@ -13,8 +13,9 @@ listed at both Central offsets and the Worker dispatches only when the Chicago c
 matches; daylight saving needs no edits. GitHub's schedules stay as the backup, and a double
 start does nothing (the second run finds the draft made or the pack published).
 
-Opening the Worker's URL shows the live pack from `status.json`; it answers 503 when the
-last publish is more than 9 days old.
+Opening the Worker's URL shows the live pack from `status.json` and whether GitHub accepts
+the token (`"token": "ok"`); it answers 503 when the last publish is more than 9 days old or
+the token doesn't work. The Worker trims stray whitespace from the token.
 
 Tests: `node --test worker/index.test.mjs`.
 
@@ -32,11 +33,12 @@ Still to do (owner), the GitHub token, which is stored on the Worker, not in the
    date and renew it before then.
 2. Cloudflare dashboard → Workers & Pages → **frontispiece-clock** → Settings → Variables
    and Secrets → Add. Type **Secret**, name `GITHUB_TOKEN`, value: the token. Deploy.
-3. Check: Settings → Trigger Events lists the two crons; after the next Thursday 5:37 pm
-   Central, the Actions tab shows a `draft-pack` run started by `workflow_dispatch`.
+3. Check: open the Worker's URL and look for `"token": "ok"`. After the next Thursday
+   5:37 pm Central, the Actions tab shows a `draft-pack` run started by `workflow_dispatch`.
 
-Until the token is set, a cron firing fails in the Worker's log and the GitHub schedules
-carry on as before.
+Dec 19: the secret is set, but GitHub answers **401 Bad credentials** for it (a 40-character
+classic `ghp_` token, no stray whitespace), so it is wrong, expired or revoked. Until a working
+token is in, a cron firing fails in the Worker's log and the GitHub schedules carry on as before.
 
 ## Content added
 
@@ -57,20 +59,56 @@ Vallotton, Winslow Homer, Kuniyoshi, Kunisada). Of 196 works fetched, 15 were ob
 `pool/skip.json`. The Art Institute's search returns every kind of object, so `build.py`
 now keeps only flat works there (prints, drawings, paintings) by classification.
 
-Unseen works now last about 17 more weekly packs (into mid-April). Themes:
-japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27, woodcuts 25,
-winter 23, birds 20, macabre 18, maps 10 (several are 1909 Plan of Chicago plates).
-The first maps pack (the twelfth, early March) fills its other two slots with general works.
+Themes: japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27,
+woodcuts 25, winter 23, birds 20, macabre 18, maps 10 (several are 1909 Plan of Chicago
+plates). At Standard, the first maps pack (Mar 7) has only 4 maps among its 21 works, so it
+goes out unlabelled (see Themes below); the pool needs more maps before then.
 
 **History.** Importing through this session's proxy runs at about one day a minute
 (Wikimedia rate limits), so the rest goes through a new manual workflow:
 Actions → **import-history** → Run (defaults: all 366 days, keeping days already saved).
-`import_text check` now also validates every history day (ids, filing, attribution).
+`import_text check` validates every history day (ids, filing, month and day, kind, year,
+categories, attribution); `check --complete` also requires all 366 days (the tests run it).
+Wikipedia gives BCE years as negative numbers (35 events before 500 AD, 7 BCE); cards print
+them as "3102 BC" (renderer 1.1).
 GitHub's runners are rate-limited too: the first run went past 55 minutes. The workflow
 now stops the import at 90 minutes and commits the days it saved, so run it again until
 every day is in (`import_text check` prints the count). The second run finished all 366.
 
-Don't start `import-history` or `build-pool` within two hours of a Saturday or Thursday
-evening run. Every workflow shares the `frontispiece-state` group, and GitHub keeps only one
-*pending* run per group: while a long import holds the group, a newer queued run (a push's
-`deploy-site`, say) cancels a waiting `publish-pack`. The Sunday backup would still publish.
+`build-pool` and `import-history` now use their own concurrency group
+(`frontispiece-content`): GitHub keeps only one *pending* run per group, so a long download
+holding the publishing lock could have had a queued `publish-pack` cancelled. They only commit
+`pool/` or `data/` and rebase onto `main`, so they can't race a state commit. Every workflow
+checks out the newest `main` when it starts, so a run that waited for the lock sees what the
+run before it committed.
+
+## Review response (Dec 19)
+
+An outside review of `042035b` raised these; all were checked against the code.
+
+| Finding | Done |
+| --- | --- |
+| H1 Rolling back from 42 to 28 cards leaves `fp-029`–`fp-042` in the rotation | A previous pack with fewer cards than the current one isn't offered as a rollback (so the Dec 20 pack isn't, during the Dec 27 week). A current pack smaller than the one before says in its description which files to delete on a computer. Automatic cleanup stays in Phase 3 |
+| H2 A failed verification rebuilds the old site from today's code, which can refuse | `publish-pack` downloads the exact live site (the newest `github-pages` artifact from a successful run, kept 90 days now, not 1) before deploying, and redeploys those bytes if verification fails. Rebuilding is only a fallback. The download was tested against the live site; the failure path itself hasn't run |
+| H3 A lost revision commit blocks publishing for good | Reconcile repairs it: if the live pack is the recorded one plus one revision and every live card matches the live manifest's sha256, the record moves to the live revision (theme and history kept). Otherwise it stops, as before |
+| M1 Themed packs with none of their theme | Ordinary packs keep unseen works tagged with any theme due in the next 8 packs in reserve; a themed pack reuses its theme's works first once they are 6 weeks old; and a pack is labelled with its theme only if at least a quarter of its art has it (`theme_dropped` records the rest). Simulated year at Standard: architecture and sea packs went from 5–6 to 21 of 21 |
+| M2 Reconcile ignored checksums | It compares each card's sha256 when the record has one and stops on a difference |
+| M3 Import failures reported as success | Exit 124 (the 90-minute stop) is a warning; any other failure commits the saved days, then fails the run |
+| M4 Queued runs saw stale commits; long jobs held the lock | Checkout of `main`; content jobs in their own group (above) |
+| M5 A failed draft preview deploy wasn't retried | `status.json` carries the draft's identity; the Friday backup (`publish preview`) deploys the preview when the live one is missing or stale |
+| M6 History validation gaps | Above |
+
+Agreed but left for later, with reasons:
+
+- **Quotes and words** (43 and 42) are now the bottleneck: at Standard they repeat from late
+  January. Each quote is checked word for word against Gutenberg, so adding them is careful
+  work; next on the content list, with `CREDITS.md`.
+- **dHash, not pHash.** The `phash` field holds a 64-bit difference hash. It has caught the
+  duplicates seen so far; renaming 226 records isn't worth it until the hash changes.
+- **Scoring** is contrast, tone balance and fill. Contact-sheet review stays until a better
+  score is checked against those reviews.
+- **`art.pool_target`** isn't used by the build yet; it will drive automatic growth.
+- **`quotes.modern_ratio`** above 0 only allows modern quotes, it doesn't hold the ratio
+  (there are none yet). Phase 4.
+- **Gallery** previews are re-rendered on every build (about 2,200 a year at Standard).
+  Fine for now; storing them at publish time is the fix when builds get slow.

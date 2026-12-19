@@ -34,6 +34,8 @@ STATE = ROOT / "state"
 DATA = ROOT / "data"
 POOL = ROOT / "pool"
 MAX_PER_ARTIST = 2
+THEME_HORIZON = 8        # packs ahead whose themes keep their unseen works in reserve
+THEME_REUSE_WEEKS = 6    # a themed pack reuses its theme's works first once this old
 
 
 class PackError(ValueError):
@@ -159,6 +161,36 @@ def choose_theme(cfg: dict, start: date, published: list[dict]) -> tuple[str | N
     return None, None
 
 
+def upcoming_themes(cfg: dict, start: date, published: list[dict], horizon: int = THEME_HORIZON) -> set[str]:
+    """Themes of the next `horizon` packs after the one starting on `start`, assuming each
+    is published in turn (themes.force counts as dealt with)."""
+    step = timedelta(days=7 * cfg["pack_weeks"])
+    future = list(published)
+    themes = set()
+    for i in range(1, horizon + 1):
+        future.append({"pack_id": (start + step * (i - 1)).isoformat(), "force_seen": cfg["themes"].get("force")})
+        theme, _ = choose_theme(cfg, start + step * i, future)
+        if theme:
+            themes.add(theme)
+    return themes
+
+
+def draft_marker(draft: dict | None) -> dict | None:
+    """Identifies a draft's preview in status.json, so a backup run can tell whether it went live."""
+    if not draft:
+        return None
+    digest = hashlib.sha256(json.dumps(draft["cards"], sort_keys=True).encode()).hexdigest()[:16]
+    return {"pack_id": draft["pack_id"], "cards": digest}
+
+
+def theme_label(theme: str | None, art: list[str]) -> str | None:
+    """A pack is labelled with its theme only if enough of its art carries it."""
+    if not theme:
+        return None
+    n = sum(theme in art_pool()[a].get("themes", []) for a in art)
+    return theme if n >= max(3, len(art) // 4) else None
+
+
 # ---------------------------------------------------------------- selection
 
 def seeded(pack_id: str, salt: str) -> random.Random:
@@ -194,13 +226,26 @@ def eligible_art(cfg: dict) -> list[dict]:
     return out
 
 
-def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict) -> list[str]:
-    """Never-used themed, never-used general, then used before, least recently first."""
+def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
+                   reserve: set[str] = frozenset()) -> list[str]:
+    """Never-used works first: themed, then general, then those tagged with an upcoming
+    theme (`reserve`), so ordinary packs don't use up a themed pack's works. Then works
+    used before, least recently first, except that a themed pack takes its theme's works
+    first once they are THEME_REUSE_WEEKS old."""
     pool = eligible_art(cfg)
     rng = seeded(pack_id, "art")
     ids = [r["id"] for r in pool]
-    themed = {r["id"] for r in pool if theme and theme in r.get("themes", [])}
-    return lru_order(ids, usage, rng, prefer=lambda i: i in themed)
+    rng.shuffle(ids)
+    tags = {r["id"]: set(r.get("themes", [])) for r in pool}
+    cutoff = (date.fromisoformat(pack_id) - timedelta(weeks=THEME_REUSE_WEEKS)).isoformat()
+
+    def key(i):
+        last = last_used(usage, i)
+        themed = bool(theme) and theme in tags[i]
+        if not last:
+            return (0, not themed, bool(tags[i] & reserve), "")
+        return (1, not (themed and last <= cutoff), False, last)
+    return sorted(ids, key=key)
 
 
 def pick_art(ids: list[str], usage: dict, n: int, artists: Counter, exclude=frozenset()) -> list[str]:
@@ -290,8 +335,10 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     probe = probe_context(start, end, theme, s)
     chosen: list[tuple[str, str]] = []
 
-    art = pick_art(art_candidates(cfg, pack_id, theme, art_usage), art_usage, counts["art"], Counter())
+    reserve = upcoming_themes(cfg, start, published) - {theme}
+    art = pick_art(art_candidates(cfg, pack_id, theme, art_usage, reserve), art_usage, counts["art"], Counter())
     chosen += [("art", i) for i in art]
+    label = theme_label(theme, art)
 
     for kind in ("quote", "word"):
         n = 0
@@ -325,7 +372,8 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     return {
         "pack_id": pack_id, "revision": 1,
         "start": start.isoformat(), "end": end.isoformat(),
-        "theme": theme, "forced": forced, "force_seen": force_seen(cfg, published, forced),
+        "theme": label, "forced": forced, "force_seen": force_seen(cfg, published, forced),
+        **({"theme_dropped": theme} if theme and not label else {}),
         "built": today.isoformat(),
         "render": s,
         "config_hash": cfgmod.config_hash(cfg),

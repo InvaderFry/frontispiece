@@ -26,7 +26,7 @@ TEXT_W = W - 2 * M
 FOOTER_BASE = H - 30  # footer baseline
 FOOTER_RULE = H - 58
 HEADER_BASE = 58
-RENDERER_VERSION = "1.0"
+RENDERER_VERSION = "1.1"  # 1.1: BCE years print as "44 BC"
 MONTHS = ["JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE", "JULY", "AUGUST",
           "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER"]
 POOL_ART = Path(__file__).resolve().parent.parent.parent / "pool" / "art"
@@ -236,12 +236,17 @@ def word_card(rec: dict, ctx: Context, etymology: bool = True) -> Image.Image:
 
 # ---------------------------------------------------------------- history
 
+def year_label(year: int) -> str:
+    """Wikipedia writes BCE years as negative numbers; a card says "3102 BC"."""
+    return f"{-year} BC" if year < 0 else str(year)
+
+
 def history_card(rec: dict, ctx: Context) -> Image.Image:
     img, d = canvas(ctx)
     header(d, ctx, "BORN" if rec["kind"] == "birth" else "ON THIS DATE")
     y = HEADER_BASE + 62
     datef = F.font("label-bold", 22)
-    F.draw_tracked(d, (M, y), f"{MONTHS[rec['month'] - 1]} {rec['day']} · {rec['year']}", datef, ctx.fg, tracking=2.4)
+    F.draw_tracked(d, (M, y), f"{MONTHS[rec['month'] - 1]} {rec['day']} · {year_label(rec['year'])}", datef, ctx.fg, tracking=2.4)
     y += 30
     bottom = FOOTER_RULE - 32
     hf = need(F.fit(rec["heading"], "display-medium", range(46, 29, -2), TEXT_W, 170, 1.12))

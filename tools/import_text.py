@@ -212,7 +212,7 @@ def import_day(mm: int, dd: int, retrieved: str) -> list[dict]:
     return sorted(births + events, key=lambda r: (-rank(r), r["year"]))
 
 
-def check() -> None:
+def check(complete: bool = False) -> None:
     """Check the quote and word files and every saved history day."""
     quotes = json.loads((ROOT / "data" / "quotes.json").read_text())
     words = json.loads((ROOT / "data" / "words.json").read_text())
@@ -227,16 +227,28 @@ def check() -> None:
     events = 0
     for f in days:
         recs = json.loads(f.read_text())
-        assert recs, f"{f.name}: no events"
-        ids = [r["id"] for r in recs]
+        assert isinstance(recs, list) and recs, f"{f.name}: no events"
+        mm, dd = map(int, f.stem.split("-"))
+        date(2024, mm, dd)  # a real day (2024 has Feb 29)
+        ids = [r.get("id") for r in recs]
         assert len(ids) == len(set(ids)), f"{f.name}: duplicate ids"
         for r in recs:
             missing = [k for k in ("id", "year", "kind", "heading", "text", "url", "license", "attribution")
                        if not r.get(k)]
             assert not missing, f"history {r.get('id')}: missing {missing}"
             assert r["id"].startswith(f.stem + "-"), f"{r['id']} filed under {f.name}"
+            assert (r.get("month"), r.get("day")) == (mm, dd), f"{r['id']}: month/day don't match {f.name}"
+            assert isinstance(r["year"], int) and r["year"] != 0 and r["year"] <= date.today().year, \
+                f"{r['id']}: year {r['year']}"  # negative years are BCE
+            assert r["kind"] in ("event", "birth"), f"{r['id']}: kind {r['kind']!r}"
+            cats = r.get("categories")
+            assert isinstance(cats, list) and set(cats) <= set(CATEGORIES), f"{r['id']}: categories {cats!r}"
+            assert r["url"].startswith("https://"), f"{r['id']}: url"
         events += len(recs)
-    print(f"{len(quotes)} quotes, {len(words)} words, {events} history events over {len(days)} days OK")
+    missing_days = 366 - len(days)
+    if complete and missing_days:
+        raise SystemExit(f"history is missing {missing_days} of 366 days")
+    print(f"{len(quotes)} quotes, {len(words)} words, {events} history events over {len(days)} of 366 days OK")
 
 
 def letters(text: str) -> str:
@@ -278,12 +290,13 @@ def main() -> None:
     h.add_argument("--days", type=int, default=30)
     h.add_argument("--force", action="store_true", help="re-import days already saved")
     h.add_argument("--cache", type=Path, help="keep raw feed responses here")
-    sub.add_parser("check")
+    c = sub.add_parser("check")
+    c.add_argument("--complete", action="store_true", help="also require all 366 history days")
     vq = sub.add_parser("verify-quotes")
     vq.add_argument("--cache", type=Path, help="keep downloaded texts here")
     args = ap.parse_args()
     if args.cmd == "check":
-        return check()
+        return check(args.complete)
     if args.cmd == "verify-quotes":
         return verify_quotes(args.cache)
     global CACHE

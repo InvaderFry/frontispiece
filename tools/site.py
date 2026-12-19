@@ -69,7 +69,8 @@ def metadata(p: dict, card_files: list[dict], cfg: dict) -> dict:
     }
 
 
-def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool) -> dict | None:
+def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool,
+               leftover_from: int = 0) -> dict | None:
     """Cards + frontispiece.json for one pack; returns its catalog item, or None when the
     previous pack can no longer be rebuilt as published."""
     rendered, changed = P.changed_cards(p, cfg)
@@ -97,7 +98,10 @@ def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool) ->
         "title": pack_label(p, previous),
         "author": f"{len(files)} cards · built {p['built']}" + (f" · rev {p['revision']}" if p["revision"] > 1 else ""),
         "description": (f"{long_range(a, b)}. Installing replaces the Frontispiece cards in /.sleep/."
-                        + (" Reinstall this to roll back." if previous else "")),
+                        + (" Reinstall this to roll back." if previous else "")
+                        + (f" The previous pack had {leftover_from} cards: delete fp-{len(files) + 1:03d}"
+                           f" to fp-{leftover_from:03d} from /.sleep/ on a computer, or they stay in the rotation."
+                           if leftover_from > len(files) else "")),
         "base": f"{base_url}packs/{p['pack_id']}/",
         # frontispiece.json last: the firmware swaps files in list order.
         "files": [f["file"] for f in files] + ["frontispiece.json"],
@@ -195,16 +199,26 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
     packs = published_packs(staged)
     items = []
     if packs:
-        items.append(write_pack(site, base_url, packs[-1], cfg, previous=False))
-    if len(packs) > 1 and (prev := write_pack(site, base_url, packs[-2], cfg, previous=True)):
-        items.append(prev)
+        before = len(packs[-2]["cards"]) if len(packs) > 1 else 0
+        items.append(write_pack(site, base_url, packs[-1], cfg, previous=False, leftover_from=before))
+    if len(packs) > 1:
+        cur, old = len(packs[-1]["cards"]), len(packs[-2]["cards"])
+        if old < cur:
+            # Installing it over the current pack would leave the current pack's higher
+            # slots in /.sleep/ (bundles only add and replace files), mixing two packs.
+            print(f"note: previous pack {packs[-2]['pack_id']} has {old} cards, fewer than the "
+                  f"current {cur}; it isn't offered as a rollback")
+        elif prev := write_pack(site, base_url, packs[-2], cfg, previous=True):
+            items.append(prev)
     (site / "catalog.json").write_text(json.dumps({"items": items}, separators=(",", ":"), ensure_ascii=False))
     current = packs[-1] if packs else None
+    draft = P.read_json(P.STATE / "draft.json", None)
     status = {
         "built": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "current": {k: current[k] for k in ("pack_id", "revision", "start", "end", "theme")} if current else None,
         "last_published": current.get("published") if current else None,
         "gallery": f"{base_url}gallery/",
+        "draft": P.draft_marker(draft if draft and draft["pack_id"] not in {p["pack_id"] for p in packs} else None),
     }
     (site / "status.json").write_text(json.dumps(status, indent=1))
 
@@ -221,7 +235,6 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
          "<h1>Gallery</h1>" + (f"<ul>{''.join(rows)}</ul>" if rows else "<p>No packs published yet.</p>"), "../")
 
     # Draft preview, until that pack is published.
-    draft = P.read_json(P.STATE / "draft.json", None)
     draft_note = ""
     shown = list(packs)
     if draft and draft["pack_id"] not in {p["pack_id"] for p in packs}:

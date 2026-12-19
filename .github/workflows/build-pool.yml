@@ -16,15 +16,22 @@ on:
 permissions:
   contents: write
 
+# Its own group, not frontispiece-state: a long download mustn't hold the publishing
+# lock (GitHub keeps one pending run per group, so a queued publish could be dropped).
+# It only commits pool/ or data/, rebasing onto main, so it never races a state commit.
 concurrency:
-  group: frontispiece-state
+  group: frontispiece-content
   cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # The newest main, not the commit this run was queued at: a run that waited for the
+      # lock must see what the run before it committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'

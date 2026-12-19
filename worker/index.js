@@ -43,7 +43,7 @@ export async function dispatch(workflow, token, fetcher = fetch) {
   const r = await fetcher(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${token}`,
+      Authorization: `Bearer ${String(token || "").trim()}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
       "User-Agent": "frontispiece-clock",
@@ -54,6 +54,23 @@ export async function dispatch(workflow, token, fetcher = fetch) {
   if (r.status !== 204) {
     throw new Error(`dispatch ${workflow} failed: ${r.status} ${await r.text()}`);
   }
+}
+
+/** Whether GitHub accepts the token for this repo's workflows (a read; dispatch needs write). */
+export async function tokenStatus(token, fetcher = fetch) {
+  if (!token) return "missing: add the GITHUB_TOKEN secret";
+  const r = await fetcher(`https://api.github.com/repos/${REPO}/actions/workflows/draft-pack.yml`, {
+    headers: {
+      Authorization: `Bearer ${String(token).trim()}`,
+      Accept: "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      "User-Agent": "frontispiece-clock",
+    },
+  });
+  if (r.ok) return "ok";
+  if (r.status === 401) return "rejected (401): wrong, expired or revoked; make a new one";
+  if (r.status === 403 || r.status === 404) return `no access (${r.status}): give it this repo with Actions: Read and write`;
+  return `GitHub answered ${r.status}`;
 }
 
 /** Last publish from the live status.json, and whether it is overdue. */
@@ -84,11 +101,12 @@ export default {
     if (status.overdue) console.warn("pack overdue", JSON.stringify(status));
   },
 
-  // GET the Worker's URL to see the live pack and whether it is overdue.
+  // GET the Worker's URL to see the live pack, whether it is overdue, and whether the token works.
   async fetch(request, env, ctx) {
     const status = await packStatus(Date.now());
+    status.token = await tokenStatus(env.GITHUB_TOKEN);
     return new Response(JSON.stringify(status, null, 1) + "\n", {
-      status: status.ok && !status.overdue ? 200 : 503,
+      status: status.ok && !status.overdue && status.token === "ok" ? 200 : 503,
       headers: { "Content-Type": "application/json" },
     });
   },

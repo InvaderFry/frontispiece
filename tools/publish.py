@@ -5,6 +5,7 @@
     python -m tools.publish stage [--revise]           # Saturday: draft + vetoes → state/staged.json
     python -m tools.publish verify --base-url URL --site out/site
     python -m tools.publish record                     # after a verified deploy
+    python -m tools.publish preview --base-url URL     # is the draft's preview live?
 
 Usage history (state/art_usage.json, state/text_usage.json) and state/packs.json
 change only in `record` (after verification) or in a reconcile repair.
@@ -13,6 +14,7 @@ Each command prints `action=...` lines for $GITHUB_OUTPUT.
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -240,6 +242,27 @@ def repaired_record(meta: dict, published: str | None) -> dict:
     return rec
 
 
+def live_file_mismatches(base: str, meta: dict) -> list[str]:
+    """Live card files whose sha256 isn't the one in the live manifest."""
+    bad = []
+    for c in meta["cards"]:
+        data = fetch(f"{base}packs/{meta['pack_id']}/{c['file']}", tries=3)
+        if data is None or hashlib.sha256(data).hexdigest() != c["sha256"]:
+            bad.append(c["file"])
+    return bad
+
+
+def revised_record(rec: dict, meta: dict, published: str | None) -> dict:
+    """The recorded pack moved on to the live revision (theme, force and history kept)."""
+    live = repaired_record(meta, published)
+    out = {**rec, **{k: live[k] for k in ("revision", "built", "config_hash", "renderer_version",
+                                           "published", "cards")}}
+    out["source_commit"] = live["source_commit"]
+    if "render" in live:
+        out["render"] = live["render"]
+    return out
+
+
 def cmd_reconcile(args, cfg) -> int:
     base = args.base_url.rstrip("/") + "/"
     meta = live_pack(base)
@@ -256,6 +279,22 @@ def cmd_reconcile(args, cfg) -> int:
         output(action="repaired", live=meta["pack_id"])
         print(f"live pack {meta['pack_id']} wasn't recorded; usage history repaired from it")
         return 0
+    if meta["revision"] == rec["revision"] + 1 and rec is packs[-1]:
+        # A revision deployed and verified, but its state commit was lost. Repair only if
+        # every live card matches the live manifest, i.e. the revision is whole.
+        bad = live_file_mismatches(base, meta)
+        if bad:
+            output(action="stop", live=meta["pack_id"])
+            print(f"live pack {meta['pack_id']} r{meta['revision']} isn't recorded and its files don't "
+                  f"match its manifest ({', '.join(bad)}); not repairing", file=sys.stderr)
+            return 1
+        r = revised_record(rec, meta, live_published(base, meta))
+        add_pack(r)
+        record_usage(r)
+        output(action="repaired", live=meta["pack_id"])
+        print(f"live pack {meta['pack_id']} r{meta['revision']} wasn't recorded (r{rec['revision']} was); "
+              "record and usage repaired from it")
+        return 0
     live_ids = [(int(c["file"][3:6]), c["type"], c["id"]) for c in meta["cards"]]
     rec_ids = [(c["slot"], c["type"], c["id"]) for c in rec["cards"]]
     if rec["revision"] != meta["revision"] or live_ids != rec_ids:
@@ -263,12 +302,37 @@ def cmd_reconcile(args, cfg) -> int:
         print(f"live pack {meta['pack_id']} r{meta['revision']} differs from the record "
               f"r{rec['revision']}; a change needs a new revision (publish with revise)", file=sys.stderr)
         return 1
+    rec_sha = {c["slot"]: c.get("sha256") for c in rec["cards"]}
+    differ = [str(slot) for slot, _, _ in live_ids
+              if rec_sha.get(slot) and next(c["sha256"] for c in meta["cards"]
+                                            if int(c["file"][3:6]) == slot) != rec_sha[slot]]
+    if differ:
+        output(action="stop", live=meta["pack_id"])
+        print(f"live pack {meta['pack_id']} r{meta['revision']} has other checksums than the record on "
+              f"cards {', '.join(differ)}", file=sys.stderr)
+        return 1
     if rec is not packs[-1]:
         output(action="stop", live=meta["pack_id"])
         print(f"live pack {meta['pack_id']} is older than the newest record {packs[-1]['pack_id']}", file=sys.stderr)
         return 1
     output(action="ok", live=meta["pack_id"])
     print(f"live pack {meta['pack_id']} r{meta['revision']} matches the record")
+    return 0
+
+
+def cmd_preview(args, cfg) -> int:
+    """deploy=true when there is an unpublished draft whose preview isn't live yet
+    (Thursday's deploy failed, say), so the Friday backup deploys it."""
+    draft = P.read_json(DRAFT, None)
+    published = {p["pack_id"] for p in P.read_json(PACKS, [])}
+    if not draft or draft["pack_id"] in published:
+        output(deploy="false")
+        return 0
+    raw = fetch(args.base_url.rstrip("/") + "/status.json", tries=3)
+    live = (json.loads(raw) if raw else {}).get("draft")
+    need = live != P.draft_marker(draft)
+    output(deploy=str(need).lower())
+    print(f"draft {draft['pack_id']} preview " + ("isn't live; deploying it" if need else "is live"))
     return 0
 
 
@@ -290,6 +354,8 @@ def main() -> int:
     sub.add_parser("record")
     r = sub.add_parser("reconcile")
     r.add_argument("--base-url", required=True)
+    pv = sub.add_parser("preview")
+    pv.add_argument("--base-url", required=True)
     args = ap.parse_args()
     try:
         cfg = cfgmod.load()

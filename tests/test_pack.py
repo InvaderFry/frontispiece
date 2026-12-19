@@ -143,3 +143,50 @@ def test_record_pins_render_settings(cfg, state):
     P.seal(rec, cfg)
     _, changed = P.changed_cards(rec, cfg)
     assert changed == [] and all(len(c["sha256"]) == 64 for c in rec["cards"])
+
+
+def test_standard_preset_year_keeps_theme_labels_honest(cfg, state):
+    """Standard (42 cards) for 14 weeks: every pack fills, and a pack carries a theme label
+    only when at least a quarter of its art has that theme."""
+    from tools import publish
+    cfg["preset"] = "standard"
+    published, start = [], START
+    pool = P.art_pool()
+    for _ in range(14):
+        rec = P.select(cfg, start, published, start)
+        assert len(rec["cards"]) == 42
+        art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
+        if rec["theme"]:
+            assert sum(rec["theme"] in pool[a]["themes"] for a in art) >= len(art) // 4
+        published.append(rec)
+        publish.record_usage(rec)
+        start = date.fromordinal(start.toordinal() + 7)
+
+
+def test_upcoming_theme_works_are_kept_in_reserve(cfg, state):
+    pool = eligible = P.eligible_art(cfg)
+    tags = {r["id"]: r["themes"] for r in pool}
+    order = P.art_candidates(cfg, "2027-01-03", None, {}, reserve={"maps"})
+    maps = [i for i, a in enumerate(order) if "maps" in tags[a]]
+    others = [i for i, a in enumerate(order) if "maps" not in tags[a]]
+    assert min(maps) > max(others)  # unseen maps come after every other unseen work
+    assert len(eligible) == len(order)
+
+
+def test_themed_pack_reuses_its_theme_first(cfg):
+    ids = [r["id"] for r in P.eligible_art(cfg)]
+    birds = [i for i in ids if "birds" in P.art_pool()[i]["themes"]]
+    usage = {i: ["2026-12-20"] for i in ids}  # everything seen 15 weeks before
+    usage[birds[0]] = ["2027-03-28"]           # one bird used last week: not reused yet
+    order = P.art_candidates(cfg, "2027-04-04", "birds", usage)
+    assert set(order[:len(birds) - 1]) == set(birds[1:])
+    assert birds[0] not in order[:len(ids) - 1]
+
+
+def test_theme_label_needs_a_quarter_of_the_art():
+    pool = P.art_pool()
+    birds = [i for i in pool if "birds" in pool[i]["themes"]][:3]
+    plain = [i for i in pool if not pool[i]["themes"]][:9]
+    assert P.theme_label("birds", birds + plain) == "birds"
+    assert P.theme_label("birds", birds[:2] + plain) is None
+    assert P.theme_label(None, plain) is None

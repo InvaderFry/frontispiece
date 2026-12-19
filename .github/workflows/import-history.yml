@@ -19,8 +19,11 @@ on:
 permissions:
   contents: write
 
+# Its own group, not frontispiece-state: a long download mustn't hold the publishing
+# lock (GitHub keeps one pending run per group, so a queued publish could be dropped).
+# It only commits pool/ or data/, rebasing onto main, so it never races a state commit.
 concurrency:
-  group: frontispiece-state
+  group: frontispiece-content
   cancel-in-progress: false
 
 jobs:
@@ -28,16 +31,30 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      # The newest main, not the commit this run was queued at: a run that waited for the
+      # lock must see what the run before it committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
-      # Days are saved one file at a time; if Wikimedia rate limits make the import slow,
-      # stop after 90 minutes and commit what was saved. Run again to continue.
-      - run: |
-          timeout 90m python -m tools.import_text history --from "${{ inputs.from }}" --days "${{ inputs.days }}" ${{ inputs.force && '--force' || '' }} \
-            || echo "::warning::import stopped early (status $?); run the workflow again to continue"
+      # Days are saved one file at a time. If Wikimedia rate limits make the import slow,
+      # stop after 90 minutes and commit what was saved (run again to continue). Any other
+      # failure also commits the saved days, then fails the run.
+      - id: import
+        run: |
+          set +e
+          timeout 90m python -m tools.import_text history --from "${{ inputs.from }}" --days "${{ inputs.days }}" ${{ inputs.force && '--force' || '' }}
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if [ $code -eq 124 ]; then
+            echo "::warning::import stopped at 90 minutes; the days saved so far are committed. Run again to continue."
+          elif [ $code -ne 0 ]; then
+            echo "::error::import failed (exit $code); the days saved before the failure are committed."
+          fi
+          exit 0
       - run: python -m tools.import_text check
       - run: python -m pytest -q
       - run: |
@@ -48,3 +65,5 @@ jobs:
           git commit -m "History: import from Wikipedia On this day"
           git pull --rebase origin main
           git push origin HEAD:main
+      - if: steps.import.outputs.code != '0' && steps.import.outputs.code != '124'
+        run: exit 1

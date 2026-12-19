@@ -28,7 +28,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # The newest main, not the commit this run was queued at: a run that waited for the
+      # lock must see what the run before it committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -50,6 +54,7 @@ jobs:
       - run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
       - uses: actions/upload-pages-artifact@v3
         with:
+          retention-days: 90
           path: out/site
       - id: deployment
         uses: actions/deploy-pages@v4

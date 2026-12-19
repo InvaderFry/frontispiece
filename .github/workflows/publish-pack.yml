@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: read  # find the live site's artifact for a rollback
   pages: write
   id-token: write
 
@@ -34,7 +35,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # The newest main, not the commit this run was queued at: a run that waited for the
+      # lock must see what the run before it committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -63,9 +68,15 @@ jobs:
           exit $code
       - if: steps.stage.outputs.action == 'staged'
         run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site --staged state/staged.json
+      - name: Save the live site
+        if: steps.stage.outputs.action == 'staged'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/save-live-site.sh "${{ github.repository }}" "${{ github.run_id }}" out/rollback
       - if: steps.stage.outputs.action == 'staged'
         uses: actions/upload-pages-artifact@v3
         with:
+          retention-days: 90
           path: out/site
       - id: deployment
         if: steps.stage.outputs.action == 'staged'
@@ -86,12 +97,17 @@ jobs:
           git push origin HEAD:main
 
       # Verification failed: put the last known-good site back and fail the run.
-      - name: Build last good site
+      # The exact files saved before the deploy; rebuilding is only a fallback, and it can
+      # refuse (correctly) when the renderer has changed since the live pack was published.
+      - name: Last good site
         if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
-        run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/rollback
+        run: |
+          [ -f out/rollback/catalog.json ] && exit 0
+          python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/rollback
       - if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'
         uses: actions/upload-pages-artifact@v3
         with:
+          retention-days: 90
           path: out/rollback
           name: rollback
       - if: steps.stage.outputs.action == 'staged' && steps.verify.outcome != 'success'

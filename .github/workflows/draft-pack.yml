@@ -34,7 +34,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # The newest main, not the commit this run was queued at: a run that waited for the
+      # lock must see what the run before it committed.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
@@ -60,12 +64,17 @@ jobs:
           git diff --cached --quiet || git commit -m "Draft pack ${{ steps.draft.outputs.pack_id }}"
           git pull --rebase origin main
           git push origin HEAD:main
-      - if: steps.draft.outputs.action == 'drafted'
+      # A draft made earlier whose preview deploy failed is deployed by the backup run.
+      - id: preview
+        if: steps.draft.outputs.action != 'drafted'
+        run: python -m tools.publish preview --base-url "${{ steps.pages.outputs.base_url }}/"
+      - if: steps.draft.outputs.action == 'drafted' || steps.preview.outputs.deploy == 'true'
         run: python -m tools.site --base-url "${{ steps.pages.outputs.base_url }}/" out/site
-      - if: steps.draft.outputs.action == 'drafted'
+      - if: steps.draft.outputs.action == 'drafted' || steps.preview.outputs.deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
+          retention-days: 90
           path: out/site
       - id: deployment
-        if: steps.draft.outputs.action == 'drafted'
+        if: steps.draft.outputs.action == 'drafted' || steps.preview.outputs.deploy == 'true'
         uses: actions/deploy-pages@v4
