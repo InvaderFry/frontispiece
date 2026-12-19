@@ -12,11 +12,11 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
 | Art | 641 works (Art Institute 196, Cleveland 337, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Jul 18, 2027 pack |
 | Themes | Every themed pack in a simulated year at Standard carries its label, except two late-December 2027 winter packs |
-| Quotes | 394, each found word for word in its Gutenberg text; last into about January 2028 |
-| Words | 456 with original CC0 definitions; last into mid-2028 |
+| Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
+| Words | 907 with original CC0 definitions; last into late 2029 |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | Words toward 1,500 and quotes toward 500+; art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
+| Still open | Words toward 1,500; art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
 
 ## Cloudflare clock (`worker/`)
 
@@ -61,16 +61,16 @@ the status page turns 503 when it stops working.
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
 Light. At 21 art cards a week the unseen art (641 works with the maps) lasts about
-29 packs (art first repeats in the Jul 18, 2027 pack); quotes (394, 7 a week) last
-about 56 packs (into January 2028) and words (456, 6 a week) about 76 packs (into mid-2028)
+29 packs (art first repeats in the Jul 18, 2027 pack); quotes (539, 7 a week) last
+about 77 packs (into June 2028) and words (907, 6 a week) about 151 packs (into late 2029)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
 | Art | 72 works | 226 works, then 540 (second batch), then 641 (maps) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
-| Quotes | 43 | 216, then 394 |
-| Words | 42 | 206, then 456 |
+| Quotes | 43 | 216, then 394, then 539 |
+| Words | 42 | 206, then 456, then 907 |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
@@ -215,3 +215,33 @@ from closing punctuation alone, so lines lifted from longer sentences (most poem
 Thoreau's "We need the tonic of wildness") read as whole. It is now worked out from each
 quote's boundaries in its Gutenberg text (80 corrected). The flag isn't shown on cards or
 pages yet; it records whether the quote is an excerpt.
+
+## Text, third batch (Dec 19)
+
+**Quotes 394 → 539.** 168 candidates: more Thoreau, Emerson (*Nature*, the essays), Melville,
+Dickens, Austen, Twain's calendar maxims, Bierce's *Devil's Dictionary* (including Ocean,
+Telescope and Architect for the theme packs), Shakespeare's plays and sonnets, Bacon, Pascal,
+Johnson through Boswell, Gibran, Tagore, Blake, Burns and others. Each was checked word for
+word against the Gutenberg text on its record, de-duplicated against the existing quotes
+(either one inside the other counts), and rendered to make sure it fits. 26 failed the first
+pass: three were reworded to the edition's text (Sonnet 73's "ruined choirs", Cymbeline's
+"o' th' sun", Van Helsing's "lights; you are one"), two were dropped because a speech tag
+splits the line in the book (the Duchess's "If everybody minded their own business", Humpty
+Dumpty's "When I use a word"), and the rest weren't in the named book (Westminster Bridge,
+Crossing the Bar and others in selections that leave them out; misattributions such as
+"Familiarity breeds contempt") or were already in. The excerpt flag (`shortened`) comes
+from each quote's boundaries in its source, as in the second batch. `verify-quotes`: 539
+of 539 match.
+
+**Words 456 → 907.** 451 new words with original CC0 definitions, examples and short
+etymologies, in four batches: printmaking and Japanese art (aquatint,
+baren, bokashi, mezzotint, surimono, tokonoma), the macabre (catacomb, ossuary, memento mori,
+revenant), the garden (calyx, coppice, espalier, rhizome), the sea and ships (binnacle,
+gunwale, portolan, spinnaker), the sky (asterism, gibbous, occultation, parallax), birds
+(covey, eyrie, nuthatch, osprey), maps (cartouche, graticule, hachure, toponym), winter
+(firn, graupel, sastrugi) and buildings (clerestory, loggia, mullion, quoin), plus about 230
+everyday good words. Theme tags are given only where the word itself belongs to the theme,
+not where only its origin or example does (a goose in the example doesn't make a word
+`birds`). Woodcuts went from 5 tagged words to 21 and Japanese prints from 4 to 20, so their
+theme packs can carry a matching word. Every word fits its card with and without the
+etymology line; ids are unique.
