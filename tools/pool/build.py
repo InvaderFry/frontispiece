@@ -2,6 +2,7 @@
 
     python -m tools.pool.build [--cache DIR] [--limit N]   # add new works from pool/queries.json
     python -m tools.pool.build --rerender [--cache DIR]    # redo every cached image
+    python -m tools.pool.build --retag                     # theme tags and flags again
 
 For each candidate: screen, trim the paper, choose portrait or rotated-wide
 layout, crop (slid toward detail) or fit whole, stretch contrast, dither, score,
@@ -46,8 +47,14 @@ THEMES = {
     "winter": r"\bsnow|winter|\bice\b|skat|sleigh|frost|christmas|yule|blizzard",
     "botanical": r"botan|flower|\bplant|\brose|lily|lilies|tulip|fruit|\bleaf|leaves|blossom|iris|peony|chrysanthemum",
     "japanese-prints": r"woodblock print|ukiyo|\bjapan|hokusai|hiroshige|utagawa|kuniyoshi|hasui",
-    "maps": r"\bmap\b|\bmaps\b|\bchart\b|atlas|plan of|\bplan de",
-    "birds": r"\bbirds?\b|owl|heron|crane|eagle|sparrow|hawk|parrot|swallow|goose|geese|duck|rooster|cock\b|pheasant",
+    "maps": r"\bmap\b|\bmaps\b|\bchart\b|atlas|plan of|\bplan de|\bpianta\b|\bcarte\b|\bkaart|\bkarte\b|"
+            r"bird.s.eye view|\bgrundriss",
+    # Lookaheads drop the misses seen in review: bird's-eye views, building-site cranes,
+    # Eagle Wharf, hawk moths, "Swallow it", and "owl" inside bowl or howl.
+    "birds": r"\bbirds?\b(?![’']s.eye)|\bowls?\b|heron|(?<!great |a big )\bcranes?\b(?!-like)|eagle(?! wharf)|"
+             r"sparrow|\bhawks?\b(?! moth)|parrot|swallows?\b(?! it)|goose|geese|duck|rooster|cock\b|pheasant|"
+             r"peacock|peahen|egret|stork|magpie|finch|pigeon|\bdoves?\b|kingfisher|\bwren|\bswans?\b|night.?jar|"
+             r"\bgulls?\b|falcon|\bkites?\b|pelican|ostrich|flamingo|cuckoo|bunting|warbler|\bjay\b|\bcrows?\b|\braven",
     "woodcuts": r"woodcut",
     "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet|celestial|\bsun\b|night",
     "architecture": r"cathedral|church|temple|palace|bridge|\bview of|architect|ruins|basilica|piazza|tower",
@@ -98,9 +105,17 @@ def is_flat(rec: dict) -> bool:
     return bool(ARTIC_FLAT.search((rec.get("keywords") or [""])[0]))
 
 
+# Subjects that museum descriptions mention in passing (a crane on a building site, a dove
+# in an Annunciation, "topographical" landscapes): matched on the title, medium and
+# keywords only, never the description.
+SUBJECT_THEMES = {"birds", "maps"}
+
+
 def tags_for(rec: dict) -> tuple[list[str], list[str]]:
-    text = " ".join([rec["title"], rec["medium"], rec.get("alt", "")] + rec.get("keywords", []))
-    themes = sorted(k for k, pat in THEMES.items() if re.search(pat, text, re.I))
+    short = " ".join([rec["title"], rec["medium"]] + rec.get("keywords", []))
+    text = short + " " + rec.get("alt", "")
+    themes = sorted(k for k, pat in THEMES.items()
+                    if re.search(pat, short if k in SUBJECT_THEMES else text, re.I))
     flags = sorted(k for k, pat in FLAGS.items() if re.search(pat, text, re.I))
     return themes, flags
 
@@ -161,11 +176,20 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--cache", type=Path, help="keep downloaded images here")
     ap.add_argument("--rerender", action="store_true")
+    ap.add_argument("--retag", action="store_true", help="recompute theme tags and flags from each record")
     ap.add_argument("--limit", type=int, help="stop after this many new works")
     args = ap.parse_args()
     cfg = cfgmod.load()
     ART_DIR.mkdir(parents=True, exist_ok=True)
     pool = load_json(ART_JSON, [])
+
+    if args.retag:
+        for rec in pool:
+            themes, flags = tags_for(rec)
+            if (themes, flags) != (rec.get("themes"), rec.get("flags")):
+                print(f"{rec['id']}: themes {rec.get('themes')} → {themes}, flags {rec.get('flags')} → {flags}")
+            rec["themes"], rec["flags"] = themes, flags
+        return save(pool)
 
     if args.rerender:
         for i, rec in enumerate(pool):

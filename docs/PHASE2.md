@@ -46,13 +46,13 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art lasts about 10 packs (into late February);
-quotes (216, 7 a week) and words (206, 6 a week) last until about July 2027 before they
-repeat, least recently used first.
+Light. At 21 art cards a week the unseen art (540 works after the second batch) lasts about
+25 packs (art first repeats in the Jun 20, 2027 pack); quotes (216, 7 a week) and words
+(206, 6 a week) last until about July 2027 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works |
+| Art | 72 works | 226 works, then 540 (second batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216 |
 | Words | 42 | 206 |
@@ -79,10 +79,26 @@ with its museum link, every quote with its Gutenberg book, the CC0 words, Wikipe
 under CC BY-SA 4.0, the OFL fonts). `build-pool` and `import-history` rewrite it when they
 commit; run it by hand after editing quotes or words (`--check` reports a stale file).
 
-Themes: japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27,
+Themes after the first batch: japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27,
 woodcuts 25, winter 23, birds 20, macabre 18, maps 10 (several are 1909 Plan of Chicago
-plates). At Standard, the first maps pack (Mar 7) has only 4 maps among its 21 works, so it
-goes out unlabelled (see Themes below); the pool needs more maps before then.
+plates). At Standard, the first maps pack (Mar 7) had only 4 maps among its 21 works.
+
+**Art, second batch (Dec 19).** 97 new searches (maps, plans and city views, birds by
+species, Bewick, Japanese bird-and-flower prints, and landscape etchers: Haden, Daubigny,
+Zorn, Jongkind, Millet, Lepère, Ruisdael, Waterloo, Everdingen, Claude). 370 works came in;
+a contact-sheet review dropped 56 (very dark paintings, near-blank sketches, small images
+on wide margins, thin pillar prints, book covers, a newspaper page, and two works already
+in the pool from the other museum that the hash missed), leaving **540**. Theme tagging:
+`maps` also matches pianta, carte, kaart, karte and bird's-eye view; `birds` names more
+species; and both now match only the title, medium and museum keywords, not the long
+description, which mentions a crane on a building site or a dove in an Annunciation.
+`python -m tools.pool.build --retag` reapplies the tags (10 older works changed).
+Themes now: japanese-prints 119, architecture 68, sea 64, birds 62, astronomy 55,
+woodcuts 44, botanical 42, macabre 40, winter 33, maps 14. A simulated year at Standard from
+the Dec 27 pack labels every themed pack (maps 9 of 21 on Mar 7 and 6 of 21 on Oct 17)
+except the second and third winter packs of Dec 2027. Maps stay the thinnest theme: the Art
+Institute and Cleveland hold few, so more need a new source (the Library of Congress,
+Rijksmuseum and Smithsonian open-access APIs all answer from here).
 
 **History.** Importing through this session's proxy runs at about one day a minute
 (Wikimedia rate limits), so the rest goes through a new manual workflow:
