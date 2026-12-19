@@ -55,7 +55,10 @@
     { "q": "Turner Liber Studiorum", "limit": 4 },
     { "q": "mountain landscape drawing", "limit": 4 },
     { "q": "animal print", "limit": 4 },
-    { "q": "insect engraving", "limit": 3 }
+    { "q": "insect engraving", "limit": 3 },
+    { "q": "Plan of Chicago", "limit": 5 },
+    { "q": "map", "limit": 4 },
+    { "q": "plan of the city", "limit": 3 }
   ],
   "cleveland": [
     { "q": "snow landscape", "limit": 6 },
@@ -97,7 +100,9 @@
     { "q": "Hasui", "limit": 3 },
     { "q": "mountain", "limit": 4 },
     { "q": "horse", "limit": 3 },
-    { "q": "cat", "limit": 3 }
+    { "q": "cat", "limit": 3 },
+    { "q": "map of", "limit": 8 },
+    { "q": "plan of", "limit": 6 }
   ],
   "met": [361985, 690986, 336259, 362627, 37193, 54433, 264591, 827080, 45734]
 }

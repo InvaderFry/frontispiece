@@ -43,21 +43,21 @@ carry on as before.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 221 works |
+| Art | 72 works | 226 works |
 | History | Dec 19 – Mar 4 | Dec 19 – Mar 25; the rest by the `import-history` workflow |
 
-**Art.** 70 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
+**Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
-Vallotton, Winslow Homer, Kuniyoshi, Kunisada). Of 189 works fetched, 15 were objects
-(vessels, coins, a clock, sculpture) and 25 looked bad on e-ink after a contact-sheet review
-(very dark paintings, near-blank sketches, framed photos, thin strips); the 25 are in
+Vallotton, Winslow Homer, Kuniyoshi, Kunisada). Of 196 works fetched, 15 were objects
+(vessels, coins, a clock, sculpture) and 27 looked bad on e-ink after a contact-sheet review
+(very dark paintings, near-blank sketches, framed photos, thin strips); those are in
 `pool/skip.json`. The Art Institute's search returns every kind of object, so `build.py`
 now keeps only flat works there (prints, drawings, paintings) by classification.
 
 Unseen works now last about 17 more weekly packs (into mid-April). Themes:
-japanese-prints 46, sea 37, architecture 36, astronomy 30, botanical 27, woodcuts 24,
-winter 23, birds 20, macabre 18, **maps 7**. The first maps pack (twelfth pack, early March)
-would be 7 maps plus general works; more map searches are worth adding before then.
+japanese-prints 46, architecture 39, sea 37, astronomy 30, botanical 27, woodcuts 25,
+winter 23, birds 20, macabre 18, maps 10 (several are 1909 Plan of Chicago plates).
+The first maps pack (the twelfth, early March) fills its other two slots with general works.
 
 **History.** Importing through this session's proxy runs at about one day a minute
 (Wikimedia rate limits), so the rest goes through a new manual workflow:

@@ -516,7 +516,7 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
 - [ ] Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
 - [ ] Themes and holiday overrides.
-- [ ] Grow the pool to 500, then 2,000. *(Dec 19: 221.)*
+- [ ] Grow the pool to 500, then 2,000. *(Dec 19: 226.)*
 
 **Phase 3 — Companion pages**
 

@@ -1657,6 +1657,53 @@
  },
  {
   "source": "artic",
+  "source_id": "196352",
+  "title": "Plan of the Center of the City, the 1909 Plan of Chicago",
+  "artist": "Daniel Hudson Burnham",
+  "date": "1909",
+  "medium": "Ink and watercolor on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/196352",
+  "image_url": "https://www.artic.edu/iiif/2/dfe7733e-3f44-1bb2-5c65-fc9bb288b684/full/1686,/0/default.jpg",
+  "keywords": [
+   "ink",
+   "ink",
+   "Chicago",
+   "paper (fiber product)",
+   "architecture",
+   "architectural drawing"
+  ],
+  "alt": "A work made of ink and watercolor on paper.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2152
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.941,
+  "contrast": 1.0,
+  "balance": 0.979,
+  "fill": 0.823,
+  "id": "artic-196352",
+  "size": [
+   1686,
+   2152
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0868cc38d0f0e0e0"
+ },
+ {
+  "source": "artic",
   "source_id": "196372",
   "title": "Plate 129 from The Plan of Chicago, 1909: Chicago. The Business Center of the City, Within the First Circuit Boulevard, Showing the Proposed Grand East-and-West Axis and Its Relation to Grant Park and the Yacht Harbor; the Railway Terminals Schemes on the South and West Sides, and the Civic Center",
   "artist": "Daniel Hudson Burnham",
@@ -1710,6 +1757,60 @@
   ],
   "flags": [],
   "phash": "f2f0d1d2aaf8dcfa"
+ },
+ {
+  "source": "artic",
+  "source_id": "196402",
+  "title": "Proposed Civic Center Square, Plan of Chicago",
+  "artist": "Daniel Hudson Burnham",
+  "date": "1909",
+  "medium": "Ink on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/196402",
+  "image_url": "https://www.artic.edu/iiif/2/ba7e480c-165c-297f-cbaa-fe45580ae1d7/full/1686,/0/default.jpg",
+  "keywords": [
+   "architectural drawing",
+   "Chicago",
+   "architectural drawing",
+   "ink",
+   "20th Century",
+   "architecture",
+   "paper (fiber product)",
+   "presentation drawing",
+   "architecture",
+   "city scenes",
+   "drawing",
+   "illinois",
+   "plan"
+  ],
+  "alt": "A work made of ink on paper.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   0,
+   1685,
+   893
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.857,
+  "contrast": 0.824,
+  "balance": 0.757,
+  "fill": 0.999,
+  "id": "artic-196402",
+  "size": [
+   1686,
+   893
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "f0f0b2b2f2748386"
  },
  {
   "source": "artic",
@@ -2614,6 +2715,58 @@
   "themes": [],
   "flags": [],
   "phash": "99b170f0b8d39b38"
+ },
+ {
+  "source": "artic",
+  "source_id": "28849",
+  "title": "A City Park",
+  "artist": "William Merritt Chase",
+  "date": "c. 1887",
+  "medium": "Oil on canvas",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/28849",
+  "image_url": "https://www.artic.edu/iiif/2/72a76270-d6f4-e744-d47b-307873a8e8ff/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "oil painting",
+   "oil paint (paint)",
+   "Impressionism",
+   "cityscapes",
+   "organic material",
+   "american arts",
+   "painting (image making)",
+   "women",
+   "weather/seasons",
+   "leisure",
+   "landscapes",
+   "urban life"
+  ],
+  "alt": "Small painting of woman in pink and black sitting on park bench.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1169
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.888,
+  "contrast": 1.0,
+  "balance": 0.862,
+  "fill": 0.764,
+  "id": "artic-28849",
+  "size": [
+   1686,
+   1169
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "f6f070589bb5e7e1"
  },
  {
   "source": "artic",
@@ -7256,6 +7409,54 @@
  },
  {
   "source": "cleveland",
+  "source_id": "127250",
+  "title": "View of Venice",
+  "artist": "Jacopo de' Barbari",
+  "date": "1500",
+  "medium": "woodcut from six blocks on six sheets of paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1949.565",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1949.565/1949.565_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut from six blocks on six sheets of paper",
+   "Prints",
+   "Italy, early 16th Century"
+  ],
+  "alt": "By the end of the 1400s, Venice had emerged as the major printing center in Europe, where books were printed in various languages to be shipped around the world. The city also became the great emporium for prints, and the woodcut developed beyond its humble origins as a popular art for devotional imagery, playing cards, and later for book illustration. <em>View of Venice</em> epitomizes this new ambitious scope for the woodcut, and is a landmark in the history of printmaking. This monumental print can be compared in scale only to a mural decoration and presumably served as a less expensive surrogate for paintings. The six sheets that make up the design would have been pasted either onto a canvas or the wall itself, resulting in the survival of only 12 impressions of the original edition like this one, and only three in America. The goal of the print was to depict Venice as seen from above. No single vantage point would have been sufficient, so Jacopo de' Barbari and a team of surveyors climbed various towers and tall buildings to record small sections of the city. These individual views were combined to form the map which follows a single, though inconsistent, system of perspective. Unprecedented for its exactness of detail and difficulty of execution, <em>View of Venice</em> represents the first attempt to render the image of a city according to the laws of geometry. The view also highlights the seafaring trade activities of Venice, depicting Mercury, god of commerce, presiding over the city, while Neptune, god of the seas, keeps watch over the entrance to the city's Grand Canal.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   153,
+   0,
+   3242,
+   1637
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.824,
+  "contrast": 0.811,
+  "balance": 0.756,
+  "fill": 0.908,
+  "id": "cleveland-127250",
+  "size": [
+   3400,
+   1637
+  ],
+  "themes": [
+   "architecture",
+   "maps",
+   "woodcuts"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "742c3c3e07319958"
+ },
+ {
+  "source": "cleveland",
   "source_id": "129843",
   "title": "Landscape with Saint Jerome and Two Lions",
   "artist": "Domenico Campagnola",
@@ -10189,6 +10390,48 @@
   ],
   "flags": [],
   "phash": "8e0359158d4b139e"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "98369",
+  "title": "The Plan",
+  "artist": "Paul Rajon",
+  "date": "1870",
+  "medium": "etching with white heightening",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1918.105",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1918.105/1918.105_print.jpg",
+  "keywords": [
+   "Print",
+   "etching with white heightening",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   150,
+   5,
+   2340,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.875,
+  "contrast": 1.0,
+  "balance": 0.689,
+  "fill": 0.895,
+  "id": "cleveland-98369",
+  "size": [
+   2461,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "6f656f4733013313"
  },
  {
   "source": "cleveland",
