@@ -56,7 +56,7 @@ THEMES = {
              r"peacock|peahen|egret|stork|magpie|finch|pigeon|\bdoves?\b|kingfisher|\bwren|\bswans?\b|night.?jar|"
              r"\bgulls?\b|falcon|\bkites?\b|pelican|ostrich|flamingo|cuckoo|bunting|warbler|\bjay\b|\bcrows?\b|\braven",
     "woodcuts": r"woodcut",
-    "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet|celestial|\bsun\b|night",
+    "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet(?!\))|celestial|\bsun\b|night",
     "architecture": r"cathedral|church|temple|palace|bridge|\bview of|architect|ruins|basilica|piazza|tower",
     "sea": r"\bships?\b|\bsea\b|harbou?r|\bboats?\b|coast|\bwaves?\b|sail|shore|ocean|fishing",
     "macabre": r"skelet|death|devil|witch|ghost|demon|skull|macabre|grave",
@@ -101,7 +101,7 @@ def hamming(a: str, b: str) -> int:
 def is_flat(rec: dict) -> bool:
     """Prints, drawings and paintings; not vessels, coins, sculpture or textiles."""
     if rec["source"] != "artic":
-        return True  # Cleveland is searched by type; Met works are chosen by hand
+        return True  # Cleveland is searched by type, LoC only for maps; Met works by hand
     return bool(ARTIC_FLAT.search((rec.get("keywords") or [""])[0]))
 
 
@@ -205,11 +205,14 @@ def main() -> None:
     titles = {(r["title"].lower(), r["artist"].lower()) for r in pool}
     queries = load_json(POOL / "queries.json", {})
     candidates = []
-    for source in ("artic", "cleveland"):
+    for source in ("artic", "cleveland", "loc"):
         if source not in cfg["art"].get("sources", [source]):
             continue
         for q in queries.get(source, []):
-            found = getattr(sources, source)(q["q"], q["limit"])
+            if source == "loc":  # slow per-item lookups: skip works already decided
+                found = sources.loc(q["q"], q["limit"], known=have | skip)
+            else:
+                found = getattr(sources, source)(q["q"], q["limit"])
             print(f"{source} “{q['q']}”: {len(found)}")
             candidates += found
     if "met" in cfg["art"].get("sources", ["met"]):

@@ -46,13 +46,13 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (540 works after the second batch) lasts about
-25 packs (art first repeats in the Jun 20, 2027 pack); quotes (216, 7 a week) and words
+Light. At 21 art cards a week the unseen art (641 works with the maps) lasts about
+29 packs (art first repeats in the Jul 18, 2027 pack); quotes (216, 7 a week) and words
 (206, 6 a week) last until about July 2027 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216 |
 | Words | 42 | 206 |
@@ -96,9 +96,23 @@ description, which mentions a crane on a building site or a dove in an Annunciat
 Themes now: japanese-prints 119, architecture 68, sea 64, birds 62, astronomy 55,
 woodcuts 44, botanical 42, macabre 40, winter 33, maps 14. A simulated year at Standard from
 the Dec 27 pack labels every themed pack (maps 9 of 21 on Mar 7 and 6 of 21 on Oct 17)
-except the second and third winter packs of Dec 2027. Maps stay the thinnest theme: the Art
-Institute and Cleveland hold few, so more need a new source (the Library of Congress,
-Rijksmuseum and Smithsonian open-access APIs all answer from here).
+except the second and third winter packs of Dec 2027. Maps stayed the thinnest theme: the Art Institute and Cleveland hold few.
+
+**Maps from the Library of Congress (Dec 19).** A new source, `loc` in
+`tools/pool/sources.py` and `art.sources`, searches the Geography and Map Division. Its
+digitized maps are free to use unless a Rights Advisory says otherwise, so a map is kept
+only with no rights or access advisory, a date of 1930 or earlier (US public domain), and a
+single image (multi-sheet sets are left out). Each kept map is looked up for its credits
+(mapmaker, date, medium); images come from the IIIF service at the same 1,686 px width as
+the Art Institute's. loc.gov answers bursts with 503s, so calls are 1.5 s apart and retried;
+the 30 searches in `pool/queries.json` (bird's-eye views, city plans, world maps, harbour
+and coast charts, portolans, pictorial maps, regions) took about 40 minutes, and later builds
+don't look up maps already in the pool or skipped. 127 came in; review dropped 26 (dark or
+faded scans, manuscript fragments, globe photographs and gores, brochure pages, a text
+broadside), leaving **641 works, 115 tagged maps**. Captions read "Library of Congress";
+cataloguers' bracketed titles lose their brackets. LoC subject headings say "Earth
+(Planet)", which no longer counts as astronomy. The simulated year now fills both maps
+packs (Mar 7, Oct 17) with 21 maps of 21; art first repeats in the Jul 18, 2027 pack.
 
 **History.** Importing through this session's proxy runs at about one day a minute
 (Wikimedia rate limits), so the rest goes through a new manual workflow:

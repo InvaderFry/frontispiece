@@ -1,0 +1,70 @@
+"""Library of Congress map source: rights, date and single-image filters, without the network."""
+import json
+
+from tools.pool import sources
+
+IIIF = "https://tile.loc.gov/image-services/iiif/service:gmd:x:{n}"
+
+
+def result(n, date="1877", files=1, **kw):
+    return {"url": f"https://www.loc.gov/item/{n}/", "title": f"Map {n}", "date": date,
+            "access_restricted": False, "image_url": [f"{IIIF.format(n=n)}/full/pct:12.5/0/default.jpg"],
+            "resources": [{"files": files}], "subject": ["boston"], **kw}
+
+
+def test_loc_keeps_only_public_domain_single_maps(monkeypatch):
+    search = {"results": [
+        result(1),
+        result(2, date="1950"),                   # too recent for US public domain
+        result(3, files=4),                        # a multi-sheet set
+        result(4, access_restricted=True),
+        result(5),                                 # the item page carries a rights advisory
+        result(6, date="1800-1899"),
+    ]}
+    items = {n: {"item": {"title": f"Map {n}.", "contributor_names": ["Bachmann, John, active 1849-1885"],
+                          "date": "1877", "medium": ["col. map 47 x 64 cm."], "genre": ["Aerial views"],
+                          "notes": ["Bird's-eye-view."]}} for n in (1, 6)}
+    items[5] = {"item": {"title": "Map 5", "rights_advisory": ["Rights status not evaluated."]}}
+    calls = []
+
+    def fake(url):
+        calls.append(url)
+        if "/maps/?" in url:
+            return search
+        return items[int(url.split("/item/")[1].split("/")[0])]
+
+    monkeypatch.setattr(sources, "loc_json", fake)
+    out = sources.loc("bird's eye view", 5)
+    assert [r["source_id"] for r in out] == ["1", "6"]
+    r = out[0]
+    assert r["title"] == "Map 1" and r["artist"] == "John Bachmann" and r["museum"] == "Library of Congress"
+    assert r["image_url"] == IIIF.format(n=1) + "/full/1686,/0/default.jpg"
+    assert r["keywords"][0] == "map"
+    assert not any("/item/2/" in c or "/item/3/" in c or "/item/4/" in c for c in calls)  # filtered before lookup
+    json.dumps(out)
+
+
+def test_person_names():
+    assert sources.person("Glover, E. S. (Eli Sheldon)") == "E. S. Glover"
+    assert sources.person("Ruger, A. (Albert), 1829-1899") == "A. Ruger"
+    assert sources.person("L. Prang & Co") == "L. Prang & Co"
+    assert sources.person("United States. Coast Survey.") == "United States. Coast Survey"
+
+
+def test_loc_titles():
+    assert sources.loc_title("[Map of the Islamic world]") == "Map of the Islamic world"
+    assert sources.loc_title("Plan of the city of Boston.") == "Plan of the city of Boston"
+    assert sources.loc_title("[Chart] of the coast [and harbor]") == "[Chart] of the coast [and harbor]"
+
+
+def test_loc_known_items_count_but_arent_looked_up(monkeypatch):
+    lookups = []
+
+    def fake(url):
+        if "/maps/?" in url:
+            return {"results": [result(1), result(7), result(8)]}
+        lookups.append(url)
+        return {"item": {"title": "x"}}
+    monkeypatch.setattr(sources, "loc_json", fake)
+    out = sources.loc("plan", 2, known={"loc-1"})
+    assert [r["source_id"] for r in out] == ["7"] and len(lookups) == 1

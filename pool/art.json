@@ -24903,6 +24903,4783 @@
   "phash": "556d6f7d5d332771"
  },
  {
+  "source": "loc",
+  "source_id": "00556408",
+  "title": "Smith's new map of London",
+  "artist": "C. Smith & Son",
+  "date": "1860",
+  "medium": "1 map : hand col. ; 36 x 63 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/00556408/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct000585/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "england",
+   "maps",
+   "london (england)",
+   "london"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1104
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 1.0,
+  "balance": 0.975,
+  "fill": 0.809,
+  "id": "loc-00556408",
+  "size": [
+   1686,
+   1104
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "557f4f57731d575f"
+ },
+ {
+  "source": "loc",
+  "source_id": "2001620482",
+  "title": "Venezia",
+  "artist": "Wagner & Debes",
+  "date": "1886",
+  "medium": "1 map : col. ; 24 x 35 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2001620482/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct000630/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "italy",
+   "venice (italy)",
+   "venice"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1202
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.9,
+  "contrast": 1.0,
+  "balance": 0.922,
+  "fill": 0.743,
+  "id": "loc-2001620482",
+  "size": [
+   1686,
+   1202
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2868c9290e4e8d48"
+ },
+ {
+  "source": "loc",
+  "source_id": "2001620486",
+  "title": "Map of New London County, Connecticut",
+  "artist": "Henry Francis Walling",
+  "date": "1854",
+  "medium": "1 map : hand col. ; 108 x 162 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2001620486/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd378:g3783:g3783n:la000066/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "new london county",
+   "united states",
+   "new london county (conn.)",
+   "connecticut",
+   "real property",
+   "maps"
+  ],
+  "alt": "LC Land ownership maps, 66",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1241
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.913,
+  "contrast": 1.0,
+  "balance": 0.991,
+  "fill": 0.72,
+  "id": "loc-2001620486",
+  "size": [
+   1686,
+   1241
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "50c494448a9ed450"
+ },
+ {
+  "source": "loc",
+  "source_id": "2001620493",
+  "title": "Huitieme plan de Paris divisé en ses vingts quartiers",
+  "artist": "Nicolas de Fer",
+  "date": "1705",
+  "medium": "1 map ; 46 x 57 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2001620493/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct000646/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "france",
+   "maps",
+   "paris",
+   "paris (france)"
+  ],
+  "alt": "\"Pour servir au Traité de la police ... page 17.\"",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1367
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.894,
+  "contrast": 1.0,
+  "balance": 0.994,
+  "fill": 0.654,
+  "id": "loc-2001620493",
+  "size": [
+   1686,
+   1367
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0b07334b430b0f37"
+ },
+ {
+  "source": "loc",
+  "source_id": "2002628196",
+  "title": "Map of North America",
+  "artist": "Charles Smith",
+  "date": "1849",
+  "medium": "1 map : col. ; 77 x 61 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2002628196/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct000815/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "north america"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2147
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.934,
+  "contrast": 1.0,
+  "balance": 0.957,
+  "fill": 0.822,
+  "id": "loc-2002628196",
+  "size": [
+   1686,
+   2147
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "e4cf4729121a8be6"
+ },
+ {
+  "source": "loc",
+  "source_id": "2003630537",
+  "title": "A new map of the world : with all the new discoveries by Capt. Cook and other navigators : ornamented with the Solar System, the eclipses of the sun, moon & planets &c",
+  "artist": "Kitchen, T., Junior",
+  "date": "1799",
+  "medium": "1 map : hand col. ; 2 hemispheres each 51 cm. in diam., on sheet 70 x 112 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2003630537/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct001219/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "earth",
+   "world maps",
+   "magnetic declination",
+   "early works to 1800",
+   "maps"
+  ],
+  "alt": "Relief shown pictorially. Also shows lines of magnetic variation and marine wind-direction arrows. \"Published as the Act directs, Aug't 1st 1799, by I. Evans, No. 41 Long Lane, West Smithfield.\" Originally printed on 2 sheets.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   17,
+   1686,
+   911
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.932,
+  "contrast": 0.949,
+  "balance": 0.867,
+  "fill": 0.973,
+  "id": "loc-2003630537",
+  "size": [
+   1686,
+   941
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "6bc4a6b3179ecc5c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2003683707",
+  "title": "A new universal atlas, comprising separate maps of all the principal empires, kingdoms & states throughout the world, and forming a distinct atlas of the United States",
+  "artist": "J. Greenleaf",
+  "date": "1848",
+  "medium": "1 atlas (67 leaves of plates, [11] p.) : 65 hand col. maps ; 38 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2003683707/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3m:g3200m:g3200m:gct00074:ca000057/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "World atlases",
+   "world atlases",
+   "louisiana",
+   "united states"
+  ],
+  "alt": "Relief shown by hachures. Engraved title page. LC copy quarter bound in brown leather over brown cloth. Acquisitions control no. 2003-14",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   50,
+   0,
+   1686,
+   1379
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.664,
+  "contrast": 0.716,
+  "balance": 0.629,
+  "fill": 0.629,
+  "id": "loc-2003683707",
+  "size": [
+   1686,
+   1410
+  ],
+  "themes": [
+   "botanical",
+   "macabre",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "296a381e26234165"
+ },
+ {
+  "source": "loc",
+  "source_id": "2004626169",
+  "title": "Plan der Stadt Paris mit ihren umliegenden Gegenden = Plan de la ville de Paris avec ses environs",
+  "artist": "Jos Lantz",
+  "date": "1805",
+  "medium": "1 map ; 38 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2004626169/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct001516/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "france",
+   "maps",
+   "paris metropolitan area (france)",
+   "paris metropolitan area",
+   "paris (france)",
+   "paris"
+  ],
+  "alt": "Relief shown by hachures. Title in German and French. Place names in French.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   54,
+   50,
+   1635,
+   1298
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.835,
+  "contrast": 1.0,
+  "balance": 0.779,
+  "fill": 0.671,
+  "id": "loc-2004626169",
+  "size": [
+   1686,
+   1298
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "4b560e5f5743690d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2004629150",
+  "title": "Colton's Japan : Nippon, Kiusiu, Sikok, Yesso and the Japanese Kuriles",
+  "artist": "G. Woolworth Colton",
+  "date": "1855",
+  "medium": "1 map : col. ; 29 x 36 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2004629150/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7960:g7960:ct001195/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "japan",
+   "maps"
+  ],
+  "alt": "Insets: Yesso and the Japanese Koriles--Bay of Nagasaki. Relief indicated by hachures. Washington or Greenwich meridian.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   8,
+   1686,
+   1444
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.804,
+  "contrast": 0.984,
+  "balance": 0.747,
+  "fill": 0.622,
+  "id": "loc-2004629150",
+  "size": [
+   1686,
+   1448
+  ],
+  "themes": [
+   "japanese-prints",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "9b6b63c68e39656c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2004630562",
+  "title": "Military training map, Mexico",
+  "artist": "Agustin Diaz",
+  "date": "1846",
+  "medium": "1 ms. map ; 17 x 23 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2004630562/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:ct000562/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "mexico",
+   "fortification",
+   "maps, manuscript"
+  ],
+  "alt": "Shows unidentified settlements and a fortification. Relief shown pictorially. \"Withdrawn for transfer to the War Department as a gift from Hou. A.B. Hagner, April 27, 1914.\" Title derived from The Luso-Hispanic World in Maps.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   139,
+   0,
+   1686,
+   1297
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.639,
+  "contrast": 0.675,
+  "balance": 0.596,
+  "fill": 0.632,
+  "id": "loc-2004630562",
+  "size": [
+   1686,
+   1297
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "630f256169616363"
+ },
+ {
+  "source": "loc",
+  "source_id": "2005625107",
+  "title": "Map of the world on the Mercator projection",
+  "artist": "Unknown mapmaker",
+  "date": "1875",
+  "medium": "1 ms. map : col. ; 14 x 30 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2005625107/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:cwh00200/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "earth",
+   "world maps, manuscript"
+  ],
+  "alt": "Shows latitude of Virginia. Title, date, and scale from Stephenson's Civil War maps, 1989. Pen-and-ink and pencil over grid, mounted on cloth. In ink in upper left corner: No. 4.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   8,
+   0,
+   1678,
+   885
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.824,
+  "contrast": 0.724,
+  "balance": 0.791,
+  "fill": 0.99,
+  "id": "loc-2005625107",
+  "size": [
+   1686,
+   885
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "435b4bc96c62c484"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006458040",
+  "title": "Johnson's new illustrated (steel plate) family atlas, with descriptions, geographical, statistical, and historical",
+  "artist": "A. J. Johnson",
+  "date": "1863",
+  "medium": "1 atlas (1 v. (various pagings)) : ill. (some col., some hand col.), hand col. maps ; 47 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006458040/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3701:g3701s:cw0013970/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "World atlases",
+   "world atlases",
+   "united states"
+  ],
+  "alt": "Relief shown by hachures. Johnson's new military map of the United States showing forts, military posts &c. with enlarged plans of southern harbors; Map 20-21, listed in LC Civil War maps (2nd ed.), 13.97. LC copy imperfect: Brittle. Library of Congress. Civil War maps (2nd ed.), 13.97",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1244
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.829,
+  "contrast": 0.946,
+  "balance": 0.784,
+  "fill": 0.718,
+  "id": "loc-2006458040",
+  "size": [
+   1686,
+   1244
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "594daa16565b5d7b"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006458330",
+  "title": "Map of eastern China, Japan, and Korea",
+  "artist": "Unknown mapmaker",
+  "date": "1880",
+  "medium": "1 map ; 15 x 20 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006458330/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005242/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "japan",
+   "maps",
+   "korea",
+   "china"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1614,
+   1464
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.642,
+  "contrast": 0.718,
+  "balance": 0.598,
+  "fill": 0.585,
+  "id": "loc-2006458330",
+  "size": [
+   1686,
+   1464
+  ],
+  "themes": [
+   "japanese-prints",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "93351c6d696635c9"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006458431",
+  "title": "China and Japan",
+  "artist": "Keith Johnston",
+  "date": "1881",
+  "medium": "1 map : col. ; 45 x 59 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006458431/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005243/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "japan",
+   "maps",
+   "china"
+  ],
+  "alt": "Relief shown by hachures. Includes map of \"Islands of Japan.\" At upper right corner: 35. LC copy stamped on: 626888.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   21,
+   1665,
+   1349
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.776,
+  "contrast": 0.907,
+  "balance": 0.713,
+  "fill": 0.664,
+  "id": "loc-2006458431",
+  "size": [
+   1686,
+   1349
+  ],
+  "themes": [
+   "japanese-prints",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "cb0b3c04440d93d2"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006458819",
+  "title": "Large scale map of China and adjacent countries",
+  "artist": "Geographia Map Company",
+  "date": "1900",
+  "medium": "1 map : col. ; 60 x 93 cm., folded to 22 x 20 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006458819/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005340/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "china",
+   "maps"
+  ],
+  "alt": "Title from panel. Publisher's map list on cover and \"Map of the far east and the Pacific area\" on verso.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   3,
+   0,
+   1679,
+   1108
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.88,
+  "contrast": 1.0,
+  "balance": 0.799,
+  "fill": 0.802,
+  "id": "loc-2006458819",
+  "size": [
+   1686,
+   1108
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "9212070707878d8d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006458855",
+  "title": "Map of China",
+  "artist": "Fort Dear",
+  "date": "1900",
+  "medium": "1 map : col. ; 27 x 34 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006458855/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005344/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "china",
+   "maps"
+  ],
+  "alt": "Relief shown by hachures. Includes index and population list. On verso: 33192.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1255
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 1.0,
+  "balance": 0.795,
+  "fill": 0.712,
+  "id": "loc-2006458855",
+  "size": [
+   1686,
+   1255
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "3f53e7c7653f1f17"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006459040",
+  "title": "Map of China prepared for the China Inland Mission",
+  "artist": "Edward Stanford Ltd",
+  "date": "1900",
+  "medium": "1 map : col. ; 91 x 116 cm., folded to 20 x 13 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006459040/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005536/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "china",
+   "maps"
+  ],
+  "alt": "Publisher's list of atlas and maps on verso. Sectioned to 45 panels to fold to 20 x 13 cm.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1420
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.786,
+  "contrast": 0.958,
+  "balance": 0.714,
+  "fill": 0.629,
+  "id": "loc-2006459040",
+  "size": [
+   1686,
+   1420
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "65651c56662e1a58"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006627700",
+  "title": "Palestine, or, the Holy Land ; Persia, Afghanistan and Beluchistan",
+  "artist": "Rand McNally and Company",
+  "date": "1885",
+  "medium": "2 maps on 1 sheet : col. ; 32 x 48 cm. and 23 x 31 cm., on sheet 71 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006627700/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7500:g7500:ct001161/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "iran",
+   "afghanistan",
+   "maps",
+   "balochistān (pakistan)",
+   "palestine"
+  ],
+  "alt": "At head of sheet: Rand McNally & Co.'s map of Asia and Europe. Includes index. Prime meridian: Washington, D.C. Relief shown in hachures.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   101,
+   0,
+   1584,
+   2299
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.875,
+  "contrast": 0.84,
+  "balance": 0.915,
+  "fill": 0.88,
+  "id": "loc-2006627700",
+  "size": [
+   1686,
+   2299
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "cb1215c5750f8eb0"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006628341",
+  "title": "Bird's eye view, Newport, New Hampshire, 1877",
+  "artist": "Ruger & Stoner",
+  "date": "1877",
+  "medium": "1 view : col. ; 39 x 57 cm., on sheet 51 x 67 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006628341/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd374:g3744:g3744n:pm020090/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "united states",
+   "newport",
+   "newport (n.h.)",
+   "new hampshire",
+   "aerial views"
+  ],
+  "alt": "Bird's-eye view. Relief shown pictorially. Includes index to points of interest. Imperfect: Stained, torn at upper left.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   81,
+   91,
+   1605,
+   1273
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.858,
+  "contrast": 1.0,
+  "balance": 0.845,
+  "fill": 0.683,
+  "id": "loc-2006628341",
+  "size": [
+   1686,
+   1290
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "265565515151510e"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006629148",
+  "title": "Iconografica rappresentatione della inclita città di Venezia consacrata al reggio serenissimo dominio veneto",
+  "artist": "Lodovico Ughi",
+  "date": "1729",
+  "medium": "1 map ; 128 x 177 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006629148/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct001653/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "italy",
+   "venice (italy)",
+   "venice"
+  ],
+  "alt": "Eight sheets pasted together, sectioned, and mounted on cloth. In ink in lower right corner: Acc. No. 2443 X. In ink on blue bordered label in lower right corner: 35. In ink on verso of upper right, partially effaced by mounting: Gacca di G. Chiara 25.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1248
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.869,
+  "contrast": 1.0,
+  "balance": 0.847,
+  "fill": 0.716,
+  "id": "loc-2006629148",
+  "size": [
+   1686,
+   1248
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "380989496eeae6ca"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006629424",
+  "title": "A new & accurate map of China",
+  "artist": "Bowen, Emanuel, -",
+  "date": "1766",
+  "medium": "1 map  ; 34 x 41 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006629424/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004975/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "china",
+   "maps",
+   "early works to 1800"
+  ],
+  "alt": "Relief shown pictorially. From Bowen's Maps and charts to The modern part of the universal history. London : Printed for T. Osborne, A. Millar, J. Rivington, B. Law and Co., T. Longman, C. Ware, and S. Bladon, 1766. Atlas attribution from dealer's annotation. Prime meridians: London and Peking.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   9,
+   0,
+   1686,
+   1366
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.716,
+  "contrast": 0.816,
+  "balance": 0.647,
+  "fill": 0.651,
+  "id": "loc-2006629424",
+  "size": [
+   1686,
+   1366
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "10c78706061e6c39"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006635011",
+  "title": "Chinese Empire and Japan",
+  "artist": "George Philip & Son",
+  "date": "1900",
+  "medium": "1 map : col. ; 51 x 62 cm. cover.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006635011/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct005342/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "japan",
+   "china",
+   "maps"
+  ],
+  "alt": "Relief shown by hachures. At lower right corner: London Geographical Institute. At lower left corner: 141.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   20,
+   28,
+   1658,
+   1431
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.728,
+  "contrast": 0.84,
+  "balance": 0.689,
+  "fill": 0.619,
+  "id": "loc-2006635011",
+  "size": [
+   1686,
+   1431
+  ],
+  "themes": [
+   "japanese-prints",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "491173831113456d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006635259",
+  "title": "Map of the Mexican National Railway showing the lines granted by the Mexican government to the Mexican National Construction Company (Palmer-Sullivan concession)",
+  "artist": "G. Niox",
+  "date": "1881",
+  "medium": "1 map on two sheets : col. ; 68 x 103 cm., sheets 77 x 56 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006635259/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4411:g4411p:cws00188/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "railroads",
+   "maps",
+   "mexico",
+   "administrative and political divisions"
+  ],
+  "alt": "Relief shown by shading and spot heights. Prepared from a map originally published in 1873 in Paris. Prime meridian: Mexico City. Includes inset \"Map showing the political divisions\".",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1175
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.916,
+  "contrast": 1.0,
+  "balance": 0.959,
+  "fill": 0.76,
+  "id": "loc-2006635259",
+  "size": [
+   1686,
+   1175
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "a6b4332f1f8f8647"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006635530",
+  "title": "L'Empire de la Chine avec la Tartarie chinoise ; d'après l'atlas chinois",
+  "artist": "Rigobert Bonne",
+  "date": "1779",
+  "medium": "1 map : hand col. ; 46 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006635530/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7820:g7820:ct004977/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "early maps",
+   "maps",
+   "china"
+  ],
+  "alt": "Relief shown pictorially. Atlas plate. In upper right corner: P. II 34.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1181
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.697,
+  "contrast": 0.74,
+  "balance": 0.581,
+  "fill": 0.757,
+  "id": "loc-2006635530",
+  "size": [
+   1686,
+   1181
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "090b270f0b090303"
+ },
+ {
+  "source": "loc",
+  "source_id": "2006636640",
+  "title": "United States topographical and geological survey of Green River : No 1 preliminary map of Green River from Green River station to Uintah River",
+  "artist": "Unknown mapmaker",
+  "date": "1871",
+  "medium": "1 map ; 60 x 32 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2006636640/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd422:g4222:g4222g:ct001918/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "rocky mountains",
+   "green river (wyo.-utah)",
+   "maps",
+   "utah",
+   "green river",
+   "united states"
+  ],
+  "alt": "Relief shown by hachures. At top of map: Scale of miles 2 miles to the inch. Mounted on cloth backing. Map resulting from Powell expedition, 1871.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   62,
+   25,
+   1621,
+   3037
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.743,
+  "contrast": 0.755,
+  "balance": 0.667,
+  "fill": 0.802,
+  "id": "loc-2006636640",
+  "size": [
+   1686,
+   3037
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "94943619c1897273"
+ },
+ {
+  "source": "loc",
+  "source_id": "2008621631",
+  "title": "Terminals of the Chicago and North-Western Railway at Chicago",
+  "artist": "Geo. H. Walker & Co",
+  "date": "1902",
+  "medium": "1 map : col. ; 61 x 102 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2008621631/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm020210/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "chicago",
+   "illinois",
+   "united states",
+   "railroads",
+   "aerial views",
+   "chicago (ill.)"
+  ],
+  "alt": "Inset: Chicago & North Western Railway terminals at Chicago. 24 x 20 cm. PM3",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   12,
+   1686,
+   1123
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.938,
+  "contrast": 1.0,
+  "balance": 0.99,
+  "fill": 0.804,
+  "id": "loc-2008621631",
+  "size": [
+   1686,
+   1123
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0f0f1faf1f07363a"
+ },
+ {
+  "source": "loc",
+  "source_id": "2009579461",
+  "title": "Plan of Jerusalem",
+  "artist": "Frederick Catherwood",
+  "date": "1835",
+  "medium": "1 map ; 27 x 22 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2009579461/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7504:g7504j:ct002404/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "israel",
+   "jerusalem",
+   "maps"
+  ],
+  "alt": "Relief shown by hachures. Includes index. Lower right margin: S. Bellin, sculp. Mounted on cloth with paper matting.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   178,
+   79,
+   1521,
+   2160
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.864,
+  "contrast": 0.881,
+  "balance": 0.838,
+  "fill": 0.867,
+  "id": "loc-2009579461",
+  "size": [
+   1686,
+   2194
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "6c0d0d1e1b15584c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2009583214",
+  "title": "Railroad map of Africa",
+  "artist": "Wells Missionary Map Co",
+  "date": "1908",
+  "medium": "1 ms. map : col., cloth ; 86 x 80 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2009583214/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201p:ct003094/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "railroads",
+   "maps",
+   "maps, manuscript",
+   "africa"
+  ],
+  "alt": "Cloth map. Relief shown pictorially. Title supplied by cataloger. In lower left corner: \"The Wells Missionary Map Co., 3612 Prairie Avenue, Chicago.\"",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1750
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.839,
+  "contrast": 0.969,
+  "balance": 0.836,
+  "fill": 0.67,
+  "id": "loc-2009583214",
+  "size": [
+   1686,
+   1750
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "9935661246878e6e"
+ },
+ {
+  "source": "loc",
+  "source_id": "2010587003",
+  "title": "1892 Worlds Exposition, Chicago",
+  "artist": "World's Columbian Exposition (",
+  "date": "1892",
+  "medium": "1 map : col. ; 49 x 49 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2010587003/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:ct002835/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "chicago",
+   "illinois",
+   "united states",
+   "chicago (ill.)",
+   "maps"
+  ],
+  "alt": "\"88 d. West from Greenwich.\" \"42° 17' 10\" West from Washington.\" Includes concentric circles from Chicago.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   121,
+   16,
+   1686,
+   1610
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.758,
+  "contrast": 0.926,
+  "balance": 0.634,
+  "fill": 0.657,
+  "id": "loc-2010587003",
+  "size": [
+   1686,
+   1610
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8e2b49494d6917cc"
+ },
+ {
+  "source": "loc",
+  "source_id": "2010588182",
+  "title": "Portolan chart of the Mediterranean and connecting seas",
+  "artist": "Unknown mapmaker",
+  "date": "1550",
+  "medium": "1 ms. map : col., vellum ; 50 x 19 cm., on sheet 51 x 20 cm., matted and mounted between transparent lucite sheets 64 x 39 cm., sealed by tape at edges.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2010588182/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct003136/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Manuscript maps",
+   "Portolan charts",
+   "Early maps",
+   "seaports",
+   "portolan charts",
+   "manuscript maps",
+   "early maps",
+   "early works to 1800",
+   "maps"
+  ],
+  "alt": "Portolan chart with seaport names given for all coastlines. Does not cover Black Sea. Title devised by cataloguer. Oriented with north to the right (indicated by fleurs-de-lys). Contains 11 compass roses in a circle centered on Sicily, 2 additional roses in Iberia, and rhumb lines connecting all roses and some central points without roses.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   75,
+   0,
+   1584,
+   3637
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.758,
+  "contrast": 0.884,
+  "balance": 0.705,
+  "fill": 0.643,
+  "id": "loc-2010588182",
+  "size": [
+   1686,
+   3654
+  ],
+  "themes": [
+   "botanical",
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "0f4d49494165654d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012586601",
+  "title": "Plan de la ville de Venise : reduit sur un plan en 20. feuilles publié à Venise",
+  "artist": "Jacques Nicolas Bellin",
+  "date": "1764",
+  "medium": "1 map ; 27 x 35 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012586601/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd6:g6714:g6714v:ct003568/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "venice (italy)",
+   "venice",
+   "early maps",
+   "italy",
+   "early works to 1800",
+   "maps"
+  ],
+  "alt": "Appears in Bellin's Petit atlas maritime. Includes index. \"Pl. 7, tome IV. No. 109*.\" LC copy stamped on: 626888 N 41.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   46,
+   1584,
+   1175
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.827,
+  "contrast": 0.968,
+  "balance": 0.724,
+  "fill": 0.744,
+  "id": "loc-2012586601",
+  "size": [
+   1686,
+   1175
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "11190d07291d2d1b"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012586604",
+  "title": "Plan routier de la ville de Paris et des ses faubourgs, divisé en 12 arrondts. ou mairies et 48 quartiers, sur lequel sont indiqués tous les changemens et projets d'embellissemt. etc. on y remarque de plus tous les principaux hotels et edifices",
+  "artist": "Collin, E., engraver",
+  "date": "1823",
+  "medium": "1 map : hand colored ; 54 x 82 cm, folded in cover 16 x 10 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012586604/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:ct003571/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "france",
+   "maps",
+   "paris",
+   "paris (france)"
+  ],
+  "alt": "Includes indexes.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   67,
+   1686,
+   961
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.923,
+  "contrast": 0.919,
+  "balance": 0.983,
+  "fill": 0.869,
+  "id": "loc-2012586604",
+  "size": [
+   1686,
+   1028
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2e2626070f050505"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012590219",
+  "title": "Asher & Adams new topographical atlas and gazetteer of New York--Europe",
+  "artist": "Asher & Adams",
+  "date": "1871",
+  "medium": "1 map : hand col. ; 42 x 56 cm., folded to 45 x 32 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012590219/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5700:g5700:ct002448/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "europe"
+  ],
+  "alt": "General-content map of Europe. Relief shown by hachures. Also shows principal steamship routes. Hand col. to differentiate countries and continental boundaries.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1223
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.846,
+  "contrast": 0.969,
+  "balance": 0.798,
+  "fill": 0.731,
+  "id": "loc-2012590219",
+  "size": [
+   1686,
+   1223
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "aacf8d2d9b1f4dce"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012593321",
+  "title": "A map of the United States of Mexico : as organized and defined by the several acts of the Congress of that Republic",
+  "artist": "Henry Schenck Tanner",
+  "date": "1846",
+  "medium": "1 map : hand colored ; 58 x 74 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012593321/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd4:g4410:g4410:fi000007/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "southwestern states",
+   "texas",
+   "maps",
+   "mexico",
+   "united states"
+  ],
+  "alt": "Relief shown by hachures. Cover title: Tanner's travelling map of Mexico. Prime meridian: Washington. \"Entered according to Act of Congress, the 2nd day of April 1832, by H.S. Tanner, of the state of Pennsylvania.\"",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1064
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.947,
+  "contrast": 1.0,
+  "balance": 0.982,
+  "fill": 0.84,
+  "id": "loc-2012593321",
+  "size": [
+   1686,
+   1064
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "33131f0c2c988ba7"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012593341",
+  "title": "Nouveau plan des environs de Paris et Départt. de Seine et Oise",
+  "artist": "Esnauts, Jacques, -",
+  "date": "1811",
+  "medium": "1 map : hand colored ; 52 x 76 cm, folded in cardboard cover 20 x 10 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012593341/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5834:g5834p:fi000039/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "paris region (france)",
+   "paris region",
+   "france",
+   "maps"
+  ],
+  "alt": "LC copy signed on cover: Millard Fillmore.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   59,
+   1686,
+   953
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.871,
+  "contrast": 0.847,
+  "balance": 0.896,
+  "fill": 0.879,
+  "id": "loc-2012593341",
+  "size": [
+   1686,
+   1017
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2723cdc587851253"
+ },
+ {
+  "source": "loc",
+  "source_id": "2012593360",
+  "title": "Plan & view of the city of Mobile",
+  "artist": "Jas M. Goodwin",
+  "date": "1824",
+  "medium": "1 map ; 48 x 68 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2012593360/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd397:g3974:g3974m:ct003269/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "Maps",
+   "mobile",
+   "united states",
+   "mobile (ala.)",
+   "maps",
+   "alabama",
+   "aerial views"
+  ],
+  "alt": "\"Copyright secured by according to law.\" Includes city view and insets of 9 buildings. LC copy mounted on cloth. Annotated on verso: Goodwin and Haire Plan of Mobile, 1825.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1266
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.861,
+  "contrast": 1.0,
+  "balance": 0.83,
+  "fill": 0.706,
+  "id": "loc-2012593360",
+  "size": [
+   1686,
+   1266
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8e9af0b2d8aa7c9c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2013586117",
+  "title": "Chicago's gangland",
+  "artist": "Frederic Milton Thrasher",
+  "date": "1923",
+  "medium": "1 map : color ; 65 x 45 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2013586117/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:ct003854/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "chicago",
+   "social conditions",
+   "illinois",
+   "united states",
+   "chicago (ill.)",
+   "maps"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   65,
+   0,
+   1636,
+   2435
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.861,
+  "contrast": 0.896,
+  "balance": 0.735,
+  "fill": 0.94,
+  "id": "loc-2013586117",
+  "size": [
+   1686,
+   2435
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "6c190d0d0e463783"
+ },
+ {
+  "source": "loc",
+  "source_id": "2013593057",
+  "title": "Daily Mail world map of war and commerce",
+  "artist": "George Philip & Son",
+  "date": "1917",
+  "medium": "1 map : color ; 48 x 97 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2013593057/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201q:ct001934/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "World maps",
+   "maps",
+   "earth (planet)",
+   "commerce",
+   "world war",
+   "world maps"
+  ],
+  "alt": "Includes color illustrations, charts, and list of the distribution of British fleets in 1914. LC copy sectioned in two and mounted on cloth.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1284
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.785,
+  "contrast": 0.878,
+  "balance": 0.75,
+  "fill": 0.696,
+  "id": "loc-2013593057",
+  "size": [
+   1686,
+   1284
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "2b2d2b89258dc627"
+ },
+ {
+  "source": "loc",
+  "source_id": "2013593058",
+  "title": "The Daily Telegraph map of the world on Mercator's projection",
+  "artist": "Alexander Gross",
+  "date": "1918",
+  "medium": "1 map : color ; 70 x 97 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2013593058/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201s:ct001935/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "World maps",
+   "world maps",
+   "maps",
+   "earth (planet)",
+   "world war"
+  ],
+  "alt": "Shows events of World War I. Insets: Belgian possessions, Dutch \" -- French possessions -- Italian possessions, Portuguese \" -- Panama Canal -- Suez Canal -- United States possessions. LC copy sectioned in two and mounted on cloth.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   6,
+   1686,
+   1270
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.88,
+  "contrast": 1.0,
+  "balance": 0.894,
+  "fill": 0.707,
+  "id": "loc-2013593058",
+  "size": [
+   1686,
+   1270
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "652e0c35250d0c8c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2013593153",
+  "title": "Collection of nine images including astronomical instruments, celestial charts, and a world map",
+  "artist": "James Ferguson",
+  "date": "1769",
+  "medium": "9 maps on 1 sheet : hand colored ; 35 x 20 cm or smaller, sheet 56 x 66 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2013593153/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003797/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Celestial charts",
+   "Armillary spheres",
+   "sundials",
+   "early works to 1800",
+   "celestial sphere",
+   "descartes, rené",
+   "ptolemy",
+   "active 2nd century"
+  ],
+  "alt": "Title devised by cataloger. James Ferguson article from Gent. Mag. March 1769. Nine printed images and two panels of printed text mounted on paper within hand drawn frames colored yellow. From various sources, unidentified except for the Ferguson article. Mounted on cloth and stamped in blue ink in lower left margin: 312A.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1433
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.728,
+  "contrast": 0.855,
+  "balance": 0.662,
+  "fill": 0.624,
+  "id": "loc-2013593153",
+  "size": [
+   1686,
+   1433
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8cac4c4a4a8c28ba"
+ },
+ {
+  "source": "loc",
+  "source_id": "2013593157",
+  "title": "A celestial planisphere, or map of the heavens",
+  "artist": "Francis Junius Huntington",
+  "date": "1835",
+  "medium": "1 chart : hand colored ; 36 x 52 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2013593157/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3190:g3190:ct003802/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Celestial charts",
+   "charts, diagrams, etc",
+   "astronomy",
+   "celestial charts",
+   "stars",
+   "universe"
+  ],
+  "alt": "\"Entered according to Act of Congress Septr. 1st. 1835 by F.J. Huntington of the State of Connecticut.\" \"Pl. VIII.\" LC copy imperfect: Fragile, taped along vertical fold line.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1233
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.813,
+  "contrast": 0.903,
+  "balance": 0.783,
+  "fill": 0.725,
+  "id": "loc-2013593157",
+  "size": [
+   1686,
+   1233
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0747c96139155d4d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2014588813",
+  "title": "Chart of the Mediterranean, the coast of Portugal, and the northwest coast of Africa",
+  "artist": "Giovanni Battista Cavallini",
+  "date": "1678",
+  "medium": "1 manuscript map : color, vellum ; 22 x 48 cm, matted and mounted between transparent lucite sheets 46 x 76 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2014588813/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5672:g5672m:ct003910/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Manuscript maps",
+   "Portolan charts",
+   "Early maps",
+   "seaports",
+   "portolan charts",
+   "mediterranean region",
+   "manuscript maps",
+   "early maps",
+   "early works to 1800"
+  ],
+  "alt": "Title devised by cataloguer. Oriented with north to the right. Contains 16 wind roses. Creator could be Giovanni Battista Cavallini, his son Pietro, or the Cavallini workshop.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   118,
+   24,
+   1575,
+   796
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.85,
+  "contrast": 0.77,
+  "balance": 0.943,
+  "fill": 0.864,
+  "id": "loc-2014588813",
+  "size": [
+   1686,
+   828
+  ],
+  "themes": [
+   "botanical",
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "093367f3db1b2b2d"
+ },
+ {
+  "source": "loc",
+  "source_id": "2015591076",
+  "title": "Whitbread's new plan of London : drawn from authentic surveys",
+  "artist": "Whitbread, J., cartographer",
+  "date": "1853",
+  "medium": "1 map : color, mounted on cloth backing ; 42 x 64 cm, folded in paperboard cover 16 x 11 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2015591076/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:fi000101/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "england",
+   "maps",
+   "london (england)",
+   "london"
+  ],
+  "alt": "Double-line street map showing main thorofares in yellow, principal buildings in black, other building coverage in gray, and City of London boundary in pink. Date in lower margin: February 26th 1853. Title from upper margin. Accompanied by index booklet: Index to new plan of London : index to Whitbread's new plan of London. 29 pages : text, street index, directories ; 16 cm.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1212
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.868,
+  "contrast": 1.0,
+  "balance": 0.823,
+  "fill": 0.737,
+  "id": "loc-2015591076",
+  "size": [
+   1686,
+   1212
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "87161f07330e3e3b"
+ },
+ {
+  "source": "loc",
+  "source_id": "2016586537",
+  "title": "A map of the Land of Canaan or Holy Land, as divided among the twelve tribes which God promised to Abraham and his seed",
+  "artist": "John Bowles",
+  "date": "1760",
+  "medium": "1 map : hand colored ; 46 x 57 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2016586537/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g74812:g74812:ct006796/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "geography",
+   "early works to 1800",
+   "twelve tribes of israel",
+   "palestine",
+   "old testament"
+  ],
+  "alt": "Shows territories of the twelve tribes. Relief shown pictorially. Prime meridian appears to be Ferro. Includes inset of: \"A map of the fourty years sojourning of the children of Israel through the wilderness to the Land of Canaan\" and notes.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   39,
+   26,
+   1655,
+   1371
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.825,
+  "contrast": 0.992,
+  "balance": 0.79,
+  "fill": 0.637,
+  "id": "loc-2016586537",
+  "size": [
+   1686,
+   1384
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "59513163034f6b23"
+ },
+ {
+  "source": "loc",
+  "source_id": "2017585820",
+  "title": "Map of the world",
+  "artist": "Elizabeth Knight",
+  "date": "1810",
+  "medium": "1 manuscript map ; 2 hemispheres, each 36 cm in diameter, on sheet 51 x 75 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2017585820/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct007083/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "World maps",
+   "Early maps",
+   "world maps",
+   "early maps",
+   "earth (planet)"
+  ],
+  "alt": "Relief shown by shading. Title within illustration of eagle. Lower left corner cut away. Mounted on cloth. Gift ; Miss Faith Bradford ; July 1957.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1142
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.832,
+  "contrast": 0.862,
+  "balance": 0.841,
+  "fill": 0.782,
+  "id": "loc-2017585820",
+  "size": [
+   1686,
+   1142
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "ce46b4b4d494d494"
+ },
+ {
+  "source": "loc",
+  "source_id": "2017585929",
+  "title": "A new map of North America",
+  "artist": "John Mitchell",
+  "date": "1779",
+  "medium": "1 map ; 43 x 54 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2017585929/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar016900/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "early works to 1800",
+   "maps",
+   "north america",
+   "early maps"
+  ],
+  "alt": "Relief shown pictorially. Based on Mitchell's maps. Appears in: The history of the war in America between Great Britain and her colonies. Dublin : Printed for the company of booksellers, [1779-1785]. Includes decorated cartouche.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1387
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.73,
+  "contrast": 0.831,
+  "balance": 0.68,
+  "fill": 0.644,
+  "id": "loc-2017585929",
+  "size": [
+   1686,
+   1387
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "0d10178e8d0a3210"
+ },
+ {
+  "source": "loc",
+  "source_id": "2017585991",
+  "title": "Plan of Annapolis Royal in Nova Scotia",
+  "artist": "Unknown mapmaker",
+  "date": "1744",
+  "medium": "1 manuscript map : color ; 41 x 68 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2017585991/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424a:ct008155/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "Manuscript maps",
+   "manuscript maps",
+   "maps",
+   "early works to 1800",
+   "nova scotia",
+   "early maps",
+   "canada"
+  ],
+  "alt": "Shows the fort in detail. Pen-and-ink and watercolor. Mounted on cloth. Includes index and \"Section thro' the wharf shewing the design for a dock to clean his Majestys ships of war\". Shows \"the late Govr. Cosby's garden\".  Cosby died December 27 1742, and was succeeded by Mascoune in 1744, who then started to build the fort.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1174
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.792,
+  "contrast": 0.871,
+  "balance": 0.718,
+  "fill": 0.761,
+  "id": "loc-2017585991",
+  "size": [
+   1686,
+   1174
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "ec64b0888c888c82"
+ },
+ {
+  "source": "loc",
+  "source_id": "2018587008",
+  "title": "Chart of the North Polar Sea",
+  "artist": "Great Britain. Hydrographic Office, cartographer, publisher",
+  "date": "1855",
+  "medium": "1 map ; 76 x 60 cm, folded to 22 x 14 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2018587008/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd9:g9780:g9780:fi000113/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Nautical charts",
+   "Maps",
+   "arctic regions",
+   "arctic ocean",
+   "maps",
+   "nautical charts"
+  ],
+  "alt": "Covers the Arctic Ocean and Arctic landmasses adjacent to it. Does not show navigational data other than names of coastal ports and coastal physical features. Title printed at map center in a circle around the North Pole. Oriented with Greenwich meridian at the bottom.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1335
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.844,
+  "contrast": 0.996,
+  "balance": 0.816,
+  "fill": 0.669,
+  "id": "loc-2018587008",
+  "size": [
+   1686,
+   1335
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "068e99c8db729e9c"
+ },
+ {
+  "source": "loc",
+  "source_id": "2018588053",
+  "title": "Plan of Sacramento City, State of California",
+  "artist": "Warner, William Horace, cartographer, surveyor",
+  "date": "1848",
+  "medium": "1 map ; 62 x 67 cm, folded in cover 21 x 14 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2018588053/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364s:fi000138/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "Facsimiles",
+   "united states",
+   "maps",
+   "facsimiles",
+   "california",
+   "city planning",
+   "sacramento"
+  ],
+  "alt": "Facsimile. Cadastral base map showing streets, lots, and some block numbers. LC copy: Signed on cover: No. 138. Sacramento City. 1849. Millard Fillmore. LC copy: Mounted on cloth backing, sheet sectioned into 15 panels to enable folding.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1575
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.733,
+  "contrast": 0.87,
+  "balance": 0.681,
+  "fill": 0.603,
+  "id": "loc-2018588053",
+  "size": [
+   1686,
+   1575
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "c891a56dcde8e948"
+ },
+ {
+  "source": "loc",
+  "source_id": "2024586304",
+  "title": "Map of the Islamic world",
+  "artist": "Unknown mapmaker",
+  "date": "1790",
+  "medium": "1 manuscript map : color ; 38 x 30 cm, on sheet 51 x 42 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2024586304/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5680:g5680:ct012103/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Manuscript maps",
+   "Pictorial maps",
+   "Early maps",
+   "maps",
+   "early works to 1800",
+   "earth (planet)",
+   "early maps",
+   "manuscript maps",
+   "pictorial maps"
+  ],
+  "alt": "Pictorial map. Pen and ink and watercolor. A conceptual Islamic world map showing the Middle East, Central and South Asia and also the land of Gog and Magog. Title provided by cataloger.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   41,
+   29,
+   1662,
+   1973
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.827,
+  "contrast": 0.926,
+  "balance": 0.748,
+  "fill": 0.774,
+  "id": "loc-2024586304",
+  "size": [
+   1686,
+   1995
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "e88ea62f2bae8ec8"
+ },
+ {
+  "source": "loc",
+  "source_id": "2024597364",
+  "title": "A plan of the city of Albany",
+  "artist": "Simeon De Witt",
+  "date": "1794",
+  "medium": "1 map ; 51 x 40 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2024597364/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804a:ct005668/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "new york (state)",
+   "united states",
+   "maps",
+   "early works to 1800",
+   "early maps",
+   "albany"
+  ],
+  "alt": "Relief shown by shading and hachures. North oriented towards the upper right. Includes index to points of interest, illustrations of public bulidings, and coat of arms. LC copy mounted on cloth.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   77,
+   32,
+   1686,
+   2122
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 0.955,
+  "balance": 0.895,
+  "fill": 0.838,
+  "id": "loc-2024597364",
+  "size": [
+   1686,
+   2122
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "4b01454921211519"
+ },
+ {
+  "source": "loc",
+  "source_id": "2024597632",
+  "title": "Plan of the city of Philadelphia",
+  "artist": "Unknown mapmaker",
+  "date": "1796",
+  "medium": "1 map ; 25 x 37 cm",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/2024597632/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:ct006062/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "united states",
+   "maps",
+   "philadelphia (pa.)",
+   "early works to 1800",
+   "early maps",
+   "pennsylvania"
+  ],
+  "alt": "Shows area between Delaware and Schuylkill Rivers. Includes list to places of interest. Imperfect: Stained with losses along left margin. Annotated in pencil on verso: P. Henly Smith 23 Ja. 1904.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1155
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.896,
+  "contrast": 0.999,
+  "balance": 0.883,
+  "fill": 0.774,
+  "id": "loc-2024597632",
+  "size": [
+   1686,
+   1155
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "d4c5644565e5a4f4"
+ },
+ {
+  "source": "loc",
+  "source_id": "74694149",
+  "title": "A map of North America,",
+  "artist": "L. Delarochette",
+  "date": "1765",
+  "medium": "col. map 48 x 59 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/74694149/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar011501/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "america",
+   "british",
+   "north america",
+   "early maps"
+  ],
+  "alt": "Relief shown pictorially. Hand colored. \"Longit. west from Ferro I.\" Differs from other copy in coloration. Map is colored in to show the extent of British America, and the Spanish and French territory.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1403
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.86,
+  "contrast": 1.0,
+  "balance": 0.898,
+  "fill": 0.637,
+  "id": "loc-74694149",
+  "size": [
+   1686,
+   1403
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "656c86ce4f2c9c8c"
+ },
+ {
+  "source": "loc",
+  "source_id": "74694150",
+  "title": "Bowles's new pocket map of North America,",
+  "artist": "L. Delarochette",
+  "date": "1766",
+  "medium": "col. map 48 x 58 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/74694150/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ar011600/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "early maps",
+   "north america"
+  ],
+  "alt": "Relief shown pictorially. Hand colored. \"Longit. west from Ferro I.\" Includes historical notes and table of \"Methodical divisions of North America.\"",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1282
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.871,
+  "contrast": 1.0,
+  "balance": 0.873,
+  "fill": 0.697,
+  "id": "loc-74694150",
+  "size": [
+   1686,
+   1282
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0d4d0f0f2f0d4d6d"
+ },
+ {
+  "source": "loc",
+  "source_id": "75693090",
+  "title": "Bird's eye view of Healdsburg, Cal",
+  "artist": "E. S. Glover",
+  "date": "1876",
+  "medium": "col. map 44 x 58 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75693090/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364h:pm000210/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "healdsburg",
+   "united states",
+   "russian river valley",
+   "california",
+   "healdsburg (calif.)",
+   "russian river valley (calif.)"
+  ],
+  "alt": "Bird's-eye-view. Includes illus. and \"View of Russian River Valley.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 21",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   28,
+   17,
+   1653,
+   1314
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.861,
+  "contrast": 1.0,
+  "balance": 0.874,
+  "fill": 0.664,
+  "id": "loc-75693090",
+  "size": [
+   1686,
+   1314
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "cc4e236f556527a5"
+ },
+ {
+  "source": "loc",
+  "source_id": "75693147",
+  "title": "Bird's eye view of Bristol, Conn. 1907",
+  "artist": "Hughes & Bailey",
+  "date": "1907",
+  "medium": "map 37 x 81 cm. on sheet 86 x 102 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75693147/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd378:g3784:g3784b:pm000790/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "united states",
+   "maps",
+   "connecticut",
+   "bristol (conn.)",
+   "bristol",
+   "aerial views"
+  ],
+  "alt": "Bird's-eye-view. Includes illus. and directory. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 79",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   35,
+   24,
+   1654,
+   1500
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.819,
+  "contrast": 1.0,
+  "balance": 0.809,
+  "fill": 0.588,
+  "id": "loc-75693147",
+  "size": [
+   1686,
+   1500
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "4d5d4f454d71294d"
+ },
+ {
+  "source": "loc",
+  "source_id": "75693204",
+  "title": "Chicago",
+  "artist": "J. T. Palmatary",
+  "date": "1857",
+  "medium": "col. map 115 x 207 cm. on 2 sheets 128 x 106 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75693204/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001460/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "chicago",
+   "illinois",
+   "united states",
+   "aerial views",
+   "chicago (ill.)",
+   "maps"
+  ],
+  "alt": "AACR2: 651/1; 710/2 Bird's-eye-view. Indexed for points of interest. Perspective map not drawn to scale.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   67,
+   1686,
+   961
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.777,
+  "contrast": 0.742,
+  "balance": 0.729,
+  "fill": 0.873,
+  "id": "loc-75693204",
+  "size": [
+   1686,
+   1023
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "33448584d7c7c4e4"
+ },
+ {
+  "source": "loc",
+  "source_id": "75693205",
+  "title": "[Chicago",
+  "artist": "Unknown mapmaker",
+  "date": "1873",
+  "medium": "map 12 x 19 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75693205/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001470/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "chicago",
+   "illinois",
+   "united states",
+   "aerial views",
+   "chicago (ill.)",
+   "maps"
+  ],
+  "alt": "Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 147 AACR2",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   56,
+   147,
+   1540,
+   1190
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.868,
+  "contrast": 1.0,
+  "balance": 0.807,
+  "fill": 0.754,
+  "id": "loc-75693205",
+  "size": [
+   1686,
+   1211
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "b00303234f2b53c3"
+ },
+ {
+  "source": "loc",
+  "source_id": "75694509",
+  "title": "Bird's eye view of Philadelphia",
+  "artist": "Theodore R. Davis",
+  "date": "1872",
+  "medium": "map 50 x 76 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75694509/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008280/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "philadelphia",
+   "united states",
+   "philadelphia (pa.)",
+   "pennsylvania",
+   "aerial views"
+  ],
+  "alt": "\"Supplement to Harper's weekly, June 15, 1872.\" Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 828 AACR2",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1657,
+   1166
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 1.0,
+  "balance": 1.0,
+  "fill": 0.753,
+  "id": "loc-75694509",
+  "size": [
+   1686,
+   1179
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "6f5121696d6d6d4d"
+ },
+ {
+  "source": "loc",
+  "source_id": "75694537",
+  "title": "Bird's eye view of Cumberland, Maryland 1906",
+  "artist": "T. M. Fowler",
+  "date": "1906",
+  "medium": "col. map 31 x 51 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75694537/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd384:g3844:g3844c:pm002570/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "cumberland (md.)",
+   "united states",
+   "maps",
+   "cumberland",
+   "maryland",
+   "aerial views"
+  ],
+  "alt": "AACR2 Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 257",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   39,
+   34,
+   1659,
+   1151
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.898,
+  "contrast": 1.0,
+  "balance": 0.892,
+  "fill": 0.769,
+  "id": "loc-75694537",
+  "size": [
+   1686,
+   1151
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0b437353633731c9"
+ },
+ {
+  "source": "loc",
+  "source_id": "75694554",
+  "title": "Boston bird's-eye view from the north",
+  "artist": "John Bachmann",
+  "date": "1877",
+  "medium": "col. map 47 x 64 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75694554/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002760/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "boston (mass.)",
+   "boston",
+   "massachusetts",
+   "united states",
+   "aerial views"
+  ],
+  "alt": "Bird's-eye-view. Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 276 AACR2: 651/1; 710/1",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   6,
+   14,
+   1683,
+   1340
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.848,
+  "contrast": 1.0,
+  "balance": 0.823,
+  "fill": 0.67,
+  "id": "loc-75694554",
+  "size": [
+   1686,
+   1340
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8f53c98d33266c2d"
+ },
+ {
+  "source": "loc",
+  "source_id": "75694559",
+  "title": "Bird's eye view of Boston",
+  "artist": "Geo. H. Walker & Co",
+  "date": "1902",
+  "medium": "col. view 42 x 63 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75694559/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd376:g3764:g3764b:pm002791/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "boston (mass.)",
+   "boston",
+   "massachusetts",
+   "united states",
+   "maps",
+   "aerial views"
+  ],
+  "alt": "Indexed for points of interest. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 279.1 AACR2",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   51,
+   25,
+   1686,
+   1161
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.927,
+  "contrast": 1.0,
+  "balance": 0.994,
+  "fill": 0.763,
+  "id": "loc-75694559",
+  "size": [
+   1686,
+   1161
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0f53516d75654d59"
+ },
+ {
+  "source": "loc",
+  "source_id": "75694728",
+  "title": "Bird's-eye-view of Maplewood, N.J",
+  "artist": "H. S. Wyllie",
+  "date": "1910",
+  "medium": "map 28 x 37 cm. fold. in cover 31 x 14 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75694728/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd381:g3814:g3814m:pm005190/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "united states",
+   "maplewood",
+   "maplewood (n.j.)",
+   "maps",
+   "new jersey",
+   "aerial views"
+  ],
+  "alt": "AACR2 Cover title: Picturesque Maplewood. Bird's-eye-view. \"Looking west.\"",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1357
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 1.0,
+  "balance": 0.849,
+  "fill": 0.658,
+  "id": "loc-75694728",
+  "size": [
+   1686,
+   1357
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "01090f4b4f07154d"
+ },
+ {
+  "source": "loc",
+  "source_id": "75696517",
+  "title": "Bird's eye view of Philadelphia",
+  "artist": "John Bachmann",
+  "date": "1857",
+  "medium": "map 66 x 91 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/75696517/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd382:g3824:g3824p:pm008270/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Aerial views",
+   "philadelphia",
+   "united states",
+   "maps",
+   "philadelphia (pa.)",
+   "pennsylvania",
+   "aerial views"
+  ],
+  "alt": "Perspective map not drawn to scale. Library of Congress. Panoramic maps of cities in the United States and Canada (2nd ed.), 827 AACR2: 651/1; 710/2",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   11,
+   0,
+   1683,
+   1342
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.85,
+  "contrast": 1.0,
+  "balance": 0.84,
+  "fill": 0.66,
+  "id": "loc-75696517",
+  "size": [
+   1686,
+   1342
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "884c6d684ccc6dcb"
+ },
+ {
+  "source": "loc",
+  "source_id": "76697117",
+  "title": "London &c. actually surveyed,",
+  "artist": "Morgan, William, -",
+  "date": "1904",
+  "medium": "map 150 x 238 cm. on 12 sheets 56 x 77 or 56 x 39 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/76697117/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd5:g5754:g5754l:ct002386/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "england",
+   "london (england)",
+   "facsimiles",
+   "london",
+   "aerial views",
+   "westminster (london, england)"
+  ],
+  "alt": "Alternate title: A prospect of London and Westminster. Facsimile. Pictorial map. Cadastral map.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1076
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.912,
+  "contrast": 1.0,
+  "balance": 0.876,
+  "fill": 0.83,
+  "id": "loc-76697117",
+  "size": [
+   1686,
+   1076
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "73de8e2c6f2fac2f"
+ },
+ {
+  "source": "loc",
+  "source_id": "76697578",
+  "title": "This survey of the River Patapsco and part of Chesapeake Bay,",
+  "artist": "Lewis Brantz",
+  "date": "1819",
+  "medium": "map 80 x 46 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/76697578/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd384:g3842:g3842p:ct004176/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "patapsco river",
+   "harbors",
+   "baltimore",
+   "maps",
+   "patapsco river (md.)",
+   "maryland"
+  ],
+  "alt": "Depths shown by shading and soundings. Includes notes, \"Description of ranges,\" and \"Survey of the harbour of Baltimore and the waters adjacent.\" Scale ca. 1:40,960. LC copy annotated in pencil.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   169,
+   1686,
+   2782
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.759,
+  "contrast": 0.699,
+  "balance": 0.71,
+  "fill": 0.889,
+  "id": "loc-76697578",
+  "size": [
+   1686,
+   2941
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "300e26308ea66520"
+ },
+ {
+  "source": "loc",
+  "source_id": "77694213",
+  "title": "A plan of the city, and fortifications, of Louisburg",
+  "artist": "Jefferys, Thomas, -",
+  "date": "1757",
+  "medium": "map 38 x 62 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/77694213/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3424:g3424l:ct008143/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "fortification",
+   "buildings, structures, etc",
+   "nova scotia",
+   "early maps",
+   "louisbourg (n.s.)",
+   "siege"
+  ],
+  "alt": "Includes text, index to fortification, \"The profile,\" and insets of \"A plan of the city and harbour of Louisburg ... during the siege in 1745\" and \"A map of Gabarus Bay, adjoyning to Louisburg.\" Scale ca. 1:3,500. Library of Congress. Maps and charts of North America and the West Indies, 1750-1789, 337 LC copy trimmed to border.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1046
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.917,
+  "contrast": 0.999,
+  "balance": 0.873,
+  "fill": 0.854,
+  "id": "loc-77694213",
+  "size": [
+   1686,
+   1046
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "d8f46aba30caece8"
+ },
+ {
+  "source": "loc",
+  "source_id": "83693953",
+  "title": "Tybee Island",
+  "artist": "Unknown mapmaker",
+  "date": "1750",
+  "medium": "1 map : ms., col., mounted on cloth backing ; 43 x 55 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/83693953/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd392:g3922:g3922t:ar159100/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Early maps",
+   "Nautical charts",
+   "georgia",
+   "tybee island region (ga. : island)",
+   "tybee island",
+   "tybee island region",
+   "nautical charts",
+   "tybee island (ga. : island)"
+  ],
+  "alt": "Covers part of Tybee Island (Ga.) and part of surrounding islands and waters. Shows buildings and vegetation. Depths shown by soundings. Pen-and-ink, watercolor, and pencil.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1330
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.859,
+  "contrast": 1.0,
+  "balance": 0.858,
+  "fill": 0.672,
+  "id": "loc-83693953",
+  "size": [
+   1686,
+   1330
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "1a9b999949c8c1c9"
+ },
+ {
+  "source": "loc",
+  "source_id": "85693100",
+  "title": "Map of the Arctic and adjacent regions",
+  "artist": "Ross, John, Sir",
+  "date": "1855",
+  "medium": "1 map : ms., col., mounted on linen ; 78 x 75 cm., folded to 41 x 39 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/85693100/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3270:g3270:ct007260/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "arctic regions",
+   "maps, manuscript",
+   "manuscript maps"
+  ],
+  "alt": "\"Fec. Juli 1855.\" Relief shown by shading. Map names and notes in German. Pen-and-ink and watercolor.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1777
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.702,
+  "contrast": 0.74,
+  "balance": 0.673,
+  "fill": 0.68,
+  "id": "loc-85693100",
+  "size": [
+   1686,
+   1777
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "989ca6e23130b49a"
+ },
+ {
+  "source": "loc",
+  "source_id": "85694390",
+  "title": "World",
+  "artist": "Philip & Tacey Ltd",
+  "date": "1840",
+  "medium": "1 jigsaw puzzle (58 pieces) : paper on wood, col. ; 35 x 50 cm., in wooden box 23 x 29 x 6 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/85694390/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201a:ct006156/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "world maps",
+   "jigsaw puzzles",
+   "earth (planet)",
+   "maps"
+  ],
+  "alt": "Relief shown by hachures. Box title. Alternate title: The world on Mercator's projection. Accompanied by: The world on Mercator's projection. 1 map : col. ; 29 x 44 cm.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   8,
+   1686,
+   756
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.824,
+  "contrast": 0.848,
+  "balance": 0.777,
+  "fill": 0.837,
+  "id": "loc-85694390",
+  "size": [
+   1686,
+   762
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "1c5871515a20304c"
+ },
+ {
+  "source": "loc",
+  "source_id": "85694393",
+  "title": "A new map of the world",
+  "artist": "Wallis, J., -",
+  "date": "1800",
+  "medium": "1 jigsaw puzzle (54 pieces) : paper on wood, hand col. ; 24 x 43 cm., in wooden box 16 x 19 x 5 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/85694393/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3201:g3201a:ct006144/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "maps",
+   "early works to 1800",
+   "early maps",
+   "earth (planet)",
+   "jigsaw puzzles",
+   "to 1800"
+  ],
+  "alt": "\"Published June 28th, 1800 by John Wallis at his Map Warehouse, 16 Ludgate Street.\" Map consists of 2 hemispheres each 20 cm. in diam. Includes 6 ancillary maps showing circles, parallels, zones, meridians, definitions of land and water, and world. LC copy imperfect: One piece missing.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   19,
+   1686,
+   673
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.856,
+  "contrast": 1.0,
+  "balance": 0.787,
+  "fill": 0.732,
+  "id": "loc-85694393",
+  "size": [
+   1686,
+   693
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "4615594929699596"
+ },
+ {
+  "source": "loc",
+  "source_id": "85695471",
+  "title": "Wallis's New map of the Holy Land : exhibiting at one view all the remarkable events recorded in the Old and New Testament",
+  "artist": "J. & E. Wallis",
+  "date": "1815",
+  "medium": "1 jigsaw puzzle (47 pieces) : paper on wood, hand col. ; 47 x 31 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/85695471/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7481:g7481a:ct006149/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "geography",
+   "to 70 a.d.",
+   "jigsaw puzzles",
+   "history",
+   "palestine"
+  ],
+  "alt": "Pictorial map. Relief shown pictorially. \"Published, by J&E. Wallis 42, Skinner St't London, and J. Wallis Jun'r Marine Library, Sidmouth.\" LC copy imperfect: Two pieces and original box missing.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1639,
+   2476
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 0.816,
+  "balance": 0.793,
+  "fill": 0.958,
+  "id": "loc-85695471",
+  "size": [
+   1686,
+   2476
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "9313979e0b266c74"
+ },
+ {
+  "source": "loc",
+  "source_id": "86690598",
+  "title": "Bird's eye view, Placerville, Cal",
+  "artist": "L. Roethe",
+  "date": "1888",
+  "medium": "1 view : 31 x 61 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/86690598/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436:g4364:g4364p:pm000313/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "placerville",
+   "placerville (calif.)",
+   "united states",
+   "california",
+   "aerial views"
+  ],
+  "alt": "In lower left corner: R.H. Includes index to points of interest, view of \"Placerville, 1851, reproduced from early sketch,\" and ill. of buildings in margin. PM3",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1250
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.855,
+  "contrast": 1.0,
+  "balance": 0.803,
+  "fill": 0.715,
+  "id": "loc-86690598",
+  "size": [
+   1686,
+   1250
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "37b0ad8d57152d68"
+ },
+ {
+  "source": "loc",
+  "source_id": "87690504",
+  "title": "Chicago, central business section",
+  "artist": "Arno B. Reincke",
+  "date": "1916",
+  "medium": "1 view : col. ; 47 x 76 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87690504/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd410:g4104:g4104c:pm001552/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "chicago",
+   "illinois",
+   "united states",
+   "central business districts",
+   "aerial views",
+   "chicago (ill.)"
+  ],
+  "alt": "Bird's-eye view. Copyright \"1916 by Arno B. Reincke, Chi.\" \"Reincke-Ellis Co., engravers-printers, Chicago.\" Advertisement and location of Intertype Corporation overprinted in red.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1133
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.902,
+  "contrast": 1.0,
+  "balance": 0.884,
+  "fill": 0.789,
+  "id": "loc-87690504",
+  "size": [
+   1686,
+   1133
+  ],
+  "themes": [
+   "macabre",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "13c40344443844cc"
+ },
+ {
+  "source": "loc",
+  "source_id": "87692246",
+  "title": "Africa",
+  "artist": "Wells Missionary Map Co",
+  "date": "1908",
+  "medium": "1 map : ms., col., cloth ; 86 x 81 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87692246/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8200:g8200:ct003085/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "africa",
+   "maps, manuscript",
+   "manuscript maps"
+  ],
+  "alt": "Shows European colonies and independent countries in Africa ca. 1908. Differs from other manuscript, G8200 1908 .W41, in coloration. In lower left corner: The Wells Missionary Map Co., 3612 Prairie Avenue, Chicago, copyright applied for. Cloth map.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1837
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.713,
+  "contrast": 0.749,
+  "balance": 0.677,
+  "fill": 0.703,
+  "id": "loc-87692246",
+  "size": [
+   1686,
+   1837
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "992e1607464686ce"
+ },
+ {
+  "source": "loc",
+  "source_id": "87692283",
+  "title": "Comparative area map of Africa",
+  "artist": "Wells Missionary Map Co",
+  "date": "1908",
+  "medium": "1 map : ms., col., cloth ; 86 x 80 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87692283/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd8:g8201:g8201b:ct012094/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "africa",
+   "manuscript maps"
+  ],
+  "alt": "Shows the continent of Africa in relationship to the land area of U.S. and Alaska, British North America, Mexico, and Europe. In lower left corner: The Wells Missionary Map Co., 3612 Prairie Avenue, Chicago, copyright applied for. Cloth map. Pen-and-ink, pencil, crayon, and watercolor; place names mechanically drawn in black ink.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1625,
+   1841
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.803,
+  "contrast": 0.857,
+  "balance": 0.802,
+  "fill": 0.731,
+  "id": "loc-87692283",
+  "size": [
+   1686,
+   1841
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "c89c2e0686ceceec"
+ },
+ {
+  "source": "loc",
+  "source_id": "87693425",
+  "title": "Pictorial map of Washington, D.C",
+  "artist": "Capital Sight-Seeing Co",
+  "date": "1914",
+  "medium": "1 map ; 41 x 22 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87693425/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851e:ct004633/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Pictorial maps",
+   "Tourist maps",
+   "washington",
+   "maps",
+   "tourist maps",
+   "washington (d.c.)",
+   "pictorial maps",
+   "united states"
+  ],
+  "alt": "F24620 U.S. Copyright Office Covers central Washington and adjacent part of Arlington (Va.). Selected points of interest shown pictorially. Includes notes and ill.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1643,
+   3036
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.812,
+  "contrast": 0.861,
+  "balance": 0.719,
+  "fill": 0.839,
+  "id": "loc-87693425",
+  "size": [
+   1686,
+   3036
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "49391d1d0d556969"
+ },
+ {
+  "source": "loc",
+  "source_id": "87693434",
+  "title": "Pictorial map of Washington D.C",
+  "artist": "Arch. B. Williams",
+  "date": "1915",
+  "medium": "1 map ; 66 x 65 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87693434/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004478/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "washington",
+   "maps, pictorial",
+   "maps",
+   "washington (d.c.)",
+   "united states",
+   "district of columbia"
+  ],
+  "alt": "F28003 U.S. Copyright Office Covers central area. Selected points of interest shown pictorially. \"Copyright 1915 by the Evening Star Newspaper Co.\"",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1792
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.726,
+  "contrast": 0.797,
+  "balance": 0.672,
+  "fill": 0.686,
+  "id": "loc-87693434",
+  "size": [
+   1686,
+   1792
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2322a0d25edac824"
+ },
+ {
+  "source": "loc",
+  "source_id": "87693435",
+  "title": "Scharf's International pictorial map of central Washington",
+  "artist": "Emilio L. Scharf",
+  "date": "1919",
+  "medium": "1 map : col. ; 69 x 97 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/87693435/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851a:ct004563/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Pictorial maps",
+   "Tourist maps",
+   "washington",
+   "central business districts",
+   "maps",
+   "district of columbia",
+   "tourist maps",
+   "washington (d.c.)"
+  ],
+  "alt": "F35114 U.S. Copyright Office Major buildings shown pictorially. English and Spanish. Alternate title at lower left: Mapa foto-pictórico de la parte central de Washington / por Emilio L. Scharf, Ph.D.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1265
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.852,
+  "contrast": 1.0,
+  "balance": 0.799,
+  "fill": 0.706,
+  "id": "loc-87693435",
+  "size": [
+   1686,
+   1265
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "0f2d252d0d2d0d0d"
+ },
+ {
+  "source": "loc",
+  "source_id": "88690915",
+  "title": "Proposed development of propagating gardens, green-houses & nursery : [Washington D.C.]",
+  "artist": "Theo. A. Bingham",
+  "date": "1901",
+  "medium": "1 map ; 103 x 71 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/88690915/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3851:g3851j:ct005417/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "nurseries (horticulture)",
+   "united states",
+   "greenhouses",
+   "washington",
+   "maps",
+   "district of columbia"
+  ],
+  "alt": "\"June 30th 1901.\" Covers area bounded by 15th street, East Potomac Park, and Washington Monument grounds S.W. \"To accompany the annual report of Theo. A. Bingham, June 30th 1901, Col. U.S. Army.\" Oriented with north to the bottom.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   1618,
+   2417
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.731,
+  "contrast": 0.656,
+  "balance": 0.633,
+  "fill": 0.93,
+  "id": "loc-88690915",
+  "size": [
+   1686,
+   2417
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "f1f9f2e49c544ef0"
+ },
+ {
+  "source": "loc",
+  "source_id": "88690994",
+  "title": "Preliminary plan for the National Botanical Garden and Arboretum, Washington, D.C. : as recommended by the National Commission of Fine Arts",
+  "artist": "James G. Langdon",
+  "date": "1921",
+  "medium": "1 map : col. ; 14 x 16 cm., on sheet 29 x 20 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/88690994/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3852:g3852n:ct005194/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "anacostia park (washington, d.c.)",
+   "national arboretum (u.s.)",
+   "arboretums",
+   "united states",
+   "washington",
+   "maps"
+  ],
+  "alt": "Also covers part of Anacostia Park. \"January 1921.\" Includes text. LC copy 1 mounted on cloth backing.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   360,
+   279,
+   1377,
+   1856
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.858,
+  "contrast": 0.802,
+  "balance": 0.872,
+  "fill": 0.92,
+  "id": "loc-88690994",
+  "size": [
+   1686,
+   2076
+  ],
+  "themes": [
+   "botanical",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "92d8d4ccdcdcc448"
+ },
+ {
+  "source": "loc",
+  "source_id": "88694102",
+  "title": "Plan of the city of Washington",
+  "artist": "Karl Jaettnig",
+  "date": "1800",
+  "medium": "1 map ; 17 x 22 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/88694102/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct001211/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "united states",
+   "washington",
+   "maps",
+   "district of columbia",
+   "georgetown (washington)",
+   "washington (d.c.)"
+  ],
+  "alt": "Relief shown by hachures. Depths shown by soundings. Also covers Georgetown. LC copy fold-lined and mounted on cloth backing. Vault",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1411
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.78,
+  "contrast": 0.948,
+  "balance": 0.702,
+  "fill": 0.633,
+  "id": "loc-88694102",
+  "size": [
+   1686,
+   1411
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "981d6e3b9987ccc9"
+ },
+ {
+  "source": "loc",
+  "source_id": "88694120",
+  "title": "Plan of the city of Washington",
+  "artist": "Pierre Charles L'Enfant",
+  "date": "1794",
+  "medium": "1 map ; 21 x 26 cm., on sheet 35 x 43 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/88694120/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct004191/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "united states",
+   "washington",
+   "maps",
+   "early works to 1800",
+   "district of columbia",
+   "washington (d.c.)"
+  ],
+  "alt": "Relief shown by hachures. Watermark: SL. Includes latitude/longitude statement. LC copy accompanied by printed exhibit caption slip, mounted on cloth backing, and annotated in pencil in lower margin: The final version of the L'Enfant Plan, probably printed in 1794 ...",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   263,
+   213,
+   1614,
+   1359
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.732,
+  "contrast": 0.847,
+  "balance": 0.685,
+  "fill": 0.625,
+  "id": "loc-88694120",
+  "size": [
+   1686,
+   1390
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "6cca0f179b4f4da4"
+ },
+ {
+  "source": "loc",
+  "source_id": "89692605",
+  "title": "Bird's-eye view of Kalamazoo",
+  "artist": "Benford-Bryan Pub Co",
+  "date": "1908",
+  "medium": "1 view ; 61 x 90 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/89692605/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd411:g4114:g4114k:pm003582/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "kalamazoo (mich.)",
+   "united states",
+   "michigan",
+   "kalamazoo",
+   "aerial views"
+  ],
+  "alt": "Oriented with north to the right. Includes ill. PM3",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1188
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.794,
+  "contrast": 0.911,
+  "balance": 0.679,
+  "fill": 0.752,
+  "id": "loc-89692605",
+  "size": [
+   1686,
+   1188
+  ],
+  "themes": [
+   "architecture",
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8cbe366ecfcb3b2e"
+ },
+ {
+  "source": "loc",
+  "source_id": "97690053",
+  "title": "Genoese world map 1457",
+  "artist": "Unknown mapmaker",
+  "date": "1912",
+  "medium": "1 map : color ; 47 x 81 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/97690053/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3200:g3200:ct002087/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Mappae mundi",
+   "World maps",
+   "Facsimiles",
+   "earth",
+   "maps",
+   "mappae mundi",
+   "facsimiles",
+   "world maps"
+  ],
+  "alt": "Title from Stevenson's text. In lower right corner: E.O. Cockayne, Boston. See GA307 1457.G4 S7 for text by E.L. Stevenson. LC copy mounted on cloth and laminated.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1089
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.945,
+  "contrast": 1.0,
+  "balance": 0.996,
+  "fill": 0.821,
+  "id": "loc-97690053",
+  "size": [
+   1686,
+   1089
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "cc0f336d55432f0c"
+ },
+ {
+  "source": "loc",
+  "source_id": "98688475",
+  "title": "Railroad map of Indiana",
+  "artist": "Indiana. State Board of Tax Commissioners",
+  "date": "1896",
+  "medium": "col. map 86 x 56 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/98688475/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd409:g4091:g4091p:rr002140/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "railroads",
+   "maps",
+   "united states",
+   "indiana"
+  ],
+  "alt": "Description derived from published bibliography. Scale 1:570,240. LC Railroad maps, 214",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   17,
+   0,
+   1681,
+   2579
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.924,
+  "contrast": 0.919,
+  "balance": 0.869,
+  "fill": 0.987,
+  "id": "loc-98688475",
+  "size": [
+   1686,
+   2579
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "b98585b5b5332775"
+ },
+ {
+  "source": "loc",
+  "source_id": "98688480",
+  "title": "Railroad map of Iowa",
+  "artist": "Iowa. Railroad Commissioners",
+  "date": "1881",
+  "medium": "col. map 56 x 87 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/98688480/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd415:g4151:g4151p:rr002190/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "railroads",
+   "maps",
+   "iowa",
+   "united states"
+  ],
+  "alt": "Description derived from published bibliography. Scale ca. 1:750,000. LC Railroad maps, 219",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   18,
+   1686,
+   1129
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.786,
+  "contrast": 0.833,
+  "balance": 0.703,
+  "fill": 0.804,
+  "id": "loc-98688480",
+  "size": [
+   1686,
+   1129
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "2303930109432321"
+ },
+ {
+  "source": "loc",
+  "source_id": "98688538",
+  "title": "Railroad & township map of Ohio",
+  "artist": "Ensign, Bridgman & Fanning",
+  "date": "1854",
+  "medium": "col. map 81 x 71 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/98688538/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd408:g4081:g4081p:rr002800/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "ohio",
+   "railroads",
+   "maps",
+   "united states"
+  ],
+  "alt": "LC also has 1879 edition measuring 92 x 84 cm., which includes a list of railroad stations and distances. Description derived from published bibliography. County population in upper left. Scale ca. 1:580,000.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1909
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.88,
+  "contrast": 1.0,
+  "balance": 0.869,
+  "fill": 0.73,
+  "id": "loc-98688538",
+  "size": [
+   1686,
+   1909
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "ccc962c9697ba9a5"
+ },
+ {
+  "source": "loc",
+  "source_id": "98688699",
+  "title": "Map of Long Island showing the Long Island Railroad",
+  "artist": "Long Island Rail Road",
+  "date": "1884",
+  "medium": "col. map 19 x 53 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/98688699/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3802:g3802l:rr004480/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "long island",
+   "maps",
+   "new york (state)",
+   "railroads",
+   "united states",
+   "long island rail road"
+  ],
+  "alt": "In upper right of map: Mileage of the Long Island R.R. LC has \"Large version\" c1886 which measures 39 x 107 cm. Description derived from published bibliography. Scale ca. 1:400,000.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   685
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.71,
+  "contrast": 0.714,
+  "balance": 0.65,
+  "fill": 0.767,
+  "id": "loc-98688699",
+  "size": [
+   1686,
+   685
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "e4cc70786b27a6e8"
+ },
+ {
+  "source": "loc",
+  "source_id": "99446111",
+  "title": "A map of North America ; Outline of North America, in correspond to the map",
+  "artist": "J. Luffman",
+  "date": "1803",
+  "medium": "2 maps : col. ; 28 x 35 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99446111/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd3:g3300:g3300:ct000174/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "north america"
+  ],
+  "alt": "From his Geographical principles.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   2,
+   16,
+   1653,
+   1327
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.806,
+  "contrast": 0.924,
+  "balance": 0.786,
+  "fill": 0.667,
+  "id": "loc-99446111",
+  "size": [
+   1686,
+   1327
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "8587898927662415"
+ },
+ {
+  "source": "loc",
+  "source_id": "99446187",
+  "title": "La Palestine, les tribus, et Jerusalem",
+  "artist": "Jean Baptiste Bourguignon d' Anville",
+  "date": "1783",
+  "medium": "1 map : col. ; 40 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99446187/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g74812:g74812:ct000388/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "bible",
+   "maps",
+   "early works to 1800",
+   "old testament",
+   "to 70 a.d.",
+   "history"
+  ],
+  "alt": "From: Atlas universel / P. Santini. Venise : Chez Remondini, 1783?. Insets: Les tribus -- Jerusalem -- Positions déterminées par des distances données sur une échelle réduite au tiers. Relief shown pictorially. Title cartouche shows the Ten Commandments.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1338
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.727,
+  "contrast": 0.828,
+  "balance": 0.653,
+  "fill": 0.668,
+  "id": "loc-99446187",
+  "size": [
+   1686,
+   1338
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "49494999dd9c1aca"
+ },
+ {
+  "source": "loc",
+  "source_id": "99446417",
+  "title": "Falls in Red River, surveyed by L. G. De Russy",
+  "artist": "Lewis G. De Russy",
+  "date": "1864",
+  "medium": "1 map col. ms. 48 x 105 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99446417/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd401:g4012:g4012r:cw0240500/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "red river",
+   "red river (tex.-la.)",
+   "maps",
+   "louisiana",
+   "united states"
+  ],
+  "alt": "Pen and ink manuscript map drawn on tracing linen showing soundings and obstructions in Red River. A red line delineates the river channel. Stamped at bottom: From collection of David Dixon Porter. Description derived from published bibliography. Scale ca. 1:2,200.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   701
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.8,
+  "contrast": 0.813,
+  "balance": 0.798,
+  "fill": 0.784,
+  "id": "loc-99446417",
+  "size": [
+   1686,
+   701
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "692131e868696be8"
+ },
+ {
+  "source": "loc",
+  "source_id": "99447281",
+  "title": "Preliminary chart of St. Augustine harbor, Florida",
+  "artist": "United States Coast Survey",
+  "date": "1862",
+  "medium": "1 map, 53 x 53 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99447281/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd393:g3934:g3934s:cw0120300/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "maps",
+   "florida",
+   "harbors",
+   "saint augustine",
+   "united states"
+  ],
+  "alt": "From its Report of the Superintendent of the Coast Survey, showing the progress of the survey during the year 1862 (Washington, Government Printing Office, 1864). Map 33 At head of title: U.S. Coast Survey, A. D. Bache, Supdt. \"No. 33\" is in the upper left corner. Description derived from published bibliography.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1694
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.756,
+  "contrast": 0.889,
+  "balance": 0.685,
+  "fill": 0.648,
+  "id": "loc-99447281",
+  "size": [
+   1686,
+   1694
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "181898381a181890"
+ },
+ {
+  "source": "loc",
+  "source_id": "99447343",
+  "title": "Map showing the defences of Savannah, on the approaches of Wilmington and Savannah Rivers, Georgia. Flag St[eame]r \"Harvest Moon\" Feb. 8th 1865",
+  "artist": "United States. Navy",
+  "date": "1865",
+  "medium": "1 map, 33 x 45 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99447343/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd392:g3924:g3924s:cw0208300/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "savannah (ga.)",
+   "history",
+   "united states",
+   "savannah",
+   "civil war",
+   "maps"
+  ],
+  "alt": "Printed in the upper left margin: 39th Cong. 1st sess.-Annual Report of the Secretary of the Navy. Map accompanies the report of Rear Admiral John A. Dahlgren entitled \"Defences and works of Savanna, Georgia,\" 323-325. Insets: Turner's Rocks Battery. Scale 1:2000. 11 x 16 cm.-Ft. Thunderbolt. Scale 1:2000. 6 x 10 cm. Description derived from published bibliography.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1238
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.642,
+  "contrast": 0.641,
+  "balance": 0.563,
+  "fill": 0.722,
+  "id": "loc-99447343",
+  "size": [
+   1686,
+   1238
+  ],
+  "themes": [
+   "astronomy",
+   "maps"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "d91dce9e95974c6c"
+ },
+ {
+  "source": "loc",
+  "source_id": "99447398",
+  "title": "Military map, Baltimore Co., Md",
+  "artist": "George Kaiser",
+  "date": "1863",
+  "medium": "1 map, col., 101 x 78 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99447398/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd384:g3843:g3843b:cw0254500/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "united states",
+   "maps",
+   "maryland",
+   "baltimore county",
+   "baltimore county (md.)"
+  ],
+  "alt": "At head of title: Middle Department and 8th Army Corps, Major Genl. R. C. Schenck Comgd. Stamped in right corner: Topographer, Post Office Department. \"Library of Congress, Maps & Charts no. 4748.\" Detailed map indicating forts, camps, military hospitals, roads, toll gates, railroads, towns, mills, houses and names of residents. The names of a few towns are underscored in red or blue.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2163
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.924,
+  "contrast": 0.97,
+  "balance": 0.958,
+  "fill": 0.828,
+  "id": "loc-99447398",
+  "size": [
+   1686,
+   2163
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "3b3b5e5bcd0b2b36"
+ },
+ {
+  "source": "loc",
+  "source_id": "99448817",
+  "title": "Plan of Charleston Harbor, and its fortifications",
+  "artist": "Elliot & Ames",
+  "date": "1861",
+  "medium": "1 map, 37 x 52 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99448817/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd391:g3912:g3912c:cw0373000/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "charleston harbor (s.c.)",
+   "fortification",
+   "united states",
+   "maps",
+   "south carolina",
+   "charleston harbor"
+  ],
+  "alt": "Shows channel, low water mark and soundings, drainage, roads, railroads, some dwellings, a plan of the city, and forts. Description derived from published bibliography. Scale 1:31,680. LC Civil War Maps (2nd ed.), 373",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1222
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.735,
+  "contrast": 0.749,
+  "balance": 0.722,
+  "fill": 0.731,
+  "id": "loc-99448817",
+  "size": [
+   1686,
+   1222
+  ],
+  "themes": [
+   "maps",
+   "sea"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "b0ba6872d29684c4"
+ },
+ {
+  "source": "loc",
+  "source_id": "99448842",
+  "title": "Preliminary chart of Charleston Harbor and its approaches",
+  "artist": "United States Coast Survey",
+  "date": "1862",
+  "medium": "1 map, ; 82 x 93 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99448842/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd391:g3912:g3912c:cw0383000/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "charleston harbor",
+   "nautical charts",
+   "south carolina",
+   "united states"
+  ],
+  "alt": "Inscribed in ink: Transferred from Office of Chf. Engr., Defenses of Washington, to Engr. Dept., Jany. 1866. Shows fortifications, towns, soundings, roads and streets, vegetation, and drainage. Includes \"view of main ship channel\" and \"view off north channel.\" Description derived from published bibliography.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1387
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.646,
+  "contrast": 0.675,
+  "balance": 0.61,
+  "fill": 0.644,
+  "id": "loc-99448842",
+  "size": [
+   1686,
+   1387
+  ],
+  "themes": [
+   "architecture",
+   "maps",
+   "sea"
+  ],
+  "flags": [],
+  "phash": "882f4e4e1c6cccc9"
+ },
+ {
+  "source": "loc",
+  "source_id": "99466739",
+  "title": "An accurate map of the Holy Land Divided into the XII Tribes of Israel. Accomodated to Sacred History, & describing the Travels of Jesus Christ",
+  "artist": "Bowen, Emanuel, -",
+  "date": "1752",
+  "medium": "1 map : hand col. ; 31 x 22 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/99466739/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7500:g7500:ct000397/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Maps",
+   "palestine",
+   "maps"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   97,
+   119,
+   1686,
+   2226
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.881,
+  "contrast": 1.0,
+  "balance": 0.748,
+  "fill": 0.855,
+  "id": "loc-99466739",
+  "size": [
+   1686,
+   2317
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "335f4b450f0f1f19"
+ },
+ {
+  "source": "loc",
+  "source_id": "gm71002213",
+  "title": "[Plan of Paulus's Hook and fortifications",
+  "artist": "Unknown mapmaker",
+  "date": "1778",
+  "medium": "col. map 37 x 45 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/gm71002213/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd381:g3812:g3812p:ar128700/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "defenses",
+   "paulus hook",
+   "united states",
+   "early works to 1800",
+   "maps, manuscript",
+   "paulus hook (n.j.)"
+  ],
+  "alt": "Relief shown by shading. Manuscript, pen-and-ink and watercolor. Has watermarks. Shows position of \"57th Rt.\"",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1509
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.601,
+  "contrast": 0.62,
+  "balance": 0.585,
+  "fill": 0.592,
+  "id": "loc-gm71002213",
+  "size": [
+   1686,
+   1509
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "d89a962ecac6c6cc"
+ },
+ {
+  "source": "loc",
+  "source_id": "gm71002479",
+  "title": "Gansu yu tu",
+  "artist": "Hummel, Arthur W., Sr.",
+  "date": "1855",
+  "medium": "col. map on sheet 115 x 209 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/gm71002479/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7823:g7823g:ct003390/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "Pictorial maps",
+   "Manuscript maps",
+   "gansu sheng",
+   "manuscript maps",
+   "maps",
+   "china",
+   "gansu sheng (china)",
+   "pictorial maps"
+  ],
+  "alt": "Title supplied. Shows mountains, rivers, and lakes of Gansu Province. Relief shown pictorially. Pictorial map.",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   27,
+   1686,
+   921
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.905,
+  "contrast": 0.895,
+  "balance": 0.865,
+  "fill": 0.959,
+  "id": "loc-gm71002479",
+  "size": [
+   1686,
+   942
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "17372727272f1447"
+ },
+ {
+  "source": "loc",
+  "source_id": "gm71005123",
+  "title": "Wuhan cheng zhen he tu",
+  "artist": "Hubei Sheng. Guan shu ju",
+  "date": "1864",
+  "medium": "col. map 117 x 120 cm. on 2 sheets 64 x 122 cm.",
+  "museum": "Library of Congress",
+  "license": "Public domain (no known restrictions)",
+  "url": "https://www.loc.gov/item/gm71005123/",
+  "image_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd7:g7824:g7824w:ct002594/full/1686,/0/default.jpg",
+  "keywords": [
+   "map",
+   "china",
+   "maps, pictorial",
+   "wuhan",
+   "wuhan (china)"
+  ],
+  "alt": "Wood block print. Relief shown pictorially. Pictorial map. Scale ca. 1:7,000.",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1734
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.855,
+  "contrast": 1.0,
+  "balance": 0.854,
+  "fill": 0.664,
+  "id": "loc-gm71005123",
+  "size": [
+   1686,
+   1734
+  ],
+  "themes": [
+   "maps"
+  ],
+  "flags": [],
+  "phash": "5d570f4e53575753"
+ },
+ {
   "source": "met",
   "source_id": "264591",
   "title": "Botanical Garden",

@@ -12,7 +12,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
   Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
-  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 (contact-sheet reviewed; `build --retag` reapplies theme tags),
+  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 with Library of Congress maps (contact-sheet reviewed; `build --retag` reapplies theme tags),
   history for all 366 days (`import-history` workflow), quotes 216 and words 206 (Dec 19), `CREDITS.md`. Fresh-card-per-lock over Wi-Fi
   is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27.
   Two outside reviews' fixes are listed in `docs/PHASE2.md` (Review response, Second review response). Notes in `docs/PHASE2.md`.
@@ -63,6 +63,8 @@ python -m tools.site --base-url https://invaderfry.github.io/frontispiece/ out/s
 - The reader's file viewer hides dot-folders. Pillow's default font is ASCII-only.
 - GitHub Pages sometimes returns a 503; the reader doesn't retry, the owner just reinstalls.
 - The Met's search API is behind bot protection since Oct 2026; object lookups by ID work.
+- loc.gov answers bursts with 503s (`sources.loc` waits 1.5 s between calls). LoC maps are kept only
+  with no rights advisory, dated 1930 or earlier, single image.
 - Wikimedia rate-limits this session's proxy (429s, about one history day a minute);
   `import_text` waits and honors Retry-After. Bulk imports belong in the `import-history` workflow.
 - Art Institute searches return objects (coins, vessels); `build.py` keeps flat works only.

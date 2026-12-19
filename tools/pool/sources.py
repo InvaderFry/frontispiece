@@ -7,10 +7,15 @@ largest practical JPEG. Only public-domain / CC0 works are returned.
 - cleveland: Cleveland Museum of Art open access (CC0 flag).
 - met: The Met, by object ID only (its search endpoint now sits behind bot
   protection; object lookups still work).
+- loc: Library of Congress Geography and Map Division (maps). Its digitized maps are
+  "free to use and reuse unless a Rights Advisory statement is present"; only items
+  with no advisory, open access and a date of 1930 or earlier (US public domain) are
+  kept, single images only (no multi-sheet sets).
 """
 from __future__ import annotations
 
 import json
+import re
 import time
 import urllib.parse
 import urllib.request
@@ -97,3 +102,73 @@ def met(object_id: int) -> dict | None:
         + [t["term"] for t in (a.get("tags") or [])],
         "source_size": [None, None], "alt": "",
     }
+
+
+LOC_LAST_YEAR = 1930  # published before 1931: public domain in the US in 2026
+LOC_PAUSE = 1.5       # seconds between loc.gov calls (it answers bursts with 503 or 429)
+
+
+def loc_json(url: str) -> dict:
+    time.sleep(LOC_PAUSE)
+    return json.loads(get(url))
+
+
+def person(name: str) -> str:
+    """'Bachmann, John, active 1849-1885' → 'John Bachmann'; firms stay as they are."""
+    name = re.sub(r",?\s*(active|approximately|ca\.|born|died|\d{3,4}).*$", "", name)
+    name = re.sub(r"\s*\([^)]*\)", "", name).strip(" ,")
+    name = re.sub(r"(\w{3,})\.$", r"\1", name)  # a closing full stop, not an initial's
+    parts = [x.strip() for x in name.split(",")]
+    if len(parts) == 2 and parts[1] and not re.search(r"&|\bco\b|company|survey|office|bureau", name, re.I):
+        return f"{parts[1]} {parts[0]}"
+    return name or "Unknown mapmaker"
+
+
+def loc_year(value) -> int | None:
+    m = re.search(r"\d{4}", str(value or ""))
+    return int(m.group(0)) if m else None
+
+
+def loc_title(title: str) -> str:
+    """Drop a closing full stop or slash, and the brackets around a cataloguer's title."""
+    title = re.sub(r"\s*[./:;]+$", "", title.strip())
+    return title[1:-1] if title.startswith("[") and title.endswith("]") and title.count("[") == 1 else title
+
+
+def loc(query: str, limit: int, known=frozenset()) -> list[dict]:
+    """Up to `limit` maps for a search. IDs in `known` (already in the pool or skipped)
+    count toward the limit, as with the other sources, but aren't looked up again."""
+    params = urllib.parse.urlencode({"q": query, "fo": "json", "c": min(100, limit * 4),
+                                     "fa": "online-format:image|partof:geography and map division"})
+    data = loc_json(f"https://www.loc.gov/maps/?{params}")
+    out, taken = [], 0
+    for r in data.get("results", []):
+        if taken == limit:
+            break
+        year = loc_year(r.get("date"))
+        res = r.get("resources") or [{}]
+        iiif = next((u.split("/full/")[0] for u in r.get("image_url", []) if "/image-services/iiif/" in u), None)
+        if (r.get("access_restricted") or r.get("rights_advisory") or not year or year > LOC_LAST_YEAR
+                or not iiif or len(res) != 1 or res[0].get("files", 1) != 1):
+            continue
+        source_id = r["url"].rstrip("/").rsplit("/", 1)[-1]
+        if f"loc-{source_id}" in known:
+            taken += 1
+            continue
+        item = loc_json(r["url"].rstrip("/") + "/?fo=json").get("item") or {}
+        if item.get("rights_advisory") or item.get("access_advisory"):
+            continue
+        names = item.get("contributor_names") or []
+        notes = [n for n in item.get("notes") or [] if len(n) < 200][:4]
+        out.append({
+            "source": "loc", "source_id": source_id,
+            "title": loc_title(item.get("title") or r["title"]),
+            "artist": person(names[0]) if names else "Unknown mapmaker",
+            "date": str(item.get("date") or year), "medium": "; ".join(item.get("medium") or []) or "map",
+            "museum": "Library of Congress", "license": "Public domain (no known restrictions)",
+            "url": r["url"], "image_url": f"{iiif}/full/1686,/0/default.jpg",
+            "keywords": ["map"] + (item.get("genre") or []) + (r.get("subject") or [])[:6],
+            "source_size": [None, None], "alt": " ".join(notes),
+        })
+        taken += 1
+    return out

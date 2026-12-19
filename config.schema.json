@@ -51,7 +51,7 @@
         "allow_wide": { "type": "boolean" },
         "wide_layout": { "enum": ["rotate", "fit"] },
         "wide_rotation": { "enum": ["ccw", "cw"] },
-        "sources": { "type": "array", "items": { "enum": ["artic", "met", "cleveland", "rijksmuseum"] } }
+        "sources": { "type": "array", "items": { "enum": ["artic", "met", "cleveland", "loc", "rijksmuseum"] } }
       }
     },
     "quotes": {

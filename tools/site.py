@@ -246,7 +246,7 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
         draft_note = f"<p>Draft for next week: <a href='draft/'>{esc(pack_label(draft))}</a></p>"
 
     page(site / "credits" / "index.html", "Frontispiece · Credits",
-         "<h1>Credits</h1><p>Art: public-domain and CC0 works from the museums named. History: Wikipedia, "
+         "<h1>Credits</h1><p>Art: public-domain and CC0 works from the museums and library named. History: Wikipedia, "
          "CC BY-SA 4.0, shortened. Quotes: public-domain works. Fonts: EB Garamond and Literata, SIL Open Font "
          f"License.</p><ul>{''.join(credits_rows(shown))}</ul>", "../")
 

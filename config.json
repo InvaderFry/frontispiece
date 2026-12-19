@@ -16,7 +16,7 @@
     "allow_wide": true,
     "wide_layout": "rotate",
     "wide_rotation": "ccw",
-    "sources": ["artic", "met", "cleveland"]
+    "sources": ["artic", "met", "cleveland", "loc"]
   },
 
   "quotes": { "modern_ratio": 0, "max_chars": 220 },
