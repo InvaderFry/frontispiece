@@ -3,6 +3,7 @@
     python -m tools.pool.build [--cache DIR] [--limit N]   # add new works from pool/queries.json
     python -m tools.pool.build --rerender [--cache DIR]    # redo every cached image
     python -m tools.pool.build --retag                     # theme tags and flags again
+                                                           # (less skip.json's "wrong_themes")
 
 For each candidate: screen, trim the paper, choose portrait or rotated-wide
 layout, crop (slid toward detail) or fit whole, stretch contrast, dither, score,
@@ -111,11 +112,14 @@ def is_flat(rec: dict) -> bool:
 SUBJECT_THEMES = {"birds", "maps"}
 
 
-def tags_for(rec: dict) -> tuple[list[str], list[str]]:
+def tags_for(rec: dict, wrong: dict | None = None) -> tuple[list[str], list[str]]:
+    """Theme tags and content flags. `wrong` maps a work's id to themes a review found it
+    doesn't show (skip.json's "wrong_themes"): its description named them in passing."""
     short = " ".join([rec["title"], rec["medium"]] + rec.get("keywords", []))
     text = short + " " + rec.get("alt", "")
-    themes = sorted(k for k, pat in THEMES.items()
-                    if re.search(pat, short if k in SUBJECT_THEMES else text, re.I))
+    dropped = set((wrong or {}).get(slug_id(rec), []))
+    themes = sorted(k for k, pat in THEMES.items() if k not in dropped
+                    and re.search(pat, short if k in SUBJECT_THEMES else text, re.I))
     flags = sorted(k for k, pat in FLAGS.items() if re.search(pat, text, re.I))
     return themes, flags
 
@@ -153,14 +157,15 @@ def render(rec: dict, img: Image.Image, cfg: dict) -> tuple[dict, Image.Image]:
     return fields, out
 
 
-def process(rec: dict, cfg: dict, cache: Path | None) -> tuple[dict, Image.Image] | None:
+def process(rec: dict, cfg: dict, cache: Path | None,
+            wrong: dict | None = None) -> tuple[dict, Image.Image] | None:
     img = Image.open(io.BytesIO(download(rec["image_url"], cache)))
     img.load()
     if max(img.size) < MIN_LONG_SIDE:
         print(f"  skip {slug_id(rec)}: {img.size} too small")
         return None
     fields, out = render(rec, img.convert("L"), cfg)
-    themes, flags = tags_for(rec)
+    themes, flags = tags_for(rec, wrong)
     rec = {**rec, **fields, "id": slug_id(rec), "size": list(img.size), "themes": themes,
            "flags": flags, "phash": dhash(img)}
     rec.pop("source_size", None)
@@ -182,10 +187,12 @@ def main() -> None:
     cfg = cfgmod.load()
     ART_DIR.mkdir(parents=True, exist_ok=True)
     pool = load_json(ART_JSON, [])
+    skip_file = load_json(SKIP_JSON, {})
+    wrong = skip_file.get("wrong_themes", {})
 
     if args.retag:
         for rec in pool:
-            themes, flags = tags_for(rec)
+            themes, flags = tags_for(rec, wrong)
             if (themes, flags) != (rec.get("themes"), rec.get("flags")):
                 print(f"{rec['id']}: themes {rec.get('themes')} → {themes}, flags {rec.get('flags')} → {flags}")
             rec["themes"], rec["flags"] = themes, flags
@@ -200,7 +207,7 @@ def main() -> None:
             print(f"{i + 1}/{len(pool)} {rec['id']} {rec['layout']}/{rec['mode']} {rec['score']}")
         return save(pool)
 
-    skip = set(load_json(SKIP_JSON, {}).get("ids", []))
+    skip = set(skip_file.get("ids", []))
     have = {r["id"] for r in pool}
     titles = {(r["title"].lower(), r["artist"].lower()) for r in pool}
     queries = load_json(POOL / "queries.json", {})
@@ -238,7 +245,7 @@ def main() -> None:
             print(f"  skip {rid}: not a flat work ({rec['keywords'][0]})")
             continue
         try:
-            result = process({**rec, "retrieved": retrieved}, cfg, args.cache)
+            result = process({**rec, "retrieved": retrieved}, cfg, args.cache, wrong)
         except Exception as e:  # one bad image shouldn't stop the build
             print(f"  skip {rid}: {e}")
             continue

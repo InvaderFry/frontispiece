@@ -173,6 +173,17 @@ def test_upcoming_theme_works_are_kept_in_reserve(cfg, state):
     assert len(eligible) == len(order)
 
 
+def test_holiday_themes_are_reserved_all_year(cfg):
+    """A holiday's works stay in reserve months before the holiday (it comes back to back);
+    themes off reserves nothing; the 12-pack horizon still covers rotation themes."""
+    cfg = {**cfg, "themes": {"mode": "auto", "every_n_packs": 4, "rotation": ["maps", "birds"],
+                             "holidays": [{"name": "winter", "from": "12-01", "to": "12-31"}],
+                             "force": None}}
+    june = P.reserved_themes(cfg, date(2027, 6, 6), [])
+    assert "winter" in june and P.THEME_HORIZON == 12 and {"maps", "birds"} <= june
+    assert P.reserved_themes({**cfg, "themes": {**cfg["themes"], "mode": "off"}}, date(2027, 6, 6), []) == set()
+
+
 def test_reserve_holds_once_every_work_has_been_used(cfg):
     # After the pool cycles, ordinary packs still leave an upcoming theme's works alone.
     pool = P.eligible_art(cfg)

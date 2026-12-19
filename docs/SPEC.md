@@ -174,7 +174,7 @@ Render 10 sample images four ways and compare them on the device: 4-gray without
   2. Eligible, never-used general art.
   3. Eligible art used before, least recently first.
 
-  Within steps 2 and 3, works tagged with a theme due in the next 8 packs come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old.
+  Within steps 2 and 3, works tagged with a theme due in the next 12 packs, or with any holiday theme at any time of year, come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old.
 - “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
 - New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
 - **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards. Each record also snapshots its render settings, and a published one each card’s sha256; a rebuild that would change a published card needs a new revision.

@@ -34,7 +34,7 @@ STATE = ROOT / "state"
 DATA = ROOT / "data"
 POOL = ROOT / "pool"
 MAX_PER_ARTIST = 2
-THEME_HORIZON = 8        # packs ahead whose themes keep their unseen works in reserve
+THEME_HORIZON = 12       # packs ahead whose themes keep their unseen works in reserve
 THEME_REUSE_WEEKS = 6    # a themed pack reuses its theme's works first once this old
 
 
@@ -183,6 +183,17 @@ def draft_marker(draft: dict | None) -> dict | None:
     # anything that changes how the preview looks changes the marker.
     blob = json.dumps({"draft": draft, "renderer": C.RENDERER_VERSION}, sort_keys=True)
     return {"pack_id": draft["pack_id"], "cards": hashlib.sha256(blob.encode()).hexdigest()[:16]}
+
+
+def reserved_themes(cfg: dict, start: date, published: list[dict]) -> set[str]:
+    """Themes whose unseen works ordinary packs leave for last: those of the next
+    THEME_HORIZON packs, and every holiday theme all year. A holiday comes back to back
+    (four December packs), and a pool too big to cycle within a year would otherwise
+    give its works to ordinary packs long before the 8-pack horizon reaches it."""
+    themes = upcoming_themes(cfg, start, published)
+    if cfg["themes"]["mode"] != "off":
+        themes |= {h["name"] for h in cfg["themes"].get("holidays", [])}
+    return themes
 
 
 def label_quota(n_art: int) -> int:
@@ -356,7 +367,7 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     probe = probe_context(start, end, theme, s)
     chosen: list[tuple[str, str]] = []
 
-    reserve = upcoming_themes(cfg, start, published) - {theme}
+    reserve = reserved_themes(cfg, start, published) - {theme}
     candidates = art_candidates(cfg, pack_id, theme, art_usage, reserve)
     artists: Counter = Counter()
     art = pick_art(themed_quota(candidates, art_usage, theme, pack_id, counts["art"]), art_usage,
@@ -443,7 +454,7 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
         if c["type"] == "art":
             artists = Counter(art_pool()[k["id"]]["artist"] for k in kept)
             if reserve is None:
-                reserve = upcoming_themes(cfg, start, earlier) - {theme}
+                reserve = reserved_themes(cfg, start, earlier) - {theme}
             ids = [i for i in art_candidates(cfg, pack_id, theme, art_usage, reserve) if i not in veto]
             repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)
         elif c["type"] == "history":

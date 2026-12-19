@@ -1,18 +1,24 @@
 {
- "_note": "Works dropped after review: near-blank sketches, textile patterns, very dark paintings, printed tables. The pool build never re-adds these.",
+ "_note": "Works dropped after review: near-blank sketches, textile patterns, very dark paintings, printed tables. The pool build never re-adds these. \"wrong_themes\": themes a review found a work doesn't show (its museum description mentioned them in passing); the build and --retag leave them off.",
  "ids": [
+  "artic-104117",
+  "artic-104168",
   "artic-109938",
   "artic-11",
   "artic-110507",
   "artic-111318",
   "artic-111333",
+  "artic-111442",
   "artic-111620",
   "artic-11594",
+  "artic-118030",
   "artic-119424",
   "artic-123965",
   "artic-127644",
   "artic-12907",
   "artic-129405",
+  "artic-13331",
+  "artic-137054",
   "artic-138",
   "artic-143682",
   "artic-14482",
@@ -45,6 +51,7 @@
   "artic-196336",
   "artic-196347",
   "artic-196393",
+  "artic-197080",
   "artic-19926",
   "artic-20050",
   "artic-20067",
@@ -53,16 +60,21 @@
   "artic-20130",
   "artic-20133",
   "artic-20137",
+  "artic-20228",
   "artic-20579",
+  "artic-20705",
   "artic-2077",
   "artic-21276",
   "artic-2166",
   "artic-2179",
   "artic-242449",
   "artic-250762",
+  "artic-26650",
   "artic-27943",
   "artic-27984",
+  "artic-28826",
   "artic-30709",
+  "artic-34429",
   "artic-38927",
   "artic-39554",
   "artic-39652",
@@ -71,6 +83,7 @@
   "artic-42653",
   "artic-43672",
   "artic-46228",
+  "artic-4758",
   "artic-47704",
   "artic-4776",
   "artic-49037",
@@ -79,11 +92,13 @@
   "artic-49539",
   "artic-56905",
   "artic-57626",
+  "artic-57996",
   "artic-59858",
   "artic-6005",
   "artic-60656",
   "artic-60755",
   "artic-61128",
+  "artic-6167",
   "artic-62042",
   "artic-63682",
   "artic-64029",
@@ -106,6 +121,7 @@
   "artic-80594",
   "artic-81",
   "artic-81303",
+  "artic-81332",
   "artic-81507",
   "artic-81545",
   "artic-82339",
@@ -118,96 +134,176 @@
   "artic-87088",
   "artic-874",
   "artic-880",
+  "artic-885",
   "artic-887",
   "artic-9",
+  "artic-90108",
   "artic-9021",
   "artic-9415",
   "artic-94240",
   "artic-95998",
   "artic-97933",
+  "cleveland-100354",
   "cleveland-101854",
   "cleveland-101875",
   "cleveland-101974",
+  "cleveland-101998",
   "cleveland-102005",
+  "cleveland-102458",
+  "cleveland-102628",
+  "cleveland-103159",
   "cleveland-103299",
+  "cleveland-103314",
+  "cleveland-103317",
+  "cleveland-103870",
+  "cleveland-103891",
+  "cleveland-104274",
   "cleveland-104318",
   "cleveland-104321",
+  "cleveland-104877",
+  "cleveland-104883",
+  "cleveland-104884",
+  "cleveland-104885",
+  "cleveland-104886",
+  "cleveland-104887",
   "cleveland-104923",
+  "cleveland-106111",
+  "cleveland-106122",
   "cleveland-106365",
   "cleveland-106389",
   "cleveland-106396",
+  "cleveland-106459",
   "cleveland-106587",
+  "cleveland-106603",
+  "cleveland-106811",
+  "cleveland-106813",
   "cleveland-107016",
   "cleveland-107054",
+  "cleveland-107057",
   "cleveland-107311",
   "cleveland-107329",
+  "cleveland-107761",
   "cleveland-107936",
+  "cleveland-107952",
+  "cleveland-107998",
+  "cleveland-108556",
   "cleveland-109000",
   "cleveland-109190",
   "cleveland-109203",
+  "cleveland-110610",
+  "cleveland-111372",
   "cleveland-111621",
   "cleveland-111676",
   "cleveland-113834",
   "cleveland-113835",
   "cleveland-113840",
+  "cleveland-114522",
   "cleveland-115125",
+  "cleveland-115277",
   "cleveland-115871",
   "cleveland-115937",
   "cleveland-118046",
   "cleveland-118959",
   "cleveland-118975",
   "cleveland-120044",
+  "cleveland-120077",
   "cleveland-120118",
+  "cleveland-120230",
+  "cleveland-120232",
+  "cleveland-120234",
   "cleveland-120236",
   "cleveland-120307",
+  "cleveland-120396",
   "cleveland-120464",
   "cleveland-120466",
   "cleveland-121103",
   "cleveland-121107",
   "cleveland-121393",
+  "cleveland-121463",
   "cleveland-123177",
   "cleveland-124313",
   "cleveland-124436",
+  "cleveland-124712",
   "cleveland-124718",
   "cleveland-124825",
+  "cleveland-125163",
+  "cleveland-125526",
+  "cleveland-125533",
   "cleveland-125546",
   "cleveland-125920",
+  "cleveland-126701",
   "cleveland-126723",
   "cleveland-126989",
   "cleveland-127083",
   "cleveland-128048",
   "cleveland-128284",
   "cleveland-128385",
+  "cleveland-128861",
+  "cleveland-129162",
   "cleveland-129168",
   "cleveland-129202",
+  "cleveland-129951",
+  "cleveland-130315",
+  "cleveland-130985",
   "cleveland-131771",
+  "cleveland-131989",
   "cleveland-132444",
   "cleveland-134159",
   "cleveland-135295",
+  "cleveland-135699",
   "cleveland-135706",
   "cleveland-135760",
+  "cleveland-136256",
+  "cleveland-136606",
   "cleveland-136781",
+  "cleveland-136876",
+  "cleveland-138660",
+  "cleveland-138666",
+  "cleveland-138669",
+  "cleveland-138670",
+  "cleveland-138785",
+  "cleveland-139806",
+  "cleveland-140068",
   "cleveland-141708",
+  "cleveland-141729",
+  "cleveland-141920",
+  "cleveland-141977",
   "cleveland-142356",
   "cleveland-142383",
   "cleveland-144069",
+  "cleveland-144979",
+  "cleveland-145195",
+  "cleveland-145240",
   "cleveland-145572",
   "cleveland-145576",
+  "cleveland-147374",
+  "cleveland-147596",
   "cleveland-147900",
+  "cleveland-148141",
   "cleveland-148387",
   "cleveland-149785",
+  "cleveland-150182",
+  "cleveland-150444",
+  "cleveland-150460",
   "cleveland-150461",
+  "cleveland-151539",
   "cleveland-151981",
   "cleveland-151982",
   "cleveland-152482",
   "cleveland-152504",
   "cleveland-153016",
   "cleveland-153130",
+  "cleveland-153418",
+  "cleveland-153807",
   "cleveland-154801",
+  "cleveland-155068",
   "cleveland-155082",
   "cleveland-155086",
   "cleveland-156167",
   "cleveland-156643",
+  "cleveland-157088",
+  "cleveland-157122",
+  "cleveland-159558",
   "cleveland-160056",
   "cleveland-160078",
   "cleveland-160147",
@@ -215,20 +311,31 @@
   "cleveland-160157",
   "cleveland-160560",
   "cleveland-160602",
+  "cleveland-161274",
+  "cleveland-161708",
   "cleveland-162914",
   "cleveland-162916",
   "cleveland-163013",
   "cleveland-163014",
+  "cleveland-163766",
   "cleveland-166200",
   "cleveland-166357",
+  "cleveland-166544",
+  "cleveland-167918",
   "cleveland-168546",
   "cleveland-168901",
   "cleveland-168949",
   "cleveland-168978",
   "cleveland-169939",
+  "cleveland-169961",
+  "cleveland-171443",
+  "cleveland-171445",
+  "cleveland-329354",
   "cleveland-370563",
   "cleveland-392753",
   "cleveland-423526",
+  "cleveland-457384",
+  "cleveland-536427",
   "cleveland-675347",
   "cleveland-676879",
   "cleveland-678529",
@@ -244,38 +351,479 @@
   "cleveland-679371",
   "cleveland-679374",
   "cleveland-679376",
+  "cleveland-681923",
   "cleveland-694136",
   "cleveland-703198",
   "cleveland-710192",
   "cleveland-79149",
+  "cleveland-79381",
   "cleveland-79403",
   "cleveland-95294",
   "cleveland-95343",
+  "cleveland-95369",
+  "cleveland-95370",
   "cleveland-98379",
+  "cleveland-98389",
+  "cleveland-98391",
   "loc-00561384",
   "loc-2003625133",
   "loc-2003630429",
+  "loc-2005625223",
   "loc-2006626045",
   "loc-2006627298",
+  "loc-2006629791",
+  "loc-2007627462",
+  "loc-2007633527",
   "loc-2008621738",
   "loc-2010587362",
   "loc-2012593521",
+  "loc-2014588809",
+  "loc-2015591066",
+  "loc-2016585175",
   "loc-2016586439",
   "loc-2016586440",
   "loc-2017590024",
+  "loc-2018588069",
   "loc-2018593012",
   "loc-2020587728",
+  "loc-2024597696",
   "loc-2024597828",
   "loc-2026186190",
+  "loc-73691794",
+  "loc-73691795",
+  "loc-74694150",
   "loc-75693436",
+  "loc-75694679",
+  "loc-75694914",
   "loc-77691538",
   "loc-79693572",
   "loc-80692811",
+  "loc-86691588",
+  "loc-87691443",
   "loc-87693423",
   "loc-87693433",
+  "loc-88690730",
+  "loc-88694120",
   "loc-98685168",
   "loc-98687100",
+  "loc-98687127",
+  "loc-98688383",
   "loc-99447270",
+  "met-264591",
   "met-45734"
- ]
+ ],
+ "wrong_themes": {
+  "artic-18279": [
+   "botanical"
+  ],
+  "artic-21894": [
+   "macabre"
+  ],
+  "artic-35279": [
+   "botanical"
+  ],
+  "artic-3609": [
+   "botanical"
+  ],
+  "artic-51719": [
+   "winter"
+  ],
+  "cleveland-102037": [
+   "sea"
+  ],
+  "cleveland-103556": [
+   "macabre"
+  ],
+  "cleveland-103950": [
+   "architecture"
+  ],
+  "cleveland-106438": [
+   "macabre"
+  ],
+  "cleveland-106968": [
+   "botanical"
+  ],
+  "cleveland-107957": [
+   "botanical"
+  ],
+  "cleveland-108758": [
+   "woodcuts"
+  ],
+  "cleveland-111622": [
+   "botanical"
+  ],
+  "cleveland-111625": [
+   "botanical"
+  ],
+  "cleveland-111679": [
+   "macabre"
+  ],
+  "cleveland-114515": [
+   "macabre"
+  ],
+  "cleveland-114516": [
+   "macabre"
+  ],
+  "cleveland-117019": [
+   "macabre"
+  ],
+  "cleveland-118807": [
+   "botanical"
+  ],
+  "cleveland-118823": [
+   "botanical"
+  ],
+  "cleveland-120231": [
+   "astronomy"
+  ],
+  "cleveland-120233": [
+   "astronomy"
+  ],
+  "cleveland-120235": [
+   "astronomy"
+  ],
+  "cleveland-120929": [
+   "architecture",
+   "macabre"
+  ],
+  "cleveland-121035": [
+   "japanese-prints"
+  ],
+  "cleveland-122478": [
+   "architecture"
+  ],
+  "cleveland-123164": [
+   "macabre"
+  ],
+  "cleveland-127084": [
+   "macabre"
+  ],
+  "cleveland-127497": [
+   "sea"
+  ],
+  "cleveland-127498": [
+   "sea"
+  ],
+  "cleveland-129954": [
+   "macabre"
+  ],
+  "cleveland-129981": [
+   "botanical",
+   "macabre"
+  ],
+  "cleveland-129983": [
+   "macabre"
+  ],
+  "cleveland-130139": [
+   "sea"
+  ],
+  "cleveland-130625": [
+   "macabre"
+  ],
+  "cleveland-132098": [
+   "macabre"
+  ],
+  "cleveland-133056": [
+   "architecture"
+  ],
+  "cleveland-133662": [
+   "japanese-prints"
+  ],
+  "cleveland-134160": [
+   "sea"
+  ],
+  "cleveland-135793": [
+   "botanical"
+  ],
+  "cleveland-136595": [
+   "macabre"
+  ],
+  "cleveland-137145": [
+   "astronomy"
+  ],
+  "cleveland-142993": [
+   "macabre"
+  ],
+  "cleveland-145173": [
+   "macabre"
+  ],
+  "cleveland-148388": [
+   "macabre"
+  ],
+  "cleveland-150538": [
+   "macabre"
+  ],
+  "cleveland-152474": [
+   "birds"
+  ],
+  "cleveland-152481": [
+   "sea"
+  ],
+  "cleveland-152488": [
+   "birds"
+  ],
+  "cleveland-152490": [
+   "astronomy"
+  ],
+  "cleveland-152495": [
+   "sea"
+  ],
+  "cleveland-152502": [
+   "astronomy"
+  ],
+  "cleveland-152503": [
+   "astronomy"
+  ],
+  "cleveland-152513": [
+   "botanical",
+   "macabre"
+  ],
+  "cleveland-152515": [
+   "botanical"
+  ],
+  "cleveland-152544": [
+   "astronomy",
+   "macabre"
+  ],
+  "cleveland-152547": [
+   "macabre"
+  ],
+  "cleveland-153139": [
+   "macabre"
+  ],
+  "cleveland-153285": [
+   "architecture"
+  ],
+  "cleveland-153313": [
+   "macabre"
+  ],
+  "cleveland-153668": [
+   "sea"
+  ],
+  "cleveland-154029": [
+   "astronomy"
+  ],
+  "cleveland-155854": [
+   "macabre"
+  ],
+  "cleveland-156533": [
+   "japanese-prints"
+  ],
+  "cleveland-156858": [
+   "architecture"
+  ],
+  "cleveland-157069": [
+   "macabre"
+  ],
+  "cleveland-157070": [
+   "macabre"
+  ],
+  "cleveland-157071": [
+   "macabre"
+  ],
+  "cleveland-157194": [
+   "astronomy"
+  ],
+  "cleveland-159717": [
+   "macabre"
+  ],
+  "cleveland-160156": [
+   "botanical",
+   "macabre"
+  ],
+  "cleveland-160161": [
+   "botanical",
+   "macabre"
+  ],
+  "cleveland-161759": [
+   "architecture"
+  ],
+  "cleveland-162445": [
+   "macabre"
+  ],
+  "cleveland-162915": [
+   "botanical"
+  ],
+  "cleveland-162917": [
+   "sea"
+  ],
+  "cleveland-164752": [
+   "macabre"
+  ],
+  "cleveland-167941": [
+   "macabre"
+  ],
+  "cleveland-168886": [
+   "sea"
+  ],
+  "cleveland-169914": [
+   "botanical"
+  ],
+  "cleveland-173965": [
+   "sea"
+  ],
+  "cleveland-313396": [
+   "birds"
+  ],
+  "cleveland-320659": [
+   "macabre"
+  ],
+  "cleveland-375236": [
+   "macabre"
+  ],
+  "cleveland-396870": [
+   "japanese-prints"
+  ],
+  "cleveland-452194": [
+   "botanical"
+  ],
+  "cleveland-523457": [
+   "japanese-prints"
+  ],
+  "cleveland-670794": [
+   "macabre"
+  ],
+  "cleveland-678440": [
+   "japanese-prints"
+  ],
+  "cleveland-679037": [
+   "japanese-prints"
+  ],
+  "cleveland-679039": [
+   "japanese-prints"
+  ],
+  "cleveland-679040": [
+   "japanese-prints"
+  ],
+  "cleveland-679053": [
+   "japanese-prints"
+  ],
+  "cleveland-679056": [
+   "japanese-prints"
+  ],
+  "cleveland-679060": [
+   "japanese-prints"
+  ],
+  "cleveland-679061": [
+   "japanese-prints"
+  ],
+  "cleveland-679062": [
+   "japanese-prints",
+   "winter"
+  ],
+  "cleveland-679063": [
+   "japanese-prints"
+  ],
+  "cleveland-679064": [
+   "japanese-prints",
+   "winter"
+  ],
+  "cleveland-679088": [
+   "japanese-prints"
+  ],
+  "cleveland-679112": [
+   "japanese-prints"
+  ],
+  "cleveland-679347": [
+   "japanese-prints"
+  ],
+  "cleveland-679352": [
+   "japanese-prints"
+  ],
+  "cleveland-679353": [
+   "astronomy",
+   "japanese-prints",
+   "winter"
+  ],
+  "cleveland-679354": [
+   "japanese-prints"
+  ],
+  "cleveland-679368": [
+   "japanese-prints"
+  ],
+  "cleveland-679369": [
+   "japanese-prints",
+   "winter"
+  ],
+  "cleveland-679370": [
+   "japanese-prints"
+  ],
+  "cleveland-679372": [
+   "japanese-prints"
+  ],
+  "cleveland-681922": [
+   "macabre"
+  ],
+  "cleveland-691399": [
+   "sea"
+  ],
+  "cleveland-703061": [
+   "macabre"
+  ],
+  "cleveland-703199": [
+   "macabre"
+  ],
+  "cleveland-707638": [
+   "botanical"
+  ],
+  "cleveland-710191": [
+   "macabre"
+  ],
+  "cleveland-82903": [
+   "japanese-prints"
+  ],
+  "cleveland-95358": [
+   "astronomy",
+   "botanical"
+  ],
+  "cleveland-95359": [
+   "botanical"
+  ],
+  "cleveland-95389": [
+   "astronomy"
+  ],
+  "cleveland-95410": [
+   "macabre"
+  ],
+  "loc-2003630537": [
+   "astronomy"
+  ],
+  "loc-2003683707": [
+   "botanical",
+   "macabre"
+  ],
+  "loc-2004629150": [
+   "japanese-prints"
+  ],
+  "loc-2006458040": [
+   "sea"
+  ],
+  "loc-2006458431": [
+   "japanese-prints"
+  ],
+  "loc-2010588182": [
+   "botanical"
+  ],
+  "loc-2014588813": [
+   "botanical"
+  ],
+  "loc-2018593320": [
+   "macabre"
+  ],
+  "loc-75693103": [
+   "winter"
+  ],
+  "loc-75694723": [
+   "sea"
+  ],
+  "loc-78692178": [
+   "botanical"
+  ],
+  "loc-87693434": [
+   "astronomy"
+  ],
+  "loc-99447343": [
+   "astronomy"
+  ]
+ }
 }

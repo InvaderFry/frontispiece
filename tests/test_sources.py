@@ -98,3 +98,14 @@ def test_a_failed_search_is_skipped_not_fatal(tmp_path, monkeypatch, capsys):
     build.main()
     out = capsys.readouterr().out
     assert "“bad”: failed" in out and "“good”: 0" in out and "added 0" in out
+
+
+def test_wrong_themes_stay_off():
+    """A theme a review marked wrong (skip.json "wrong_themes") isn't tagged again, by the
+    build or by --retag; other themes and the content flags are unaffected."""
+    from tools.pool import build
+    rec = {"source": "cleveland", "source_id": "1", "title": "Heron Maiden Beneath a Willow",
+           "medium": "color woodblock print", "keywords": [], "alt": "a nude dancer near the sea"}
+    assert build.tags_for(rec) == (["birds", "japanese-prints", "sea"], ["nudity"])
+    wrong = {"cleveland-1": ["birds", "sea"], "cleveland-2": ["japanese-prints"]}
+    assert build.tags_for(rec, wrong) == (["japanese-prints"], ["nudity"])

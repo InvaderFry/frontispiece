@@ -10,8 +10,8 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 897 works (Art Institute 287, Cleveland 502, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Oct 17, 2027 pack |
-| Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the new spring botanical holiday (Apr 15–30) included |
+| Art | 1,176 works (Art Institute 323, Cleveland 713, Library of Congress 134 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Jan 16, 2028 pack |
+| Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the spring botanical holiday included; holiday works are kept in reserve all year |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
@@ -320,3 +320,40 @@ botanical holiday wasn't in `config.json`. Changes:
 A simulated 60 weeks at Standard from the Dec 27 pack labels every themed pack: the Apr 18 and
 Apr 25 botanical packs 21 of 21, botanical in August 21 of 21, the December 2027 winter packs
 21, 21, 19 and 6 of 21. Art first repeats in the Oct 17, 2027 pack.
+
+## Art, fourth batch (Dec 19)
+
+147 new searches for printmakers not yet in the pool (Stefano della Bella, Hollar's
+seasons, Israël Silvestre, Reinier Nooms, Paulus Potter, Karel Dujardin, Hans Sebald Beham,
+Altdorfer, Cranach, Jacque, Lalanne, Appian, Legros, Pennell, Muirhead Bone, Frank Short,
+Ernest Haskell, Edward Calvert, Blake's Virgil, David Lucas after Constable, Henri Rivière,
+Steinlen, Kiyonaga, Shunshō, Koryūsai, Hokkei, Kōno Bairei, Gekkō, Toshikata, Kyōsai), for
+animals, volcanoes, seasons and months, Egypt and Rome, and for 18 more kinds of Library of
+Congress map (panoramic city views, Yellowstone, national and city maps). 413 works came in;
+the contact-sheet review dropped 129: dark and murky prints (mezzotints most of all), images
+small on wide margins, near-blank sketches and faint washes, pillar prints and sheets holding
+several prints (a pentaptych, a frieze, Calvert's grid), posters, covers and broadsides that
+are mostly lettering (Posada's *Calavera*, Steinlen's *Le Coupable*), a photograph, second
+impressions, jigsaw-puzzle maps with their boxes, dense railroad and county maps, a fifth map
+of China, and nudes the `nudity` pattern misses (Beham's Hercules series, Mantegna's
+bacchanals, Cassatt's bathing child). Five older works went for the same clear reasons (two
+near copies, a counterproof, a photograph, an unflagged nude); other older works were left as
+earlier reviews decided. **1,176 works**.
+
+**Theme tags corrected per work.** Cleveland's descriptions mention things in passing ("death"
+in a Psyche story, "night" in a theatre print, "sea" behind a courtesan), and its Suzhou prints
+match `japanese-prints` by medium. Earlier batches dropped such works; this one keeps them and
+lists the wrong themes in `pool/skip.json` under `wrong_themes` (133 works, older ones
+included), which the build and `--retag` leave off. Themes now: japanese-prints 208, maps 148,
+architecture 117, botanical 116, sea 91, winter 75, woodcuts 74, astronomy 73, birds 65,
+macabre 53.
+
+**Holiday works in reserve all year.** A larger pool first repeats art later (Jan 16, 2028),
+so the themed packs late in 2027 could no longer fall back on reusing their theme's works: in
+a simulated 60 weeks the second macabre pack and three December winter packs lost their labels
+(ordinary packs had used those works months earlier, before the 8-pack horizon reached them).
+Ordinary packs now leave the unseen works of every holiday theme for last all year
+(`reserved_themes`), and the horizon for rotation themes is 12 packs. The no-repeat rule is
+unchanged. Simulated 60 weeks at Standard from the Dec 27 pack: every themed pack labelled,
+both macabre packs 21 of 21, the December 2027 winter packs 21, 7, 6 and 6 of 21, the Jan 9,
+2028 astronomy pack 6 of 21; art first repeats in the Jan 16, 2028 pack.
