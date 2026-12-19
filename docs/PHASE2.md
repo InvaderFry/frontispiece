@@ -13,10 +13,10 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | Art | 641 works (Art Institute 196, Cleveland 337, Library of Congress 101 maps, Met 7), every batch contact-sheet reviewed; first repeat in the Jul 18, 2027 pack |
 | Themes | Every themed pack in a simulated year at Standard carries its label, except two late-December 2027 winter packs |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
-| Words | 907 with original CC0 definitions; last into late 2029 |
+| Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | Words toward 1,500; art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
+| Still open | art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
 
 ## Cloudflare clock (`worker/`)
 
@@ -62,7 +62,7 @@ the status page turns 503 when it stops working.
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
 Light. At 21 art cards a week the unseen art (641 works with the maps) lasts about
 29 packs (art first repeats in the Jul 18, 2027 pack); quotes (539, 7 a week) last
-about 77 packs (into June 2028) and words (907, 6 a week) about 151 packs (into late 2029)
+about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
@@ -70,7 +70,7 @@ before they repeat, least recently used first.
 | Art | 72 works | 226 works, then 540 (second batch), then 641 (maps) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
-| Words | 42 | 206, then 456, then 907 |
+| Words | 42 | 206, then 456, then 907, then 1,500 |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
@@ -233,7 +233,7 @@ Crossing the Bar and others in selections that leave them out; misattributions s
 from each quote's boundaries in its source, as in the second batch. `verify-quotes`: 539
 of 539 match.
 
-**Words 456 → 907.** 451 new words with original CC0 definitions, examples and short
+**Words 456 → 907 → 1,500.** 451 new words with original CC0 definitions, examples and short
 etymologies, in four batches: printmaking and Japanese art (aquatint,
 baren, bokashi, mezzotint, surimono, tokonoma), the macabre (catacomb, ossuary, memento mori,
 revenant), the garden (calyx, coppice, espalier, rhizome), the sea and ships (binnacle,
@@ -245,3 +245,17 @@ not where only its origin or example does (a goose in the example doesn't make a
 `birds`). Woodcuts went from 5 tagged words to 21 and Japanese prints from 4 to 20, so their
 theme packs can carry a matching word. Every word fits its card with and without the
 etymology line; ids are unique.
+A second round of five batches the same day added 593 more, mostly everyday good words with
+more of the land and shore (causeway, escarpment, marram, tarn, whitecap), winter (boreal,
+inglenook, mistletoe, snowdrop) and the workshop (chapbook, colophon, lithograph, wainwright).
+Each batch was read through before it went in: near-duplicates of words already there were
+dropped (ebullience next to ebullient, tranquility next to tranquil, engraver next to
+engrave), as were a few too rare to be good company (aurulent, dulcitude) and coinages
+(fjordland). **1,500 words**, SPEC's target.
+
+**Pool build: a refused search is skipped (Dec 19).** loc.gov answered a burst with a 429
+partway through the third art batch's searches, and the exception ended the whole run after
+every museum search had been made, so nothing was kept. `build.py` now logs a failed search
+("failed (…); skipped this time") and carries on with the rest, as SPEC's failure table
+expects of a museum that's down; the next run tries that search again. Tested with a fake
+source that refuses one search.

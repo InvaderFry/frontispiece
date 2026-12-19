@@ -209,10 +209,14 @@ def main() -> None:
         if source not in cfg["art"].get("sources", [source]):
             continue
         for q in queries.get(source, []):
-            if source == "loc":  # slow per-item lookups: skip works already decided
-                found = sources.loc(q["q"], q["limit"], known=have | skip)
-            else:
-                found = getattr(sources, source)(q["q"], q["limit"])
+            try:
+                if source == "loc":  # slow per-item lookups: skip works already decided
+                    found = sources.loc(q["q"], q["limit"], known=have | skip)
+                else:
+                    found = getattr(sources, source)(q["q"], q["limit"])
+            except Exception as e:  # a museum refusing one search (429, 503) mustn't sink the run
+                print(f"{source} “{q['q']}”: failed ({e}); skipped this time")
+                continue
             print(f"{source} “{q['q']}”: {len(found)}")
             candidates += found
     if "met" in cfg["art"].get("sources", ["met"]):

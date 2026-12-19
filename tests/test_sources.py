@@ -68,3 +68,33 @@ def test_loc_known_items_count_but_arent_looked_up(monkeypatch):
     monkeypatch.setattr(sources, "loc_json", fake)
     out = sources.loc("plan", 2, known={"loc-1"})
     assert [r["source_id"] for r in out] == ["7"] and len(lookups) == 1
+
+
+def test_a_failed_search_is_skipped_not_fatal(tmp_path, monkeypatch, capsys):
+    """A museum refusing one search (429, 503) skips that search; the run carries on."""
+    import sys
+    from tools.pool import build
+    from tests.conftest import FIXTURE_CONFIG
+    from tools import config as cfgmod
+
+    pool_dir = tmp_path / "pool"
+    pool_dir.mkdir()
+    (pool_dir / "queries.json").write_text(json.dumps(
+        {"artic": [{"q": "bad", "limit": 1}, {"q": "good", "limit": 1}], "cleveland": [], "loc": [], "met": []}))
+    monkeypatch.setattr(build, "POOL", pool_dir)
+    monkeypatch.setattr(build, "ART_DIR", pool_dir / "art")
+    monkeypatch.setattr(build, "ART_JSON", pool_dir / "art.json")
+    monkeypatch.setattr(build, "SKIP_JSON", pool_dir / "skip.json")
+    cfg = cfgmod.load(FIXTURE_CONFIG)
+    cfg["art"]["sources"] = ["artic"]
+    monkeypatch.setattr(build.cfgmod, "load", lambda *a, **k: cfg)
+
+    def artic(q, limit):
+        if q == "bad":
+            raise OSError("HTTP Error 429: Too Many Requests")
+        return []
+    monkeypatch.setattr(build.sources, "artic", artic)
+    monkeypatch.setattr(sys, "argv", ["build"])
+    build.main()
+    out = capsys.readouterr().out
+    assert "“bad”: failed" in out and "“good”: 0" in out and "added 0" in out
