@@ -1,0 +1,146 @@
+[
+ {
+  "id": "02-10-1785-claude-louis-navier",
+  "month": 2,
+  "day": 10,
+  "year": 1785,
+  "kind": "birth",
+  "heading": "Claude-Louis Navier",
+  "text": "Claude-Louis Navier was a French civil engineer, affiliated with the French government, and a physicist who specialized in continuum mechanics.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Claude-Louis_Navier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Claude-Louis Navier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1842-agnes-mary-clerke",
+  "month": 2,
+  "day": 10,
+  "year": 1842,
+  "kind": "birth",
+  "heading": "Agnes Mary Clerke",
+  "text": "Agnes Mary Clerke was an Irish astronomer and writer. She published a number of books on the history of astronomy and on the then-nascent field of astrophysics.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agnes_Mary_Clerke",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Agnes Mary Clerke” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1920-alex-comfort",
+  "month": 2,
+  "day": 10,
+  "year": 1920,
+  "kind": "birth",
+  "heading": "Alex Comfort",
+  "text": "Alexander Comfort was a British scientist and physician, writer and activist, known best for his nonfiction sex manual, The Joy of Sex. He was a poet and author of both fiction and nonfiction, as well as a gerontologist, geriatrician, sexologist, political theorist and commentator, anarchist, and pacifist.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alex_Comfort",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alex Comfort” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1996-deep-blue-chess-computer",
+  "month": 2,
+  "day": 10,
+  "year": 1996,
+  "kind": "event",
+  "heading": "Deep Blue",
+  "text": "Deep Blue defeated Garry Kasparov in a game of chess, the first ever game won by a chess-playing computer against a World Chess Champion under chess tournament conditions. Deep Blue was a customized IBM RS/6000 SP supercomputer for chess-playing designed by computer scientist Feng-hsiung Hsu.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Deep Blue (chess computer)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1499-thomas-platter",
+  "month": 2,
+  "day": 10,
+  "year": 1499,
+  "kind": "birth",
+  "heading": "Thomas Platter",
+  "text": "Thomas Platter the Elder was a Swiss humanist scholar and teacher. He was an early follower of the Protestant Reformation.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Platter",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Platter” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1962-look-mickey",
+  "month": 2,
+  "day": 10,
+  "year": 1962,
+  "kind": "event",
+  "heading": "Look Mickey",
+  "text": "The first solo exhibition by Roy Lichtenstein opened, including the painting Look Mickey, which featured his first use of Ben Day dots, speech balloons, and comic imagery sourcing. Look Mickey is a 1961 oil on canvas painting by Roy Lichtenstein.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Look_Mickey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Look Mickey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1355-university-of-oxford",
+  "month": 2,
+  "day": 10,
+  "year": 1355,
+  "kind": "event",
+  "heading": "University of Oxford",
+  "text": "A tavern dispute between students of the University of Oxford and townspeople in Oxford became a riot that left about 90 people dead. The University of Oxford is a collegiate research university in Oxford, England.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “University of Oxford” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-10-1712-chilo-archipelago",
+  "month": 2,
+  "day": 10,
+  "year": 1712,
+  "kind": "event",
+  "heading": "Chiloé Archipelago",
+  "text": "The Huilliche in Chile's Chiloé Archipelago rose up against Spanish encomenderos in revenge for perceived injustices. The Chiloé Archipelago is a group of islands lying off the coast of Chile, in the Los Lagos Region.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Chilo%C3%A9_Archipelago",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Chiloé Archipelago” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

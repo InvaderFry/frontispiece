@@ -1,0 +1,143 @@
+[
+ {
+  "id": "02-26-1842-camille-flammarion",
+  "month": 2,
+  "day": 26,
+  "year": 1842,
+  "kind": "birth",
+  "heading": "Camille Flammarion",
+  "text": "Nicolas Camille Flammarion FRAS was a French astronomer and author. He was a prolific author of more than fifty titles, including popular science works about astronomy, several early science fiction novels, and works on psychical research and related topics.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Camille_Flammarion",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Camille Flammarion” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1564-christopher-marlowe",
+  "month": 2,
+  "day": 26,
+  "year": 1564,
+  "kind": "birth",
+  "heading": "Christopher Marlowe",
+  "text": "Christopher Marlowe, also known as Kit Marlowe, was an English playwright, poet, and translator of the Elizabethan era. Marlowe is among the most famous of the Elizabethan playwrights.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christopher_Marlowe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christopher Marlowe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1587-stefano-landi",
+  "month": 2,
+  "day": 26,
+  "year": 1587,
+  "kind": "birth",
+  "heading": "Stefano Landi",
+  "text": "Stefano Landi was an Italian composer and teacher of the early Baroque Roman School. He was an influential early composer of opera, and wrote the earliest opera on a historical subject: Il Sant'Alessio.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Stefano_Landi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Stefano Landi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1651-quirinus-kuhlmann",
+  "month": 2,
+  "day": 26,
+  "year": 1651,
+  "kind": "birth",
+  "heading": "Quirinus Kuhlmann",
+  "text": "Quirinus Kuhlmann was a German Baroque poet and mystic. Kuhlmann insisted upon the importance of the events of his life as confirmation of his divine mission.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Quirinus_Kuhlmann",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Quirinus Kuhlmann” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1935-robert-watson-watt",
+  "month": 2,
+  "day": 26,
+  "year": 1935,
+  "kind": "event",
+  "heading": "Robert Watson-Watt",
+  "text": "With the aid of a radio station in Daventry, England, and two receiving antennae, Scottish engineer and inventor Robert Watson-Watt first demonstrated the use of radar. Sir Robert Alexander Watson-Watt was a Scottish radio engineer and pioneer of radio direction finding and radar technology.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Watson-Watt",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Watson-Watt” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-2014-ming-pao",
+  "month": 2,
+  "day": 26,
+  "year": 2014,
+  "kind": "event",
+  "heading": "Ming Pao",
+  "text": "Former editor-in-chief of Hong Kong newspaper Ming Pao Kevin Lau was stabbed, prompting concerns and protests about media freedom. Ming Pao is a Chinese-language newspaper published by Media Chinese International in Hong Kong.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ming_Pao",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ming Pao” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1815-napoleon",
+  "month": 2,
+  "day": 26,
+  "year": 1815,
+  "kind": "event",
+  "heading": "Napoleon",
+  "text": "Napoleon escaped from the Italian island of Elba, to which he had been exiled after the signing of the Treaty of Fontainebleau. Napoleon Bonaparte was Emperor of the French from 18 May 1804 until his first abdication in 1814, with a brief restoration during the Hundred Days in 1815.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Napoleon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Napoleon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-26-1903-storm-ulysses",
+  "month": 2,
+  "day": 26,
+  "year": 1903,
+  "kind": "event",
+  "heading": "Storm Ulysses",
+  "text": "Storm Ulysses struck Ireland, felling thousands of trees and causing damage to up to a quarter of all houses in Dublin. Storm Ulysses was an extratropical cyclone that affected the British Isles in 1903.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Storm_Ulysses",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Storm Ulysses” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

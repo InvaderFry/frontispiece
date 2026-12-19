@@ -1,0 +1,147 @@
+[
+ {
+  "id": "03-01-1896-henri-becquerel",
+  "month": 3,
+  "day": 1,
+  "year": 1896,
+  "kind": "event",
+  "heading": "Henri Becquerel",
+  "text": "French physicist Henri Becquerel discovered the principle of radioactive decay when he exposed photographic plates to uranium salts. Antoine Henri Becquerel was a French experimental physicist who shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie for his discovery of radioactivity.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Henri_Becquerel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Henri Becquerel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1597-jean-charles-della-faille",
+  "month": 3,
+  "day": 1,
+  "year": 1597,
+  "kind": "birth",
+  "heading": "Jean-Charles della Faille",
+  "text": "Jean-Charles della Faille, born in Antwerp, 1 March 1597 and died in Barcelona, 4 November 1652, was a Flemish Jesuit priest from Brabant, and a mathematician of repute.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Charles_della_Faille",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Charles della Faille” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1611-john-pell-mathematician",
+  "month": 3,
+  "day": 1,
+  "year": 1611,
+  "kind": "birth",
+  "heading": "John Pell",
+  "text": "John Pell was an English mathematician and political agent abroad. He was made Royal Chair of Mathematics at Orange College by the Prince of Orange, and was under the patronage of Sir Charles Cavendish.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Pell_(mathematician)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Pell (mathematician)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1629-abraham-teniers",
+  "month": 3,
+  "day": 1,
+  "year": 1629,
+  "kind": "birth",
+  "heading": "Abraham Teniers",
+  "text": "Abraham Teniers was a Flemish painter and engraver who specialized in genre paintings of villages, inns and monkey scenes. He was a member of artist family Teniers which came to prominence in the 17th century.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abraham_Teniers",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Abraham Teniers” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1657-samuel-werenfels",
+  "month": 3,
+  "day": 1,
+  "year": 1657,
+  "kind": "birth",
+  "heading": "Samuel Werenfels",
+  "text": "Samuel Werenfels was a Swiss theologian. He was a major figure in the move towards a \"reasonable orthodoxy\" in Swiss Reformed theology.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Samuel_Werenfels",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Samuel Werenfels” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1869-dmitri-mendeleev",
+  "month": 3,
+  "day": 1,
+  "year": 1869,
+  "kind": "event",
+  "heading": "Dmitri Mendeleev",
+  "text": "The Russian chemist Dmitri Mendeleev finished his design of the first periodic table. Dmitri Ivanovich Mendeleev was a Russian chemist known for formulating the periodic law and creating a version of the periodic table of elements.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dmitri Mendeleev” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1973-pink-floyd",
+  "month": 3,
+  "day": 1,
+  "year": 1973,
+  "kind": "event",
+  "heading": "Pink Floyd",
+  "text": "Pink Floyd's critically acclaimed album The Dark Side of the Moon was released. Pink Floyd are an English rock band formed in London in 1965 by Syd Barrett, Nick Mason, Roger Waters and Richard Wright.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pink_Floyd",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pink Floyd” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "03-01-1950-official-secrets-act",
+  "month": 3,
+  "day": 1,
+  "year": 1950,
+  "kind": "event",
+  "heading": "Official Secrets Act",
+  "text": "In a trial lasting less than 90 minutes, German–British physicist Klaus Fuchs was convicted of violating the Official Secrets Act by supplying information from the Manhattan Project to the Soviet Union. An Official Secrets Act is legislation that provides for the protection of state secrets and official information, mainly related to national security.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Official_Secrets_Act",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Official Secrets Act” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

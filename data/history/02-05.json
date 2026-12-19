@@ -1,0 +1,147 @@
+[
+ {
+  "id": "02-05-1909-bakelite",
+  "month": 2,
+  "day": 5,
+  "year": 1909,
+  "kind": "event",
+  "heading": "Bakelite",
+  "text": "Belgian chemist Leo Baekeland announced his invention of Bakelite (production device pictured), the world's first synthetic plastic. Bakelite is the first plastic made from synthetic components.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bakelite",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Bakelite” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1594-biagio-marini",
+  "month": 2,
+  "day": 5,
+  "year": 1594,
+  "kind": "birth",
+  "heading": "Biagio Marini",
+  "text": "Biagio Marini was an Italian virtuoso violinist and composer in the first half of the seventeenth century.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Biagio_Marini",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Biagio Marini” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1608-gaspar-schott",
+  "month": 2,
+  "day": 5,
+  "year": 1608,
+  "kind": "birth",
+  "heading": "Gaspar Schott",
+  "text": "Gaspar Schott was a German Jesuit and scientist, specializing in the fields of physics, mathematics and natural philosophy, and known for his industry.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gaspar_Schott",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Gaspar Schott” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1744-john-jeffries",
+  "month": 2,
+  "day": 5,
+  "year": 1744,
+  "kind": "birth",
+  "heading": "John Jeffries",
+  "text": "John Jeffries was an American medical doctor, scientist, and military surgeon with the British Army in Nova Scotia and New York during the American Revolution. He is best known for accompanying French inventor Jean-Pierre Blanchard on his 1785 balloon flight across the English Channel.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Jeffries",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Jeffries” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1748-christian-gottlob-neefe",
+  "month": 2,
+  "day": 5,
+  "year": 1748,
+  "kind": "birth",
+  "heading": "Christian Gottlob Neefe",
+  "text": "Christian Gottlob Neefe was a German opera composer and conductor. He was known as one of the first teachers of Ludwig van Beethoven.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christian_Gottlob_Neefe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christian Gottlob Neefe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1869-welcome-stranger",
+  "month": 2,
+  "day": 5,
+  "year": 1869,
+  "kind": "event",
+  "heading": "Welcome Stranger",
+  "text": "Prospectors in Moliagul, Australia, discovered the largest alluvial gold nugget ever found, known as the Welcome Stranger. The Welcome Stranger was the largest alluvial gold nugget ever discovered.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Welcome_Stranger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Welcome Stranger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-1913-l-incoronazione-di-poppea",
+  "month": 2,
+  "day": 5,
+  "year": 1913,
+  "kind": "event",
+  "heading": "L'incoronazione di Poppea",
+  "text": "Claudio Monteverdi's last opera, L'incoronazione di Poppea, was performed theatrically for the first time in more than 250 years. L'incoronazione di Poppea is an Italian opera by Claudio Monteverdi.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/L'incoronazione_di_Poppea",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “L'incoronazione di Poppea” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-05-2004-morecambe-bay",
+  "month": 2,
+  "day": 5,
+  "year": 2004,
+  "kind": "event",
+  "heading": "Morecambe Bay",
+  "text": "At least 21 cockle-gatherers were drowned by an incoming tide in Morecambe Bay, England, prompting the establishment of the British government's Gangmasters Licensing Authority. Morecambe Bay forms part of the Irish Sea, bordered by the English counties of Cumbria to the north and Lancashire to the east and south.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Morecambe_Bay",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Morecambe Bay” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

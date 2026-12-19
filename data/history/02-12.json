@@ -1,0 +1,143 @@
+[
+ {
+  "id": "02-12-1567-thomas-campion",
+  "month": 2,
+  "day": 12,
+  "year": 1567,
+  "kind": "birth",
+  "heading": "Thomas Campion",
+  "text": "Thomas Campion was an English composer, poet, and physician. He was born in London, educated at Cambridge, and studied law in Gray's Inn.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Campion",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Campion” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1584-caspar-barlaeus",
+  "month": 2,
+  "day": 12,
+  "year": 1584,
+  "kind": "birth",
+  "heading": "Caspar Barlaeus",
+  "text": "Caspar Barlaeus was a Flemish polymath and Renaissance humanist, a theologian, poet, and historian.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Caspar_Barlaeus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Caspar Barlaeus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1637-jan-swammerdam",
+  "month": 2,
+  "day": 12,
+  "year": 1637,
+  "kind": "birth",
+  "heading": "Jan Swammerdam",
+  "text": "Jan Swammerdam was a Dutch biologist and microscopist. His work on insects demonstrated that the various phases during the life of an insect—egg, larva, pupa, and adult—are different forms of the same animal.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jan_Swammerdam",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jan Swammerdam” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1665-rudolf-jakob-camerarius",
+  "month": 2,
+  "day": 12,
+  "year": 1665,
+  "kind": "birth",
+  "heading": "Rudolf Jakob Camerarius",
+  "text": "Rudolf Jakob Camerarius or Camerer was a German botanist and physician. He is chiefly remembered for realizing that flowers are the reproductive organs of plants.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rudolf_Jakob_Camerarius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Rudolf Jakob Camerarius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1924-rhapsody-in-blue",
+  "month": 2,
+  "day": 12,
+  "year": 1924,
+  "kind": "event",
+  "heading": "Rhapsody in Blue",
+  "text": "George Gershwin's composition Rhapsody in Blue premiered at Aeolian Hall in New York. Rhapsody in Blue is a 1924 musical composition for solo piano and jazz band by George Gershwin.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rhapsody_in_Blue",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Rhapsody in Blue” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-2019-coffin-of-nedjemankh",
+  "month": 2,
+  "day": 12,
+  "year": 2019,
+  "kind": "event",
+  "heading": "Coffin of Nedjemankh",
+  "text": "After being informed that its recently purchased coffin of Nedjemankh had been looted, the Metropolitan Museum of Art shuttered its ongoing exhibition Nedjemankh and His Gilded Coffin two months early and later returned the artifact to Egypt. The coffin of Nedjemankh is a gilded ancient Egyptian coffin from the late Ptolemaic Period.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coffin_of_Nedjemankh",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Coffin of Nedjemankh” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1855-michigan-state-university",
+  "month": 2,
+  "day": 12,
+  "year": 1855,
+  "kind": "event",
+  "heading": "Michigan State University",
+  "text": "The precursor of Michigan State University in East Lansing was founded as the United States' first agricultural college. Michigan State University is a public land-grant research university in East Lansing, Michigan, United States.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michigan_State_University",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michigan State University” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-12-1917-toluca-fc",
+  "month": 2,
+  "day": 12,
+  "year": 1917,
+  "kind": "event",
+  "heading": "Toluca FC",
+  "text": "Mexican football club Toluca FC was founded by a group of local businessmen and sports enthusiasts. Deportivo Toluca Fútbol Club S.A. de C.V., commonly known as Toluca FC, is a professional football club based in Toluca, Mexico.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Toluca_FC",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Toluca FC” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]

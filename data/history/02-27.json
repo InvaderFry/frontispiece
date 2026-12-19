@@ -1,0 +1,143 @@
+[
+ {
+  "id": "02-27-1902-l-cio-costa",
+  "month": 2,
+  "day": 27,
+  "year": 1902,
+  "kind": "birth",
+  "heading": "Lúcio Costa",
+  "text": "Lúcio Marçal Ferreira Ribeiro Lima Costa was a Brazilian architect and urban planner, best known for his plan for Brasília.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/L%C3%BAcio_Costa",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lúcio Costa” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1567-william-alabaster",
+  "month": 2,
+  "day": 27,
+  "year": 1567,
+  "kind": "birth",
+  "heading": "William Alabaster",
+  "text": "William Alabaster was an English Neo-Latin poet, playwright, and religious writer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Alabaster",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Alabaster” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1622-carel-fabritius",
+  "month": 2,
+  "day": 27,
+  "year": 1622,
+  "kind": "birth",
+  "heading": "Carel Fabritius",
+  "text": "Carel Pieterszoon Fabritius was a Dutch painter. He was a pupil of Rembrandt and worked in his studio in Amsterdam.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Carel_Fabritius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Carel Fabritius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1659-william-sherard",
+  "month": 2,
+  "day": 27,
+  "year": 1659,
+  "kind": "birth",
+  "heading": "William Sherard",
+  "text": "William Sherard was an English botanist who, alongside John Ray, was considered to be a highly notable English botanist of his day, though recognition of his work was hampered by his lower class origins.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Sherard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Sherard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1982-d-oyly-carte-opera-company",
+  "month": 2,
+  "day": 27,
+  "year": 1982,
+  "kind": "event",
+  "heading": "D'Oyly Carte Opera Company",
+  "text": "The D'Oyly Carte Opera Company, known for its performances of Gilbert and Sullivan's Savoy operas, gave its final performance.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/D'Oyly_Carte_Opera_Company",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “D'Oyly Carte Opera Company” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1940-sam-ruben",
+  "month": 2,
+  "day": 27,
+  "year": 1940,
+  "kind": "event",
+  "heading": "Sam Ruben",
+  "text": "American biochemists Martin Kamen and Sam Ruben discovered carbon-14, a radioactive isotope of carbon, which is now used extensively as the basis of the radiocarbon dating method to date archaeological and geological samples. Samuel Ruben was an American chemist who with Martin Kamen co-discovered the synthesis of the isotope carbon-14 in 1940.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Sam_Ruben",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Sam Ruben” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1870-flag-of-japan",
+  "month": 2,
+  "day": 27,
+  "year": 1870,
+  "kind": "event",
+  "heading": "Flag of Japan",
+  "text": "The current flag of Japan was first adopted as a civil ensign for Japanese merchant ships. The national flag of Japan is a rectangular white banner with a red circle at its center.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Flag_of_Japan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Flag of Japan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ },
+ {
+  "id": "02-27-1900-fc-bayern-munich",
+  "month": 2,
+  "day": 27,
+  "year": 1900,
+  "kind": "event",
+  "heading": "FC Bayern Munich",
+  "text": "FC Bayern Munich, Germany's most successful football club, was founded.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/FC_Bayern_Munich",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “FC Bayern Munich” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-18"
+ }
+]
