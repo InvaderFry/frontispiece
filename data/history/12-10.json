@@ -1,0 +1,147 @@
+[
+ {
+  "id": "12-10-1815-ada-lovelace",
+  "month": 12,
+  "day": 10,
+  "year": 1815,
+  "kind": "birth",
+  "heading": "Ada Lovelace",
+  "text": "Augusta Ada King, Countess of Lovelace, also known as Ada Lovelace, was an English mathematician and writer chiefly known for work on Charles Babbage's proposed mechanical general-purpose computer, the analytical engine. She was the first to recognise the machine had applications beyond pure calculation.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ada_Lovelace",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ada Lovelace” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1922-agnes-nixon",
+  "month": 12,
+  "day": 10,
+  "year": 1922,
+  "kind": "birth",
+  "heading": "Agnes Nixon",
+  "text": "Agnes Nixon was an American television writer and producer, and the creator of the ABC soap operas One Life to Live, All My Children, as well as Loving and its spin-off The City.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agnes_Nixon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Agnes Nixon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1906-walter-zinn",
+  "month": 12,
+  "day": 10,
+  "year": 1906,
+  "kind": "birth",
+  "heading": "Walter Zinn",
+  "text": "Walter Henry Zinn was a Canadian-born American nuclear physicist who was the first director of the Argonne National Laboratory from 1946 to 1956. He worked at the Manhattan Project's Metallurgical Laboratory during World War II, and supervised the construction of Chicago Pile-1, the world's first nuclear reactor, which went critical on December 2, 1942, at the University of Chicago.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Walter_Zinn",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Walter Zinn” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1452-johannes-st-ffler",
+  "month": 12,
+  "day": 10,
+  "year": 1452,
+  "kind": "birth",
+  "heading": "Johannes Stöffler",
+  "text": "Johannes Stöffler was a German mathematician, astronomer, astrologer, priest, maker of astronomical instruments and professor at the University of Tübingen.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johannes_St%C3%B6ffler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johannes Stöffler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1684-de-motu-corporum-in-gyrum",
+  "month": 12,
+  "day": 10,
+  "year": 1684,
+  "kind": "event",
+  "heading": "De motu corporum in gyrum",
+  "text": "Edmond Halley presented the paper De motu corporum in gyrum, containing Isaac Newton's derivation of Kepler's laws from his theory of gravity, to the Royal Society. De motu corporum in gyrum is the presumed title of a manuscript by Isaac Newton sent to Edmond Halley in November 1684.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/De_motu_corporum_in_gyrum",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “De motu corporum in gyrum” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1884-adventures-of-huckleberry-finn",
+  "month": 12,
+  "day": 10,
+  "year": 1884,
+  "kind": "event",
+  "heading": "Adventures of Huckleberry Finn",
+  "text": "Adventures of Huckleberry Finn (Finn depicted) by American author Mark Twain was first published in the United Kingdom and Canada, two months earlier than in the US.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Adventures_of_Huckleberry_Finn",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Adventures of Huckleberry Finn” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1993-doom-1993-video-game",
+  "month": 12,
+  "day": 10,
+  "year": 1993,
+  "kind": "event",
+  "heading": "Doom",
+  "text": "The video game Doom, later considered the \"father\" of the first-person shooter genre, is released. Doom is a 1993 first-person shooter game developed and published by id Software for MS-DOS. It is the first installment in the Doom franchise.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Doom (1993 video game)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "12-10-1848-french-second-republic",
+  "month": 12,
+  "day": 10,
+  "year": 1848,
+  "kind": "event",
+  "heading": "French Second Republic",
+  "text": "Louis-Napoleon Bonaparte won France's first presidential election, and was elected as the first and only president of the French Second Republic. The French Second Republic, officially the French Republic, was the second republican formation of the government of France.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/French_Second_Republic",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “French Second Republic” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

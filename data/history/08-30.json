@@ -1,0 +1,145 @@
+[
+ {
+  "id": "08-30-1907-john-mauchly",
+  "month": 8,
+  "day": 30,
+  "year": 1907,
+  "kind": "birth",
+  "heading": "John Mauchly",
+  "text": "John William Mauchly was an American physicist who, along with J. Presper Eckert, designed ENIAC, the first general-purpose electronic digital computer, as well as EDVAC, BINAC and UNIVAC I, the first commercial computer made in the United States.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Mauchly",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Mauchly” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1923-barbara-ansell",
+  "month": 8,
+  "day": 30,
+  "year": 1923,
+  "kind": "birth",
+  "heading": "Barbara Ansell",
+  "text": "Barbara Mary Ansell was a British medical doctor and the founder of the field of paediatric rheumatology. Ansell was notable for outstanding contributions to the advancement of paediatric knowledge, specifically defining chronic joint disorders and the improvement of their management.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Barbara_Ansell",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Barbara Ansell” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1924-lajos-kisfaludy",
+  "month": 8,
+  "day": 30,
+  "year": 1924,
+  "kind": "birth",
+  "heading": "Lajos Kisfaludy",
+  "text": "Lajos Kisfaludy was a Hungarian chemical engineer, a corresponding member of the Hungarian Academy of Sciences. He is renowned for his research in the field of peptide synthesis and medicinal chemistry.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lajos_Kisfaludy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lajos Kisfaludy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1574-albert-szenczi-moln-r",
+  "month": 8,
+  "day": 30,
+  "year": 1574,
+  "kind": "birth",
+  "heading": "Albert Szenczi Molnár",
+  "text": "Albert Szenczi Molnár was a Hungarian Calvinist pastor, linguist, philosopher, poet, religious writer and translator.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Albert_Szenczi_Moln%C3%A1r",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Albert Szenczi Molnár” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1959-abdul-muis",
+  "month": 8,
+  "day": 30,
+  "year": 1959,
+  "kind": "event",
+  "heading": "Abdul Muis",
+  "text": "Writer and politician Abdul Muis became the first person to be awarded the posthumous title of National Hero of Indonesia. Abdul Muis, was an Indonesian writer, journalist and nationalist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abdul_Muis",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Abdul Muis” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1984-space-shuttle-program",
+  "month": 8,
+  "day": 30,
+  "year": 1984,
+  "kind": "event",
+  "heading": "Space Shuttle program",
+  "text": "Discovery, the third orbiter of NASA's Space Shuttle program, lifted off on its maiden voyage from Kennedy Space Center, Florida. The Space Shuttle program was the fourth human spaceflight program carried out by the U.S. National Aeronautics and Space Administration, which accomplished routine transportation for Earth-to-orbit crew and cargo from 1981 to 2011.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Space_Shuttle_program",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Space Shuttle program” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1574-guru-ram-das",
+  "month": 8,
+  "day": 30,
+  "year": 1574,
+  "kind": "event",
+  "heading": "Guru Ram Das",
+  "text": "Guru Ram Das became the fourth of the Sikh gurus, the spiritual masters of Sikhism. Guru Ram Das, sometimes spelled as Guru Ramdas, was the fourth of the ten Sikh gurus.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guru_Ram_Das",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Guru Ram Das” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-30-1967-thurgood-marshall",
+  "month": 8,
+  "day": 30,
+  "year": 1967,
+  "kind": "event",
+  "heading": "Thurgood Marshall",
+  "text": "Thurgood Marshall was confirmed as the first African-American Supreme Court justice. Thoroughgood \"Thurgood\" Marshall was an American lawyer who served as an associate justice of the Supreme Court of the United States from 1967 until 1991.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thurgood_Marshall",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thurgood Marshall” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

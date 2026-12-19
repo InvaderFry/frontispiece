@@ -1,0 +1,141 @@
+[
+ {
+  "id": "06-27-1908-jo-o-guimar-es-rosa",
+  "month": 6,
+  "day": 27,
+  "year": 1908,
+  "kind": "birth",
+  "heading": "João Guimarães Rosa",
+  "text": "João Guimarães Rosa was a Brazilian novelist, short story writer, poet and diplomat.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Guimar%C3%A3es_Rosa",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “João Guimarães Rosa” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-1717-louis-guillaume-le-monnier",
+  "month": 6,
+  "day": 27,
+  "year": 1717,
+  "kind": "birth",
+  "heading": "Louis-Guillaume Le Monnier",
+  "text": "Louis-Guillaume Le Monnier was a French natural scientist and contributor to the Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Louis-Guillaume_Le_Monnier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Louis-Guillaume Le Monnier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-1767-alexis-bouvard",
+  "month": 6,
+  "day": 27,
+  "year": 1767,
+  "kind": "birth",
+  "heading": "Alexis Bouvard",
+  "text": "Alexis Bouvard was a French astronomer. He is particularly noted for his careful observations of the irregularities in the motion of Uranus and his hypothesis of the existence of an eighth planet in the Solar System.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alexis_Bouvard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alexis Bouvard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-1805-napol-on-coste",
+  "month": 6,
+  "day": 27,
+  "year": 1805,
+  "kind": "birth",
+  "heading": "Napoléon Coste",
+  "text": "Claude Antoine Jean Georges Napoléon Coste was a French classical guitarist and composer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Napol%C3%A9on_Coste",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Napoléon Coste” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-2018-hayabusa2",
+  "month": 6,
+  "day": 27,
+  "year": 2018,
+  "kind": "event",
+  "heading": "Hayabusa2",
+  "text": "The Japanese space probe Hayabusa2 (artist's impression pictured) arrived at the asteroid Ryugu to collect samples for return to Earth. Hayabusa2  is an asteroid sample-return mission operated by the Japanese state space agency JAXA. It is a successor to the Hayabusa mission, which returned asteroid samples for the first time in June 2010.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hayabusa2",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Hayabusa2” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-1571-university-of-oxford",
+  "month": 6,
+  "day": 27,
+  "year": 1571,
+  "kind": "event",
+  "heading": "University of Oxford",
+  "text": "Queen Elizabeth I issued a royal charter establishing Jesus College, the first Protestant college at the University of Oxford. The University of Oxford is a collegiate research university in Oxford, England.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/University_of_Oxford",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “University of Oxford” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-1976-ebola",
+  "month": 6,
+  "day": 27,
+  "year": 1976,
+  "kind": "event",
+  "heading": "Ebola",
+  "text": "The first identifiable case of Ebola occurred in Sudan. Ebola, also known as Ebola virus disease and Ebola hemorrhagic fever, is a zoonotic viral hemorrhagic fever in humans and other primates, caused by four of the six known ebolaviruses.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ebola",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ebola” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-27-2008-robert-mugabe",
+  "month": 6,
+  "day": 27,
+  "year": 2008,
+  "kind": "event",
+  "heading": "Robert Mugabe",
+  "text": "Robert Mugabe was re-elected as President of Zimbabwe with an overwhelming majority after his opponent Morgan Tsvangirai withdrew, citing violence against his party's supporters. Robert Gabriel Mugabe was a Zimbabwean revolutionary and politician who led Zimbabwe from 1980 until 2017.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Mugabe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

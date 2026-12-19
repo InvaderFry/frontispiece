@@ -1,0 +1,145 @@
+[
+ {
+  "id": "07-09-1930-janice-lourie",
+  "month": 7,
+  "day": 9,
+  "year": 1930,
+  "kind": "birth",
+  "heading": "Janice Lourie",
+  "text": "Janice Richmond \"Jan\" Lourie is an American computer scientist and graphic artist. In the late 1960s she was a pioneer in CAD/CAM for the textile industry.",
+  "categories": [
+   "art",
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Janice_Lourie",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Janice Lourie” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1911-john-archibald-wheeler",
+  "month": 7,
+  "day": 9,
+  "year": 1911,
+  "kind": "birth",
+  "heading": "John Archibald Wheeler",
+  "text": "John Archibald Wheeler was an American theoretical physicist. He was largely responsible for reviving interest in general relativity in the United States after World War II. Wheeler also worked with Niels Bohr to explain the basic principles of nuclear fission.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Archibald_Wheeler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Archibald Wheeler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1922-kathleen-booth",
+  "month": 7,
+  "day": 9,
+  "year": 1922,
+  "kind": "birth",
+  "heading": "Kathleen Booth",
+  "text": "Kathleen Hylda Valerie Booth was a British computer scientist and mathematician who co-wrote the first assembly language and co-designed the assembler and autocode for the first computer systems at Birkbeck College, University of London. She helped design three different machines including the ARC, SEC, and APEC.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kathleen_Booth",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kathleen Booth” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1925-charles-e-wicks",
+  "month": 7,
+  "day": 9,
+  "year": 1925,
+  "kind": "birth",
+  "heading": "Charles E. Wicks",
+  "text": "Charles Edward Wicks was an American chemical engineer. He was a professor in the Chemical Engineering Department at Oregon State University.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_E._Wicks",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles E. Wicks” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1962-andy-warhol",
+  "month": 7,
+  "day": 9,
+  "year": 1962,
+  "kind": "event",
+  "heading": "Andy Warhol",
+  "text": "In a seminal moment for pop art, Andy Warhol's Campbell's Soup Cans exhibition opened at the Ferus Gallery in Los Angeles. Andy Warhol was an American artist and filmmaker.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Andy_Warhol",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Andy Warhol” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1640-virginia-governor-s-council",
+  "month": 7,
+  "day": 9,
+  "year": 1640,
+  "kind": "event",
+  "heading": "Virginia Governor's Council",
+  "text": "The Virginia Governor's Council made John Punch the first legally recognized slave in England's North American colonies. The Governor's Council, also known as the Privy Council and Council of State, was the upper house of the legislature of the Colony of Virginia.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Virginia_Governor's_Council",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Virginia Governor's Council” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1763-mozart-family-grand-tour",
+  "month": 7,
+  "day": 9,
+  "year": 1763,
+  "kind": "event",
+  "heading": "Mozart family grand tour",
+  "text": "The Mozart family grand tour began, presenting the child prodigies Maria Anna and Wolfgang Amadeus across Western Europe. Leopold and Anna Maria Mozart took their children Maria Anna and Wolfgang Theophilus on a grand tour through western Europe from 1763 to 1766.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mozart_family_grand_tour",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mozart family grand tour” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-09-1868-fourteenth-amendment-to-the-united-state",
+  "month": 7,
+  "day": 9,
+  "year": 1868,
+  "kind": "event",
+  "heading": "Fourteenth Amendment to the United States Constitution",
+  "text": "The Fourteenth Amendment to the United States Constitution, including the Citizenship Clause and the Equal Protection Clause, was ratified by the minimum required twenty-eight states.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fourteenth_Amendment_to_the_United_States_Constitution",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Fourteenth Amendment to the United States Constitution” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

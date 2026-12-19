@@ -1,0 +1,144 @@
+[
+ {
+  "id": "04-01-1578-william-harvey",
+  "month": 4,
+  "day": 1,
+  "year": 1578,
+  "kind": "birth",
+  "heading": "William Harvey",
+  "text": "William Harvey was an English physician who made influential contributions to anatomy and physiology. He was the first known physician to describe completely, and in detail, pulmonary and systemic circulation as well as the specific process of blood being pumped to the brain and the rest of the body by the heart.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Harvey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Harvey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1629-jean-henri-d-anglebert",
+  "month": 4,
+  "day": 1,
+  "year": 1629,
+  "kind": "birth",
+  "heading": "Jean-Henri d'Anglebert",
+  "text": "Jean-Henri d'Anglebert was a French composer, harpsichordist and organist. He was one of the foremost keyboard composers of his day.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Henri_d'Anglebert",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Henri d'Anglebert” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1640-georg-mohr",
+  "month": 4,
+  "day": 1,
+  "year": 1640,
+  "kind": "birth",
+  "heading": "Georg Mohr",
+  "text": "Jørgen Mohr was a Danish mathematician, known for being the first to prove the Mohr–Mascheroni theorem, which states that any geometric construction which can be done with compass and straightedge can also be done with compasses alone.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Georg_Mohr",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Georg Mohr” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1697-abb-pr-vost",
+  "month": 4,
+  "day": 1,
+  "year": 1697,
+  "kind": "birth",
+  "heading": "Antoine François Prévost",
+  "text": "Antoine François Prévost d'Exiles, usually known simply as the Abbé Prévost, was a French priest, author, and novelist. He is best remembered for Manon Lescaut, a romance and adventure novel, the most reprinted novel in French literary history.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abb%C3%A9_Pr%C3%A9vost",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Abbé Prévost” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1963-on-her-majesty-s-secret-service-novel",
+  "month": 4,
+  "day": 1,
+  "year": 1963,
+  "kind": "event",
+  "heading": "On Her Majesty's Secret Service",
+  "text": "On Her Majesty's Secret Service, the tenth novel of Ian Fleming's James Bond series, was released in the United Kingdom.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/On_Her_Majesty's_Secret_Service_(novel)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “On Her Majesty's Secret Service (novel)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1976-steve-jobs",
+  "month": 4,
+  "day": 1,
+  "year": 1976,
+  "kind": "event",
+  "heading": "Steve Jobs",
+  "text": "Steve Jobs and Steve Wozniak founded Apple Computer, Inc. (first logo pictured). Steven Paul Jobs was an American businessman and investor.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Steve Jobs” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1871-brill-tramway",
+  "month": 4,
+  "day": 1,
+  "year": 1871,
+  "kind": "event",
+  "heading": "Brill Tramway",
+  "text": "The Duke of Buckingham opened the first section of the Brill Tramway, a short railway line to transport goods between his lands and the national rail network. The Brill Tramway, also known as the Quainton Tramway, Wotton Tramway, Oxford & Aylesbury Tramroad and Metropolitan Railway Brill Branch, was a six-mile rail line in the Aylesbury Vale, Buckinghamshire, England.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Brill_Tramway",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Brill Tramway” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-01-1293-robert-winchelsey",
+  "month": 4,
+  "day": 1,
+  "year": 1293,
+  "kind": "event",
+  "heading": "Robert Winchelsey",
+  "text": "Robert Winchelsey left England for Rome to be consecrated Archbishop of Canterbury, but a papal vacancy delayed the ceremony. Robert Winchelsey was an English Catholic theologian and Archbishop of Canterbury.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Winchelsey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Winchelsey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "id": "03-29-1735-johann-karl-august-mus-us",
+  "month": 3,
+  "day": 29,
+  "year": 1735,
+  "kind": "birth",
+  "heading": "Johann Karl August Musäus",
+  "text": "Johann Karl August Musäus was a German author. He was one of the first collectors of German folk stories, most celebrated for his Volksmärchen der Deutschen, a collection of German fairy tales retold as satires.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Karl_August_Mus%C3%A4us",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Karl August Musäus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1747-johann-wilhelm-h-ssler",
+  "month": 3,
+  "day": 29,
+  "year": 1747,
+  "kind": "birth",
+  "heading": "Johann Wilhelm Hässler",
+  "text": "Johann Wilhelm Hässler, was a German composer, organist and pianist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Wilhelm_H%C3%A4ssler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Wilhelm Hässler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1807-heinrich-wilhelm-matthias-olbers",
+  "month": 3,
+  "day": 29,
+  "year": 1807,
+  "kind": "event",
+  "heading": "Heinrich Wilhelm Matthias Olbers",
+  "text": "German astronomer Heinrich Wilhelm Matthias Olbers discovered Vesta, the brightest asteroid and second-most massive body in the asteroid belt.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heinrich_Wilhelm_Matthias_Olbers",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Heinrich Wilhelm Matthias Olbers” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1824-ludwig-b-chner",
+  "month": 3,
+  "day": 29,
+  "year": 1824,
+  "kind": "birth",
+  "heading": "Ludwig Büchner",
+  "text": "Friedrich Karl Christian Ludwig Büchner was a German philosopher, physiologist and physician who became one of the exponents of 19th-century scientific materialism.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ludwig_B%C3%BCchner",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ludwig Büchner” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1853-elihu-thomson",
+  "month": 3,
+  "day": 29,
+  "year": 1853,
+  "kind": "birth",
+  "heading": "Elihu Thomson",
+  "text": "Elihu Thomson was an English-American engineer and inventor who was instrumental in the founding of major electrical companies in the United States, the United Kingdom and France.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Elihu_Thomson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Elihu Thomson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1941-north-american-regional-broadcasting-agr",
+  "month": 3,
+  "day": 29,
+  "year": 1941,
+  "kind": "event",
+  "heading": "North American Regional Broadcasting Agreement",
+  "text": "The North American Regional Broadcasting Agreement to define technical standards for AM band radio stations came into effect.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/North_American_Regional_Broadcasting_Agreement",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “North American Regional Broadcasting Agreement” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1951-the-king-and-i",
+  "month": 3,
+  "day": 29,
+  "year": 1951,
+  "kind": "event",
+  "heading": "The King and I",
+  "text": "The King and I, a musical about Mongkut of Siam by Rodgers and Hammerstein, premiered on Broadway. The King and I is the fifth musical by the team of Rodgers and Hammerstein.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_King_and_I",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “The King and I” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-29-1974-mercury-planet",
+  "month": 3,
+  "day": 29,
+  "year": 1974,
+  "kind": "event",
+  "heading": "Mercury",
+  "text": "NASA's Mariner 10 became the first space probe to make a flyby of Mercury. Mercury is the first planet from the Sun and the smallest in the Solar System.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mercury (planet)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

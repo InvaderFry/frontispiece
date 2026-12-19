@@ -1,0 +1,142 @@
+[
+ {
+  "id": "08-27-1874-carl-bosch",
+  "month": 8,
+  "day": 27,
+  "year": 1874,
+  "kind": "birth",
+  "heading": "Carl Bosch",
+  "text": "Carl Bosch was a German chemist and engineer and Nobel Laureate in Chemistry. He was a pioneer in the field of high-pressure industrial chemistry and founder of IG Farben, at one point the world's largest chemical company.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Carl_Bosch",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Carl Bosch” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1926-kristen-nygaard",
+  "month": 8,
+  "day": 27,
+  "year": 1926,
+  "kind": "birth",
+  "heading": "Kristen Nygaard",
+  "text": "Kristen Nygaard was a Norwegian computer scientist, programming language pioneer, and politician. Internationally, Nygaard is acknowledged as the co-inventor of object-oriented programming and the programming language Simula with Ole-Johan Dahl in the 1960s.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Kristen_Nygaard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Kristen Nygaard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1730-johann-georg-hamann",
+  "month": 8,
+  "day": 27,
+  "year": 1730,
+  "kind": "birth",
+  "heading": "Johann Georg Hamann",
+  "text": "Johann Georg Hamann was a German Lutheran philosopher from Königsberg. Known by the pen name \"the Magus of the North\", he was one of the leading figures of post-Kantian philosophy.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Georg_Hamann",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Georg Hamann” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1835-thomas-burberry",
+  "month": 8,
+  "day": 27,
+  "year": 1835,
+  "kind": "birth",
+  "heading": "Thomas Burberry",
+  "text": "Thomas Burberry was an English fashion designer, and the founder of international chain Burberry, one of Britain's largest branded-clothing businesses. He is also known as the inventor of gabardine.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Burberry",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Burberry” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1955-guinness-world-records",
+  "month": 8,
+  "day": 27,
+  "year": 1955,
+  "kind": "event",
+  "heading": "Guinness World Records",
+  "text": "The first edition of the Guinness Book of Records was published. Guinness World Records, known from its inception in 1955 until 1999 as The Guinness Book of Records and in previous United States editions as The Guinness Book of World Records, is a British reference book published annually, listing world records both of human achievements and the extremes of the natural world.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Guinness World Records” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-410-visigoths",
+  "month": 8,
+  "day": 27,
+  "year": 410,
+  "kind": "event",
+  "heading": "Visigoths",
+  "text": "The sacking of Rome by the Visigoths ended after three days. The Visigoths were a Gothic people who emerged in the Balkans during late antiquity.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Visigoths",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Visigoths” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1656-ahanta-people",
+  "month": 8,
+  "day": 27,
+  "year": 1656,
+  "kind": "event",
+  "heading": "Ahanta people",
+  "text": "The Netherlands and the Ahanta people signed the Treaty of Butre, creating a Dutch protectorate over the country of Upper Ahanta in modern-day Ghana. The Ahanta/Ayinda are an Akan people who live to the north and east of the Nzema.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ahanta_people",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ahanta people” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-27-1859-pennsylvania-oil-rush",
+  "month": 8,
+  "day": 27,
+  "year": 1859,
+  "kind": "event",
+  "heading": "Pennsylvania oil rush",
+  "text": "Edwin Drake successfully drilled for oil in Titusville, Pennsylvania, resulting in the Pennsylvania oil rush, the first oil boom in the United States. The first oil rush in America started in Titusville, Pennsylvania, in the Oil Creek valley when Edwin Drake struck \"rock oil\" there in 1859.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pennsylvania_oil_rush",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pennsylvania oil rush” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

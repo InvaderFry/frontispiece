@@ -1,0 +1,145 @@
+[
+ {
+  "id": "04-12-1748-antoine-laurent-de-jussieu",
+  "month": 4,
+  "day": 12,
+  "year": 1748,
+  "kind": "birth",
+  "heading": "Antoine Laurent de Jussieu",
+  "text": "Antoine Laurent de Jussieu was a French botanist, notable as the first to publish a natural classification of flowering plants; much of his system remains in use today. His classification was based on an extended unpublished work by his uncle, the botanist Bernard de Jussieu.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antoine_Laurent_de_Jussieu",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Antoine Laurent de Jussieu” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1794-germinal-pierre-dandelin",
+  "month": 4,
+  "day": 12,
+  "year": 1794,
+  "kind": "birth",
+  "heading": "Germinal Pierre Dandelin",
+  "text": "Germinal Pierre Dandelin was a French mathematician, soldier, and professor of engineering.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Germinal_Pierre_Dandelin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Germinal Pierre Dandelin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1851-edward-walter-maunder",
+  "month": 4,
+  "day": 12,
+  "year": 1851,
+  "kind": "birth",
+  "heading": "Edward Walter Maunder",
+  "text": "Edward Walter Maunder was a British astronomer. His study of sunspots and the solar magnetic cycle led to his identification of the period from 1645 to 1715 that is now known as the Maunder Minimum.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Edward_Walter_Maunder",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Edward Walter Maunder” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1925-evelyn-berezin",
+  "month": 4,
+  "day": 12,
+  "year": 1925,
+  "kind": "birth",
+  "heading": "Evelyn Berezin",
+  "text": "Evelyn Berezin was an American computer designer responsible for the creation of the first airline reservation systems and the original word processor.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Evelyn_Berezin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Evelyn Berezin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1961-yuri-gagarin",
+  "month": 4,
+  "day": 12,
+  "year": 1961,
+  "kind": "event",
+  "heading": "Yuri Gagarin",
+  "text": "Aboard Vostok 1, Soviet cosmonaut Yuri Gagarin performed the first human spaceflight, completing one orbit of Earth in 108 minutes. Yuri Alekseyevich Gagarin was a Soviet pilot and cosmonaut who became the first person to journey into outer space during the first successful crewed spaceflight.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Yuri Gagarin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1776-american-revolution",
+  "month": 4,
+  "day": 12,
+  "year": 1776,
+  "kind": "event",
+  "heading": "American Revolution",
+  "text": "American Revolution: The North Carolina Provincial Congress passed the Halifax Resolves, the first official action in the American colonies calling for independence from Great Britain. The American Revolution was a political movement in the Thirteen Colonies of Great Britain.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/American_Revolution",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “American Revolution” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1973-gravedigger",
+  "month": 4,
+  "day": 12,
+  "year": 1973,
+  "kind": "event",
+  "heading": "Gravedigger",
+  "text": "About 1,700 gravediggers in New York City began a 12-week strike, causing a delay in the burial of roughly 1,400 bodies in the city. A gravedigger is a cemetery worker who is responsible for digging a grave prior to a funeral service.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gravedigger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Gravedigger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-12-1980-terry-fox",
+  "month": 4,
+  "day": 12,
+  "year": 1980,
+  "kind": "event",
+  "heading": "Terry Fox",
+  "text": "Canadian athlete Terry Fox embarked on an east-to-west \"Marathon of Hope\" from St. John's, Newfoundland and Labrador, with a prosthetic leg to raise funds for cancer research. Terrance Stanley Fox was a Canadian athlete, humanitarian, and cancer research activist.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Terry_Fox",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Terry Fox” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

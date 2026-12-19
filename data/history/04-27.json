@@ -1,0 +1,148 @@
+[
+ {
+  "id": "04-27-1791-samuel-morse",
+  "month": 4,
+  "day": 27,
+  "year": 1791,
+  "kind": "birth",
+  "heading": "Samuel Morse",
+  "text": "Samuel Finley Breese Morse was an American inventor and painter. After establishing his reputation as a portrait painter, Morse, in his middle age, contributed to the invention of a single-wire telegraph system based on European telegraphs.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Samuel_Morse",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Samuel Morse” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1896-wallace-carothers",
+  "month": 4,
+  "day": 27,
+  "year": 1896,
+  "kind": "birth",
+  "heading": "Wallace Carothers",
+  "text": "Wallace Hume Carothers was an American chemist, inventor, and the leader of organic chemistry at DuPont, who was credited with the invention of nylon.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wallace_Carothers",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wallace Carothers” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1913-philip-abelson",
+  "month": 4,
+  "day": 27,
+  "year": 1913,
+  "kind": "birth",
+  "heading": "Philip Abelson",
+  "text": "Philip Hauge Abelson was an American physicist, scientific editor and science writer. Trained as a nuclear physicist, he co-discovered the element neptunium, worked on isotope separation in the Manhattan Project, and wrote the first study of nuclear marine propulsion for submarines.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Philip_Abelson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Philip Abelson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1913-irving-adler",
+  "month": 4,
+  "day": 27,
+  "year": 1913,
+  "kind": "birth",
+  "heading": "Irving Adler",
+  "text": "Irving Adler was an American author, mathematician, scientist, political activist, and educator. He was the author of 57 books about mathematics, science, and education, and the co-author of 30 more, for both children and adults.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Irving_Adler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Irving Adler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1810-f-r-elise",
+  "month": 4,
+  "day": 27,
+  "year": 1810,
+  "kind": "event",
+  "heading": "Für Elise",
+  "text": "Ludwig van Beethoven composed his Bagatelle No. 25 in A minor, better known as \"Für Elise\" , one of his most popular compositions. Bagatelle No. 25 in A minor for solo piano, commonly known as \"Für Elise\", is one of Ludwig van Beethoven's most popular compositions.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/F%C3%BCr_Elise",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Für Elise” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1936-the-adventure-girls",
+  "month": 4,
+  "day": 27,
+  "year": 1936,
+  "kind": "event",
+  "heading": "The Adventure Girls",
+  "text": "The trilogy The Adventure Girls (second book pictured), by the children's author Clair Blank, was copyrighted by A. L. Burt. The Adventure Girls is a book trilogy written by Clair Blank and published in 1936.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Adventure_Girls",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “The Adventure Girls” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-1985-steve-davis",
+  "month": 4,
+  "day": 27,
+  "year": 1985,
+  "kind": "event",
+  "heading": "Steve Davis",
+  "text": "The black-ball final, one of the most famous snooker matches in history, began between Steve Davis and Dennis Taylor. Steve Davis is an English former professional snooker player who now works as a BBC commentator and analyst, DJ, electronic musician and author.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Steve_Davis",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Steve Davis” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-27-395-aelia-eudoxia",
+  "month": 4,
+  "day": 27,
+  "year": 395,
+  "kind": "event",
+  "heading": "Aelia Eudoxia",
+  "text": "Aelia Eudoxia married Byzantine emperor Arcadius without the knowledge or consent of Rufinus, the Praetorian prefect who had intended for his own daughter to wed the emperor. Aelia Eudoxia was an Eastern Roman empress by marriage to the Roman emperor Arcadius.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Aelia_Eudoxia",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Aelia Eudoxia” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

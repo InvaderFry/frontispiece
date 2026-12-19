@@ -1,0 +1,146 @@
+[
+ {
+  "id": "04-07-2001-2001-mars-odyssey",
+  "month": 4,
+  "day": 7,
+  "year": 2001,
+  "kind": "event",
+  "heading": "2001 Mars Odyssey",
+  "text": "NASA's 2001 Mars Odyssey (artist's conception pictured), the longest-surviving continually active spacecraft in orbit around a planet other than Earth, launched from Cape Canaveral. 2001 Mars Odyssey is an inactive robotic spacecraft orbiting the planet Mars.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/2001_Mars_Odyssey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “2001 Mars Odyssey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1948-public-health",
+  "month": 4,
+  "day": 7,
+  "year": 1948,
+  "kind": "event",
+  "heading": "Public health",
+  "text": "The United Nations established the World Health Organization to act as a coordinating authority on international public health. Public health is \"the science of preventing disease, prolonging life and promoting health through the organized efforts and informed choices of society, organizations, public and private, communities and individuals\".",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Public_health",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Public health” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1539-tobias-stimmer",
+  "month": 4,
+  "day": 7,
+  "year": 1539,
+  "kind": "birth",
+  "heading": "Tobias Stimmer",
+  "text": "Tobias Stimmer was a Swiss painter and illustrator. His most famous work is the paintings on the Strasbourg astronomical clock.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tobias_Stimmer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Tobias Stimmer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1613-gerrit-dou",
+  "month": 4,
+  "day": 7,
+  "year": 1613,
+  "kind": "birth",
+  "heading": "Gerrit Dou",
+  "text": "Gerrit Dou, also known as Gerard Douw or Dow, was a Dutch Golden Age painter, whose small, highly polished paintings are typical of the Leiden fijnschilders. He specialised in genre scenes and is noted for his trompe-l'œil \"niche\" paintings and candlelit night-scenes with strong chiaroscuro.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Gerrit_Dou",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Gerrit Dou” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1713-nicola-sala",
+  "month": 4,
+  "day": 7,
+  "year": 1713,
+  "kind": "birth",
+  "heading": "Nicola Sala",
+  "text": "Nicola Sala was an Italian composer and music theorist. He was born in Tocco Caudio and died in Naples.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicola_Sala",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nicola Sala” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1718-hugh-blair",
+  "month": 4,
+  "day": 7,
+  "year": 1718,
+  "kind": "birth",
+  "heading": "Hugh Blair",
+  "text": "Hugh Blair FRSE was a Scottish minister of religion, author and rhetorician, considered one of the first great theorists of written discourse.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hugh_Blair",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Hugh Blair” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1949-rodgers-and-hammerstein",
+  "month": 4,
+  "day": 7,
+  "year": 1949,
+  "kind": "event",
+  "heading": "Rodgers and Hammerstein",
+  "text": "The Rodgers and Hammerstein musical South Pacific, based on Tales of the South Pacific by James Michener, opened on Broadway. Rodgers and Hammerstein was an American theater-writing team of composer Richard Rodgers and lyricist-dramatist Oscar Hammerstein II, who together created a series of innovative and influential American musicals.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rodgers_and_Hammerstein",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Rodgers and Hammerstein” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-07-1655-college-of-cardinals",
+  "month": 4,
+  "day": 7,
+  "year": 1655,
+  "kind": "event",
+  "heading": "College of Cardinals",
+  "text": "After a conclave lasting eighty days, the College of Cardinals elected Fabio Chigi as Pope Alexander VII. The College of Cardinals, also called the Sacred College of Cardinals, is the body of all cardinals of the Catholic Church.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/College_of_Cardinals",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “College of Cardinals” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

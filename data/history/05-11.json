@@ -1,0 +1,145 @@
+[
+ {
+  "id": "05-11-1871-frank-schlesinger",
+  "month": 5,
+  "day": 11,
+  "year": 1871,
+  "kind": "birth",
+  "heading": "Frank Schlesinger",
+  "text": "Frank Schlesinger was an American astronomer. His work concentrated on using photographic plates rather than direct visual studies for astronomical research.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Frank_Schlesinger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Frank Schlesinger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1881-theodore-von-k-rm-n",
+  "month": 5,
+  "day": 11,
+  "year": 1881,
+  "kind": "birth",
+  "heading": "Theodore von Kármán",
+  "text": "Theodore von Kármán was a Hungarian-American mathematician, aerospace engineer, and physicist who worked in aeronautics and astronautics. He was responsible for crucial advances in aerodynamics characterizing supersonic and hypersonic airflow.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Theodore_von_K%C3%A1rm%C3%A1n",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Theodore von Kármán” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1918-richard-feynman",
+  "month": 5,
+  "day": 11,
+  "year": 1918,
+  "kind": "birth",
+  "heading": "Richard Feynman",
+  "text": "Richard Phillips Feynman was an American theoretical physicist. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Shin'ichirō Tomonaga \"for their fundamental work in quantum electrodynamics, with deep-ploughing consequences for the physics of elementary particles\".",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Richard_Feynman",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Richard Feynman” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1930-edsger-w-dijkstra",
+  "month": 5,
+  "day": 11,
+  "year": 1930,
+  "kind": "birth",
+  "heading": "Edsger W. Dijkstra",
+  "text": "Edsger Wybe Dijkstra was a Dutch computer scientist, programmer, mathematician, and science essayist.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Edsger W. Dijkstra” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1997-deep-blue-chess-computer",
+  "month": 5,
+  "day": 11,
+  "year": 1997,
+  "kind": "event",
+  "heading": "Deep Blue",
+  "text": "Deep Blue defeated Garry Kasparov in six games to become the first chess computer to win a match against a world champion. Deep Blue was a customized IBM RS/6000 SP supercomputer for chess-playing designed by computer scientist Feng-hsiung Hsu.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Deep Blue (chess computer)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-868-diamond-sutra",
+  "month": 5,
+  "day": 11,
+  "year": 868,
+  "kind": "event",
+  "heading": "Diamond Sutra",
+  "text": "A copy of the Diamond Sutra was printed in Tang-dynasty China, making it the world's oldest dated printed book. The Diamond Sūtra is a Mahāyāna Buddhist sutra from the genre of Prajñāpāramitā sutras.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Diamond_Sutra",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Diamond Sutra” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1820-hms-beagle",
+  "month": 5,
+  "day": 11,
+  "year": 1820,
+  "kind": "event",
+  "heading": "HMS Beagle",
+  "text": "HMS Beagle, the ship that would take Charles Darwin on his voyage, was launched. HMS Beagle was a Cherokee-class 10-gun brig-sloop of the Royal Navy, one of more than 100 ships of this class.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/HMS_Beagle",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “HMS Beagle” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-11-1910-glacier-national-park-u-s",
+  "month": 5,
+  "day": 11,
+  "year": 1910,
+  "kind": "event",
+  "heading": "Glacier National Park",
+  "text": "Glacier National Park was established in the U.S. state of Montana. Glacier National Park is a national park of the United States located in northwestern Montana, on the Canada–United States border.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Glacier_National_Park_(U.S.)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Glacier National Park (U.S.)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

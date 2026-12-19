@@ -1,0 +1,138 @@
+[
+ {
+  "id": "07-13-1527-john-dee",
+  "month": 7,
+  "day": 13,
+  "year": 1527,
+  "kind": "birth",
+  "heading": "John Dee",
+  "text": "John Dee was an English mathematician, astronomer, teacher, astrologer, occultist, and alchemist. He was the court astronomer for, and advisor to, Elizabeth I, and spent much of his time on alchemy, divination, and Hermetic philosophy.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Dee",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Dee” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1579-arthur-dee",
+  "month": 7,
+  "day": 13,
+  "year": 1579,
+  "kind": "birth",
+  "heading": "Arthur Dee",
+  "text": "Arthur Dee was a physician and alchemist. He became a physician successively to Tsar Michael I of Russia and to King Charles I of England.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Arthur_Dee",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Arthur Dee” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1607-wenceslaus-hollar",
+  "month": 7,
+  "day": 13,
+  "year": 1607,
+  "kind": "birth",
+  "heading": "Wenceslaus Hollar",
+  "text": "Wenceslaus Hollar was a Czech engraver, etcher and painter. He spent much of his life in England.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wenceslaus_Hollar",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wenceslaus Hollar” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1760-istv-n-pauli",
+  "month": 7,
+  "day": 13,
+  "year": 1760,
+  "kind": "birth",
+  "heading": "István Pauli",
+  "text": "István Pauli or István Pável was a Hungarian Slovene Roman Catholic priest. Pauli was the teacher of Pertoča György Kousz, who was the author of a hymnal in Pertoča.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Istv%C3%A1n_Pauli",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “István Pauli” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1855-province-of-canada",
+  "month": 7,
+  "day": 13,
+  "year": 1855,
+  "kind": "event",
+  "heading": "Province of Canada",
+  "text": "Firefighters in Toronto, Canada, destroyed the infrastructure of a visiting circus; police refusal to identify rioters caused widespread protest and a complete redesign of the city's police service. The Province of Canada was a British colony in British North America from 1841 to 1867.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Province_of_Canada",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Province of Canada” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1930-1930-fifa-world-cup",
+  "month": 7,
+  "day": 13,
+  "year": 1930,
+  "kind": "event",
+  "heading": "1930 FIFA World Cup",
+  "text": "The first FIFA World Cup was opened in Uruguay. The 1930 FIFA World Cup was the first FIFA World Cup, the world championship for men's national football teams.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “1930 FIFA World Cup” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-1962-harold-macmillan",
+  "month": 7,
+  "day": 13,
+  "year": 1962,
+  "kind": "event",
+  "heading": "Harold Macmillan",
+  "text": "In an unprecedented reshuffle, British prime minister Harold Macmillan dismissed seven members of his cabinet. Maurice Harold Macmillan, 1st Earl of Stockton was a British statesman who served as Prime Minister of the United Kingdom and Leader of the Conservative Party from 1957 to 1963.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Harold_Macmillan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Harold Macmillan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-13-2014-mario-g-tze",
+  "month": 7,
+  "day": 13,
+  "year": 2014,
+  "kind": "event",
+  "heading": "Mario Götze",
+  "text": "Germany won the FIFA World Cup final against Argentina, with Mario Götze scoring the game's only goal in the extra time. Mario Götze is a German professional footballer who plays as a midfielder or forward for Bundesliga club Eintracht Frankfurt.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mario_G%C3%B6tze",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mario Götze” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

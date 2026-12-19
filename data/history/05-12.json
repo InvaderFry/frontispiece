@@ -1,0 +1,149 @@
+[
+ {
+  "id": "05-12-1700-luigi-vanvitelli",
+  "month": 5,
+  "day": 12,
+  "year": 1700,
+  "kind": "birth",
+  "heading": "Luigi Vanvitelli",
+  "text": "Luigi Vanvitelli, was an Italian architect and painter. The most prominent 18th-century architect of Italy, he practised a sober classicising academic Late Baroque style that made an easy transition to Neoclassicism.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luigi_Vanvitelli",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luigi Vanvitelli” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1941-z3-computer",
+  "month": 5,
+  "day": 12,
+  "year": 1941,
+  "kind": "event",
+  "heading": "Z3",
+  "text": "German engineer Konrad Zuse presented the Z3, the first working programmable and fully automatic computer, to an audience of scientists in Berlin. The Z3 was a German electromechanical computer designed by Konrad Zuse in 1938, and completed in 1941.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Z3_(computer)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Z3 (computer)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-2022-event-horizon-telescope",
+  "month": 5,
+  "day": 12,
+  "year": 2022,
+  "kind": "event",
+  "heading": "Event Horizon Telescope",
+  "text": "The Event Horizon Telescope released the first image of Sagittarius A*. The Event Horizon Telescope is a telescope array consisting of a global network of radio telescopes.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Event Horizon Telescope” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1606-joachim-von-sandrart",
+  "month": 5,
+  "day": 12,
+  "year": 1606,
+  "kind": "birth",
+  "heading": "Joachim von Sandrart",
+  "text": "Joachim von Sandrart was a German Baroque art-historian and painter, active in Amsterdam during the Dutch Golden Age. He is most significant for his collection of biographies of Dutch and German artists the Teutsche Academie, published between 1675 and 1680.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Joachim_von_Sandrart",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Joachim von Sandrart” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1739-johann-baptist-wanhal",
+  "month": 5,
+  "day": 12,
+  "year": 1739,
+  "kind": "birth",
+  "heading": "Johann Baptist Wanhal",
+  "text": "Johann Baptist Wanhal was a Czech composer of the Classical period. He was born in Nechanice, Bohemia, and died in Vienna.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Baptist_Wanhal",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Baptist Wanhal” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1754-franz-anton-hoffmeister",
+  "month": 5,
+  "day": 12,
+  "year": 1754,
+  "kind": "birth",
+  "heading": "Franz Anton Hoffmeister",
+  "text": "Franz Anton Hoffmeister was a German and Austrian composer and music publisher.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Franz_Anton_Hoffmeister",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Franz Anton Hoffmeister” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1982-coppergate-helmet",
+  "month": 5,
+  "day": 12,
+  "year": 1982,
+  "kind": "event",
+  "heading": "Coppergate Helmet",
+  "text": "The Coppergate Helmet, the best preserved of the six known Anglo-Saxon helmets, was discovered. The Coppergate Helmet is an eighth-century Anglo-Saxon helmet found in York, England.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Coppergate_Helmet",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Coppergate Helmet” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-12-1926-norge-airship",
+  "month": 5,
+  "day": 12,
+  "year": 1926,
+  "kind": "event",
+  "heading": "Norge",
+  "text": "The crew of the airship Norge, led by Roald Amundsen, became the first people to make a verified trip to the North Pole. Norge was an Italian-built, semi-rigid airship that carried out the first verified trip of any kind to the North Pole, an overflight on 11-14 May 1926; Norge was also the first aircraft to fly over the polar ice cap between Europe and America.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Norge_(airship)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Norge (airship)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

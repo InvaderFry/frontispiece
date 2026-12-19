@@ -1,0 +1,142 @@
+[
+ {
+  "id": "04-30-1916-claude-shannon",
+  "month": 4,
+  "day": 30,
+  "year": 1916,
+  "kind": "birth",
+  "heading": "Claude Shannon",
+  "text": "Claude Elwood Shannon was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\" and is generally credited with laying the foundations of the Information Age.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Claude Shannon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1921-roger-l-easton",
+  "month": 4,
+  "day": 30,
+  "year": 1921,
+  "kind": "birth",
+  "heading": "Roger L. Easton",
+  "text": "Roger Lee Easton Sr. was an American physicist and state representative who was the principal inventor and designer of the Global Positioning System, along with Ivan A. Getting and Bradford Parkinson.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Roger_L._Easton",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Roger L. Easton” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1504-francesco-primaticcio",
+  "month": 4,
+  "day": 30,
+  "year": 1504,
+  "kind": "birth",
+  "heading": "Francesco Primaticcio",
+  "text": "Francesco Primaticcio was an Italian Mannerist painter, architect and sculptor who spent most of his career in France.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Francesco_Primaticcio",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Francesco Primaticcio” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1723-mathurin-jacques-brisson",
+  "month": 4,
+  "day": 30,
+  "year": 1723,
+  "kind": "birth",
+  "heading": "Mathurin Jacques Brisson",
+  "text": "Mathurin Jacques Brisson was a French zoologist and natural philosopher.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mathurin_Jacques_Brisson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mathurin Jacques Brisson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1897-j-j-thomson",
+  "month": 4,
+  "day": 30,
+  "year": 1897,
+  "kind": "event",
+  "heading": "J. J. Thomson",
+  "text": "British physicist J. J. Thomson and his team announce the discovery of the electron. Sir Joseph John Thomson was a British physicist.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/J._J._Thomson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “J. J. Thomson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-311-diocletianic-persecution",
+  "month": 4,
+  "day": 30,
+  "year": 311,
+  "kind": "event",
+  "heading": "Diocletianic Persecution",
+  "text": "The Diocletianic Persecution of Christians officially ended in the eastern Roman Empire. The Diocletianic or Great Persecution was the last and most severe persecution of Christians in the Roman Empire.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Diocletianic_Persecution",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Diocletianic Persecution” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1006-lupus-constellation",
+  "month": 4,
+  "day": 30,
+  "year": 1006,
+  "kind": "event",
+  "heading": "Lupus",
+  "text": "SN 1006, the brightest supernova in recorded history, first appeared in the constellation Lupus. Lupus is a constellation of the mid-Southern Sky.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lupus_(constellation)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lupus (constellation)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-30-1789-george-washington",
+  "month": 4,
+  "day": 30,
+  "year": 1789,
+  "kind": "event",
+  "heading": "George Washington",
+  "text": "George Washington took the oath of office as the first president of the United States at Federal Hall in New York City. George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/George_Washington",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “George Washington” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

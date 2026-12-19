@@ -1,0 +1,142 @@
+[
+ {
+  "id": "07-21-1620-jean-picard",
+  "month": 7,
+  "day": 21,
+  "year": 1620,
+  "kind": "birth",
+  "heading": "Jean Picard",
+  "text": "Jean Picard was a French priest, astronomer and pioneer in geodesy, born in La Flèche, where he studied at the Collège royal Henri le Grand. He is best known for accurately measuring the size of the Earth, through a survey of one degree of latitude along the Paris Meridian.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean_Picard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean Picard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-1664-matthew-prior",
+  "month": 7,
+  "day": 21,
+  "year": 1664,
+  "kind": "birth",
+  "heading": "Matthew Prior",
+  "text": "Matthew Prior was an English poet, statesman, and diplomat, who played a crucial role in securing the Treaties of Utrecht, serving as Minister Plenipotentiary to France from 1712 to 1715. He is also known as a contributor to The Examiner.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Matthew_Prior",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Matthew Prior” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-1710-paul-m-hring",
+  "month": 7,
+  "day": 21,
+  "year": 1710,
+  "kind": "birth",
+  "heading": "Paul Möhring",
+  "text": "Paul Heinrich Gerhard Möhring was a German physician, botanist and zoologist.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paul_M%C3%B6hring",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Paul Möhring” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-1789-vasil-aprilov",
+  "month": 7,
+  "day": 21,
+  "year": 1789,
+  "kind": "birth",
+  "heading": "Vasil Aprilov",
+  "text": "Vasil Evstatiev Aprilov was a Bulgarian educator, merchant, philanthropist, writer and a national activist. Aprilov was a leading figure of the Bulgarian National Revival.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vasil_Aprilov",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Vasil Aprilov” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-1959-international-mathematical-olympiad",
+  "month": 7,
+  "day": 21,
+  "year": 1959,
+  "kind": "event",
+  "heading": "International Mathematical Olympiad",
+  "text": "The inaugural International Mathematical Olympiad, the leading mathematical competition for pre-university students, began in Romania. The International Mathematical Olympiad is an annual mathematical competition for pre-university students, and is the oldest of the International Science Olympiads.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/International_Mathematical_Olympiad",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “International Mathematical Olympiad” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-1925-john-t-scopes",
+  "month": 7,
+  "day": 21,
+  "year": 1925,
+  "kind": "event",
+  "heading": "John T. Scopes",
+  "text": "American high-school biology teacher John T. Scopes was found guilty of violating Tennessee's Butler Act which forbade teaching evolution in class. John Thomas Scopes was an American teacher in Dayton, Tennessee, who was charged on May 5, 1925, with violating Tennessee's Butler Act, which prohibited the teaching of human evolution in Tennessee schools.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_T._Scopes",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John T. Scopes” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-230-pope-pontian",
+  "month": 7,
+  "day": 21,
+  "year": 230,
+  "kind": "event",
+  "heading": "Pope Pontian",
+  "text": "Pope Pontian began his pontificate, succeeding Urban I. Pope Pontian was the bishop of Rome from 21 July 230 to 28 September 235.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pope_Pontian",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pope Pontian” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-21-625-justus",
+  "month": 7,
+  "day": 21,
+  "year": 625,
+  "kind": "event",
+  "heading": "Justus",
+  "text": "Paulinus was consecrated as the first bishop of York by Justus, the archbishop of Canterbury. Justus was the fourth archbishop of Canterbury.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Justus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Justus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

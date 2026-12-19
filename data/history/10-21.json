@@ -1,0 +1,146 @@
+[
+ {
+  "id": "10-21-1833-alfred-nobel",
+  "month": 10,
+  "day": 21,
+  "year": 1833,
+  "kind": "birth",
+  "heading": "Alfred Nobel",
+  "text": "Alfred Bernhard Nobel was a Swedish chemist, inventor, engineer, and businessman. Nobel is known for inventing dynamite, as well as having bequeathed his fortune to establish the Nobel Prizes.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alfred_Nobel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alfred Nobel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1914-martin-gardner",
+  "month": 10,
+  "day": 21,
+  "year": 1914,
+  "kind": "birth",
+  "heading": "Martin Gardner",
+  "text": "Martin Gardner was an American writer on popular mathematics and popular science. His interests also encompassed magic, scientific skepticism, micromagic, philosophy, religion, and literature – especially the writings of Lewis Carroll, L. Frank Baum, and G. K. Chesterton.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Martin_Gardner",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Martin Gardner” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1581-domenichino",
+  "month": 10,
+  "day": 21,
+  "year": 1581,
+  "kind": "birth",
+  "heading": "Domenichino",
+  "text": "Domenico Zampieri, known by the diminutive Domenichino after his shortness, was an Italian Baroque painter of the Bolognese School of painters.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Domenichino",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Domenichino” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1687-nicolaus-i-bernoulli",
+  "month": 10,
+  "day": 21,
+  "year": 1687,
+  "kind": "birth",
+  "heading": "Nicolaus I Bernoulli",
+  "text": "Nicolaus Bernoulli was a Swiss mathematician and was one of the many prominent mathematicians in the Bernoulli family.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicolaus_I_Bernoulli",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nicolaus I Bernoulli” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1959-solomon-r-guggenheim-museum",
+  "month": 10,
+  "day": 21,
+  "year": 1959,
+  "kind": "event",
+  "heading": "Solomon R. Guggenheim Museum",
+  "text": "The Solomon R. Guggenheim Museum, designed by American architect Frank Lloyd Wright, opened in New York City.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Solomon_R._Guggenheim_Museum",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Solomon R. Guggenheim Museum” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1858-orpheus-in-the-underworld",
+  "month": 10,
+  "day": 21,
+  "year": 1858,
+  "kind": "event",
+  "heading": "Orpheus in the Underworld",
+  "text": "French composer Jacques Offenbach's operetta Orpheus in the Underworld, featuring the music most associated with the can-can (audio featured), was first performed at the Théâtre des Bouffes-Parisiens in Paris. Orphée aux enfers is a comic opera with music by Jacques Offenbach and words by Hector Crémieux and Ludovic Halévy.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Orpheus_in_the_Underworld",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Orpheus in the Underworld” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1968-shinjuku-station",
+  "month": 10,
+  "day": 21,
+  "year": 1968,
+  "kind": "event",
+  "heading": "Shinjuku Station",
+  "text": "At the height of the Japanese university protests, protesters occupied Shinjuku Station in Tokyo and clashed violently with police. Shinjuku Station  is a major railway station in Tokyo, Japan, that serves as the main connecting hub for rail traffic between central/eastern Tokyo and Western Tokyo on the inter-city rail, commuter rail, and subway lines.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Shinjuku Station” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-21-1910-hms-niobe-1897",
+  "month": 10,
+  "day": 21,
+  "year": 1910,
+  "kind": "event",
+  "heading": "HMS Niobe",
+  "text": "HMS Niobe arrived in Halifax Harbour to become the first large ship of the Royal Canadian Navy. HMS Niobe was a ship of the Diadem class of protected cruisers in the Royal Navy.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/HMS_Niobe_(1897)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “HMS Niobe (1897)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

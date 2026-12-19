@@ -1,0 +1,149 @@
+[
+ {
+  "id": "11-05-1494-hans-sachs",
+  "month": 11,
+  "day": 5,
+  "year": 1494,
+  "kind": "birth",
+  "heading": "Hans Sachs",
+  "text": "Hans Sachs was a German Meistersinger, poet, playwright, and shoemaker.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hans_Sachs",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Hans Sachs” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1549-philippe-de-mornay",
+  "month": 11,
+  "day": 5,
+  "year": 1549,
+  "kind": "birth",
+  "heading": "Philippe de Mornay",
+  "text": "Philippe de Mornay, seigneur du Plessis Marly, usually known as Du-Plessis-Mornay or Mornay Du Plessis, was a French Protestant writer and member of the anti-monarchist Monarchomaques.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Philippe_de_Mornay",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Philippe de Mornay” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1666-attilio-ariosti",
+  "month": 11,
+  "day": 5,
+  "year": 1666,
+  "kind": "birth",
+  "heading": "Attilio Ariosti",
+  "text": "Attilio Malachia Ariosti was a Servite Friar and Italian composer in the Baroque style. He produced more than 30 operas and oratorios, numerous cantatas and instrumental works.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Attilio_Ariosti",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Attilio Ariosti” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1667-christoph-ludwig-agricola",
+  "month": 11,
+  "day": 5,
+  "year": 1667,
+  "kind": "birth",
+  "heading": "Christoph Ludwig Agricola",
+  "text": "Christoph Ludwig Agricola was a German landscape painter and etcher. He was born and died in Regensburg.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christoph_Ludwig_Agricola",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christoph Ludwig Agricola” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-2013-mars-orbiter-mission",
+  "month": 11,
+  "day": 5,
+  "year": 2013,
+  "kind": "event",
+  "heading": "Mars Orbiter Mission",
+  "text": "The Indian Space Research Organisation launched the Mars Orbiter Mission, India's first interplanetary probe. Mars Orbiter Mission, unofficially known as Mangalyaan, is a space probe orbiting Mars since 24 September 2014.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mars Orbiter Mission” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1916-industrial-workers-of-the-world",
+  "month": 11,
+  "day": 5,
+  "year": 1916,
+  "kind": "event",
+  "heading": "Industrial Workers of the World",
+  "text": "An armed confrontation in Everett, Washington, between local authorities and members of the Industrial Workers of the World resulted in seven deaths.",
+  "categories": [
+   "art",
+   "death"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Industrial_Workers_of_the_World",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Industrial Workers of the World” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1943-world-war-ii",
+  "month": 11,
+  "day": 5,
+  "year": 1943,
+  "kind": "event",
+  "heading": "World War II",
+  "text": "World War II: An unknown aircraft dropped four bombs on Vatican City, which maintained neutrality during the war. World War II, or the Second World War, was a global conflict between two coalitions: the Allies and the Axis powers.",
+  "categories": [
+   "invention",
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/World_War_II",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “World War II” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-05-1990-meir-kahane",
+  "month": 11,
+  "day": 5,
+  "year": 1990,
+  "kind": "event",
+  "heading": "Meir Kahane",
+  "text": "Israeli ultra-nationalist rabbi Meir Kahane was assassinated in a New York City hotel by an Arab gunman. Meir David HaKohen Kahane was an American-born Israeli Orthodox rabbi, writer, and politician.",
+  "categories": [
+   "art",
+   "death"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Meir_Kahane",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Meir Kahane” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

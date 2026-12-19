@@ -1,0 +1,147 @@
+[
+ {
+  "id": "05-24-1683-ashmolean-museum",
+  "month": 5,
+  "day": 24,
+  "year": 1683,
+  "kind": "event",
+  "heading": "Ashmolean Museum",
+  "text": "Oxford University's Ashmolean Museum, the world's first university museum, opened. The Ashmolean Museum of Art and Archaeology on Beaumont Street in Oxford, England, is Britain's first public museum.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ashmolean_Museum",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ashmolean Museum” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1686-daniel-gabriel-fahrenheit",
+  "month": 5,
+  "day": 24,
+  "year": 1686,
+  "kind": "birth",
+  "heading": "Daniel Gabriel Fahrenheit",
+  "text": "Daniel Gabriel Fahrenheit FRS was a physicist, inventor, and scientific instrument maker. He was born in Poland to a family of German origin, although he spent much of his life in the Dutch Republic.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Daniel_Gabriel_Fahrenheit",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Daniel Gabriel Fahrenheit” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1930-robert-bateman-painter",
+  "month": 5,
+  "day": 24,
+  "year": 1930,
+  "kind": "birth",
+  "heading": "Robert Bateman",
+  "text": "Robert McLellan Bateman is a painter, naturalist, educator, and conservation advocate from Canada. He makes realist depictions of wildlife and natural environments.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Bateman_(painter)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Bateman (painter)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1494-pontormo",
+  "month": 5,
+  "day": 24,
+  "year": 1494,
+  "kind": "birth",
+  "heading": "Pontormo",
+  "text": "Jacopo Carucci or Carrucci, usually known as Jacopo Pontormo or simply Pontormo, was an Italian Mannerist painter and portraitist from the Florentine School. His work represents a profound stylistic shift from the calm perspectival regularity that characterized the art of the Florentine Renaissance.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pontormo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pontormo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1544-william-gilbert-physicist",
+  "month": 5,
+  "day": 24,
+  "year": 1544,
+  "kind": "birth",
+  "heading": "William Gilbert",
+  "text": "William Gilbert, also known as Gilberd, was an English physician, physicist and natural philosopher. He passionately rejected both the prevailing Aristotelian philosophy and the Scholastic method of university teaching.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Gilbert_(physicist)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Gilbert (physicist)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1830-mary-had-a-little-lamb",
+  "month": 5,
+  "day": 24,
+  "year": 1830,
+  "kind": "event",
+  "heading": "Mary Had a Little Lamb",
+  "text": "The nursery rhyme \"Mary Had a Little Lamb\" was first published as a poem by Sarah Josepha Hale. \"Mary Had a Little Lamb\" is an English-language nursery rhyme of nineteenth-century American origin, first published by American writer Sarah Josepha Hale in 1830.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mary Had a Little Lamb” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1962-project-mercury",
+  "month": 5,
+  "day": 24,
+  "year": 1962,
+  "kind": "event",
+  "heading": "Project Mercury",
+  "text": "Project Mercury: American astronaut Scott Carpenter orbited the Earth three times in the Aurora 7 space capsule. Project Mercury was the first human spaceflight program of the United States, running from 1958 through 1963.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Project_Mercury",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Project Mercury” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-24-1689-toleration-act-1688",
+  "month": 5,
+  "day": 24,
+  "year": 1689,
+  "kind": "event",
+  "heading": "Toleration Act 1688",
+  "text": "The Act of Toleration became law, granting freedom of worship to English nonconformists under certain circumstances, but deliberately excluding Catholics. The Toleration Act 1688, also referred to as the Act of Toleration or the Toleration Act 1689, was an act of the Parliament of England.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Toleration_Act_1688",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Toleration Act 1688” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

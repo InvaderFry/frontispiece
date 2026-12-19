@@ -1,0 +1,141 @@
+[
+ {
+  "id": "08-07-1844-auguste-michel-l-vy",
+  "month": 8,
+  "day": 7,
+  "year": 1844,
+  "kind": "birth",
+  "heading": "Auguste Michel-Lévy",
+  "text": "Auguste Michel-Lévy was a French geologist. He was born in Paris.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Auguste_Michel-L%C3%A9vy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Auguste Michel-Lévy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1571-thomas-lupo-the-elder",
+  "month": 8,
+  "day": 7,
+  "year": 1571,
+  "kind": "birth",
+  "heading": "Thomas Lupo",
+  "text": "Thomas Lupo was an English composer and viol player of the late Elizabethan and Jacobean eras. Along with Orlando Gibbons, John Coprario, and Alfonso Ferrabosco, he was one of the principal developers of the repertory for viol consort.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Lupo_the_elder",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Lupo the elder” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1598-georg-stiernhielm",
+  "month": 8,
+  "day": 7,
+  "year": 1598,
+  "kind": "birth",
+  "heading": "Georg Stiernhielm",
+  "text": "Georg Stiernhielm was a Swedish civil servant, mathematician, linguist and poet. He has been called \"the father of the Swedish skald art\".",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Georg_Stiernhielm",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Georg Stiernhielm” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1850-great-northern-railway-great-britain",
+  "month": 8,
+  "day": 7,
+  "year": 1850,
+  "kind": "event",
+  "heading": "Great Northern Railway",
+  "text": "The first section of the Great Northern Railway, now the southern section of the East Coast Main Line, opened between London and Peterborough. The Great Northern Railway was a British railway company incorporated in 1846 with the object of building a line from London to York.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Great_Northern_Railway_(Great_Britain)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Great Northern Railway (Great Britain)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1862-henri-le-sidaner",
+  "month": 8,
+  "day": 7,
+  "year": 1862,
+  "kind": "birth",
+  "heading": "Henri Le Sidaner",
+  "text": "Henri Eugène Augustin Le Sidaner was an intimist painter known for his paintings of domestic interiors and quiet street scenes. His style contained elements of impressionism with the influences of Édouard Manet, Monet and of the Pointillists discernible in his work.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Henri_Le_Sidaner",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Henri Le Sidaner” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1944-ibm",
+  "month": 8,
+  "day": 7,
+  "year": 1944,
+  "kind": "event",
+  "heading": "IBM",
+  "text": "IBM presented the first program-controlled calculator to Harvard University, after which it became known as the Mark I. International Business Machines Corporation is an American multinational technology company headquartered in Armonk, New York, and present in more than 175 countries.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/IBM",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “IBM” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1946-turkish-straits",
+  "month": 8,
+  "day": 7,
+  "year": 1946,
+  "kind": "event",
+  "heading": "Turkish Straits",
+  "text": "The Soviet Union informed Turkey that the way in which the latter was handling the Turkish Straits no longer represented the security interests of Turkey's fellow Black Sea nations, escalating the Turkish Straits crisis. The Turkish Straits are two internationally significant waterways in northwestern Turkey.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Turkish_Straits",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Turkish Straits” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-07-1987-bering-strait",
+  "month": 8,
+  "day": 7,
+  "year": 1987,
+  "kind": "event",
+  "heading": "Bering Strait",
+  "text": "Lynne Cox became the first person to swim between the U.S. and the Soviet Union, crossing from Little Diomede to Big Diomede in the Bering Strait in 2 hours and 5 minutes. The Bering Strait is a strait between the Pacific and Arctic oceans, separating the Chukchi Peninsula of Siberia in the Russian Far East from the Seward Peninsula of Alaska in North America.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bering_Strait",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Bering Strait” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

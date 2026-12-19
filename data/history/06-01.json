@@ -1,0 +1,142 @@
+[
+ {
+  "id": "06-01-1796-nicolas-l-onard-sadi-carnot",
+  "month": 6,
+  "day": 1,
+  "year": 1796,
+  "kind": "birth",
+  "heading": "Nicolas Léonard Sadi Carnot",
+  "text": "Nicolas Léonard Sadi Carnot, known as Sadi Carnot, was a French military engineer and physicist. A graduate of the École polytechnique, Carnot served as an officer in the Engineering Arm of the French Army.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicolas_L%C3%A9onard_Sadi_Carnot",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nicolas Léonard Sadi Carnot” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1912-herbert-tichy",
+  "month": 6,
+  "day": 1,
+  "year": 1912,
+  "kind": "birth",
+  "heading": "Herbert Tichy",
+  "text": "Herbert Tichy was an Austrian writer, geologist, journalist and climber.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Herbert_Tichy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Herbert Tichy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1498-maarten-van-heemskerck",
+  "month": 6,
+  "day": 1,
+  "year": 1498,
+  "kind": "birth",
+  "heading": "Maarten van Heemskerck",
+  "text": "Maarten van Heemskerck, also known as Marten Jacobsz Heemskerk van Veen, was a Dutch portrait and religious painter, who spent most of his career in Haarlem. He was a pupil of Jan van Scorel, and adopted his teacher's Italian-influenced style.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Maarten_van_Heemskerck",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Maarten van Heemskerck” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1522-dirck-coornhert",
+  "month": 6,
+  "day": 1,
+  "year": 1522,
+  "kind": "birth",
+  "heading": "Dirck Coornhert",
+  "text": "Dirck Volckertszoon Coornhert, also known as Theodore Cornhert, was a Dutch writer, philosopher, translator, politician, theologian, and artist. Coornhert is often considered the Father of Dutch Renaissance scholarship.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dirck_Coornhert",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dirck Coornhert” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1974-heimlich-maneuver",
+  "month": 6,
+  "day": 1,
+  "year": 1974,
+  "kind": "event",
+  "heading": "Heimlich maneuver",
+  "text": "In an informal article in a medical journal, Henry Heimlich introduced the concept of abdominal thrusts, commonly known as the Heimlich maneuver, to treat victims of choking. The Heimlich maneuver, also known as an abdominal thrust, is a first-aid procedure used to treat upper-airway obstructions by foreign objects.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heimlich_maneuver",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Heimlich maneuver” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1796-u-s-state",
+  "month": 6,
+  "day": 1,
+  "year": 1796,
+  "kind": "event",
+  "heading": "U.S. state",
+  "text": "Tennessee was admitted as the 16th state of the United States. In the United States, a state is a constituent political entity, of which there are 50.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/U.S._state",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “U.S. state” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1868-navajo",
+  "month": 6,
+  "day": 1,
+  "year": 1868,
+  "kind": "event",
+  "heading": "Navajo",
+  "text": "The Navajo and the U.S. government signed the Treaty of Bosque Redondo, which allowed those interned at Fort Sumner to return to their ancestral lands. The Navajo are an Indigenous People of the Southwestern United States.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Navajo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Navajo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-01-1988-intermediate-range-nuclear-forces-treaty",
+  "month": 6,
+  "day": 1,
+  "year": 1988,
+  "kind": "event",
+  "heading": "Intermediate-Range Nuclear Forces Treaty",
+  "text": "The Intermediate-Range Nuclear Forces Treaty was ratified, banning all American and Soviet land-based missiles with a range of 500 to 5,500 km (310 to 3,420 mi).",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Intermediate-Range_Nuclear_Forces_Treaty",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Intermediate-Range Nuclear Forces Treaty” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

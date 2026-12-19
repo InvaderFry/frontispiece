@@ -1,0 +1,147 @@
+[
+ {
+  "id": "10-31-1809-edmund-sharpe",
+  "month": 10,
+  "day": 31,
+  "year": 1809,
+  "kind": "birth",
+  "heading": "Edmund Sharpe",
+  "text": "Edmund Sharpe was an English architect, architectural historian, railway engineer and sanitary reformer. Born in Knutsford, Cheshire, he was educated first by his parents and then at schools locally and in Runcorn, Greenwich and Sedbergh.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Edmund_Sharpe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Edmund Sharpe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-1919-magnus-wenninger",
+  "month": 10,
+  "day": 31,
+  "year": 1919,
+  "kind": "birth",
+  "heading": "Magnus Wenninger",
+  "text": "Father Magnus J. Wenninger OSB was an American mathematician who worked on constructing polyhedron models, and wrote the first book on their construction.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Magnus_Wenninger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Magnus Wenninger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-2003-mahathir-mohamad",
+  "month": 10,
+  "day": 31,
+  "year": 2003,
+  "kind": "event",
+  "heading": "Mahathir Mohamad",
+  "text": "After 22 years in power, Mahathir Mohamad retired as Prime Minister of Malaysia. Mahathir bin Mohamad is a Malaysian politician, physician and author who served as the fourth and seventh prime minister of Malaysia from 1981 to 2003 and again from 2018 to 2020.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mahathir_Mohamad",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mahathir Mohamad” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-2005-nix-moon",
+  "month": 10,
+  "day": 31,
+  "year": 2005,
+  "kind": "event",
+  "heading": "Nix",
+  "text": "The discovery of the Plutonian moons Nix and Hydra, based on photographs taken by the Hubble Space Telescope nearly five months earlier, was announced. Nix, formal designation Pluto II, is a natural satellite of Pluto, with a diameter of 49.8 km across its longest dimension.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nix_(moon)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nix (moon)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-1847-galileo-ferraris",
+  "month": 10,
+  "day": 31,
+  "year": 1847,
+  "kind": "birth",
+  "heading": "Galileo Ferraris",
+  "text": "Galileo Ferraris was an Italian university professor, physicist and electrical engineer, one of the pioneers of AC power system and inventor of the induction motor, although he never patented his work. Many newspapers touted that his work on the induction motor and power transmission systems was one of the greatest inventions of all ages.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Galileo_Ferraris",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Galileo Ferraris” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-1620-john-evelyn",
+  "month": 10,
+  "day": 31,
+  "year": 1620,
+  "kind": "birth",
+  "heading": "John Evelyn",
+  "text": "John Evelyn was an English writer, landowner, gardener, courtier and minor government official, best known as a diarist. He was a founding Fellow of the Royal Society.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Evelyn",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Evelyn” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-475-romulus-augustulus",
+  "month": 10,
+  "day": 31,
+  "year": 475,
+  "kind": "event",
+  "heading": "Romulus Augustulus",
+  "text": "Romulus Augustulus took the throne as the last emperor of the Western Roman Empire. Romulus Augustus, nicknamed Augustulus, was the last Roman emperor of the West from 31 October 475 until 4 September 476.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Romulus_Augustulus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Romulus Augustulus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-31-1913-indianapolis-streetcar-strike-of-1913",
+  "month": 10,
+  "day": 31,
+  "year": 1913,
+  "kind": "event",
+  "heading": "Indianapolis streetcar strike of 1913",
+  "text": "Public-transportation workers in Indianapolis went on strike, shutting down mass transit in the city. The Indianapolis streetcar strike of 1913 and the subsequent police mutiny and riots was a civil conflict in Indianapolis, Indiana.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Indianapolis_streetcar_strike_of_1913",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Indianapolis streetcar strike of 1913” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

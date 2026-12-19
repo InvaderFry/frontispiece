@@ -1,0 +1,139 @@
+[
+ {
+  "id": "05-02-1890-e-e-smith",
+  "month": 5,
+  "day": 2,
+  "year": 1890,
+  "kind": "birth",
+  "heading": "E. E. Smith",
+  "text": "Edward Elmer Smith was an American food engineer and science-fiction author, best known for the Lensman and Skylark series. He is sometimes called the father of space opera.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/E._E._Smith",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “E. E. Smith” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1660-alessandro-scarlatti",
+  "month": 5,
+  "day": 2,
+  "year": 1660,
+  "kind": "birth",
+  "heading": "Alessandro Scarlatti",
+  "text": "Pietro Alessandro Gaspare Scarlatti was an Italian composer of the middle Baroque era, known especially for his operas and chamber cantatas. He is considered the most important representative of the Neapolitan School of opera.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alessandro_Scarlatti",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alessandro Scarlatti” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1695-giovanni-niccol-servandoni",
+  "month": 5,
+  "day": 2,
+  "year": 1695,
+  "kind": "birth",
+  "heading": "Giovanni Niccolò Servandoni",
+  "text": "Jean-Nicolas Servan, also known as Giovanni Niccolò Servandoni, was an Italian decorator, architect, painter, firework designer and trompe-l'œil specialist.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giovanni_Niccol%C3%B2_Servandoni",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giovanni Niccolò Servandoni” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1707-jean-baptiste-barri-re",
+  "month": 5,
+  "day": 2,
+  "year": 1707,
+  "kind": "birth",
+  "heading": "Jean-Baptiste Barrière",
+  "text": "Jean-Baptiste Barrière was a French cellist and composer. He was born in Bordeaux, Gascony and died in Paris, at 40 years of age.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Barri%C3%A8re",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jean-Baptiste Barrière” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1559-scottish-reformation",
+  "month": 5,
+  "day": 2,
+  "year": 1559,
+  "kind": "event",
+  "heading": "Scottish Reformation",
+  "text": "Presbyterian clergyman John Knox returned from exile to lead the Scottish Reformation. The Scottish Reformation was the process whereby Scotland broke away from the Catholic Church, and established the Protestant Church of Scotland.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Scottish_Reformation",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Scottish Reformation” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1670-hudson-s-bay-company",
+  "month": 5,
+  "day": 2,
+  "year": 1670,
+  "kind": "event",
+  "heading": "Hudson's Bay Company",
+  "text": "A royal charter granted the Hudson's Bay Company a monopoly in the fur trade in Rupert's Land (present-day Canada). The Hudson's Bay Company was a Canadian holding company of department stores and commercial property.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hudson's_Bay_Company",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Hudson's Bay Company” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-1999-mireya-moscoso",
+  "month": 5,
+  "day": 2,
+  "year": 1999,
+  "kind": "event",
+  "heading": "Mireya Moscoso",
+  "text": "Mireya Moscoso became the first woman to be elected President of Panama. Mireya Elisa Moscoso Rodríguez is a Panamanian politician who served as the President of Panama from 1999 to 2004.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mireya_Moscoso",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mireya Moscoso” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "05-02-2003-cyclone-manou",
+  "month": 5,
+  "day": 2,
+  "year": 2003,
+  "kind": "event",
+  "heading": "Cyclone Manou",
+  "text": "Cyclone Manou formed in the Indian Ocean; over the next two weeks it struck Madagascar and left more than 100,000 people homeless. Tropical Cyclone Manou was a relatively rare May tropical cyclone that affected southeastern Madagascar.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Cyclone_Manou",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Cyclone Manou” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

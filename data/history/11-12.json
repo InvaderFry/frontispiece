@@ -1,0 +1,147 @@
+[
+ {
+  "id": "11-12-1746-jacques-charles",
+  "month": 11,
+  "day": 12,
+  "year": 1746,
+  "kind": "birth",
+  "heading": "Jacques Charles",
+  "text": "Jacques Alexandre César Charles was a French inventor, scientist, and balloonist. Charles wrote almost nothing about mathematics, and most of what has been credited to him was due to mistaking him with another Jacques Charles, also a member of the Paris Academy of Sciences, entering on 12 May 1785.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jacques_Charles",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jacques Charles” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1833-alexander-borodin",
+  "month": 11,
+  "day": 12,
+  "year": 1833,
+  "kind": "birth",
+  "heading": "Alexander Borodin",
+  "text": "Alexander Porfiryevich Borodin was a Russian Romantic composer and chemist of Georgian–Russian parentage. He was one of the prominent 19th-century composers known as \"The Five\", a group dedicated to producing a \"uniquely Russian\" kind of classical music.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alexander_Borodin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alexander Borodin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1973-bbc",
+  "month": 11,
+  "day": 12,
+  "year": 1973,
+  "kind": "event",
+  "heading": "BBC",
+  "text": "The first episode of Last of the Summer Wine, the longest-running television sitcom in history, premiered on the BBC. The British Broadcasting Corporation is a British public service broadcaster headquartered at Broadcasting House in London, England.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/BBC",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “BBC” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1774-charles-bell",
+  "month": 11,
+  "day": 12,
+  "year": 1774,
+  "kind": "birth",
+  "heading": "Charles Bell",
+  "text": "Sir Charles Bell was a Scottish surgeon, anatomist, physiologist, neurologist, artist, and philosophical theologian. Bell discovered the difference between sensory nerves and motor nerves in the spinal cord, and also described Bell's palsy.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Bell",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Bell” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1793-johann-friedrich-von-eschscholtz",
+  "month": 11,
+  "day": 12,
+  "year": 1793,
+  "kind": "birth",
+  "heading": "Johann Friedrich von Eschscholtz",
+  "text": "Johann Friedrich Gustav von Eschscholtz was a Baltic German physician, naturalist, and entomologist. He was one of the earliest scientific explorers of the Pacific region, making significant collections of flora and fauna in Alaska, California, and Hawaii.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Friedrich_von_Eschscholtz",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Friedrich von Eschscholtz” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-2014-67p-churyumov-gerasimenko",
+  "month": 11,
+  "day": 12,
+  "year": 2014,
+  "kind": "event",
+  "heading": "67P/Churyumov–Gerasimenko",
+  "text": "The European Space Agency's lander Philae  touched down on 67P/Churyumov–Gerasimenko, becoming the first spacecraft to land on a comet. 67P/Churyumov–Gerasimenko is a Jupiter-family comet.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/67P%2FChuryumov%E2%80%93Gerasimenko",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “67P/Churyumov–Gerasimenko” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1912-terra-nova-expedition",
+  "month": 11,
+  "day": 12,
+  "year": 1912,
+  "kind": "event",
+  "heading": "Terra Nova Expedition",
+  "text": "Eight months after perishing during the ill-fated Terra Nova Expedition, the bodies of Robert Falcon Scott and his companions were discovered on the Ross Ice Shelf in Antarctica. The Terra Nova Expedition, officially the British Antarctic Expedition, was an expedition to Antarctica which took place between 1910 and 1913.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Terra_Nova_Expedition",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Terra Nova Expedition” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-12-1892-allegheny-athletic-association",
+  "month": 11,
+  "day": 12,
+  "year": 1892,
+  "kind": "event",
+  "heading": "Allegheny Athletic Association",
+  "text": "William Heffelfinger was paid $500 by the Allegheny Athletic Association, becoming the first professional American football player.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Allegheny_Athletic_Association",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Allegheny Athletic Association” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

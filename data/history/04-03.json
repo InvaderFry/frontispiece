@@ -1,0 +1,148 @@
+[
+ {
+  "id": "04-03-1837-john-burroughs",
+  "month": 4,
+  "day": 3,
+  "year": 1837,
+  "kind": "birth",
+  "heading": "John Burroughs",
+  "text": "John Burroughs was an American naturalist and nature essayist, active in the conservation movement in the United States. The first of his essay collections was Wake-Robin in 1871.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Burroughs",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Burroughs” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1929-fazlur-rahman-khan",
+  "month": 4,
+  "day": 3,
+  "year": 1929,
+  "kind": "birth",
+  "heading": "Fazlur Rahman Khan",
+  "text": "Fazlur Rahman Khan was a Bangladeshi-American structural engineer and architect who initiated important structural systems for skyscrapers. Considered the \"father of tubular designs\" for high-rises, Khan was also a pioneer in computer-aided design.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fazlur_Rahman_Khan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Fazlur Rahman Khan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1529-michael-neander",
+  "month": 4,
+  "day": 3,
+  "year": 1529,
+  "kind": "birth",
+  "heading": "Michael Neander",
+  "text": "Michael Neander was a German teacher, mathematician, medical academic, and astronomer.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michael_Neander",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michael Neander” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1593-george-herbert",
+  "month": 4,
+  "day": 3,
+  "year": 1593,
+  "kind": "birth",
+  "heading": "George Herbert",
+  "text": "George Herbert was an English poet, orator, and priest of the Church of England. His poetry is associated with the writings of the metaphysical poets, and he is recognised as \"one of the foremost British devotional lyricists.\" He was born in Wales into an artistic and wealthy family and largely raised in England.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/George_Herbert",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “George Herbert” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1860-pony-express",
+  "month": 4,
+  "day": 3,
+  "year": 1860,
+  "kind": "event",
+  "heading": "Pony Express",
+  "text": "The Pony Express, a mail service that became the most direct means of long-distance communication across the United States before the first transcontinental telegraph, began operation. The Pony Express was an American express mail service that used relays of horse-mounted riders between Missouri and California.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pony_Express",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pony Express” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1933-douglas-douglas-hamilton-14th-duke-of-ha",
+  "month": 4,
+  "day": 3,
+  "year": 1933,
+  "kind": "event",
+  "heading": "Douglas Douglas-Hamilton, 14th Duke of Hamilton",
+  "text": "Lord Clydesdale and David McIntyre undertook the first successful flight over Mount Everest. Air Commodore Douglas Douglas-Hamilton, 14th Duke of Hamilton and 11th Duke of Brandon, was a Scottish aristocrat, politician and aviator.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Douglas_Douglas-Hamilton%2C_14th_Duke_of_Hamilton",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Douglas Douglas-Hamilton, 14th Duke of Hamilton” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-1966-luna-10",
+  "month": 4,
+  "day": 3,
+  "year": 1966,
+  "kind": "event",
+  "heading": "Luna 10",
+  "text": "Luna 10 entered orbit around the Moon, becoming the first space probe to orbit an astronomical body other than Earth or the Sun. Luna 10 or Lunik 10 was a 1966 Soviet lunar robotic spacecraft mission in the Luna program.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luna_10",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luna 10” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-03-2008-fundamentalist-church-of-jesus-christ-of",
+  "month": 4,
+  "day": 3,
+  "year": 2008,
+  "kind": "event",
+  "heading": "Fundamentalist Church of Jesus Christ of Latter-Day Saints",
+  "text": "Texas law enforcement authorities raided  the Fundamentalist Church of Jesus Christ of Latter-Day Saints' YFZ Ranch, eventually removing 533 women and children from the premises.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fundamentalist_Church_of_Jesus_Christ_of_Latter-Day_Saints",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Fundamentalist Church of Jesus Christ of Latter-Day Saints” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

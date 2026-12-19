@@ -1,0 +1,143 @@
+[
+ {
+  "id": "10-25-1928-peter-naur",
+  "month": 10,
+  "day": 25,
+  "year": 1928,
+  "kind": "birth",
+  "heading": "Peter Naur",
+  "text": "Peter Naur was a Danish computer science pioneer and 2005 Turing Award winner. He is best remembered as a contributor, with John Backus, to the Backus–Naur form notation used in describing the syntax for most programming languages.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Peter_Naur",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Peter Naur” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-1781-friedrich-von-berchtold",
+  "month": 10,
+  "day": 25,
+  "year": 1781,
+  "kind": "birth",
+  "heading": "Friedrich von Berchtold",
+  "text": "Friedrich Graf von Berchtold, Freiherr von Ungarschitz was a German-speaking Bohemian physician and botanist of Austrian descent.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Friedrich_von_Berchtold",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Friedrich von Berchtold” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-1789-heinrich-schwabe",
+  "month": 10,
+  "day": 25,
+  "year": 1789,
+  "kind": "birth",
+  "heading": "Heinrich Schwabe",
+  "text": "Samuel Heinrich Schwabe was a German amateur astronomer remembered for his work on sunspots. He observed sunspots and made drawings of them from 1825 to 1867 and suggested in 1838 that there may be a ten-year cycle of sunspot activity.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heinrich_Schwabe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Heinrich Schwabe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-1790-robert-stirling",
+  "month": 10,
+  "day": 25,
+  "year": 1790,
+  "kind": "birth",
+  "heading": "Robert Stirling",
+  "text": "Robert Stirling was a Scottish clergyman and engineer. He invented the Stirling engine and was inducted into the Scottish Engineering Hall of Fame in 2014.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Stirling",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Stirling” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-1924-daily-mail",
+  "month": 10,
+  "day": 25,
+  "year": 1924,
+  "kind": "event",
+  "heading": "Daily Mail",
+  "text": "The Daily Mail published the Zinoviev letter, a hoax purported to be a directive from Moscow to increase communist agitation. The Daily Mail, often known simply as the Mail, is a British daily middle-market tabloid-size conservative newspaper founded in 1896 and published in London.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Daily_Mail",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Daily Mail” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-1929-statue-of-industry",
+  "month": 10,
+  "day": 25,
+  "year": 1929,
+  "kind": "event",
+  "heading": "Statue of Industry",
+  "text": "Hundreds of students at Armstrong College in Newcastle, England, tarred and feathered Statue of Industry, a sculpture by Herbert Maryon. Statue of Industry was a 1929 sculpture by the English artist Herbert Maryon.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Statue_of_Industry",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Statue of Industry” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-2001-windows-xp",
+  "month": 10,
+  "day": 25,
+  "year": 2001,
+  "kind": "event",
+  "heading": "Windows XP",
+  "text": "Windows XP, one of the most popular and widely used versions of the Microsoft Windows operating system, was released for retail sale. Windows XP is a major release of Microsoft's Windows NT operating system.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Windows_XP",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Windows XP” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-25-2022-liz-truss",
+  "month": 10,
+  "day": 25,
+  "year": 2022,
+  "kind": "event",
+  "heading": "Liz Truss",
+  "text": "At 49 days, Liz Truss concluded the shortest tenure as prime minister of the United Kingdom. Mary Elizabeth Truss is a British politician who was Prime Minister of the United Kingdom and Leader of the Conservative Party from September to October 2022.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Liz_Truss",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Liz Truss” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

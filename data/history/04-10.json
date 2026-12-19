@@ -1,0 +1,146 @@
+[
+ {
+  "id": "04-10-2019-event-horizon-telescope",
+  "month": 4,
+  "day": 10,
+  "year": 2019,
+  "kind": "event",
+  "heading": "Event Horizon Telescope",
+  "text": "Scientists from the Event Horizon Telescope project released the first image of the black hole at the center of the galaxy M87. The Event Horizon Telescope is a telescope array consisting of a global network of radio telescopes.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Event_Horizon_Telescope",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Event Horizon Telescope” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1900-arnold-beckman",
+  "month": 4,
+  "day": 10,
+  "year": 1900,
+  "kind": "birth",
+  "heading": "Arnold Orville Beckman",
+  "text": "Arnold Orville Beckman was an American chemist, inventor, investor, and philanthropist. While a professor at California Institute of Technology, he founded Beckman Instruments based on his 1934 invention of the pH meter, a device for measuring acidity, later considered to have \"revolutionized the study of chemistry and biology\".",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Arnold_Beckman",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Arnold Beckman” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1704-benjamin-heath",
+  "month": 4,
+  "day": 10,
+  "year": 1704,
+  "kind": "birth",
+  "heading": "Benjamin Heath",
+  "text": "Benjamin Heath, D.C.L.[a] was an English classical scholar and bibliophile.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Benjamin_Heath",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Benjamin Heath” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1707-michel-corrette",
+  "month": 4,
+  "day": 10,
+  "year": 1707,
+  "kind": "birth",
+  "heading": "Michel Corrette",
+  "text": "Michel Corrette was a French composer, organist and author of musical method books.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michel_Corrette",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michel Corrette” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1713-john-whitehurst",
+  "month": 4,
+  "day": 10,
+  "year": 1713,
+  "kind": "birth",
+  "heading": "John Whitehurst",
+  "text": "John Whitehurst FRS, born in Cheshire, England, was a clockmaker and scientist, and made significant early contributions to geology. He was an influential member of the Lunar Society.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Whitehurst",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Whitehurst” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1724-johann-sebastian-bach",
+  "month": 4,
+  "day": 10,
+  "year": 1724,
+  "kind": "event",
+  "heading": "Johann Sebastian Bach",
+  "text": "Bach led the first performance of his cantata Erfreut euch, ihr Herzen, his first cantata composed for Easter in Leipzig. Johann Sebastian Bach was a German composer and musician of the late Baroque period.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Sebastian Bach” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1925-the-great-gatsby",
+  "month": 4,
+  "day": 10,
+  "year": 1925,
+  "kind": "event",
+  "heading": "The Great Gatsby",
+  "text": "The Great Gatsby (cover pictured), a novel by American author F. Scott Fitzgerald, was first published by Scribner's. The Great Gatsby is a 1925 tragedy novel by American writer F. Scott Fitzgerald.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Great_Gatsby",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “The Great Gatsby” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-10-1970-paul-mccartney",
+  "month": 4,
+  "day": 10,
+  "year": 1970,
+  "kind": "event",
+  "heading": "Paul McCartney",
+  "text": "In the midst of business disagreements with his bandmates, Paul McCartney announced his departure from the Beatles. Sir James Paul McCartney is an English musician, singer, and songwriter.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paul_McCartney",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Paul McCartney” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

@@ -1,0 +1,143 @@
+[
+ {
+  "id": "07-25-1976-viking-1",
+  "month": 7,
+  "day": 25,
+  "year": 1976,
+  "kind": "event",
+  "heading": "Viking 1",
+  "text": "The orbiting spacecraft Viking 1 took a photograph of an apparent face on Mars in a classic example of pareidolia. Viking 1 is the first of two spacecraft, along with Viking 2, each consisting of an orbiter and a lander, sent to Mars as part of NASA's Viking program.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Viking_1",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Viking 1” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1165-ibn-arabi",
+  "month": 7,
+  "day": 25,
+  "year": 1165,
+  "kind": "birth",
+  "heading": "Ibn Arabi",
+  "text": "Ibn al-ʿArabī was a Muslim Arab scholar, mystic, poet, and philosopher from al-Andalus, who exercised notable influence within Sufi metaphysics and Islamic thought in general. There are 850 works attributed to Ibn al-ʿArabī, though only 700 of these are considered authentic, and only 400 are extant.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ibn_Arabi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ibn Arabi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1573-christoph-scheiner",
+  "month": 7,
+  "day": 25,
+  "year": 1573,
+  "kind": "birth",
+  "heading": "Christoph Scheiner",
+  "text": "Christoph Scheiner was a Jesuit priest, physicist and astronomer in Ingolstadt.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christoph_Scheiner",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christoph Scheiner” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1654-agostino-steffani",
+  "month": 7,
+  "day": 25,
+  "year": 1654,
+  "kind": "birth",
+  "heading": "Agostino Steffani",
+  "text": "Agostino Steffani was an Italian bishop, polymath, diplomat and composer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Agostino_Steffani",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Agostino Steffani” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1657-philipp-heinrich-erlebach",
+  "month": 7,
+  "day": 25,
+  "year": 1657,
+  "kind": "birth",
+  "heading": "Philipp Heinrich Erlebach",
+  "text": "Philipp Heinrich Erlebach was a German Baroque composer, a prolific writer of church music and secular music. Much of his work is lost due to a fire.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Philipp_Heinrich_Erlebach",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Philipp Heinrich Erlebach” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1788-symphony",
+  "month": 7,
+  "day": 25,
+  "year": 1788,
+  "kind": "event",
+  "heading": "Symphony",
+  "text": "Mozart completed his Symphony No. 40, one of his two extant symphonies in a minor key. A symphony is an extended musical composition in Western classical music, most often for orchestra.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Symphony",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Symphony” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1547-reims-cathedral",
+  "month": 7,
+  "day": 25,
+  "year": 1547,
+  "kind": "event",
+  "heading": "Reims Cathedral",
+  "text": "Henry II was crowned King of France at Reims Cathedral. Notre-Dame de Reims, known in English as Reims Cathedral, is a Catholic cathedral in the French city of the same name, the seat of the Archdiocese of Reims.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Reims_Cathedral",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Reims Cathedral” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-25-1893-corinth-canal",
+  "month": 7,
+  "day": 25,
+  "year": 1893,
+  "kind": "event",
+  "heading": "Corinth Canal",
+  "text": "The Corinth Canal was formally opened, bisecting the narrow Isthmus of Corinth in Greece to connect the Ionian Sea's Gulf of Corinth with the Aegean Sea's Saronic Gulf. The Corinth Canal is a canal in Greece that connects the Gulf of Corinth in the Ionian Sea with the Saronic Gulf in the Aegean Sea.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Corinth_Canal",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Corinth Canal” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

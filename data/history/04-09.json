@@ -1,0 +1,146 @@
+[
+ {
+  "id": "04-09-1865-charles-proteus-steinmetz",
+  "month": 4,
+  "day": 9,
+  "year": 1865,
+  "kind": "birth",
+  "heading": "Charles Proteus Steinmetz",
+  "text": "Charles Proteus Steinmetz was a Prussian-American mathematician and electrical engineer and professor at Union College. He fostered the development of alternating current that made possible the expansion of the electric power industry in the United States, formulating mathematical theories for engineers.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Proteus_Steinmetz",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Proteus Steinmetz” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1921-mary-jackson-engineer",
+  "month": 4,
+  "day": 9,
+  "year": 1921,
+  "kind": "birth",
+  "heading": "Mary Jackson",
+  "text": "Mary Jackson was an American aerospace engineer and mathematician at the National Advisory Committee for Aeronautics, which in 1958 was succeeded by the National Aeronautics and Space Administration. She worked at Langley Research Center in Hampton, Virginia, for most of her career.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mary_Jackson_(engineer)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mary Jackson (engineer)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1928-tom-lehrer",
+  "month": 4,
+  "day": 9,
+  "year": 1928,
+  "kind": "birth",
+  "heading": "Tom Lehrer",
+  "text": "Thomas Andrew Lehrer was an American musician and mathematician. He recorded pithy, humorous, and often political songs that became popular in the 1950s and 1960s.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Tom_Lehrer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Tom Lehrer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1930-jim-fowler",
+  "month": 4,
+  "day": 9,
+  "year": 1930,
+  "kind": "birth",
+  "heading": "Jim Fowler",
+  "text": "James Mark Fowler was an American professional zoologist and host of the acclaimed wildlife documentary television show Mutual of Omaha's Wild Kingdom.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jim_Fowler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jim Fowler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1959-mercury-seven",
+  "month": 4,
+  "day": 9,
+  "year": 1959,
+  "kind": "event",
+  "heading": "Mercury Seven",
+  "text": "NASA announced the selection of the Mercury Seven, the first astronauts in Project Mercury. The Mercury Seven were the group of seven astronauts selected to fly spacecraft for Project Mercury.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mercury_Seven",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mercury Seven” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1967-boeing-737",
+  "month": 4,
+  "day": 9,
+  "year": 1967,
+  "kind": "event",
+  "heading": "Boeing 737",
+  "text": "The Boeing 737 took its maiden flight, eventually becoming the most produced commercial passenger jet airliner in the world. The Boeing 737 is an American narrow-body aircraft produced by Boeing at its factories in Washington state.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Boeing_737",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Boeing 737” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-475-basiliscus",
+  "month": 4,
+  "day": 9,
+  "year": 475,
+  "kind": "event",
+  "heading": "Basiliscus",
+  "text": "Basiliscus issued the Enkyklikon, a circular letter to bishops supporting the Monophysitism position. Basiliscus was Eastern Roman emperor from 9 January 475 to August 476.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Basiliscus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Basiliscus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-09-1860-au-clair-de-la-lune",
+  "month": 4,
+  "day": 9,
+  "year": 1860,
+  "kind": "event",
+  "heading": "Au clair de la lune",
+  "text": "Édouard-Léon Scott de Martinville recorded himself singing \"Au clair de la lune\" on his phonautograph, producing the oldest known recording of an audible human voice (audio featured). \"Au clair de la lune\" is a French folk song of the 18th century.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Au_clair_de_la_lune",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Au clair de la lune” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

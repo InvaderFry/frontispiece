@@ -1,0 +1,143 @@
+[
+ {
+  "id": "08-20-1898-leopold-infeld",
+  "month": 8,
+  "day": 20,
+  "year": 1898,
+  "kind": "birth",
+  "heading": "Leopold Infeld",
+  "text": "Leopold Infeld was a Polish physicist who worked mainly in Poland and Canada. He was a Rockefeller fellow at Cambridge University and a member of the Polish Academy of Sciences.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Leopold_Infeld",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Leopold Infeld” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1909-pluto",
+  "month": 8,
+  "day": 20,
+  "year": 1909,
+  "kind": "event",
+  "heading": "Pluto",
+  "text": "Pluto was photographed for the first time at the Yerkes Observatory in Williams Bay, Wisconsin, U.S., 21 years before it was officially discovered by Clyde Tombaugh. Pluto is a dwarf planet in the Kuiper belt, a ring of bodies beyond the orbit of Neptune.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pluto",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pluto” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1932-vasily-aksyonov",
+  "month": 8,
+  "day": 20,
+  "year": 1932,
+  "kind": "birth",
+  "heading": "Vasily Aksyonov",
+  "text": "Vasily Pavlovich Aksyonov was a Soviet and Russian novelist. He became known in the West as the author of The Burn and of Generations of Winter, a family saga following three generations of the Gradov family between 1925 and 1953.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Vasily_Aksyonov",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Vasily Aksyonov” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1561-jacopo-peri",
+  "month": 8,
+  "day": 20,
+  "year": 1561,
+  "kind": "birth",
+  "heading": "Jacopo Peri",
+  "text": "Jacopo Peri was an Italian composer, singer, and instrumentalist of the late Renaissance and early Baroque periods. He wrote what is considered the first opera, the mostly lost Dafne, and also the earliest extant opera, Euridice.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jacopo_Peri",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jacopo Peri” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1719-christian-mayer-astronomer",
+  "month": 8,
+  "day": 20,
+  "year": 1719,
+  "kind": "birth",
+  "heading": "Christian Mayer",
+  "text": "Christian Mayer was a Moravian-German Catholic priest, astronomer and teacher.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Christian_Mayer_(astronomer)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Christian Mayer (astronomer)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1892-celtic-park",
+  "month": 8,
+  "day": 20,
+  "year": 1892,
+  "kind": "event",
+  "heading": "Celtic Park",
+  "text": "Celtic Park, the largest football stadium in Scotland and home of Celtic F.C., opened. Celtic Park is a football stadium and the home of Scottish Premiership team Celtic, in the Parkhead area of Glasgow, Scotland.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Celtic_Park",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Celtic Park” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1920-national-football-league",
+  "month": 8,
+  "day": 20,
+  "year": 1920,
+  "kind": "event",
+  "heading": "National Football League",
+  "text": "The American Professional Football Conference, a predecessor of the National Football League, was established in Canton, Ohio. The National Football League is a professional American football league in the United States.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/National_Football_League",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “National Football League” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-20-1988-yellowstone-national-park",
+  "month": 8,
+  "day": 20,
+  "year": 1988,
+  "kind": "event",
+  "heading": "Yellowstone National Park",
+  "text": "More than 150,000 acres (610 km2) were burned on the worst day of the largest wildfire in the recorded history of Yellowstone National Park in the United States. Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Yellowstone National Park” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

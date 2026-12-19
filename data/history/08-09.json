@@ -1,0 +1,145 @@
+[
+ {
+  "id": "08-09-1757-thomas-telford",
+  "month": 8,
+  "day": 9,
+  "year": 1757,
+  "kind": "birth",
+  "heading": "Thomas Telford",
+  "text": "Thomas Telford was a Scottish civil engineer. After establishing himself as an engineer of road and canal projects in Shropshire, he designed numerous infrastructure projects in his native Scotland, as well as harbours and tunnels.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Thomas_Telford",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Thomas Telford” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1913-wilbur-norman-christiansen",
+  "month": 8,
+  "day": 9,
+  "year": 1913,
+  "kind": "birth",
+  "heading": "Wilbur Norman Christiansen",
+  "text": "Wilbur Norman \"Chris\" Christiansen was a pioneer Australian radio astronomer and electrical engineer.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wilbur_Norman_Christiansen",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wilbur Norman Christiansen” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1925-david-a-huffman",
+  "month": 8,
+  "day": 9,
+  "year": 1925,
+  "kind": "birth",
+  "heading": "David A. Huffman",
+  "text": "David Albert Huffman was an American pioneer in computer science, known for developing the technique now named in his honor as Huffman coding, a provably optimal design for a variable-length code for prefix coding in lossless data compression. He was also known for the design of sequential switching circuits and was one of the pioneers in the field of mathematical origami.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/David_A._Huffman",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “David A. Huffman” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1537-francesco-barozzi",
+  "month": 8,
+  "day": 9,
+  "year": 1537,
+  "kind": "birth",
+  "heading": "Francesco Barozzi",
+  "text": "Francesco Barozzi, in Latin Franciscus Barocius, was an Italian mathematician, astronomer and humanist.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Francesco_Barozzi",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Francesco Barozzi” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1897-international-congress-of-mathematicians",
+  "month": 8,
+  "day": 9,
+  "year": 1897,
+  "kind": "event",
+  "heading": "International Congress of Mathematicians",
+  "text": "The first meeting of the International Congress of Mathematicians was held in Zürich, Switzerland.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/International_Congress_of_Mathematicians",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “International Congress of Mathematicians” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1944-smokey-bear",
+  "month": 8,
+  "day": 9,
+  "year": 1944,
+  "kind": "event",
+  "heading": "Smokey Bear",
+  "text": "The United States Forest Service authorized the use of Smokey Bear as its mascot to replace Bambi. Smokey Bear is an American campaign and advertising icon of the U.S. Forest Service in the Wildfire Prevention Campaign, which is the longest-running public service announcement campaign in United States history.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Smokey_Bear",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Smokey Bear” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1821-london-missionary-society",
+  "month": 8,
+  "day": 9,
+  "year": 1821,
+  "kind": "event",
+  "heading": "London Missionary Society",
+  "text": "A statue of the Polynesian god A'a was presented to members of the London Missionary Society on the south Pacific island of Ra'iatea.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/London_Missionary_Society",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “London Missionary Society” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-09-1956-women-s-march-south-africa",
+  "month": 8,
+  "day": 9,
+  "year": 1956,
+  "kind": "event",
+  "heading": "Women's March",
+  "text": "About 20,000 women marched on Pretoria, South Africa, to protest the introduction of pass laws for black women under apartheid. Women's March took place on 9 August 1956 in Pretoria, South Africa.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Women's_March_(South_Africa)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Women's March (South Africa)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

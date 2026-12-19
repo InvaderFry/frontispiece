@@ -1,0 +1,138 @@
+[
+ {
+  "id": "11-11-1493-paracelsus",
+  "month": 11,
+  "day": 11,
+  "year": 1493,
+  "kind": "birth",
+  "heading": "Paracelsus",
+  "text": "Theophrastus Bombast von Hohenheim, known as Paracelsus, was a Swiss physician, alchemist, lay theologian, and philosopher of the German Renaissance.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paracelsus",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Paracelsus” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1569-martin-ruland-the-younger",
+  "month": 11,
+  "day": 11,
+  "year": 1569,
+  "kind": "birth",
+  "heading": "Martin Ruland the Younger",
+  "text": "Martin Ruland the Younger, also known as Martinus Rulandus or Martin Rulandt, was a German physician and alchemist.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Martin_Ruland_the_Younger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Martin Ruland the Younger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1579-frans-snyders",
+  "month": 11,
+  "day": 11,
+  "year": 1579,
+  "kind": "birth",
+  "heading": "Frans Snyders",
+  "text": "Frans Snyders or Frans Snijders was a Flemish painter of animals, hunting scenes, market scenes, and still lifes. A versatile artist, his works depict all sorts of foods, utensils, and tableware and wide assortment of animals.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Frans_Snyders",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Frans Snyders” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1668-johann-albert-fabricius",
+  "month": 11,
+  "day": 11,
+  "year": 1668,
+  "kind": "birth",
+  "heading": "Johann Albert Fabricius",
+  "text": "Johann Albert Fabricius was a German classical scholar and bibliographer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Albert_Fabricius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Albert Fabricius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1918-j-zef-pi-sudski",
+  "month": 11,
+  "day": 11,
+  "year": 1918,
+  "kind": "event",
+  "heading": "Józef Piłsudski",
+  "text": "Józef Piłsudski, appointed the commander-in-chief of Polish forces by the Regency Council, was entrusted with the creation of a national government for the newly independent Poland. Józef Klemens Piłsudski was a Polish statesman who served as the Chief of State and first Marshal of Poland.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Józef Piłsudski” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1926-united-states-numbered-highway-system",
+  "month": 11,
+  "day": 11,
+  "year": 1926,
+  "kind": "event",
+  "heading": "United States Numbered Highway System",
+  "text": "The plan for the United States Numbered Highway System was approved by the American Association of State Highway Officials.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/United_States_Numbered_Highway_System",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “United States Numbered Highway System” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1965-ian-smith",
+  "month": 11,
+  "day": 11,
+  "year": 1965,
+  "kind": "event",
+  "heading": "Ian Smith",
+  "text": "Rhodesia, led by Prime Minister Ian Smith, unilaterally declared independence from the United Kingdom. Ian Douglas Smith was a Rhodesian and Zimbabwean politician, farmer and Royal Air Force fighter pilot who served as Prime Minister of Rhodesia from 1964 to 1979.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ian_Smith",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ian Smith” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-11-1999-house-of-lords",
+  "month": 11,
+  "day": 11,
+  "year": 1999,
+  "kind": "event",
+  "heading": "House of Lords",
+  "text": "The House of Lords Act was given royal assent, removing most hereditary peers from the British House of Lords. The House of Lords is the upper house of the Parliament of the United Kingdom.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/House_of_Lords",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “House of Lords” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

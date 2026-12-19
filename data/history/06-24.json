@@ -1,0 +1,141 @@
+[
+ {
+  "id": "06-24-1900-wilhelm-cauer",
+  "month": 6,
+  "day": 24,
+  "year": 1900,
+  "kind": "birth",
+  "heading": "Wilhelm Cauer",
+  "text": "Wilhelm Cauer was a German mathematician and scientist. He is most noted for his work on the analysis and synthesis of electrical filters and his work marked the beginning of the field of network synthesis.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wilhelm_Cauer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wilhelm Cauer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1915-fred-hoyle",
+  "month": 6,
+  "day": 24,
+  "year": 1915,
+  "kind": "birth",
+  "heading": "Fred Hoyle",
+  "text": "Sir Fred Hoyle was an English astronomer. With Margaret and Geoffrey Burbidge and William Alfred Fowler, he formulated the theory of stellar nucleosynthesis in the influential B2FH paper.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Fred_Hoyle",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Fred Hoyle” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1927-martin-lewis-perl",
+  "month": 6,
+  "day": 24,
+  "year": 1927,
+  "kind": "birth",
+  "heading": "Martin Lewis Perl",
+  "text": "Martin Lewis Perl was an American chemical engineer and physicist who won the Nobel Prize in Physics in 1995 for his discovery of the tau lepton.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Martin_Lewis_Perl",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Martin Lewis Perl” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1546-robert-persons",
+  "month": 6,
+  "day": 24,
+  "year": 1546,
+  "kind": "birth",
+  "heading": "Robert Persons",
+  "text": "Robert Persons, later known as Robert Parsons, was an English Jesuit priest. He was a major figure in establishing the 16th-century \"English Mission\" of the Society of Jesus.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Persons",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Persons” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-474-glycerius",
+  "month": 6,
+  "day": 24,
+  "year": 474,
+  "kind": "event",
+  "heading": "Glycerius",
+  "text": "Western Roman emperor Glycerius, who was not recognized by his Eastern counterpart Leo I, was forced to abdicate. Glycerius was Roman emperor of the West from 473 to 474.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Glycerius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Glycerius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1374-dancing-mania",
+  "month": 6,
+  "day": 24,
+  "year": 1374,
+  "kind": "event",
+  "heading": "Dancing mania",
+  "text": "An outbreak of dancing mania, in which crowds of people danced themselves to exhaustion, began in Aachen (in present-day Germany) before spreading to other parts of Europe. Dancing mania was a phenomenon which occurred primarily in mainland Europe between the 14th and 17th centuries.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dancing_mania",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dancing mania” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1717-freemasonry",
+  "month": 6,
+  "day": 24,
+  "year": 1717,
+  "kind": "event",
+  "heading": "Freemasonry",
+  "text": "The first Grand Lodge of Freemasonry, the Premier Grand Lodge of England, was founded in London. Freemasonry consists of fraternal groups that trace their origins to medieval guilds of stonemasons.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Freemasonry",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Freemasonry” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-24-1880-o-canada",
+  "month": 6,
+  "day": 24,
+  "year": 1880,
+  "kind": "event",
+  "heading": "O Canada",
+  "text": "\"O Canada\", the present-day national anthem of Canada, was first performed in Quebec City during a Saint-Jean-Baptiste Day banquet. \"O Canada\" is the national anthem of Canada.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/O_Canada",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “O Canada” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

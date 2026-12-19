@@ -1,0 +1,145 @@
+[
+ {
+  "id": "11-20-1894-johann-nikuradse",
+  "month": 11,
+  "day": 20,
+  "year": 1894,
+  "kind": "birth",
+  "heading": "Johann Nikuradse",
+  "text": "Johann Nikuradse was a Georgia-born German engineer and physicist. His brother, Alexander Nikuradse, was also a Germany-based physicist and geopolitician known for his ties with Alfred Rosenberg and for his role in saving many Georgians during World War II.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Nikuradse",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Nikuradse” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1625-paulus-potter",
+  "month": 11,
+  "day": 20,
+  "year": 1625,
+  "kind": "birth",
+  "heading": "Paulus Potter",
+  "text": "Paulus Potter was a Dutch painter who specialized in landscapes featuring animals, often from a low vantage point.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Paulus_Potter",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Paulus Potter” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1715-pierre-charles-le-monnier",
+  "month": 11,
+  "day": 20,
+  "year": 1715,
+  "kind": "birth",
+  "heading": "Pierre Charles Le Monnier",
+  "text": "Pierre Charles Le Monnier was a French astronomer. His name is sometimes given as Lemonnier.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pierre_Charles_Le_Monnier",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pierre Charles Le Monnier” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1737-jos-antonio-de-alzate-y-ram-rez",
+  "month": 11,
+  "day": 20,
+  "year": 1737,
+  "kind": "birth",
+  "heading": "José Antonio de Alzate y Ramírez",
+  "text": "José Antonio de Alzate y Ramírez was a priest in New Spain, scientist, historian, and cartographer.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Antonio_de_Alzate_y_Ram%C3%ADrez",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “José Antonio de Alzate y Ramírez” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1985-windows-1-0",
+  "month": 11,
+  "day": 20,
+  "year": 1985,
+  "kind": "event",
+  "heading": "Windows 1.0",
+  "text": "Windows 1.0, the first version of Microsoft Windows available to the public, was released. Windows 1.0 is the first major release of Microsoft Windows, a family of graphical user shells and operating systems for personal computers developed by Microsoft.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Windows_1.0",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Windows 1.0” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1969-san-francisco-bay",
+  "month": 11,
+  "day": 20,
+  "year": 1969,
+  "kind": "event",
+  "heading": "San Francisco Bay",
+  "text": "A group of Native American activists began a 19-month occupation (graffiti pictured) of Alcatraz Island in San Francisco Bay. San Francisco Bay is a large tidal estuary in the U.S. state of California, which gives its name to the San Francisco Bay Area.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/San_Francisco_Bay",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “San Francisco Bay” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1739-war-of-jenkins-ear",
+  "month": 11,
+  "day": 20,
+  "year": 1739,
+  "kind": "event",
+  "heading": "War of Jenkins' Ear",
+  "text": "War of Jenkins' Ear: A British naval force arrived at the settlement of Portobello in the Spanish Main, capturing it the next day. The War of Jenkins' Ear was fought between Great Britain and Spain from 1739 to 1748.",
+  "categories": [
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/War_of_Jenkins'_Ear",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “War of Jenkins' Ear” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-20-1917-battle-of-cambrai-1917",
+  "month": 11,
+  "day": 20,
+  "year": 1917,
+  "kind": "event",
+  "heading": "Battle of Cambrai",
+  "text": "First World War: The Battle of Cambrai began with British forces having initial success over Germany's Hindenburg Line. The Battle of Cambrai was a British attack in the First World War, followed by the biggest German counter-attack against the British Expeditionary Force since 1914.",
+  "categories": [
+   "war"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Cambrai_(1917)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Battle of Cambrai (1917)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

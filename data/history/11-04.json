@@ -1,0 +1,148 @@
+[
+ {
+  "id": "11-04-1765-pierre-simon-girard",
+  "month": 11,
+  "day": 4,
+  "year": 1765,
+  "kind": "birth",
+  "heading": "Pierre-Simon Girard",
+  "text": "Pierre-Simon Girard was a French mathematician and engineer, who worked on fluid mechanics.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Girard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Pierre-Simon Girard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1921-mary-sherman-morgan",
+  "month": 11,
+  "day": 4,
+  "year": 1921,
+  "kind": "birth",
+  "heading": "Mary Sherman Morgan",
+  "text": "Mary Sherman Morgan was an American rocket fuel scientist credited with the invention of the liquid fuel Hydyne in 1957, which powered the Jupiter-C rocket that boosted the United States' first satellite, Explorer 1.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mary_Sherman_Morgan",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mary Sherman Morgan” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1970-genie-feral-child",
+  "month": 11,
+  "day": 4,
+  "year": 1970,
+  "kind": "event",
+  "heading": "Genie",
+  "text": "Authorities in California discovered a 13-year-old feral child, pseudonymously known as Genie, who had spent nearly her entire life in social isolation. Genie is the pseudonym of an American feral child who was a victim of severe abuse, neglect, and social isolation.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Genie_(feral_child)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Genie (feral child)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1933-charles-k-kao",
+  "month": 11,
+  "day": 4,
+  "year": 1933,
+  "kind": "birth",
+  "heading": "Charles K. Kao",
+  "text": "Sir Charles Kuen Kao was a Hong Kong electrical engineer who contributed to the development and use of fibre optics in telecommunications. In the 1960s, Kao created various methods to combine glass fibres with lasers in order to transmit digital data, which laid the groundwork for the evolution of the Internet and the eventual creation of the World Wide Web.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_K._Kao",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles K. Kao” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1575-guido-reni",
+  "month": 11,
+  "day": 4,
+  "year": 1575,
+  "kind": "birth",
+  "heading": "Guido Reni",
+  "text": "Guido Reni was an Italian Baroque painter, although his works showed a classical manner, similar to Simon Vouet, Nicolas Poussin, and Philippe de Champaigne. He painted primarily religious works, but also mythological and allegorical subjects.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guido_Reni",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Guido Reni” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1890-city-and-south-london-railway",
+  "month": 11,
+  "day": 4,
+  "year": 1890,
+  "kind": "event",
+  "heading": "City and South London Railway",
+  "text": "The City and South London Railway (carriage pictured), the first deep-level underground railway in the world, officially opened, running 3.2 mi (5.1 km) between the City of London and Stockwell.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/City_and_South_London_Railway",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “City and South London Railway” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1922-howard-carter",
+  "month": 11,
+  "day": 4,
+  "year": 1922,
+  "kind": "event",
+  "heading": "Howard Carter",
+  "text": "The tomb of Tutankhamun was discovered by a team led by British Egyptologist Howard Carter. Howard Carter was a British archaeologist and Egyptologist who became known for discovering the intact tomb of the 18th Dynasty Pharaoh Tutankhamun in November 1922, the best-preserved pharaonic tomb ever found in the Valley of the Kings.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Howard_Carter",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Howard Carter” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-04-1938-hlinka-guard",
+  "month": 11,
+  "day": 4,
+  "year": 1938,
+  "kind": "event",
+  "heading": "Hlinka Guard",
+  "text": "The Hlinka Guard and Slovakian police began the deportation of several thousand Jews from the country. The Hlinka Guard was the militia maintained by the Slovak People's Party in the period from 1938 to 1945; it was named after Andrej Hlinka.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Hlinka_Guard",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Hlinka Guard” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "id": "09-09-1737-luigi-galvani",
+  "month": 9,
+  "day": 9,
+  "year": 1737,
+  "kind": "birth",
+  "heading": "Luigi Galvani",
+  "text": "Luigi Galvani was an Italian physician, physicist, biologist and philosopher who studied animal electricity. In 1780, using a frog, he discovered that the muscles of dead frogs' legs twitched when struck by an electrical spark.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Luigi_Galvani",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Luigi Galvani” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1778-clemens-brentano",
+  "month": 9,
+  "day": 9,
+  "year": 1778,
+  "kind": "birth",
+  "heading": "Clemens Brentano",
+  "text": "Clemens Wenzeslaus Brentano was a German poet and novelist, and a major figure of German Romanticism. He was the uncle, via his brother Christian, of Franz and Lujo Brentano.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Clemens_Brentano",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Clemens Brentano” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1789-william-cranch-bond",
+  "month": 9,
+  "day": 9,
+  "year": 1789,
+  "kind": "birth",
+  "heading": "William Cranch Bond",
+  "text": "William Cranch Bond was an American astronomer, and the first director of Harvard College Observatory.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Cranch_Bond",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Cranch Bond” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1828-leo-tolstoy",
+  "month": 9,
+  "day": 9,
+  "year": 1828,
+  "kind": "birth",
+  "heading": "Leo Tolstoy",
+  "text": "Count Lev Nikolayevich Tolstoy, usually referred to in English as Leo Tolstoy, was a Russian writer. He is regarded as one of the greatest and most influential authors of all time.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Leo Tolstoy” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1892-lick-observatory",
+  "month": 9,
+  "day": 9,
+  "year": 1892,
+  "kind": "event",
+  "heading": "Lick Observatory",
+  "text": "At the Lick Observatory in California, Edward Emerson Barnard discovered Amalthea, a moon of Jupiter and the last natural satellite to be discovered by visual observation. The Lick Observatory is an astronomical observatory owned and operated by the University of California.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Lick_Observatory",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Lick Observatory” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-337-constans",
+  "month": 9,
+  "day": 9,
+  "year": 337,
+  "kind": "event",
+  "heading": "Constans",
+  "text": "After disposing of all relatives who possibly held a claim to the throne, Constantine II, Constantius II and Constans became Roman co-emperors. Flavius Julius Constans, also called Constans I, was Roman emperor from 337 to 350.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Constans",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Constans” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1791-george-washington",
+  "month": 9,
+  "day": 9,
+  "year": 1791,
+  "kind": "event",
+  "heading": "George Washington",
+  "text": "The commissioners overseeing the construction of the United States' new capital city named it Washington, in honor of the first president. George Washington was a Founding Father and the first president of the United States, serving from 1789 to 1797.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/George_Washington",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “George Washington” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-09-1962-ludwigsburg-palace",
+  "month": 9,
+  "day": 9,
+  "year": 1962,
+  "kind": "event",
+  "heading": "Ludwigsburg Palace",
+  "text": "French president Charles de Gaulle delivered his \"speech to the German youth\" to 20,000 people in the courtyard of Ludwigsburg Palace. Ludwigsburg Palace, nicknamed the \"Versailles of Swabia\", is a 452-room palace complex of 18 buildings located in Ludwigsburg, Baden-Württemberg, Germany.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ludwigsburg_Palace",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ludwigsburg Palace” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

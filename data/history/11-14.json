@@ -1,0 +1,149 @@
+[
+ {
+  "id": "11-14-1863-leo-baekeland",
+  "month": 11,
+  "day": 14,
+  "year": 1863,
+  "kind": "birth",
+  "heading": "Leo Baekeland",
+  "text": "Leo Hendrik Baekeland was a Belgian chemist. Educated in Belgium and Germany, he spent most of his career in the United States.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Leo_Baekeland",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Leo Baekeland” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1925-zhores-medvedev",
+  "month": 11,
+  "day": 14,
+  "year": 1925,
+  "kind": "birth",
+  "heading": "Zhores Medvedev",
+  "text": "Zhores Aleksandrovich Medvedev was a Russian agronomist, biologist, historian and dissident. His twin brother is the historian Roy Medvedev.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Zhores_Medvedev",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Zhores Medvedev” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1967-theodore-maiman",
+  "month": 11,
+  "day": 14,
+  "year": 1967,
+  "kind": "event",
+  "heading": "Theodore Maiman",
+  "text": "American physicist Theodore Maiman was given a patent for his ruby laser systems, the world's first laser. Theodore Harold Maiman was an American engineer and physicist who is widely credited with the invention of the laser.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Theodore_Maiman",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Theodore Maiman” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1663-friedrich-wilhelm-zachow",
+  "month": 11,
+  "day": 14,
+  "year": 1663,
+  "kind": "birth",
+  "heading": "Friedrich Wilhelm Zachow",
+  "text": "Friedrich Wilhelm Zachow or Zachau was a German musician and composer of vocal and keyboard music.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Zachow",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Friedrich Wilhelm Zachow” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1680-great-comet-of-1680",
+  "month": 11,
+  "day": 14,
+  "year": 1680,
+  "kind": "event",
+  "heading": "Great Comet of 1680",
+  "text": "German astronomer Gottfried Kirch discovered the Great Comet of 1680, the first comet to be discovered by telescope. C/1680 V1, also called the Great Comet of 1680, Kirch's Comet, and Newton's Comet, was the first comet discovered by telescope.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Great_Comet_of_1680",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Great Comet of 1680” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1719-leopold-mozart",
+  "month": 11,
+  "day": 14,
+  "year": 1719,
+  "kind": "birth",
+  "heading": "Leopold Mozart",
+  "text": "Johann Georg Leopold Mozart was a German composer, violinist, and music theorist. He is best known today as the father and teacher of Wolfgang Amadeus Mozart, and for his violin textbook Versuch einer gründlichen Violinschule.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Leopold_Mozart",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Leopold Mozart” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1851-moby-dick",
+  "month": 11,
+  "day": 14,
+  "year": 1851,
+  "kind": "event",
+  "heading": "Moby-Dick",
+  "text": "Moby-Dick, a novel by American writer Herman Melville, was first published in the United States. Moby-Dick; or, The Whale is an 1851 epic novel by American writer Herman Melville.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Moby-Dick",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Moby-Dick” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "11-14-1969-apollo-12",
+  "month": 11,
+  "day": 14,
+  "year": 1969,
+  "kind": "event",
+  "heading": "Apollo 12",
+  "text": "Apollo 12 launched from the Kennedy Space Center, later becoming the second crewed flight to land on the Moon. Apollo 12 was the sixth crewed flight in the United States Apollo program and the second to land on the Moon.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Apollo_12",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Apollo 12” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

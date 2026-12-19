@@ -1,0 +1,143 @@
+[
+ {
+  "id": "07-12-1849-william-osler",
+  "month": 7,
+  "day": 12,
+  "year": 1849,
+  "kind": "birth",
+  "heading": "William Osler",
+  "text": "Sir William Osler, 1st Baronet, was a Canadian physician and one of the \"Big Four\" founding professors of Johns Hopkins Hospital. Osler created the first residency program for specialty training of physicians.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/William_Osler",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “William Osler” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1909-herbert-zim",
+  "month": 7,
+  "day": 12,
+  "year": 1909,
+  "kind": "birth",
+  "heading": "Herbert Zim",
+  "text": "Herbert Spencer Zim was an American naturalist, author, editor and educator best known as the founder and editor-in-chief of the Golden Guides series of nature books.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Herbert_Zim",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Herbert Zim” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1895-buckminster-fuller",
+  "month": 7,
+  "day": 12,
+  "year": 1895,
+  "kind": "birth",
+  "heading": "Buckminster Fuller",
+  "text": "Richard Buckminster Fuller Jr. was an American architect, systems theorist, writer, designer, inventor, philosopher, and futurist. He styled his name as R. Buckminster Fuller in his writings, publishing more than 30 books and coining or popularizing such terms as \"Spaceship Earth\", \"Dymaxion\", \"ephemeralization\", \"synergetics\", and \"tensegrity\".",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Buckminster_Fuller",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Buckminster Fuller” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1468-juan-del-encina",
+  "month": 7,
+  "day": 12,
+  "year": 1468,
+  "kind": "birth",
+  "heading": "Juan del Encina",
+  "text": "Juan del Encina was a Spanish composer, poet, priest, and playwright, often credited as the joint-father of Spanish drama, alongside Gil Vicente. His birth name was Juan de Fermoselle.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juan_del_Encina",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Juan del Encina” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1979-major-league-baseball",
+  "month": 7,
+  "day": 12,
+  "year": 1979,
+  "kind": "event",
+  "heading": "Major League Baseball",
+  "text": "Rowdy fans at Comiskey Park in Chicago stormed the field during a Major League Baseball promotional event at which a crate of disco records was blown up. Major League Baseball is a professional baseball league in North America composed of 30 teams, divided equally between the National League and the American League, with 29 in the United States and 1 in Canada.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Major_League_Baseball",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Major League Baseball” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1488-joseon",
+  "month": 7,
+  "day": 12,
+  "year": 1488,
+  "kind": "event",
+  "heading": "Joseon",
+  "text": "Choe Bu, an official of the Joseon dynasty, returned to Korea after months of shipwrecked travel in China. Joseon, officially Great Joseon State, was a dynastic kingdom of Korea that existed for 505 years.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Joseon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Joseon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1561-saint-basil-s-cathedral",
+  "month": 7,
+  "day": 12,
+  "year": 1561,
+  "kind": "event",
+  "heading": "Saint Basil's Cathedral",
+  "text": "Saint Basil's Cathedral, located in Red Square, Moscow, was consecrated. The Cathedral of Vasily the Blessed, commonly known as Saint Basil's Cathedral, is a Russian Orthodox church on Red Square in the historic centre of Moscow.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Saint Basil's Cathedral” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "07-12-1920-soviet-lithuanian-peace-treaty",
+  "month": 7,
+  "day": 12,
+  "year": 1920,
+  "kind": "event",
+  "heading": "Soviet–Lithuanian Peace Treaty",
+  "text": "The Soviet–Lithuanian Peace Treaty was signed, with Soviet Russia agreeing to recognize an independent Lithuania.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Soviet%E2%80%93Lithuanian_Peace_Treaty",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Soviet–Lithuanian Peace Treaty” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

@@ -1,0 +1,141 @@
+[
+ {
+  "id": "09-16-1725-nicolas-desmarest",
+  "month": 9,
+  "day": 16,
+  "year": 1725,
+  "kind": "birth",
+  "heading": "Nicolas Desmarest",
+  "text": "Nicolas Desmarest was a French geologist and contributor to the Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers, in particular, the multi-volume Géographie-physique.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Nicolas_Desmarest",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Nicolas Desmarest” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1557-jacques-mauduit",
+  "month": 9,
+  "day": 16,
+  "year": 1557,
+  "kind": "birth",
+  "heading": "Jacques Mauduit",
+  "text": "Jacques Mauduit was a French composer of the late Renaissance. He was one of the most innovative French composers of the late 16th century, combining voices and instruments in new ways while importing some of the grand polychoral style of the Venetian School from Italy.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jacques_Mauduit",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jacques Mauduit” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1615-heinrich-bach",
+  "month": 9,
+  "day": 16,
+  "year": 1615,
+  "kind": "birth",
+  "heading": "Heinrich Bach",
+  "text": "Heinrich Bach was a German organist, composer, and a member of the Bach family.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Heinrich_Bach",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Heinrich Bach” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1651-engelbert-kaempfer",
+  "month": 9,
+  "day": 16,
+  "year": 1651,
+  "kind": "birth",
+  "heading": "Engelbert Kaempfer",
+  "text": "Engelbert Kaempfer was a German naturalist, physician, explorer, and writer known for his tour of Russia, Persia, India, Siam and Japan between 1683 and 1693.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Engelbert_Kaempfer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Engelbert Kaempfer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1975-mikoyan-mig-31",
+  "month": 9,
+  "day": 16,
+  "year": 1975,
+  "kind": "event",
+  "heading": "Mikoyan MiG-31",
+  "text": "The prototype of the Soviet Mikoyan MiG-31, one of the fastest combat jets in the world, made its maiden flight. The Mikoyan MiG-31 is a supersonic interceptor aircraft developed for the Soviet Air Forces by the Mikoyan design bureau.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-31",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Mikoyan MiG-31” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-681-third-council-of-constantinople",
+  "month": 9,
+  "day": 16,
+  "year": 681,
+  "kind": "event",
+  "heading": "Third Council of Constantinople",
+  "text": "Pope Honorius I was posthumously excommunicated at the Third Council of Constantinople, with his support for monothelitism deemed to be heretical.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Third_Council_of_Constantinople",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Third Council of Constantinople” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1844-violin-concerto-mendelssohn",
+  "month": 9,
+  "day": 16,
+  "year": 1844,
+  "kind": "event",
+  "heading": "Violin Concerto",
+  "text": "Felix Mendelssohn completed the score of his Violin Concerto, his final concerto. Felix Mendelssohn's Violin Concerto in E minor, Op. 64, MWV O 14, is his last concerto.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Violin_Concerto_(Mendelssohn)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Violin Concerto (Mendelssohn)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "09-16-1979-west-germany",
+  "month": 9,
+  "day": 16,
+  "year": 1979,
+  "kind": "event",
+  "heading": "West Germany",
+  "text": "Eight people escaped from East Germany to West Germany in a home-made hot air balloon. West Germany was the common English name for the Federal Republic of Germany from its formation on 23 May 1949 until its reunification with East Germany on 3 October 1990.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/West_Germany",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “West Germany” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

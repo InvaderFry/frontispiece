@@ -1,0 +1,144 @@
+[
+ {
+  "id": "03-31-1777-charles-cagniard-de-la-tour",
+  "month": 3,
+  "day": 31,
+  "year": 1777,
+  "kind": "birth",
+  "heading": "Charles Cagniard de la Tour",
+  "text": "Baron Charles Cagniard de la Tour was a French engineer and physicist.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Charles_Cagniard_de_la_Tour",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Charles Cagniard de la Tour” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1921-john-ugelstad",
+  "month": 3,
+  "day": 31,
+  "year": 1921,
+  "kind": "birth",
+  "heading": "John Ugelstad",
+  "text": "John Ugelstad was a Norwegian chemical engineer and inventor, known for discovering a process to manufacture monodisperse micropellets or microbeads and dynabeads. He was a professor at the Norwegian Institute of Technology and consultant for DuPont.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Ugelstad",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Ugelstad” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1730-tienne-b-zout",
+  "month": 3,
+  "day": 31,
+  "year": 1730,
+  "kind": "birth",
+  "heading": "Étienne Bézout",
+  "text": "Étienne Bézout was a French mathematician who was born in Nemours, Seine-et-Marne, France, and died in Avon, France.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/%C3%89tienne_B%C3%A9zout",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Étienne Bézout” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1732-joseph-haydn",
+  "month": 3,
+  "day": 31,
+  "year": 1732,
+  "kind": "birth",
+  "heading": "Joseph Haydn",
+  "text": "Franz Joseph Haydn was an Austrian composer of the Classical period. He was pivotal in the evolution of chamber music forms such as the string quartet and piano trio.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Joseph_Haydn",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Joseph Haydn” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-2004-old-national-library-building",
+  "month": 3,
+  "day": 31,
+  "year": 2004,
+  "kind": "event",
+  "heading": "Old National Library Building",
+  "text": "The Old National Library Building in Singapore was closed to make way for a tunnel, despite widespread protests. The former National Library Building was a library building at Stamford Road, located in the Museum Planning Area of Singapore, which housed the National Library.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Old_National_Library_Building",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Old National Library Building” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1913-arnold-schoenberg",
+  "month": 3,
+  "day": 31,
+  "year": 1913,
+  "kind": "event",
+  "heading": "Arnold Schoenberg",
+  "text": "Arnold Schoenberg conducted the Vienna Concert Society in a concert of expressionist music that so shocked the audience that they began to riot. Arnold Schoenberg or Schönberg was an Austrian and American modernist composer, music theorist, and teacher associated with developing variation, the emancipation of the dissonance, and twelve-tone composition.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Arnold_Schoenberg",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Arnold Schoenberg” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1174-saladin",
+  "month": 3,
+  "day": 31,
+  "year": 1174,
+  "kind": "event",
+  "heading": "Saladin",
+  "text": "A conspiracy against Saladin, aiming to restore the Fatimid Caliphate, was revealed in Cairo. Salah ad-Din Yusuf ibn Ayyub, commonly known as Saladin, was the founder of the Ayyubid dynasty and the first sultan of both Egypt and Syria.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Saladin",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Saladin” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "03-31-1800-malta-channel",
+  "month": 3,
+  "day": 31,
+  "year": 1800,
+  "kind": "event",
+  "heading": "Malta Channel",
+  "text": "After fighting through the night, the French Navy ship of the line Guillaume Tell surrendered to a British squadron in the Malta Channel. The Malta Channel, also known as the Sicily-Malta Channel and the Malta-Sicily Channel, separates the European island of Malta from the southern tip of Sicily.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Malta_Channel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Malta Channel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

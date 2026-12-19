@@ -1,0 +1,146 @@
+[
+ {
+  "id": "04-08-1820-venus-de-milo",
+  "month": 4,
+  "day": 8,
+  "year": 1820,
+  "kind": "event",
+  "heading": "Venus de Milo",
+  "text": "The Venus de Milo, an ancient Greek statue of a woman with its arms missing, was discovered on the island of Milos. The Venus de Milo or Aphrodite of Melos is an ancient Greek marble sculpture that was created during the Hellenistic period.",
+  "categories": [
+   "science",
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Venus_de_Milo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Venus de Milo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1915-ivan-supek",
+  "month": 4,
+  "day": 8,
+  "year": 1915,
+  "kind": "birth",
+  "heading": "Ivan Supek",
+  "text": "Ivan Supek was a Croatian physicist, philosopher, writer, playwright, peace activist, and humanist.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Ivan_Supek",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Ivan Supek” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1917-winifred-asprey",
+  "month": 4,
+  "day": 8,
+  "year": 1917,
+  "kind": "birth",
+  "heading": "Winifred Asprey",
+  "text": "Winifred \"Tim\" Alice Asprey was an American mathematician and computer scientist. She was one of only around 200 women to earn PhDs in mathematics from American universities during the 1940s, a period of women's underrepresentation in mathematics at this level.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Winifred_Asprey",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Winifred Asprey” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1959-cobol",
+  "month": 4,
+  "day": 8,
+  "year": 1959,
+  "kind": "event",
+  "heading": "COBOL",
+  "text": "A team of computer scientists and others met to discuss the creation of a common business-oriented programming language, which became COBOL. COBOL is a compiled English-like computer programming language designed for business use.",
+  "categories": [
+   "science",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/COBOL",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “COBOL” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1533-claudio-merulo",
+  "month": 4,
+  "day": 8,
+  "year": 1533,
+  "kind": "birth",
+  "heading": "Claudio Merulo",
+  "text": "Claudio Merulo was an Italian composer, publisher and organist of the late Renaissance period, most famous for his innovative keyboard music and his ensemble music composed in the Venetian polychoral style. He was born in Correggio and died in Parma.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Claudio_Merulo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Claudio Merulo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1541-michele-mercati",
+  "month": 4,
+  "day": 8,
+  "year": 1541,
+  "kind": "birth",
+  "heading": "Michele Mercati",
+  "text": "Michele Mercati was a physician who was superintendent of the Vatican Botanical Garden under Popes Pius V, Gregory XIII, Sixtus V, and Clement VIII. He was one of the first scholars to recognise prehistoric stone tools as human-made rather than natural or mythologically created thunderstones.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michele_Mercati",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michele Mercati” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-876-abbasid-caliphate",
+  "month": 4,
+  "day": 8,
+  "year": 876,
+  "kind": "event",
+  "heading": "Abbasid Caliphate",
+  "text": "Abbasid forces decisively defeated the Saffarid emir Ya'qub ibn Laith, forcing the latter to halt his advance into Iraq. The Abbasid Caliphate or Abbasid Empire was the third Islamic caliphate, ruled by the Abbasid dynasty.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Abbasid_Caliphate",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Abbasid Caliphate” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "04-08-1904-times-square",
+  "month": 4,
+  "day": 8,
+  "year": 1904,
+  "kind": "event",
+  "heading": "Times Square",
+  "text": "Longacre Square in Midtown Manhattan was renamed Times Square after the New York Times building. Times Square is one of the world's busiest pedestrian intersections, tourist destinations, and entertainment hubs.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Times_Square",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Times Square” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

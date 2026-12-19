@@ -1,0 +1,142 @@
+[
+ {
+  "id": "10-06-1510-john-caius",
+  "month": 10,
+  "day": 6,
+  "year": 1510,
+  "kind": "birth",
+  "heading": "John Caius",
+  "text": "John Caius, also known as Johannes Caius and Ioannes Caius, was an English physician, second founder of Gonville and Caius College, Cambridge, scholar, and physician to Edward VI and Mary I.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_Caius",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John Caius” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1565-marie-de-gournay",
+  "month": 10,
+  "day": 6,
+  "year": 1565,
+  "kind": "birth",
+  "heading": "Marie de Gournay",
+  "text": "Marie de Gournay was a French writer. Author of a novel and a number of other literary compositions, including The Equality of Men and Women and The Ladies' Grievance, she insisted that women should be educated.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Marie_de_Gournay",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Marie de Gournay” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1742-johan-herman-wessel",
+  "month": 10,
+  "day": 6,
+  "year": 1742,
+  "kind": "birth",
+  "heading": "Johan Herman Wessel",
+  "text": "Johan Herman Wessel was an 18th-century Danish-Norwegian poet, satirist and playwright. His written work was characterized by the use of parody and satiric wit.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johan_Herman_Wessel",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johan Herman Wessel” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1773-john-macculloch",
+  "month": 10,
+  "day": 6,
+  "year": 1773,
+  "kind": "birth",
+  "heading": "John MacCulloch",
+  "text": "John MacCulloch FRS was a Scottish geologist. He was the first geologist to be employed by the government in Britain and is best known for his pioneering texts on geology and for producing the first geological maps of Scotland.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/John_MacCulloch",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “John MacCulloch” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1995-michel-mayor",
+  "month": 10,
+  "day": 6,
+  "year": 1995,
+  "kind": "event",
+  "heading": "Michel Mayor",
+  "text": "Astronomers Michel Mayor and Didier Queloz reported the discovery of a planet orbiting 51 Pegasi as the first known exoplanet around a main-sequence star. Michel Gustave Édouard Mayor is a Swiss astrophysicist and professor emeritus at the University of Geneva's Department of Astronomy.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Michel_Mayor",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Michel Mayor” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-2008-rembrandt-crater",
+  "month": 10,
+  "day": 6,
+  "year": 2008,
+  "kind": "event",
+  "heading": "Rembrandt",
+  "text": "The MESSENGER probe discovered Mercury's Rembrandt – the second largest impact crater on the planet. Rembrandt is a large impact crater on Mercury.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Rembrandt_(crater)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Rembrandt (crater)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1927-the-jazz-singer",
+  "month": 10,
+  "day": 6,
+  "year": 1927,
+  "kind": "event",
+  "heading": "The Jazz Singer",
+  "text": "The Jazz Singer, one of the first feature-length motion pictures with a synchronized recorded music score, was released. The Jazz Singer is a 1927 American part-talkie musical drama film directed by Alan Crosland and produced by Warner Bros.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/The_Jazz_Singer",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “The Jazz Singer” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-06-1989-act-up",
+  "month": 10,
+  "day": 6,
+  "year": 1989,
+  "kind": "event",
+  "heading": "ACT UP",
+  "text": "About 200 members of the San Francisco Police Department instigated a police riot in the Castro following a peaceful protest held by the political group ACT UP. AIDS Coalition to Unleash Power is an international, grassroots political group working to end the AIDS pandemic.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/ACT_UP",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “ACT UP” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

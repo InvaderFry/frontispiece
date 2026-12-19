@@ -1,0 +1,143 @@
+[
+ {
+  "id": "10-14-1888-louis-le-prince",
+  "month": 10,
+  "day": 14,
+  "year": 1888,
+  "kind": "event",
+  "heading": "Louis Le Prince",
+  "text": "French inventor Louis Le Prince filmed Roundhay Garden Scene, the earliest surviving motion picture, in Leeds, England. Louis Aimé Augustin Le Prince was a French-American artist, cinematographer and the inventor of an early motion-picture camera, and director of Roundhay Garden Scene.",
+  "categories": [
+   "art",
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Louis_Le_Prince",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Louis Le Prince” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1425-alesso-baldovinetti",
+  "month": 10,
+  "day": 14,
+  "year": 1425,
+  "kind": "birth",
+  "heading": "Alesso Baldovinetti",
+  "text": "Alesso or Alessio Baldovinetti was an Italian early Renaissance painter and draftsman.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Alesso_Baldovinetti",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Alesso Baldovinetti” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1569-giambattista-marino",
+  "month": 10,
+  "day": 14,
+  "year": 1569,
+  "kind": "birth",
+  "heading": "Giambattista Marino",
+  "text": "Giambattista Marino was an Italian poet from Naples. He is most famous for his epic L'Adone.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Giambattista_Marino",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Giambattista Marino” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1687-robert-simson",
+  "month": 10,
+  "day": 14,
+  "year": 1687,
+  "kind": "birth",
+  "heading": "Robert Simson",
+  "text": "Robert Simson was a Scottish mathematician and professor of mathematics at the University of Glasgow. The Simson line is named after him.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Robert_Simson",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Robert Simson” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1801-joseph-plateau",
+  "month": 10,
+  "day": 14,
+  "year": 1801,
+  "kind": "birth",
+  "heading": "Joseph Plateau",
+  "text": "Joseph Antoine Ferdinand Plateau was a Belgian physicist and mathematician. He was one of the first people to demonstrate the illusion of a moving image.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Joseph_Plateau",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Joseph Plateau” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1926-winnie-the-pooh-book",
+  "month": 10,
+  "day": 14,
+  "year": 1926,
+  "kind": "event",
+  "heading": "Winnie-the-Pooh",
+  "text": "The first book featuring English author A. A. Milne's fictional bear Winnie-the-Pooh was published. Winnie-the-Pooh is a 1926 children's book by English author A. A. Milne and English illustrator E. H. Shepard.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Winnie-the-Pooh_(book)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Winnie-the-Pooh (book)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1956-queen-elizabeth-way",
+  "month": 10,
+  "day": 14,
+  "year": 1956,
+  "kind": "event",
+  "heading": "Queen Elizabeth Way",
+  "text": "The Queen Elizabeth Way, North America's first intercity divided highway, opens. The Queen Elizabeth Way is a 400-series highway in the Canadian province of Ontario linking Toronto with Fort Erie in the Niagara Peninsula.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Queen_Elizabeth_Way",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Queen Elizabeth Way” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "10-14-1956-dalit",
+  "month": 10,
+  "day": 14,
+  "year": 1956,
+  "kind": "event",
+  "heading": "Dalit",
+  "text": "B. R. Ambedkar, a leader of India's \"Untouchable\" caste, publicly converted to Buddhism and became the leader of the Dalit Buddhist movement. Dalit, also called Harijans, is a term used for untouchables and outcasts, who represent the lowest stratum of the castes in the Indian subcontinent.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Dalit",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Dalit” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

@@ -1,0 +1,144 @@
+[
+ {
+  "id": "06-11-1910-jacques-cousteau",
+  "month": 6,
+  "day": 11,
+  "year": 1910,
+  "kind": "birth",
+  "heading": "Jacques Cousteau",
+  "text": "Jacques-Yves Cousteau was a French naval officer, oceanographer, filmmaker and author. He co-invented the first successful open-circuit self-contained underwater breathing apparatus, called the Aqua-Lung, which assisted him in producing some of the first underwater documentaries.",
+  "categories": [
+   "art",
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Jacques_Cousteau",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Jacques Cousteau” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1834-johann-bauschinger",
+  "month": 6,
+  "day": 11,
+  "year": 1834,
+  "kind": "birth",
+  "heading": "Johann Bauschinger",
+  "text": "Johann Bauschinger was a mathematician, builder, and professor of Engineering Mechanics at Munich Polytechnic, from 1868 until his death. The Bauschinger effect in materials science is named after him.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Bauschinger",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Bauschinger” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1909-natascha-artin-brunswick",
+  "month": 6,
+  "day": 11,
+  "year": 1909,
+  "kind": "birth",
+  "heading": "Natascha Artin Brunswick",
+  "text": "Natascha Artin Brunswick was a Russian-American mathematician and photographer.",
+  "categories": [
+   "art",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Natascha_Artin_Brunswick",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Natascha Artin Brunswick” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1540-barnabe-googe",
+  "month": 6,
+  "day": 11,
+  "year": 1540,
+  "kind": "birth",
+  "heading": "Barnabe Googe",
+  "text": "Barnabe Googe, also spelt Barnabe Goche and Barnaby Goodge, was a poet and translator, one of the earliest English pastoral poets.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Barnabe_Googe",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Barnabe Googe” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1724-johann-sebastian-bach",
+  "month": 6,
+  "day": 11,
+  "year": 1724,
+  "kind": "event",
+  "heading": "Johann Sebastian Bach",
+  "text": "J. S. Bach led his cantata O Ewigkeit, du Donnerwort, in Leipzig on the first Sunday after Trinity, beginning his chorale cantata cycle. Johann Sebastian Bach was a German composer and musician of the late Baroque period.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Johann Sebastian Bach” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1509-catherine-of-aragon",
+  "month": 6,
+  "day": 11,
+  "year": 1509,
+  "kind": "event",
+  "heading": "Catherine of Aragon",
+  "text": "Catherine of Aragon married King Henry VIII of England, becoming the first of his six wives. Catherine of Aragon was Queen of England as the first wife of Henry VIII from their marriage on 11 June 1509 until its annulment on 23 May 1533.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Catherine_of_Aragon",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Catherine of Aragon” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-1963-university-of-alabama",
+  "month": 6,
+  "day": 11,
+  "year": 1963,
+  "kind": "event",
+  "heading": "University of Alabama",
+  "text": "The University of Alabama was desegregated as Governor George Wallace stepped aside after defiantly blocking the entrance to an auditorium. The University of Alabama is a public research university in Tuscaloosa, Alabama, United States.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/University_of_Alabama",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “University of Alabama” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "06-11-2008-stephen-harper",
+  "month": 6,
+  "day": 11,
+  "year": 2008,
+  "kind": "event",
+  "heading": "Stephen Harper",
+  "text": "Canadian prime minister Stephen Harper apologised to the First Nations for past governments' policies of forced assimilation. Stephen Joseph Harper is a Canadian politician who served as the 22nd prime minister of Canada from 2006 to 2015.",
+  "categories": [],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Stephen_Harper",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Stephen Harper” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]

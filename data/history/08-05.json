@@ -1,0 +1,147 @@
+[
+ {
+  "id": "08-05-1930-neil-armstrong",
+  "month": 8,
+  "day": 5,
+  "year": 1930,
+  "kind": "birth",
+  "heading": "Neil Armstrong",
+  "text": "Neil Alden Armstrong was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon. He was also a naval aviator, test pilot and university professor.",
+  "categories": [
+   "invention",
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Neil Armstrong” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1397-guillaume-du-fay",
+  "month": 8,
+  "day": 5,
+  "year": 1397,
+  "kind": "birth",
+  "heading": "Guillaume Du Fay",
+  "text": "Guillaume Du Fay was a composer and music theorist of early Renaissance music, who is variously described as French or Franco-Flemish. Considered the leading European composer of his time, his music was widely performed and reproduced.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Guillaume_Du_Fay",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Guillaume Du Fay” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1623-antonio-cesti",
+  "month": 8,
+  "day": 5,
+  "year": 1623,
+  "kind": "birth",
+  "heading": "Antonio Cesti",
+  "text": "Antonio Cesti, known today primarily as an Italian composer of the Baroque era, was also a singer and organist. He was \"the most celebrated Italian musician of his generation\".",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Antonio_Cesti",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Antonio Cesti” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1694-leonardo-leo",
+  "month": 8,
+  "day": 5,
+  "year": 1694,
+  "kind": "birth",
+  "heading": "Leonardo Leo",
+  "text": "Leonardo Leo, more correctly Leonardo Ortensio Salvatore de Leo, was a Baroque composer.",
+  "categories": [
+   "art"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Leonardo_Leo",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Leonardo Leo” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1816-admiralty-united-kingdom",
+  "month": 8,
+  "day": 5,
+  "year": 1816,
+  "kind": "event",
+  "heading": "Admiralty",
+  "text": "Sir John Barrow, secretary at the Admiralty, rejected a proposal to use Francis Ronalds's electrical telegraph, deeming it \"wholly unnecessary\". The Admiralty was a department of the Kingdom of Great Britain and from 1801 of the Government of the United Kingdom that was responsible for the command of the Royal Navy.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Admiralty_(United_Kingdom)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Admiralty (United Kingdom)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1888-bertha-benz",
+  "month": 8,
+  "day": 5,
+  "year": 1888,
+  "kind": "event",
+  "heading": "Bertha Benz",
+  "text": "Bertha Benz made the first long-distance automobile trip, driving 106 km (66 mi) from Mannheim to Pforzheim, Germany, in a Benz Patent-Motorwagen. Bertha Benz was a German automotive pioneer.",
+  "categories": [
+   "invention"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Bertha_Benz",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Bertha Benz” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-1993-wizards-of-the-coast",
+  "month": 8,
+  "day": 5,
+  "year": 1993,
+  "kind": "event",
+  "heading": "Wizards of the Coast",
+  "text": "Wizards of the Coast released Magic: The Gathering, the first trading card game. Wizards of the Coast LLC, also known as Wizards, is an American game publisher, mostly of fantasy and science-fiction games, and formerly an operator of retail game stores.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Wizards_of_the_Coast",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Wizards of the Coast” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ },
+ {
+  "id": "08-05-2011-juno-spacecraft",
+  "month": 8,
+  "day": 5,
+  "year": 2011,
+  "kind": "event",
+  "heading": "Juno",
+  "text": "NASA launched the Juno probe to Jupiter as part of the New Frontiers program. Juno is a NASA space probe orbiting the planet Jupiter.",
+  "categories": [
+   "science"
+  ],
+  "source": "Wikipedia",
+  "url": "https://en.wikipedia.org/wiki/Juno_(spacecraft)",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Wikipedia contributors, “Juno (spacecraft)” and “On this day”",
+  "shortened": true,
+  "retrieved": "2026-12-19"
+ }
+]
