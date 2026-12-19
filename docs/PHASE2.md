@@ -47,15 +47,16 @@ the status page turns 503 when it stops working.
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
 Light. At 21 art cards a week the unseen art (641 works with the maps) lasts about
-29 packs (art first repeats in the Jul 18, 2027 pack); quotes (216, 7 a week) and words
-(206, 6 a week) last until about July 2027 before they repeat, least recently used first.
+29 packs (art first repeats in the Jul 18, 2027 pack); quotes (394, 7 a week) last
+about 56 packs (into January 2028) and words (456, 6 a week) about 76 packs (into mid-2028)
+before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
 | Art | 72 works | 226 works, then 540 (second batch), then 641 (maps) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
-| Quotes | 43 | 216 |
-| Words | 42 | 206 |
+| Quotes | 43 | 216, then 394 |
+| Words | 42 | 206, then 456 |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
 architecture, and artists beyond Dürer and Hiroshige: Callot, Hollar, Goya, Doré, Daumier,
@@ -174,3 +175,20 @@ A follow-up review of `a50ed16` found these; each was reproduced in a test befor
 | M2 Vetoes could leave a theme label with none of the theme | `apply_vetoes` rechecks the label after replacements (and may restore one dropped at drafting); replacement art prefers the drafted theme and keeps upcoming themes' works in reserve, as selection does |
 | M3 Every status-page hit spent a GitHub API call; a read token doesn't prove dispatch works | The Worker caches its GitHub check for 10 minutes per instance and shows `last_dispatch` (the newest `workflow_dispatch` run: workflow, time, conclusion). The page answers 503 when no dispatch was accepted in 9 days, as well as for a bad token or an overdue pack. Manual "Run workflow" clicks count as dispatches too |
 | L1 A quarter rounded down (5 of 21) | `max(3, ceil(n / 4))`: 6 of 21 at Standard |
+
+## Text, second batch (Dec 19)
+
+**Quotes 216 → 394.** 233 candidates from public-domain books (Thoreau, Emerson, Whitman,
+the Romantics, Austen, the Brontës, Dickens, Twain, Conrad, Doyle, Stevenson, Kipling,
+Tagore, Fitzgerald's *Gatsby* (1925), Joyce's *Dubliners*, Bierce's *Devil's Dictionary*,
+and more), each checked word for word against the Gutenberg edition named on the record.
+68 failed the first check: wrong edition or book ID, a translation worded differently, or
+a line that is a popular misquotation (the "mountains are calling" line isn't in Muir's
+book; the "no bad weather" line isn't Ruskin's). For 13 the real passage was found in the
+text and used as printed there (Thoreau's "The mass of men lead lives of quiet
+desperation", Austen's "My idea of good company, Mr Elliot, …"); the rest were dropped.
+Five were already in. `verify-quotes`: 394 of 394 match.
+
+**Words 206 → 456.** 250 new everyday words with original CC0 definitions and examples, 222
+with a short etymology, tagged for themes where they fit (architecture, sea, winter, birds,
+maps and astronomy most). Every one fits its card with and without the etymology line.
