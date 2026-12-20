@@ -10,7 +10,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,471 works (Art Institute 452, Cleveland 846, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Apr 23, 2028 pack |
+| Art | 1,528 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the May 14, 2028 pack |
 | Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the spring botanical holiday included; holiday works are kept in reserve all year |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
@@ -60,14 +60,14 @@ the status page turns 503 when it stops working.
 ## Content added
 
 Packs are **Standard (42 cards)** from the Dec 27 pack on (set Dec 19); the Dec 20 pack stays
-Light. At 21 art cards a week the unseen art (1,471 works) lasts about
-69 packs (art first repeats in the Apr 23, 2028 pack); quotes (539, 7 a week) last
+Light. At 21 art cards a week the unseen art (1,528 works) lasts about
+72 packs (art first repeats in the May 14, 2028 pack); quotes (539, 7 a week) last
 about 77 packs (into June 2028) and words (1,500, 6 a week) about 250 packs (into 2031)
 before they repeat, least recently used first.
 
 | Content | Phase 1 | Dec 19 |
 | --- | --- | --- |
-| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch), then 1,433 (sixth batch), then 1,471 (seventh batch) |
+| Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch), then 1,433 (sixth batch), then 1,471 (seventh batch), then 1,528 (eighth batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
 | Quotes | 43 | 216, then 394, then 539 |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
@@ -455,3 +455,23 @@ A simulated 80 weeks at Standard from the Dec 27 pack: the December 2027 winter 
 The Apr 16, 2028 botanical pack, one week before art first repeats (Apr 23, 2028), comes out 5 of
 21 and loses its label: its unseen botanical works are gone, and since the fourth review the
 quota no longer adds a repeat while unseen works remain. More art pushes that week later.
+
+## Art, eighth batch (Dec 20)
+
+99 searches: more winter and snow prints (Harunobu, Koryūsai, Utamaro, Toyokuni, Hiroshige,
+Hokusai), flowers for the spring botanical packs (cherry and plum blossom, camellias, lotus,
+wisteria, morning glories, orchids, poppies), and Netherlandish and Italian engravers not yet in
+(Bosse, de Hooghe, Luyken, de Passe, Collaert, Galle, Sadeler, Merian, Cort, Raimondi). 124 works
+came in; the review dropped 67 (small plates on wide margins, most of the engravers' series;
+dark paintings; unflagged nudes; color bars at a scan's edge; a pillar print; album covers; a
+second impression of *A Winter Morning on the Quai de l'Hôtel de Ville*) and lists 4 works'
+wrong theme tags (Suzhou prints as japanese-prints). **1,528 works**; botanical 139 (was 126),
+winter 112.
+
+A simulated 80 weeks at Standard from the Dec 27 pack: the December 2027 winter packs come out
+21, 21, 14 and 6 of 21 (were 21, 21, 11, 6); art first repeats in the May 14, 2028 pack. The
+spring 2028 botanical packs come out 21, 18, 6 and 0 of 21: the Apr 30, 2028 pack loses its
+label. As with the Apr 16 pack after the seventh batch, the unseen theme works are gone in the
+weeks just before the first repeat, and the quota no longer reuses a work while unseen works
+remain (fourth review). Whether a holiday pack may reuse old theme works there to keep its
+label is the owner's call; more art moves the week later either way.

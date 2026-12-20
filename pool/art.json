@@ -701,6 +701,49 @@
  },
  {
   "source": "artic",
+  "source_id": "108950",
+  "title": "Man with a Cane, seen from behind, from The Garden of French Nobility",
+  "artist": "Abraham Bosse",
+  "date": "1629",
+  "medium": "Etching and engraving on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/108950",
+  "image_url": "https://www.artic.edu/iiif/2/513d21ac-2848-4ec8-1c99-ab32020757ce/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching and engraving on ivory laid paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   1625,
+   2428
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.94,
+  "contrast": 1.0,
+  "balance": 0.871,
+  "fill": 0.929,
+  "id": "artic-108950",
+  "size": [
+   1686,
+   2428
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "1c1c1f3d3c185d7d"
+ },
+ {
+  "source": "artic",
   "source_id": "109001",
   "title": "The Knight and Death, from The Dance of Death",
   "artist": "Wenceslaus Hollar",
@@ -1945,6 +1988,54 @@
  },
  {
   "source": "artic",
+  "source_id": "112885",
+  "title": "Decorative Study: Woman with Sunflowers",
+  "artist": "Aubrey Vincent Beardsley",
+  "date": "1892/98",
+  "medium": "Pen and black ink, with brush and black wash, over traces of graphite, on ivory wove paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/112885",
+  "image_url": "https://www.artic.edu/iiif/2/0baef26e-7f4c-e4b2-ec72-04ac85448af7/full/1686,/0/default.jpg",
+  "keywords": [
+   "pen and ink drawings",
+   "pen and ink drawings",
+   "paper (fiber product)",
+   "ink",
+   "wash",
+   "graphite",
+   "drawings (visual works)",
+   "prints and drawing"
+  ],
+  "alt": "A work made of pen and black ink, with brush and black wash, over traces of graphite, on ivory wove paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   13,
+   0,
+   829,
+   1265
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.969,
+  "contrast": 1.0,
+  "balance": 0.927,
+  "fill": 0.968,
+  "id": "artic-112885",
+  "size": [
+   843,
+   1265
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "6c6d414145c5c153"
+ },
+ {
+  "source": "artic",
   "source_id": "11311",
   "title": "Breaking Waves, September Tide",
   "artist": "Louis Auguste Lepère",
@@ -2262,6 +2353,49 @@
  },
  {
   "source": "artic",
+  "source_id": "12238",
+  "title": "Judith with the Head of Holofernes",
+  "artist": "Jacques Callot",
+  "date": "n.d.",
+  "medium": "Etching on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/12238",
+  "image_url": "https://www.artic.edu/iiif/2/505522ed-59f8-b0c0-bbc8-d79019edc36d/full/1686,/0/default.jpg",
+  "keywords": [
+   "etching",
+   "etching",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of etching on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   51,
+   0,
+   1645,
+   2470
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.972,
+  "contrast": 1.0,
+  "balance": 0.96,
+  "fill": 0.945,
+  "id": "artic-12238",
+  "size": [
+   1686,
+   2470
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "45ce93059e1e3460"
+ },
+ {
+  "source": "artic",
   "source_id": "127493",
   "title": "The Steamboats (Steamy Harbor)",
   "artist": "Charles François Daubigny",
@@ -2307,6 +2441,51 @@
  },
  {
   "source": "artic",
+  "source_id": "12764",
+  "title": "The Actor Otani Hiroji III as Kawazu no Saburo in the Play Myoto-giku Izu no Kisewata, Performed at the Ichimura Theater in the Eleventh Month, 1770",
+  "artist": "Katsukawa Shunsho",
+  "date": "c. 1770",
+  "medium": "Color woodblock print; hosoban; from a multisheet composition",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/12764",
+  "image_url": "https://www.artic.edu/iiif/2/154292ca-b195-89b4-21f2-3d817307dc24/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; hosoban; from a multisheet composition.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   2,
+   0,
+   843,
+   1708
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.917,
+  "contrast": 1.0,
+  "balance": 0.961,
+  "fill": 0.763,
+  "id": "artic-12764",
+  "size": [
+   843,
+   1708
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "4d6d6e6f67634b25"
+ },
+ {
+  "source": "artic",
   "source_id": "127991",
   "title": "December, from Twelve Months of Flowers",
   "artist": "Henry Fletcher",
@@ -2349,6 +2528,51 @@
   ],
   "flags": [],
   "phash": "f02a26161f0f2af0"
+ },
+ {
+  "source": "artic",
+  "source_id": "12801",
+  "title": "The Actor Nakamura Noshio I in an Unidentified Role",
+  "artist": "Katsukawa Shunsho",
+  "date": "c. 1773",
+  "medium": "Color woodblock print; hosoban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/12801",
+  "image_url": "https://www.artic.edu/iiif/2/bdea3e5c-5c3f-d768-b356-316b7c3b46e2/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; hosoban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1679
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.791,
+  "contrast": 0.824,
+  "balance": 0.761,
+  "fill": 0.778,
+  "id": "artic-12801",
+  "size": [
+   843,
+   1679
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "d129696546676f39"
  },
  {
   "source": "artic",
@@ -6106,6 +6330,51 @@
  },
  {
   "source": "artic",
+  "source_id": "18114",
+  "title": "Beauty standing beside morning glories",
+  "artist": "Kikukawa Eizan",
+  "date": "c. 1814/17",
+  "medium": "Color woodblock print; center sheet of oban triptych (right sheet: 1963.613)",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/18114",
+  "image_url": "https://www.artic.edu/iiif/2/c40d1848-e2df-9c37-9837-ef72a80ff40a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; center sheet of oban triptych (right sheet: 1963.613).",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   1660,
+   2521
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.803,
+  "fill": 0.965,
+  "id": "artic-18114",
+  "size": [
+   1686,
+   2521
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "c4c68e2d39490f8e"
+ },
+ {
+  "source": "artic",
   "source_id": "181616",
   "title": "Self-Portrait Etching at a Window",
   "artist": "Rembrandt van Rijn",
@@ -7548,6 +7817,51 @@
  },
  {
   "source": "artic",
+  "source_id": "19415",
+  "title": "The Portrait of Actors at the Ogura Cottage",
+  "artist": "Nishimura Shigenaga",
+  "date": "18th century",
+  "medium": "Hand-colored woodblock print; hosoban, beni-e",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19415",
+  "image_url": "https://www.artic.edu/iiif/2/1f361fdd-571f-93d3-f1d1-c988d1c670e2/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of hand-colored woodblock print; hosoban, beni-e.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1531
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.951,
+  "contrast": 1.0,
+  "balance": 0.983,
+  "fill": 0.853,
+  "id": "artic-19415",
+  "size": [
+   843,
+   1531
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "6e4b1a536131376b"
+ },
+ {
+  "source": "artic",
   "source_id": "194443",
   "title": "Ponte Vecchio, Florence",
   "artist": "Joseph Pennell",
@@ -7678,6 +7992,51 @@
   ],
   "flags": [],
   "phash": "471b330769613919"
+ },
+ {
+  "source": "artic",
+  "source_id": "19479",
+  "title": "The Actors Sanjo Kantaro (right) and Fujimura Handayu (left) as musicians playing under wisteria",
+  "artist": "Unknown artist",
+  "date": "c. 1717/18",
+  "medium": "Hand-colored woodblock print; hosoban, urushi-e",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/19479",
+  "image_url": "https://www.artic.edu/iiif/2/78bf39b9-48d8-5393-6a9b-79f7539f8128/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of hand-colored woodblock print; hosoban, urushi-e.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1557
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.934,
+  "contrast": 1.0,
+  "balance": 0.94,
+  "fill": 0.839,
+  "id": "artic-19479",
+  "size": [
+   843,
+   1557
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "191f333335333317"
  },
  {
   "source": "artic",
@@ -9114,6 +9473,52 @@
  },
  {
   "source": "artic",
+  "source_id": "21184",
+  "title": "Two Birds on Hibiscus Tree",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1770",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21184",
+  "image_url": "https://www.artic.edu/iiif/2/20e67209-dfb0-6271-d56a-ba0170f66e9c/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   2239
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.922,
+  "contrast": 1.0,
+  "balance": 0.884,
+  "fill": 0.857,
+  "id": "artic-21184",
+  "size": [
+   1686,
+   2239
+  ],
+  "themes": [
+   "birds",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "055565595921394d"
+ },
+ {
+  "source": "artic",
   "source_id": "21202",
   "title": "Cranes in an Iris Pond at Sunrise",
   "artist": "Isoda Koryusai",
@@ -9203,6 +9608,51 @@
   ],
   "flags": [],
   "phash": "80686c2572657d26"
+ },
+ {
+  "source": "artic",
+  "source_id": "21426",
+  "title": "Gathering shell fish at low tide",
+  "artist": "Utagawa Toyokuni I",
+  "date": "c. 1789/1801",
+  "medium": "Color woodblock print; oban triptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21426",
+  "image_url": "https://www.artic.edu/iiif/2/24449378-cf1e-1f83-25cf-c04144de5f7d/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban triptych.",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   0,
+   42,
+   1686,
+   936
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.945,
+  "contrast": 0.939,
+  "balance": 0.981,
+  "fill": 0.916,
+  "id": "artic-21426",
+  "size": [
+   1686,
+   975
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "01014b4b4a032166"
  },
  {
   "source": "artic",
@@ -9387,6 +9837,51 @@
   ],
   "flags": [],
   "phash": "e9bdb5b19116121b"
+ },
+ {
+  "source": "artic",
+  "source_id": "21667",
+  "title": "The Fifth Month, a Set of Three (Gogatsu sambukutsui), from the series \"Twelve Months by the Twin Brushes of Toyohiro and Toyokuni (Toyohiro Toyokuni ryoga juni ko)\"",
+  "artist": "Utagawa Toyokuni I",
+  "date": "c. 1798",
+  "medium": "Color woodblock prints; oban triptych",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/21667",
+  "image_url": "https://www.artic.edu/iiif/2/ea5b0313-c94f-26fe-9aa8-97fc8b6f446a/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock prints; oban triptych.",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "crop",
+  "box": [
+   42,
+   12,
+   1642,
+   860
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.883,
+  "contrast": 0.917,
+  "balance": 0.769,
+  "fill": 0.951,
+  "id": "artic-21667",
+  "size": [
+   1686,
+   870
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "331b130307535519"
  },
  {
   "source": "artic",
@@ -10435,6 +10930,51 @@
  },
  {
   "source": "artic",
+  "source_id": "22823",
+  "title": "Admiring wisteria",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1801-07",
+  "medium": "Color woodblock print; ebangire, surimono",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/22823",
+  "image_url": "https://www.artic.edu/iiif/2/219413e5-98e8-672d-50b9-9a39f7529231/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; ebangire, surimono.",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   634
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.863,
+  "contrast": 1.0,
+  "balance": 0.833,
+  "fill": 0.71,
+  "id": "artic-22823",
+  "size": [
+   1686,
+   635
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "1b594b1b23350dbb"
+ },
+ {
+  "source": "artic",
   "source_id": "22832",
   "title": "The Moon Beyond Shinagawa (Shinagawa mikoshi no tsuki), from the series \"One Hundred Views of Musashi Province (Musashi hyakkei no uchi)\"",
   "artist": "Kobayashi Kiyochika",
@@ -10994,6 +11534,97 @@
  },
  {
   "source": "artic",
+  "source_id": "24077",
+  "title": "Viewing Cherry Blossoms at Goten Hill",
+  "artist": "Chôbunsai Eishi",
+  "date": "c. 1787",
+  "medium": "Color woodblock print; right sheet of oban triptych (left sheet: 1939.2195, keyblock proof impression: 1925.3090)",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/24077",
+  "image_url": "https://www.artic.edu/iiif/2/9fc8ee3c-dd7c-05e6-2f4c-a6c00dcce3c1/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; right sheet of oban triptych (left sheet: 1939.2195, keyblock proof impression: 1925.3090).",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1654,
+   2499
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.942,
+  "contrast": 0.938,
+  "balance": 0.934,
+  "fill": 0.956,
+  "id": "artic-24077",
+  "size": [
+   1686,
+   2499
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "e8d84864d8491363"
+ },
+ {
+  "source": "artic",
+  "source_id": "24248",
+  "title": "Yamatoya: Iwai Hanshiro IV as Okaru, from the series \"Portraits of Actors on Stage (Yakusha butai no sugata-e)\"",
+  "artist": "Utagawa Toyokuni I",
+  "date": "1795",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/24248",
+  "image_url": "https://www.artic.edu/iiif/2/d338babb-13b0-77ab-b86d-56065ec9ff88/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1643,
+   2482
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.77,
+  "contrast": 0.571,
+  "balance": 0.857,
+  "fill": 0.95,
+  "id": "artic-24248",
+  "size": [
+   1686,
+   2482
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "cdcce54f6e4c0b69"
+ },
+ {
+  "source": "artic",
   "source_id": "24342",
   "title": "Summit of the Sierras",
   "artist": "Thomas Moran",
@@ -11280,6 +11911,52 @@
  },
  {
   "source": "artic",
+  "source_id": "25108",
+  "title": "Poppies, from an untitled series of flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1832",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25108",
+  "image_url": "https://www.artic.edu/iiif/2/a4796b47-0881-4d27-8f10-186f4af524c7/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1172
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.885,
+  "contrast": 1.0,
+  "balance": 0.854,
+  "fill": 0.762,
+  "id": "artic-25108",
+  "size": [
+   1686,
+   1172
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "480c2c7b67a55e1b"
+ },
+ {
+  "source": "artic",
   "source_id": "25110",
   "title": "Chrysanthemum and Horsefly, from an untitled series of Large Flowers",
   "artist": "Katsushika Hokusai",
@@ -11323,6 +12000,52 @@
   ],
   "flags": [],
   "phash": "c8c6d74f1b271e0c"
+ },
+ {
+  "source": "artic",
+  "source_id": "25115",
+  "title": "Orange Orchids, from an untitled series of flowers",
+  "artist": "Katsushika Hokusai",
+  "date": "c. 1832",
+  "medium": "Color woodblock print; oban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/25115",
+  "image_url": "https://www.artic.edu/iiif/2/5df159e9-0f5f-b093-b11e-57c41348657b/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; oban.",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1686,
+   1150
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.878,
+  "contrast": 1.0,
+  "balance": 0.817,
+  "fill": 0.777,
+  "id": "artic-25115",
+  "size": [
+   1686,
+   1150
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "325367231dd71f3f"
  },
  {
   "source": "artic",
@@ -11764,6 +12487,51 @@
  },
  {
   "source": "artic",
+  "source_id": "26273",
+  "title": "Hibiscus",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1843/47",
+  "medium": "Color woodblock print; aitanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/26273",
+  "image_url": "https://www.artic.edu/iiif/2/7d74a434-42b9-37a9-1fe2-2e286015aa3b/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; aitanzaku.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   2441
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.691,
+  "contrast": 0.833,
+  "balance": 0.658,
+  "fill": 0.535,
+  "id": "artic-26273",
+  "size": [
+   843,
+   2441
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "3145472538652373"
+ },
+ {
+  "source": "artic",
   "source_id": "26283",
   "title": "Pheasant on a Snow-Covered Pine Tree",
   "artist": "Utagawa Hiroshige",
@@ -11808,6 +12576,137 @@
   ],
   "flags": [],
   "phash": "3c3317168fa5e6cc"
+ },
+ {
+  "source": "artic",
+  "source_id": "264848",
+  "title": "Condordia",
+  "artist": "Crispijn van de Passe, I",
+  "date": "1589",
+  "medium": "Engraving on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/264848",
+  "image_url": "https://www.artic.edu/iiif/2/cddbcb6d-c0ea-b9c5-a3e1-c7289f08f66d/full/1686,/0/default.jpg",
+  "keywords": [
+   "print",
+   "print",
+   "laid paper",
+   "paper",
+   "prints and drawing",
+   "ink",
+   "engraving"
+  ],
+  "alt": "A work made of engraving on ivory laid paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   15,
+   0,
+   1672,
+   1510
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.839,
+  "contrast": 1.0,
+  "balance": 0.876,
+  "fill": 0.588,
+  "id": "artic-264848",
+  "size": [
+   1686,
+   1510
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "433b593521555969"
+ },
+ {
+  "source": "artic",
+  "source_id": "267676",
+  "title": "Christopher Columbus",
+  "artist": "Crispijn van de Passe, I",
+  "date": "1590/98",
+  "medium": "Engraving on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/267676",
+  "image_url": "https://www.artic.edu/iiif/2/95343c79-5045-f623-cf0a-6ddebaac5a62/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   107,
+   19,
+   1582,
+   2305
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.916,
+  "contrast": 1.0,
+  "balance": 0.818,
+  "fill": 0.902,
+  "id": "artic-267676",
+  "size": [
+   1686,
+   2330
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "295753333d712307"
+ },
+ {
+  "source": "artic",
+  "source_id": "267677",
+  "title": "Amerigo Vespucci",
+  "artist": "Crispijn van de Passe, I",
+  "date": "1590/1600",
+  "medium": "Engraving on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/267677",
+  "image_url": "https://www.artic.edu/iiif/2/fba891c5-7b00-fa29-6549-498edbd26617/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   121,
+   4,
+   1561,
+   2236
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.901,
+  "contrast": 1.0,
+  "balance": 0.798,
+  "fill": 0.873,
+  "id": "artic-267677",
+  "size": [
+   1686,
+   2251
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "695553433161330f"
  },
  {
   "source": "artic",
@@ -13671,6 +14570,55 @@
  },
  {
   "source": "artic",
+  "source_id": "35720",
+  "title": "Sunflowers",
+  "artist": "Georges Lemmen",
+  "date": "August 20, 1895",
+  "medium": "Watercolor, with pen and ink, on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/35720",
+  "image_url": "https://www.artic.edu/iiif/2/461c0069-45a9-c67e-7210-bfb512c3ea58/full/1686,/0/default.jpg",
+  "keywords": [
+   "watercolor",
+   "watercolor",
+   "paper (fiber product)",
+   "watercolor",
+   "water-base paint",
+   "paint",
+   "coating (material)",
+   "drawings (visual works)",
+   "prints and drawing"
+  ],
+  "alt": "A work made of watercolor, with pen and ink, on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   6,
+   0,
+   1684,
+   2186
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.925,
+  "fill": 0.84,
+  "id": "artic-35720",
+  "size": [
+   1686,
+   2186
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "591919499bdfdf49"
+ },
+ {
+  "source": "artic",
   "source_id": "3609",
   "title": "Kaoru of the Shin-Kanaya, from the series \"Models for Fashion: New Designs as Fresh as Young Leaves (Hinagata wakana no hatsu moyo)\"",
   "artist": "Isoda Koryusai",
@@ -13713,6 +14661,51 @@
   ],
   "flags": [],
   "phash": "c525252519192f55"
+ },
+ {
+  "source": "artic",
+  "source_id": "3612",
+  "title": "Begging for Alms",
+  "artist": "Isoda Koryusai",
+  "date": "c. 1771",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/3612",
+  "image_url": "https://www.artic.edu/iiif/2/f1cfbef6-9f1b-1558-d7e4-ccff35bdc479/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   46,
+   0,
+   795,
+   1161
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.882,
+  "contrast": 0.804,
+  "balance": 0.979,
+  "fill": 0.889,
+  "id": "artic-3612",
+  "size": [
+   843,
+   1161
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "980b098313494d1d"
  },
  {
   "source": "artic",
@@ -14612,6 +15605,51 @@
  },
  {
   "source": "artic",
+  "source_id": "43304",
+  "title": "Camellia",
+  "artist": "Shôkyô",
+  "date": "1870",
+  "medium": "Color woodblock print; surimono",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/43304",
+  "image_url": "https://www.artic.edu/iiif/2/f2f4cfab-42ad-c3f2-2764-73908dc8f465/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; surimono.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   8,
+   0,
+   840,
+   1290
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.732,
+  "contrast": 0.529,
+  "balance": 0.746,
+  "fill": 0.987,
+  "id": "artic-43304",
+  "size": [
+   843,
+   1290
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "0c33524c50504060"
+ },
+ {
+  "source": "artic",
   "source_id": "43338",
   "title": "Dawn (The Cock's Crow)",
   "artist": "Charles François Daubigny",
@@ -15258,6 +16296,53 @@
   "themes": [],
   "flags": [],
   "phash": "112d0b07271d1b31"
+ },
+ {
+  "source": "artic",
+  "source_id": "47089",
+  "title": "Plum Blossoms, Crane, and Spring",
+  "artist": "Xugu",
+  "date": "Qing dynasty ( 1644–1912); 1824–1896; c.1892",
+  "medium": "Hanging scroll; ink and colors on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/47089",
+  "image_url": "https://www.artic.edu/iiif/2/a237a2df-0ebf-782a-3391-e2276ff051b5/full/1686,/0/default.jpg",
+  "keywords": [
+   "painting",
+   "painting",
+   "paper (fiber product)",
+   "Chinese (culture or style)",
+   "ink",
+   "asian art"
+  ],
+  "alt": "A work made of hanging scroll; ink and colors on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   25,
+   843,
+   1551
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.906,
+  "contrast": 0.906,
+  "balance": 0.957,
+  "fill": 0.856,
+  "id": "artic-47089",
+  "size": [
+   843,
+   1551
+  ],
+  "themes": [
+   "birds",
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "0483ca66263e3f2f"
  },
  {
   "source": "artic",
@@ -16534,6 +17619,51 @@
   "themes": [],
   "flags": [],
   "phash": "681e2667260ecda1"
+ },
+ {
+  "source": "artic",
+  "source_id": "5524",
+  "title": "Actors Segawa Kikunojô II as Reizei, Ichikawa Komazô I as Suruga no Hachirô, and Ichikawa Yaozô II as Tada no Kurando in “The Genji Clan Now at Its Zenith” (“Ima o sakari suehiro Genji”)",
+  "artist": "Katsukawa Shunsho",
+  "date": "About 1768",
+  "medium": "Color woodblock print; hosoban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/5524",
+  "image_url": "https://www.artic.edu/iiif/2/bff035b7-4671-eb96-e184-8f3c8d6982d1/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; hosoban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   841,
+   1771
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.815,
+  "contrast": 0.903,
+  "balance": 0.777,
+  "fill": 0.736,
+  "id": "artic-5524",
+  "size": [
+   843,
+   1771
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "451e994f0f2b3355"
  },
  {
   "source": "artic",
@@ -19270,6 +20400,52 @@
  },
  {
   "source": "artic",
+  "source_id": "77601",
+  "title": "Cherry Blossom Rain",
+  "artist": "Helen Hyde",
+  "date": "1905",
+  "medium": "Color woodcut on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/77601",
+  "image_url": "https://www.artic.edu/iiif/2/1e4d9dc8-58c4-5790-46ca-072caa0e2e85/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodcut",
+   "woodcut",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of color woodcut on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   126,
+   225,
+   1634,
+   2562
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 1.0,
+  "balance": 0.88,
+  "fill": 0.902,
+  "id": "artic-77601",
+  "size": [
+   1686,
+   2790
+  ],
+  "themes": [
+   "botanical",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "733f2f4b1b1b3a38"
+ },
+ {
+  "source": "artic",
   "source_id": "77603",
   "title": "The Bath",
   "artist": "Helen Hyde",
@@ -20165,6 +21341,49 @@
  },
  {
   "source": "artic",
+  "source_id": "82189",
+  "title": "Thistle Ornament With Wild Man",
+  "artist": "Master E.S.",
+  "date": "1450/67",
+  "medium": "Engraving on paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/82189",
+  "image_url": "https://www.artic.edu/iiif/2/081e0982-dace-2e36-e16b-076d786e3790/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving on paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   42,
+   0,
+   1641,
+   2478
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.914,
+  "contrast": 1.0,
+  "balance": 0.764,
+  "fill": 0.948,
+  "id": "artic-82189",
+  "size": [
+   1686,
+   2478
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "0727178a8e8e8e8e"
+ },
+ {
+  "source": "artic",
   "source_id": "8390",
   "title": "Altarpiece with the Beautiful Virgin of Regensburg and Saints Christopher, Mary Magdalen, Florian and Catherine Standing in Niches, with God the Father Above",
   "artist": "Albrecht Altdorfer",
@@ -20389,6 +21608,53 @@
  },
  {
   "source": "artic",
+  "source_id": "85596",
+  "title": "Standing Man",
+  "artist": "Romeyn de Hooghe",
+  "date": "n.d.",
+  "medium": "Pen and brown ink, with brush and brown wash, over traces of graphite, on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/85596",
+  "image_url": "https://www.artic.edu/iiif/2/4cc106ed-618e-5b0a-34bd-cece72743508/full/1686,/0/default.jpg",
+  "keywords": [
+   "pen and ink drawings",
+   "pen and ink drawings",
+   "paper (fiber product)",
+   "ink",
+   "wash",
+   "graphite",
+   "drawings (visual works)",
+   "prints and drawing",
+   "laid paper"
+  ],
+  "alt": "A work made of pen and brown ink, with brush and brown wash, over traces of graphite, on ivory laid paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   0,
+   126,
+   1686,
+   2739
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.873,
+  "contrast": 0.899,
+  "balance": 0.799,
+  "fill": 0.911,
+  "id": "artic-85596",
+  "size": [
+   1686,
+   2869
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "434309098b8b4b59"
+ },
+ {
+  "source": "artic",
   "source_id": "86449",
   "title": "Dreaming of the Heron Maiden",
   "artist": "Komai Yoshinobu",
@@ -20591,6 +21857,53 @@
   ],
   "flags": [],
   "phash": "7169530101450d71"
+ },
+ {
+  "source": "artic",
+  "source_id": "87064",
+  "title": "Great tit and cherry blossoms",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1847/52",
+  "medium": "Color woodblock print; aitanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/87064",
+  "image_url": "https://www.artic.edu/iiif/2/79bdd4d6-6a59-2811-6e22-5e7dd5642444/full/1686,/0/default.jpg",
+  "keywords": [
+   "print",
+   "block printing",
+   "paper (fiber product)",
+   "print",
+   "Japanese (culture or style)",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; aitanzaku.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   1,
+   0,
+   843,
+   2463
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.714,
+  "contrast": 0.881,
+  "balance": 0.674,
+  "fill": 0.53,
+  "id": "artic-87064",
+  "size": [
+   843,
+   2463
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "5f472724c3c99d37"
  },
  {
   "source": "artic",
@@ -20932,6 +22245,51 @@
  },
  {
   "source": "artic",
+  "source_id": "88423",
+  "title": "Morning Glories",
+  "artist": "Utagawa Hiroshige",
+  "date": "c. 1840s",
+  "medium": "Color woodblock print; tanzaku",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/88423",
+  "image_url": "https://www.artic.edu/iiif/2/5cfb643a-2946-da20-7ace-4670834a4354/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; tanzaku.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   839,
+   2409
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.773,
+  "contrast": 1.0,
+  "balance": 0.702,
+  "fill": 0.54,
+  "id": "artic-88423",
+  "size": [
+   843,
+   2409
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "316d1b3d0e35797b"
+ },
+ {
+  "source": "artic",
   "source_id": "88576",
   "title": "Hour of the Sheep [2 pm] (hitsuji no koku), from the series “Sundial of Young Women\" (\"Musume hi-dokei\")",
   "artist": "Kitagawa Utamaro",
@@ -21268,6 +22626,52 @@
   ],
   "flags": [],
   "phash": "4d090d459f9d414d"
+ },
+ {
+  "source": "artic",
+  "source_id": "88986",
+  "title": "Resting in a Palanquin Beneath Cherry Blossoms",
+  "artist": "Suzuki Harunobu",
+  "date": "c. 1767/68",
+  "medium": "Color woodblock print; chuban",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/88986",
+  "image_url": "https://www.artic.edu/iiif/2/ee4c6c43-cfe7-3272-7911-bc95556f53a0/full/1686,/0/default.jpg",
+  "keywords": [
+   "woodblock print",
+   "woodblock print",
+   "Japanese (culture or style)",
+   "print",
+   "asian art"
+  ],
+  "alt": "A work made of color woodblock print; chuban.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   843,
+   1094
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.876,
+  "contrast": 0.932,
+  "balance": 0.838,
+  "fill": 0.837,
+  "id": "artic-88986",
+  "size": [
+   843,
+   1094
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "305c333333331303"
  },
  {
   "source": "artic",
@@ -21838,6 +23242,94 @@
   ],
   "flags": [],
   "phash": "fe666636c61639d9"
+ },
+ {
+  "source": "artic",
+  "source_id": "93101",
+  "title": "Crucifixion, from Passion of Christ",
+  "artist": "Jan Sadeler, I",
+  "date": "1575/1600",
+  "medium": "Engraving in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/93101",
+  "image_url": "https://www.artic.edu/iiif/2/7f2ff64c-edbb-3e9a-ddbf-09e7e39711ac/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving in black on ivory laid paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   93,
+   0,
+   1594,
+   2326
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.937,
+  "contrast": 1.0,
+  "balance": 0.898,
+  "fill": 0.89,
+  "id": "artic-93101",
+  "size": [
+   1686,
+   2326
+  ],
+  "themes": [],
+  "flags": [
+   "violence"
+  ],
+  "phash": "8f135365552b0f87"
+ },
+ {
+  "source": "artic",
+  "source_id": "93104",
+  "title": "Resurrection, from Passion of Christ",
+  "artist": "Jan Sadeler, I",
+  "date": "1575/1600",
+  "medium": "Engraving in black on ivory laid paper",
+  "museum": "Art Institute of Chicago",
+  "license": "CC0",
+  "url": "https://www.artic.edu/artworks/93104",
+  "image_url": "https://www.artic.edu/iiif/2/6a8c780f-f67b-3175-559c-91b3b8d8b07b/full/1686,/0/default.jpg",
+  "keywords": [
+   "engraving",
+   "engraving",
+   "paper (fiber product)",
+   "print",
+   "prints and drawing"
+  ],
+  "alt": "A work made of engraving in black on ivory laid paper.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   93,
+   0,
+   1605,
+   2343
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.946,
+  "contrast": 1.0,
+  "balance": 0.925,
+  "fill": 0.897,
+  "id": "artic-93104",
+  "size": [
+   1686,
+   2343
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "172b33575713178d"
  },
  {
   "source": "artic",
@@ -22502,6 +23994,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "101234",
+  "title": "Canary and Wisteria",
+  "artist": "Utagawa Hiroshige",
+  "date": "mid-1840s",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1920.161",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1920.161/1920.161_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   13,
+   0,
+   1155,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.781,
+  "contrast": 1.0,
+  "balance": 0.75,
+  "fill": 0.521,
+  "id": "cleveland-101234",
+  "size": [
+   1172,
+   3400
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "7d5d5f21b1414315"
+ },
+ {
+  "source": "cleveland",
   "source_id": "101243",
   "title": "Small Bird (Swallow ?) on Cherry Branch",
   "artist": "Utagawa Hiroshige",
@@ -22676,6 +24212,50 @@
   ],
   "flags": [],
   "phash": "4125158585478789"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "101860",
+  "title": "Morning Glory (from the series The Tale of Genji in Elegant Modern Dress)",
+  "artist": "Chōbunsai Eishi",
+  "date": "c. 1790",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1920.522",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1920.522/1920.522_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   34,
+   0,
+   2228,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.891,
+  "contrast": 0.896,
+  "balance": 0.806,
+  "fill": 0.968,
+  "id": "cleveland-101860",
+  "size": [
+   2267,
+   3400
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "215155111958435b"
  },
  {
   "source": "cleveland",
@@ -23893,6 +25473,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "103245",
+  "title": "Woman by a Plum Tree Matched with the Wisteria Maiden (from a series of women compared to figures from Otsu paintings)",
+  "artist": "Yanagawa Shigenobu",
+  "date": "c. early 1830s",
+  "medium": "color woodblock print (surimono)",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1921.319",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1921.319/1921.319_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print (surimono)",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "The print includes a portrayal of the otsu-e maiden behind the dancer to emphasize the subject’s origins in festival dances (see also Wisteria Maiden [1963.96]). The print is a surimono, an elaborately printed image designed for private distribution among friends or members of a poetry club.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3111,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.814,
+  "contrast": 0.916,
+  "balance": 0.787,
+  "fill": 0.705,
+  "id": "cleveland-103245",
+  "size": [
+   3111,
+   3400
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "495921670745461b"
+ },
+ {
+  "source": "cleveland",
   "source_id": "103260",
   "title": "Furuichi Dance at the Hisagataya",
   "artist": "Gakutei Harunobu",
@@ -24934,6 +26558,50 @@
   ],
   "flags": [],
   "phash": "6465254c4c4b4de9"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "104269",
+  "title": "Dinner Service (Rousseau service): Rooster and morning glories (no. 25)",
+  "artist": "Félix Bracquemond",
+  "date": "1866",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1922.411",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1922.411/1922.411_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   20,
+   35,
+   3394,
+   2443
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.835,
+  "contrast": 0.964,
+  "balance": 0.757,
+  "fill": 0.743,
+  "id": "cleveland-104269",
+  "size": [
+   3400,
+   2479
+  ],
+  "themes": [
+   "birds"
+  ],
+  "flags": [],
+  "phash": "d99816360f8b4d74"
  },
  {
   "source": "cleveland",
@@ -31498,6 +33166,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "112103",
+  "title": "Orpheus Charming the Animals",
+  "artist": "Marcantonio Raimondi",
+  "date": "c. 1505",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1930.579",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1930.579/1930.579_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Italy"
+  ],
+  "alt": "In Greek mythology, Orpheus was a singer and poet. He was given a lyre by Apollo, the god of music, and was taught to play by the Muses. His songs, melodiously accompanied by his instrument, were so beautiful that they pacified wild animals, calmed the seas, and animated trees and rocks. Here, a subdued bear is depicted in close proximity to a dog, and stones have gathered at the musician’s feet. The instrument depicted here is a lira da braccio, an instrument played by Leonardo da Vinci at the time when this engraving was made.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2757,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.921,
+  "contrast": 1.0,
+  "balance": 0.942,
+  "fill": 0.796,
+  "id": "cleveland-112103",
+  "size": [
+   2757,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "73687c616151444c"
+ },
+ {
+  "source": "cleveland",
   "source_id": "112105",
   "title": "Neptune Calming the Tempest That Aeolus Raised Against Aeneas's Fleet",
   "artist": "Marcantonio Raimondi",
@@ -33404,6 +35114,48 @@
   "themes": [],
   "flags": [],
   "phash": "72474f4d1f054767"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "118552",
+  "title": "Adrian Brower",
+  "artist": "Schelte Adamsz. Bolswert",
+  "date": "1630–35",
+  "medium": "etching and engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1939.584",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1939.584/1939.584_print.jpg",
+  "keywords": [
+   "Print",
+   "etching and engraving",
+   "Prints",
+   "Flanders"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   74,
+   0,
+   2268,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.877,
+  "contrast": 0.971,
+  "balance": 0.694,
+  "fill": 0.933,
+  "id": "cleveland-118552",
+  "size": [
+   2354,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "6555754143410501"
  },
  {
   "source": "cleveland",
@@ -36275,6 +38027,50 @@
   ],
   "flags": [],
   "phash": "85062b4b2766c4cc"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "121551",
+  "title": "A Winter Morning, - Shovelling Out",
+  "artist": "Winslow Homer",
+  "date": "1871",
+  "medium": "wood engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1942.1389",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1942.1389/1942.1389_print.jpg",
+  "keywords": [
+   "Print",
+   "wood engraving",
+   "Prints",
+   "America"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2653
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.865,
+  "contrast": 1.0,
+  "balance": 0.872,
+  "fill": 0.679,
+  "id": "cleveland-121551",
+  "size": [
+   3400,
+   2653
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "317173b6ce6d79c7"
  },
  {
   "source": "cleveland",
@@ -39314,6 +41110,50 @@
   "themes": [],
   "flags": [],
   "phash": "1b0f676361672745"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "125520",
+  "title": "A Winter Morning on the Quai de l'Hôtel -Dieu",
+  "artist": "Félix Hilaire Buhot",
+  "date": "1876",
+  "medium": "etching, drypoint, aquatint and roulette",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1947.453",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1947.453/1947.453_print.jpg",
+  "keywords": [
+   "Print",
+   "etching, drypoint, aquatint and roulette",
+   "Prints",
+   "France"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   3400,
+   2572
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.89,
+  "contrast": 1.0,
+  "balance": 0.932,
+  "fill": 0.701,
+  "id": "cleveland-125520",
+  "size": [
+   3400,
+   2618
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "dcfe69c997957c38"
  },
  {
   "source": "cleveland",
@@ -43410,6 +45250,94 @@
  },
  {
   "source": "cleveland",
+  "source_id": "134670",
+  "title": "Plantae Selectae:  No. 5 - Anona",
+  "artist": "Georg Dionysius Ehret",
+  "date": "published 1750–73",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1957.191",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1957.191/1957.191_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "Germany, 18th century"
+  ],
+  "alt": "A major problem in horticulture was the lack of a consistent system of classification. The first successful attempt to establish a common nomenclature was in 1724 when 20 London nurserymen published a list of all plants grown in their nurseries. Swedish botanist Carolus Linnaeus’s <em>Systema Naturae</em> was published in 1735; it classified 7,700 plants by their botanic structure and gave them universally applicable two-part Latin names. From then on artists had to combine scientific accuracy with artistic skill. Many of Ehret’s flower portraits were copied by printmakers and published in the great botanical iconographies of his day. His patron Dr. Christoph Jakob Trew engaged the Haids, a distinguished family of Nuremberg etchers, to translate Ehret’s crisp, vigorously drawn paintings into printed illustrations.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   139,
+   0,
+   2333,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.91,
+  "contrast": 0.962,
+  "balance": 0.855,
+  "fill": 0.897,
+  "id": "cleveland-134670",
+  "size": [
+   2463,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "25e5051f17270d09"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "134671",
+  "title": "Plantae Selectae:  No. 37 - Yucca",
+  "artist": "Georg Dionysius Ehret",
+  "date": "published 1750–73",
+  "medium": "engraving, hand-colored",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1957.192",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1957.192/1957.192_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving, hand-colored",
+   "Prints",
+   "Germany, 18th century"
+  ],
+  "alt": "A major problem in horticulture was the lack of a consistent system of classification. The first successful attempt to establish a common nomenclature was in 1724 when 20 London nurserymen published a list of all plants grown in their nurseries. Swedish botanist Carolus Linnaeus’s <em>Systema Naturae</em> was published in 1735; it classified 7,700 plants by their botanic structure and gave them universally applicable two-part Latin names. From then on artists had to combine scientific accuracy with artistic skill. Many of Ehret’s flower portraits were copied by printmakers and published in the great botanical iconographies of his day. His patron Dr. Christoph Jakob Trew engaged the Haids, a distinguished family of Nuremberg etchers, to translate Ehret’s crisp, vigorously drawn paintings into printed illustrations.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   50,
+   0,
+   2244,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.932,
+  "contrast": 1.0,
+  "balance": 0.805,
+  "fill": 0.967,
+  "id": "cleveland-134671",
+  "size": [
+   2287,
+   3400
+  ],
+  "themes": [
+   "botanical"
+  ],
+  "flags": [],
+  "phash": "094d4923170f1b24"
+ },
+ {
+  "source": "cleveland",
   "source_id": "135062",
   "title": "Saint Eustace",
   "artist": "Albrecht Dürer",
@@ -44283,6 +46211,48 @@
   ],
   "flags": [],
   "phash": "88981c2d0d0d6f1d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "136230",
+  "title": "The Arrest of St. Paul",
+  "artist": "Jan I Sadeler",
+  "date": "1581",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1960.127",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1960.127/1960.127_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Flanders"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2852,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 1.0,
+  "balance": 0.983,
+  "fill": 0.769,
+  "id": "cleveland-136230",
+  "size": [
+   2852,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "4969694d506a4868"
  },
  {
   "source": "cleveland",
@@ -46421,6 +48391,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "143199",
+  "title": "The Fan (L'Eventail)",
+  "artist": "Agostino Carracci",
+  "date": "c. 1589–95",
+  "medium": "etching",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1967.163",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1967.163/1967.163_print.jpg",
+  "keywords": [
+   "Print",
+   "etching",
+   "Prints",
+   "Italy"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   59,
+   0,
+   2253,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 0.938,
+  "balance": 0.915,
+  "fill": 0.95,
+  "id": "cleveland-143199",
+  "size": [
+   2309,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "14173b550f2d8161"
+ },
+ {
+  "source": "cleveland",
   "source_id": "143300",
   "title": "The Passion:  The Crucifixion",
   "artist": "Urs Graf the Elder",
@@ -46592,6 +48604,48 @@
   "themes": [],
   "flags": [],
   "phash": "717179f9f9ccccc1"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "144595",
+  "title": "Documents Decoratifs:  Oriental Poppies",
+  "artist": "Alphonse Mucha",
+  "date": "1901–2",
+  "medium": "lithograph",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1969.236",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1969.236/1969.236_print.jpg",
+  "keywords": [
+   "Print",
+   "lithograph",
+   "Prints",
+   "Czechoslovakia, late 19th-early 20th century"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   195,
+   116,
+   2218,
+   3252
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.95,
+  "contrast": 1.0,
+  "balance": 0.872,
+  "fill": 0.961,
+  "id": "cleveland-144595",
+  "size": [
+   2400,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "1d352941252d5515"
  },
  {
   "source": "cleveland",
@@ -47153,6 +49207,52 @@
   ],
   "flags": [],
   "phash": "586d6561412c592d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "147582",
+  "title": "Saint Francis Receiving the Stigmata",
+  "artist": "Agostino Carracci",
+  "date": "1586",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1973.8",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1973.8/1973.8_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Italy"
+  ],
+  "alt": "Italian artist Agostino Carracci combined Marcantonio Raimondi’s system for creating light and shadow with Cornelis Cort’s recent innovation—the swelled, crossed line—to convey the volume, light, and drama of late Renaissance art. Subjects like Saint Francis, who receives Christ’s stigmata (wounds of the Crucifixion) amid a lush landscape in this print, were popular at the time. To create the rock face, Agostino engraved his marks densely and in organized sections. He added swelled, crossed lines to animate the formation and distinguish it from the figure of the saint. Agostino’s techniques greatly influenced engravers seeking ways to replicate the rich, dark contrasts of paintings.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   83,
+   0,
+   2277,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.843,
+  "contrast": 0.96,
+  "balance": 0.604,
+  "fill": 0.924,
+  "id": "cleveland-147582",
+  "size": [
+   2374,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [
+   "violence"
+  ],
+  "phash": "59296391d3199c74"
  },
  {
   "source": "cleveland",
@@ -48190,6 +50290,50 @@
    "nudity"
   ],
   "phash": "711111595b41714d"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "149556",
+  "title": "Christ Appearing to Mary Magdalen",
+  "artist": "Cornelis Cort",
+  "date": "1567",
+  "medium": "engraving",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1979.131",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1979.131/1979.131_print.jpg",
+  "keywords": [
+   "Print",
+   "engraving",
+   "Prints",
+   "Netherlands, 16th century"
+  ],
+  "alt": "Called the Michelangelo of small works, Giulio Clovio was known for translating the monumental forms of Michelangelo into works on the smallest scale, such as illuminated manuscripts. This engraving (made after Clovio’s design) sets the bold, lean, and twisting bodies of Christ and Mary Magdalene against a garden scene more typical of manuscript illuminations. The print was engraved and published in Antwerp, a center for print and book publishing in the second half of the 1500s. The dissemination of this and other such works spread Michelangelo’s figural style throughout Europe.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   165,
+   0,
+   2359,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.878,
+  "contrast": 1.0,
+  "balance": 0.726,
+  "fill": 0.869,
+  "id": "cleveland-149556",
+  "size": [
+   2526,
+   3400
+  ],
+  "themes": [
+   "macabre"
+  ],
+  "flags": [],
+  "phash": "5458685955624d69"
  },
  {
   "source": "cleveland",
@@ -51327,6 +53471,51 @@
   ],
   "flags": [],
   "phash": "6b2537272f3b197f"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "159272",
+  "title": "The Woman with the Spider Web between Bare Trees",
+  "artist": "Caspar David Friedrich",
+  "date": "1803",
+  "medium": "woodcut",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1995.68",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1995.68/1995.68_print.jpg",
+  "keywords": [
+   "Print",
+   "woodcut",
+   "Prints",
+   "Germany, early 19th Century"
+  ],
+  "alt": "For Friedrich, landscape was the expression of spirituality and a personal connection with God. By isolating individual objects in this composition and rendering them in specific detail, such as the tree, spider web, and thistles, Friedrich gave them a heightened clarity that destabilizes the familiar and suggests a hidden, sacred significance within organic forms. The viewer’s dilemma—deciding upon the meaning and significance of the scene—is echoed by the woman herself who gazes toward the evening sky. Her pose and gesture suggest a searching awareness that evokes melancholy and suspended resolution. Surrounding her are symbols of mortality in the barren trees, thistles, a caught fly, and the setting sun. In this woodcut, Friedrich depicted for one of the first times a theme that became a leitmotif, what art historians have called \"the drama of the self facing the universe.\"",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   164,
+   0,
+   2353,
+   3393
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.939,
+  "contrast": 1.0,
+  "balance": 0.896,
+  "fill": 0.9,
+  "id": "cleveland-159272",
+  "size": [
+   2474,
+   3400
+  ],
+  "themes": [
+   "astronomy",
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "351c9c1d4d4d6561"
  },
  {
   "source": "cleveland",
@@ -55589,6 +57778,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "457380",
+  "title": "Saint Dorothy",
+  "artist": "Hans Springinklee",
+  "date": "c. 1519–20",
+  "medium": "Woodcut printed in black oil-based ink and hand colored with ochre wash, heightened with white, silver, and touches of gold",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2022.99",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2022.99/2022.99_print.jpg",
+  "keywords": [
+   "Print",
+   "Woodcut printed in black oil-based ink and hand colored with ochre wash, heightened with white, silver, and touches of gold",
+   "Prints",
+   "Germany"
+  ],
+  "alt": "This deceivingly simple print is a work of printmaking history. To create the golden color of the sheet, the paper was washed with an ochre-colored paint over which the black lines were printed. An artist then embellished the cloak and crown of the saint with silver and gold and other areas with white. On the left side of the print, the child, basket, and thistle held by Saint Dorothy are all contained within a vertical line. This indicates where a part of the block was removable, so that another block featuring different attributes (and thus re-assigning the identity of the female saint) could be inserted and printed. The print’s potential re-purposing shows the popularity of prints, many of which were inserted into prayer books in Renaissance Germany.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   30,
+   32,
+   2180,
+   3364
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.954,
+  "contrast": 1.0,
+  "balance": 0.864,
+  "fill": 0.983,
+  "id": "cleveland-457380",
+  "size": [
+   2221,
+   3400
+  ],
+  "themes": [
+   "woodcuts"
+  ],
+  "flags": [],
+  "phash": "4d4d9f3f3d1b1917"
+ },
+ {
+  "source": "cleveland",
   "source_id": "457386",
   "title": "A View of the Vestibule of Saint Mary at Rome",
   "artist": "Georges Francois Blondel",
@@ -56857,6 +59090,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "679085",
+  "title": "Two Beauties Inspect a Golden Lotus",
+  "artist": "Unknown artist",
+  "date": "1736–95",
+  "medium": "Hanging scroll; polychrome woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.57",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.57/2025.57_print.jpg",
+  "keywords": [
+   "Print",
+   "Hanging scroll; polychrome woodblock print; ink and color on paper",
+   "Chinese Art",
+   "China, Qing dynasty (1644–1911), Qianlong period (1736–95)"
+  ],
+  "alt": "In the 1600s, printing flourished in such Jiangnan cities as Nanjing, Suzhou, Hangzhou, and Huizhou, evolving from privately enjoyed illustrated books printed in color to more commercialized single-sheet color prints that were hung on walls and became part of the rich urban visual culture.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1867,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.93,
+  "contrast": 1.0,
+  "balance": 0.917,
+  "fill": 0.851,
+  "id": "cleveland-679085",
+  "size": [
+   1867,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "7874e8c994386ac4"
+ },
+ {
+  "source": "cleveland",
   "source_id": "679088",
   "title": "Picture of a Cat, a Bird, and a Crabapple",
   "artist": "Unknown artist",
@@ -57024,6 +59299,48 @@
   "themes": [],
   "flags": [],
   "phash": "cc26675b4d2b1ecc"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "679117",
+  "title": "Beauties with Orchids",
+  "artist": "Unknown artist",
+  "date": "1736–95",
+  "medium": "Polychrome woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.89",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.89/2025.89_print.jpg",
+  "keywords": [
+   "Print",
+   "Polychrome woodblock print; ink and color on paper",
+   "Chinese Art",
+   "China, Qing dynasty (1644–1911), Qianlong reign (1736–95)"
+  ],
+  "alt": "In the 1600s, printing flourished in such Jiangnan cities as Nanjing, Suzhou, Hangzhou, and Huizhou, evolving from privately enjoyed illustrated books printed in color to more commercialized single-sheet color prints that were hung on walls and became part of the rich urban visual culture.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   19,
+   52,
+   2521,
+   3355
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.934,
+  "contrast": 1.0,
+  "balance": 0.929,
+  "fill": 0.852,
+  "id": "cleveland-679117",
+  "size": [
+   2539,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "e6ca963636062622"
  },
  {
   "source": "cleveland",
@@ -57471,6 +59788,48 @@
  },
  {
   "source": "cleveland",
+  "source_id": "679377",
+  "title": "Plum and Camellia in a Bronze Vase",
+  "artist": "Unknown artist",
+  "date": "1700–1750",
+  "medium": "Multicolor woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2025.127",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2025.127/2025.127_print.jpg",
+  "keywords": [
+   "Print",
+   "Multicolor woodblock print; ink and color on paper",
+   "Chinese Art",
+   "Southeast China, Suzhou, Qing dynasty (1644–1911)"
+  ],
+  "alt": "In the 1600s, printing flourished in such Jiangnan cities as Nanjing, Suzhou, Hangzhou, and Huizhou, evolving from privately enjoyed illustrated books printed in color to more commercialized single-sheet color prints that were hung on walls and became part of the rich urban visual culture.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2757,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.823,
+  "contrast": 0.871,
+  "balance": 0.787,
+  "fill": 0.796,
+  "id": "cleveland-679377",
+  "size": [
+   2757,
+   3400
+  ],
+  "themes": [],
+  "flags": [],
+  "phash": "c81a3c99961333b3"
+ },
+ {
+  "source": "cleveland",
   "source_id": "681922",
   "title": "Seashore with a High Sea",
   "artist": "Magdalena van de Passe",
@@ -57819,6 +60178,51 @@
  },
  {
   "source": "cleveland",
+  "source_id": "78717",
+  "title": "Eight Scenes of Cherry Blossom: Arashiyama",
+  "artist": "Yoshida Hiroshi",
+  "date": "after 1935",
+  "medium": "Woodblock print; ink and color on paper",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2016.86",
+  "image_url": "https://openaccess-cdn.clevelandart.org/2016.86/2016.86_print.jpg",
+  "keywords": [
+   "Print",
+   "Woodblock print; ink and color on paper",
+   "Prints",
+   "Japan, Shōwa period (1926–89)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   83,
+   0,
+   2277,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.892,
+  "contrast": 1.0,
+  "balance": 0.71,
+  "fill": 0.93,
+  "id": "cleveland-78717",
+  "size": [
+   2358,
+   3400
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "475d0d1f4755717c"
+ },
+ {
+  "source": "cleveland",
   "source_id": "79084",
   "title": "The Hare (Le Lièvre)",
   "artist": "Félix Bracquemond",
@@ -58082,6 +60486,50 @@
  },
  {
   "source": "cleveland",
+  "source_id": "95371",
+  "title": "Sanjo Kantaro as a Young Woman Standing in a Wisteria Arbor",
+  "artist": "Torii Kiyonobu I",
+  "date": "c. early or mid 1730s",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1916.1128",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1916.1128/1916.1128_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "This rare, hand-colored print incorporates a technique called urushi-e, literally \"lacquer picture,\" in which the artist paints deer glue over areas of black pigment, producing a lustrous effect reminiscent of lacquer. Metal filings were sometimes sprinkled onto the pigment for decorative effect. Kiyonobu’s prints are characteristically hand-colored and outlined in black. Inspired by a family tradition of painters of Kabuki posters, Kiyonobu created prints mainly of actors and scenes from plays.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   7,
+   0,
+   1769,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.941,
+  "contrast": 1.0,
+  "balance": 1.0,
+  "fill": 0.803,
+  "id": "cleveland-95371",
+  "size": [
+   1787,
+   3400
+  ],
+  "themes": [
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "47370f0f3165474f"
+ },
+ {
+  "source": "cleveland",
   "source_id": "95379",
   "title": "The Chofu Tama River in Musashi Province (from the series The Six Tama Rivers of the Floating World)",
   "artist": "Kitao Shigemasa",
@@ -58213,6 +60661,97 @@
   ],
   "flags": [],
   "phash": "7f07615f01237319"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "95396",
+  "title": "Chinese Official Pausing on a Bridge to View the Snow (from the series A True Mirror of Chinese and Japanese Verse)",
+  "artist": "Katsushika Hokusai",
+  "date": "1834–5",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1916.1149",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1916.1149/1916.1149_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1548,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.888,
+  "contrast": 1.0,
+  "balance": 0.922,
+  "fill": 0.706,
+  "id": "cleveland-95396",
+  "size": [
+   1560,
+   3400
+  ],
+  "themes": [
+   "architecture",
+   "japanese-prints",
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3d4dd3190d4d2131"
+ },
+ {
+  "source": "cleveland",
+  "source_id": "95404",
+  "title": "Hatsuito of the Yamashiroya Likened to Bush Clover, from Beauties of the Floating World Compared to Flowers",
+  "artist": "Suzuki Harunobu",
+  "date": "1769–70",
+  "medium": "color woodblock print",
+  "museum": "Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/1916.1157",
+  "image_url": "https://openaccess-cdn.clevelandart.org/1916.1157/1916.1157_print.jpg",
+  "keywords": [
+   "Print",
+   "color woodblock print",
+   "Japanese Art",
+   "Japan, Edo period (1615–1868)"
+  ],
+  "alt": "Courtesan Hatsuito of a brothel named Yamashiroya is likened to autumnal bush clover in this series comparing the qualities of courtesans to flowers. Hatsuito ties her servant’s obi sash while a gibbon emerges from a painting in the room’s viewing alcove to offer a love letter on which Hatsuito’s name appears. Gibbons reaching in vain for the moon’s reflection in water is a common metaphor for the deluded mind, and bush clover in moonlight is a popular seasonal motif. Here, the ideas are combined as the gibbon woos this unattainable beauty.",
+  "retrieved": "2026-12-20",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2582,
+   3400
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.944,
+  "contrast": 1.0,
+  "balance": 0.963,
+  "fill": 0.85,
+  "id": "cleveland-95404",
+  "size": [
+   2582,
+   3400
+  ],
+  "themes": [
+   "botanical",
+   "japanese-prints"
+  ],
+  "flags": [],
+  "phash": "473135257f431557"
  },
  {
   "source": "cleveland",
