@@ -115,7 +115,7 @@ No card says “today” or “of the day”, because the order is shuffled. Dat
 
 **Themed packs**
 
-A theme biases the art draw (and optionally quotes) toward a tag. A rotation theme never breaks the no-repeat rule: if the pool runs short of unseen art in a theme, general art fills the gap. A holiday theme (winter, macabre, spring botanical) may instead reuse its own works at least 6 weeks old, only as many as it needs for its label (a quarter of the art; decided Dec 20, 2026).
+A theme biases the art draw (and optionally quotes) toward a tag. A rotation theme never breaks the no-repeat rule: if the pool runs short of unseen art in a theme, general art fills the gap. During its configured dates, a holiday theme (winter, macabre, spring botanical) may reuse its own works at least 6 weeks old, only as many as it needs for its label (a quarter of the art; decided Dec 20, 2026).
 
 - **Auto mode (default):** one themed pack every 4 packs, rotating through `themes.rotation`.
 - **Holiday overrides:** fixed date ranges always win, e.g. late October (macabre engravings), December (winter scenes), spring (botanical plates).
@@ -130,7 +130,7 @@ A theme biases the art draw (and optionally quotes) toward a tag. A rotation the
 
 | Card | Source | Stored as | License handling |
 | --- | --- | --- | --- |
-| Art | Art Institute of Chicago and Cleveland Museum of Art searches, The Met by object ID (its search API now sits behind bot protection), Rijksmuseum later | `pool/art/*.png` (dithered art regions) + `pool/art.json` | Public domain or CC0 only; license field per image |
+| Art | Art Institute of Chicago and Cleveland Museum of Art searches, The Met by object ID (its search API now sits behind bot protection), Library of Congress maps, Project Gutenberg illustrations, National Gallery of Art open data | `pool/art/*.png` (dithered art regions) + `pool/art.json` | Public domain or CC0 only; license field per image |
 | Quotes | Public-domain authors and editions, cross-checked against Wikiquote sourced entries | `data/quotes.json` | Public domain only by default; `modern_ratio` setting available, default 0 |
 | Words | Curated everyday-word list; MVP definitions and examples are written for Frontispiece (CC0), Wiktionary for the full import | `data/words.json` (about 1,500 words) | CC0 for original records; CC BY-SA, attributed per record, for imported ones |
 | History | Wikimedia “On this day” feed plus the linked article’s summary, all 366 days fetched once | `data/history/MM-DD.json` | CC BY-SA, attributed per record |
@@ -261,12 +261,12 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
   "filters": { "no_nudity": false, "no_violence": false },
 
   "art": {
-    "pool_target": 100,
+    "pool_target": 2000,
     "min_score": 0.55,
     "allow_wide": true,
     "wide_layout": "rotate",
     "wide_rotation": "ccw",
-    "sources": ["artic", "met", "cleveland", "loc", "rijksmuseum"]
+    "sources": ["artic", "met", "cleveland", "loc", "nga"]
   },
 
   "quotes": { "modern_ratio": 0, "max_chars": 220 },
@@ -304,7 +304,7 @@ All settings live in `config.json` at the repo root. Edit it on github.com; the 
 | `filters.no_nudity`, `filters.no_violence` | true, false | false (allowed) |
 | `art.wide_layout` | `rotate` (sideways, fills the screen), `fit` (upright with margins) | `rotate` |
 | `art.wide_rotation` | `ccw` (art’s top on the screen’s left), `cw` | `ccw` |
-| `art.pool_target` | Raised in stages: 100, 500, 2,000 | 100 |
+| `art.pool_target` | Maximum pool size for new imports | 2,000 |
 | `quotes.modern_ratio` | 0 to 0.5 | 0 |
 | `history.avoid` | Category words; matching entries rank lower, not removed | war, disaster, death |
 | `themes.mode` | `auto`, `off`, `manual` | `auto` |
@@ -516,10 +516,10 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 
 - [x] *(Dec 19: done, deployed from `worker/` and tested with a real dispatch; see [PHASE2.md](PHASE2.md).)* Cloudflare cron trigger as the main clock: a small Worker with Cron Triggers (Thursday and Saturday evenings, plus the backup mornings) calls GitHub's `workflow_dispatch` API for `draft-pack` and `publish-pack`. Dispatch runs start within seconds and aren't subject to the 60-day pause. The Worker holds a fine-grained GitHub token limited to this repo with Actions: write, stored as a Worker secret (renew it before it expires). The GitHub schedules stay as a backup; every run is idempotent, so a double trigger does nothing. The Worker can also read `status.json` and flag an overdue pack.
 
-- [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection.
+- [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection. *(Dec 20: fetch, dHash and selection in use. X4 scorecards available, calibration pending.)*
 - [x] *(Dec 19: all 366 history days, 539 checked quotes, 1,500 original CC0 words, `CREDITS.md` generated; see [PHASE2.md](PHASE2.md).)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
 - [x] *(Dec 19: rotation, `themes.force`, holidays for winter, macabre and spring botanical; labels need a quarter of the art; simulated 60 weeks all labelled; see [PHASE2.md](PHASE2.md).)* Themes and holiday overrides.
-- [ ] Grow the pool to 500, then 2,000. *(Dec 19: 1,176, with 148 maps from the Library of Congress; 500 reached.)*
+- [ ] Grow the pool to 500, then 2,000. *(Dec 20: 1,559 works, including 31 winter illustrations. The build honors `art.pool_target`.)*
 
 **Phase 3 — Companion pages**
 

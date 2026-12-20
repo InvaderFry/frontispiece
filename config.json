@@ -11,12 +11,12 @@
   "filters": { "no_nudity": false, "no_violence": false },
 
   "art": {
-    "pool_target": 100,
+    "pool_target": 2000,
     "min_score": 0.55,
     "allow_wide": true,
     "wide_layout": "rotate",
     "wide_rotation": "ccw",
-    "sources": ["artic", "met", "cleveland", "loc"]
+    "sources": ["artic", "met", "cleveland", "loc", "nga"]
   },
 
   "quotes": { "modern_ratio": 0, "max_chars": 220 },

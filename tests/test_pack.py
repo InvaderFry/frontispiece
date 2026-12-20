@@ -330,4 +330,34 @@ def test_a_holiday_pack_reuses_old_theme_works_for_its_label(cfg):
     quota = P.themed_quota(ids, usage, "winter", "2027-12-05", 21, holiday=True)
     assert len(quota) == P.label_quota(21) and set(quota) <= set(winter)
     assert P.themed_quota(ids, usage, "birds", "2027-12-05", 21) == []
-    assert P.is_holiday(cfg, "winter") and not P.is_holiday(cfg, "birds") and not P.is_holiday(cfg, None)
+    general = [i for i in ids if i not in usage][:21]
+    for size, available in [(2, 6), (21, 5)]:
+        assert not P.themed_quota(general + winter[:available], usage, "winter",
+                                  "2027-12-05", size, holiday=True)
+    assert P.is_holiday(cfg, "winter", START)
+    assert not P.is_holiday(cfg, "birds", START)
+    assert not P.is_holiday(cfg, None, START)
+
+
+def test_rotation_with_a_holiday_name_still_observes_no_repeat(cfg):
+    cfg["themes"]["holidays"].append({"name": "botanical", "from": "04-15", "to": "04-30"})
+    assert P.is_holiday(cfg, "botanical", date(2027, 4, 18))
+    assert not P.is_holiday(cfg, "botanical", date(2027, 5, 2))
+
+
+def test_simulation_restores_state_after_error(state, monkeypatch):
+    import sys
+    from tools import simulate
+    original = P.source_commit
+
+    def fail(start, weeks):
+        assert P.STATE != state
+        assert simulate.pub.PACKS.parent == P.STATE
+        raise RuntimeError("simulation stopped")
+
+    monkeypatch.setattr(simulate, "simulate", fail)
+    monkeypatch.setattr(sys, "argv", ["simulate"])
+    with pytest.raises(RuntimeError, match="simulation stopped"):
+        simulate.main()
+    assert P.STATE == state and simulate.pub.PACKS == state / "packs.json"
+    assert P.source_commit is original

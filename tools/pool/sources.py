@@ -5,6 +5,7 @@ largest practical JPEG. Only public-domain / CC0 works are returned.
 
 - artic: Art Institute of Chicago API + IIIF (public-domain flag).
 - cleveland: Cleveland Museum of Art open access (CC0 flag).
+- nga: National Gallery of Art open-data CSVs and primary open-access IIIF images.
 - met: The Met, by object ID only (its search endpoint now sits behind bot
   protection; object lookups still work).
 - loc: Library of Congress Geography and Map Division (maps). Its digitized maps are
@@ -14,12 +15,14 @@ largest practical JPEG. Only public-domain / CC0 works are returned.
 """
 from __future__ import annotations
 
+import csv
 import http.client
 import json
 import re
 import time
 import urllib.parse
 import urllib.request
+from pathlib import Path
 
 USER_AGENT = "card-pack-builder/0.1 (python urllib)"
 ARTIC_FIELDS = ["id", "title", "image_id", "is_public_domain", "artist_title", "date_display",
@@ -177,4 +180,42 @@ def loc(query: str, limit: int, known=frozenset()) -> list[dict]:
             "source_size": [None, None], "alt": " ".join(notes),
         })
         taken += 1
+    return out
+
+
+def nga(directory: Path, query: str) -> list[dict]:
+    """Join NGA open-data objects to primary open-access images in one pass per CSV.
+
+    Match any whole title word. Keep the large catalog files outside the repository.
+    """
+    words = set(query.casefold().split())
+    works = {}
+    with (directory / "objects.csv").open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            if row["classification"] not in {"Print", "Drawing", "Painting"}:
+                continue
+            if row["accessioned"] != "1" or row["isvirtual"] != "0":
+                continue
+            if row["title"].casefold().endswith("[reverse]"):
+                continue
+            if words.intersection(re.findall(r"\w+", row["title"].casefold())):
+                works[row["objectid"]] = row
+    out = []
+    with (directory / "published_images.csv").open(encoding="utf-8-sig", newline="") as f:
+        for image in csv.DictReader(f):
+            oid = image["depictstmsobjectid"]
+            if oid not in works or image["viewtype"] != "primary" or image["openaccess"] != "1":
+                continue
+            if not re.fullmatch(r"https://api\.nga\.gov/iiif/[0-9a-f-]{36}", image["iiifurl"]):
+                continue
+            row = works.pop(oid)
+            out.append({
+                "source": "nga", "source_id": oid, "title": row["title"],
+                "artist": row["attribution"] or "Unknown artist", "date": row["displaydate"],
+                "medium": row["medium"], "museum": "National Gallery of Art",
+                "license": "Public domain",
+                "url": f"https://www.nga.gov/collection/art-object-page.{oid}.html",
+                "image_url": image["iiifurl"] + "/full/!1686,1686/0/default.jpg",
+                "keywords": [row["classification"]], "alt": image.get("assistivetext", ""),
+            })
     return out

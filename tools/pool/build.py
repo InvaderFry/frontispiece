@@ -63,7 +63,7 @@ THEMES = {
     "macabre": r"skelet|death|devil|witch|ghost|demon|skull|macabre|grave",
 }
 FLAGS = {
-    "nudity": r"\bnude|naked|bather|bathing|venus|adam and eve|\beve\b|nymph",
+    "nudity": r"\bnude|naked|bather|bathing|venus|adam and eve|(?<!christmas )\beve\b|nymph",
     "violence": r"battle|\bwar\b|massacre|martyr|murder|execution|crucifi|slaughter|beheading|disasters of war|combat",
 }
 
@@ -195,7 +195,13 @@ def main() -> None:
     ap.add_argument("--rerender", action="store_true")
     ap.add_argument("--retag", action="store_true", help="recompute theme tags and flags from each record")
     ap.add_argument("--limit", type=int, help="stop after this many new works")
+    ap.add_argument("--nga", type=Path, help="search only NGA open data in this directory")
+    ap.add_argument("--query", help="NGA title words, e.g. 'snow winter skating'")
     args = ap.parse_args()
+    if args.limit is not None and args.limit < 1:
+        ap.error("--limit must be positive")
+    if bool(args.nga) != bool(args.query) or (args.nga and (args.retag or args.rerender)):
+        ap.error("use --nga and --query together for a new batch")
     cfg = cfgmod.load()
     ART_DIR.mkdir(parents=True, exist_ok=True)
     pool = load_json(ART_JSON, [])
@@ -219,13 +225,24 @@ def main() -> None:
             print(f"{i + 1}/{len(pool)} {rec['id']} {rec['layout']}/{rec['mode']} {rec['score']}")
         return save(pool)
 
+    remaining = cfg["art"].get("pool_target", 2000) - len(pool)
+    if remaining <= 0:
+        print(f"pool target reached ({len(pool)} works)")
+        return
+    limit = min(remaining, args.limit) if args.limit else remaining
     skip = set(skip_file.get("ids", []))
     have = {r["id"] for r in pool}
     titles = {(r["title"].lower(), r["artist"].lower()) for r in pool}
     queries = load_json(POOL / "queries.json", {})
+    enabled = cfg["art"].get("sources", ["artic", "cleveland", "loc", "met"])
     candidates = []
+    if args.nga:
+        if "nga" not in enabled:
+            ap.error("enable nga in art.sources")
+        candidates = sources.nga(args.nga, args.query)
+        enabled = []
     for source in ("artic", "cleveland", "loc"):
-        if source not in cfg["art"].get("sources", [source]):
+        if source not in enabled:
             continue
         for q in queries.get(source, []):
             try:
@@ -238,7 +255,7 @@ def main() -> None:
                 continue
             print(f"{source} “{q['q']}”: {len(found)}")
             candidates += found
-    if "met" in cfg["art"].get("sources", ["met"]):
+    if "met" in enabled:
         for oid in queries.get("met", []):
             try:
                 r = sources.met(oid)
@@ -270,6 +287,9 @@ def main() -> None:
         if not result:
             continue
         rec, out = result
+        if rec["score"] < cfg["art"].get("min_score", 0):
+            print(f"  skip {rid}: score {rec['score']} below art.min_score")
+            continue
         dup = next((p for p in pool if hamming(p["phash"], rec["phash"]) <= 6), None)
         if dup:
             print(f"  skip {rid}: looks like {dup['id']}")
@@ -281,7 +301,7 @@ def main() -> None:
         added += 1
         print(f"+ {rid} {rec['layout']}/{rec['mode']} score {rec['score']} {rec['themes']} {rec['title'][:60]}")
         save(pool)
-        if args.limit and added >= args.limit:
+        if added >= limit:
             break
     save(pool)
     print(f"added {added}; pool has {len(pool)} works")

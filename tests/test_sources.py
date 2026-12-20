@@ -209,3 +209,74 @@ def _png(w: int, h: int) -> bytes:
     buf = io.BytesIO()
     Image.new("L", (w, h), 128).save(buf, "PNG")
     return buf.getvalue()
+
+
+def test_nga_matches_only_primary_open_access_flat_works(tmp_path):
+    (tmp_path / "objects.csv").write_text(
+        "objectid,title,attribution,displaydate,medium,classification,accessioned,isvirtual\n"
+        "1,Snow at dawn,A,1899,oil,Painting,1,0\n"
+        "2,Winter,B,1900,ink,Drawing,1,0\n"
+        "3,Winter,C,1901,bronze,Sculpture,1,0\n"
+        "4,Office,D,1902,ink,Print,1,0\n"
+        "5,Winter [reverse],D,1902,ink,Print,1,0\n")
+    url = "https://api.nga.gov/iiif/02d6ebca-0992-4be5-9e1e-06749ec65449"
+    (tmp_path / "published_images.csv").write_text(
+        "depictstmsobjectid,viewtype,openaccess,iiifurl\n"
+        f"1,detail,1,{url}\n2,primary,0,{url}\n3,primary,1,{url}\n4,primary,1,{url}\n5,primary,1,{url}\n")
+    assert sources.nga(tmp_path, "snow winter ice") == []
+    with (tmp_path / "published_images.csv").open("a") as f:
+        f.write(f"1,primary,1,{url}\n")
+    work, = sources.nga(tmp_path, "snow winter ice")
+    assert work["source_id"] == "1" and work["artist"] == "A"
+    assert work["image_url"] == url + "/full/!1686,1686/0/default.jpg"
+
+
+@pytest.mark.parametrize("target,limit,expected", [(1, 2, 1), (3, 1, 1), (2, 3, 2)])
+def test_pool_target_and_batch_limit(tmp_path, monkeypatch, target, limit, expected):
+    import sys
+    from PIL import Image
+    build = _build_in(tmp_path, monkeypatch, {"artic": [{"q": "snow", "limit": 3}]}, ["artic"])
+    build.cfgmod.load()["art"]["pool_target"] = target
+    works = [dict(source="artic", source_id=i, title=str(i), artist="A", medium="ink",
+                  keywords=["print"]) for i in range(3)]
+    monkeypatch.setattr(build.sources, "artic", lambda *a: works)
+
+    def process(r, *args):
+        return dict(r, id=build.slug_id(r), phash="ff" * r["source_id"] or "00",
+                    layout="portrait", mode="fit", score=1 if r["source_id"] else .2, themes=[]), Image.new("L", (2, 2))
+
+    monkeypatch.setattr(build, "process", process)
+    monkeypatch.setattr(sys, "argv", ["build", "--limit", str(limit)])
+    build.main()
+    assert len(json.loads(build.ART_JSON.read_text())) == expected
+    assert not (build.ART_DIR / "artic-0.png").exists()
+    build.cfgmod.load()["art"]["pool_target"] = 1
+    monkeypatch.setattr(build.sources, "artic", lambda *a: pytest.fail("target already reached"))
+    build.main()
+    assert len(json.loads(build.ART_JSON.read_text())) == expected
+
+
+def test_christmas_eve_does_not_flag_nudity():
+    from tools.pool.build import tags_for
+    work = dict(source="nga", source_id="1", medium="print")
+    assert tags_for(dict(work, title="Christmas Eve")) == (["winter"], [])
+    assert tags_for(dict(work, title="Adam and Eve"))[1] == ["nudity"]
+
+
+def test_device_scorecard_joins_slots_to_metrics(tmp_path, capsys):
+    import csv
+    from tools.pool import scorecard
+    record = {"pack_id": "2026-12-20", "revision": 1,
+              "cards": [{"slot": 1, "type": "calendar"}, {"slot": 2, "type": "art", "id": "a"}]}
+    work = dict(id="a", title="Snow, Ice", layout="wide", score=.8, contrast=.9, balance=.7, fill=.8)
+    row, = scorecard.rows(record, {"a": work})
+    assert row["slot"] == 2 and row["title"] == work["title"]
+    path = tmp_path / "ratings.csv"
+    with path.open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=scorecard.FIELDS)
+        writer.writeheader()
+        writer.writerow(row)
+        writer.writerow(dict(row, rating="Keep"))
+    scorecard.summarize([path])
+    output = capsys.readouterr().out
+    assert "keep 1" in output and "drop 0" in output and "mean score 0.800" in output

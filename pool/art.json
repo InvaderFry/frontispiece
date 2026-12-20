@@ -61697,6 +61697,1277 @@
   "phash": "556d6f7d5d332771"
  },
  {
+  "source": "gutenberg",
+  "source_id": "22406-p012",
+  "title": "Making Grim Faces",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p012.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   580,
+   2540,
+   3080
+  ],
+  "layout": "portrait",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.813,
+  "contrast": 0.982,
+  "balance": 0.702,
+  "fill": 0.698,
+  "id": "gutenberg-22406-p012",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "d20d072707253986"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "22406-p013",
+  "title": "Among the Little People of the Snow",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p013.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   670,
+   2540,
+   2520
+  ],
+  "layout": "wide",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.82,
+  "contrast": 1.0,
+  "balance": 0.738,
+  "fill": 0.662,
+  "id": "gutenberg-22406-p013",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "a01f674f37360cb4"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "22406-p017",
+  "title": "The Great Linden",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p017.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   610,
+   2540,
+   2360
+  ],
+  "layout": "wide",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.824,
+  "contrast": 1.0,
+  "balance": 0.714,
+  "fill": 0.7,
+  "id": "gutenberg-22406-p017",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "803f3767771c3e84"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "22406-p030",
+  "title": "She Strove to Wake the Sleeper",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p030.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   550,
+   2540,
+   2440
+  ],
+  "layout": "wide",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.806,
+  "contrast": 1.0,
+  "balance": 0.707,
+  "fill": 0.648,
+  "id": "gutenberg-22406-p030",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4e1921191d079282"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "22406-p035",
+  "title": "From Mountain-Peak, and Cloud, and Icy Hall",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p035.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   470,
+   2540,
+   2180
+  ],
+  "layout": "wide",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.838,
+  "contrast": 1.0,
+  "balance": 0.745,
+  "fill": 0.716,
+  "id": "gutenberg-22406-p035",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "b427231f1ea696c8"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "22406-p037",
+  "title": "In the Snow",
+  "artist": "Alfred Fredericks, engraved by A. Bobbett",
+  "date": "1873",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/22406",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/The-Little-People-of-the-Snow_22406/bd02658fef1ff9cb9065eec99d7916a14aeb45b0/22406-page-images/p037.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "The Little People of the Snow",
+  "retrieved": "2026-12-19",
+  "box": [
+   230,
+   560,
+   2540,
+   2390
+  ],
+  "layout": "wide",
+  "mode": "fit",
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.809,
+  "contrast": 1.0,
+  "balance": 0.693,
+  "fill": 0.669,
+  "id": "gutenberg-22406-p037",
+  "size": [
+   2768,
+   3866
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "d40b0f1b37ac3e80"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "28098-p0030-insert1",
+  "title": "On the Other Side of the Mountain Stood the Dismal Hut",
+  "artist": "J. Gurner Fisher",
+  "date": "1897",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/28098",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Holiday-Tales--Christmas-in-the-Adirondacks_28098/f1c30253b71a9904bfb6e264a335a4cdaf144a8f/28098-page-images/p0030-insert1.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Holiday Tales: Christmas in the Adirondacks",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   50,
+   17,
+   2018,
+   3068
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.954,
+  "contrast": 1.0,
+  "balance": 0.867,
+  "fill": 0.98,
+  "id": "gutenberg-28098-p0030-insert1",
+  "size": [
+   2053,
+   3068
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "736325634b5d4d71"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-032-lg",
+  "title": "Skating, English Style",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-032_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   44,
+   0,
+   689,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.836,
+  "contrast": 0.75,
+  "balance": 0.911,
+  "fill": 0.874,
+  "id": "gutenberg-60153-img-032-lg",
+  "size": [
+   738,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "4ca4e63c286e4e67"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-034-lg",
+  "title": "Skating, Continental Style",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-034_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   756,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.951,
+  "contrast": 1.0,
+  "balance": 0.982,
+  "fill": 0.853,
+  "id": "gutenberg-60153-img-034-lg",
+  "size": [
+   756,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "a7de7430ac309081"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-098-lg",
+  "title": "She Lies",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-098_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   44,
+   0,
+   689,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.926,
+  "contrast": 0.992,
+  "balance": 0.883,
+  "fill": 0.88,
+  "id": "gutenberg-60153-img-098-lg",
+  "size": [
+   733,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "e237cc6726112327"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-116-lg",
+  "title": "Achtung!",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-116_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   48,
+   0,
+   693,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.918,
+  "contrast": 0.988,
+  "balance": 0.867,
+  "fill": 0.877,
+  "id": "gutenberg-60153-img-116-lg",
+  "size": [
+   736,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "e1d35fc61e3961e5"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-122-lg",
+  "title": "On the Cresta Run",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-122_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1000,
+   711
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.894,
+  "contrast": 1.0,
+  "balance": 0.902,
+  "fill": 0.745,
+  "id": "gutenberg-60153-img-122-lg",
+  "size": [
+   1000,
+   711
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "9c6e2c2c9dd1bcd9"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-126-lg",
+  "title": "Tailing",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-126_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1000,
+   714
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.895,
+  "contrast": 1.0,
+  "balance": 0.907,
+  "fill": 0.742,
+  "id": "gutenberg-60153-img-126-lg",
+  "size": [
+   1000,
+   714
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "7052647259cce4c0"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-132-lg",
+  "title": "Ice Hockey",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-132_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1000,
+   741
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.901,
+  "contrast": 1.0,
+  "balance": 0.953,
+  "fill": 0.715,
+  "id": "gutenberg-60153-img-132-lg",
+  "size": [
+   1000,
+   741
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "864664e46a74a484"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-156-lg",
+  "title": "The Telemark Turn",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-156_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1000,
+   658
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.824,
+  "contrast": 0.895,
+  "balance": 0.749,
+  "fill": 0.805,
+  "id": "gutenberg-60153-img-156-lg",
+  "size": [
+   1000,
+   658
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "64e9999994b2e194"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-164-lg",
+  "title": "The Jump",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-164_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   789,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.896,
+  "contrast": 1.0,
+  "balance": 0.834,
+  "fill": 0.818,
+  "id": "gutenberg-60153-img-164-lg",
+  "size": [
+   789,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "9c9c9cb8c8dbc3ec"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-166-lg",
+  "title": "Ski-joring",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-166_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   44,
+   0,
+   689,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.939,
+  "contrast": 0.961,
+  "balance": 0.973,
+  "fill": 0.875,
+  "id": "gutenberg-60153-img-166-lg",
+  "size": [
+   737,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "f63c52596b8d9993"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "60153-img-front-lg",
+  "title": "The Eiger",
+  "artist": "C. Fleming Williams",
+  "date": "1913",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/60153",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Winter-Sports-in-Switzerland_60153/bb0c17fa0838e9fc3ef4691645088cf85ed5241a/60153-h/images/img-front_lg.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Winter Sports in Switzerland",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   44,
+   0,
+   689,
+   1000
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.869,
+  "contrast": 0.913,
+  "balance": 0.792,
+  "fill": 0.887,
+  "id": "gutenberg-60153-img-front-lg",
+  "size": [
+   727,
+   1000
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "b332606466d9ccc6"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-090",
+  "title": "Santa Claus",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_090.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   19,
+   7,
+   1804,
+   2213
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.85,
+  "contrast": 1.0,
+  "balance": 0.704,
+  "fill": 0.797,
+  "id": "gutenberg-72546-i-090",
+  "size": [
+   1811,
+   2241
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "190f274d2313271f"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-100",
+  "title": "Santa Claus’s Route",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_100.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1727,
+   2281
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.897,
+  "contrast": 1.0,
+  "balance": 0.805,
+  "fill": 0.852,
+  "id": "gutenberg-72546-i-100",
+  "size": [
+   1727,
+   2281
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "19391b1b6b3c1b07"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-150",
+  "title": "Christmas Greens",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_150.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   112,
+   26,
+   1602,
+   2336
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.943,
+  "contrast": 1.0,
+  "balance": 0.946,
+  "fill": 0.863,
+  "id": "gutenberg-72546-i-150",
+  "size": [
+   1727,
+   2336
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "8d0e1f3b3b2b5b5b"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-160",
+  "title": "Christmas Post",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_160.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1703,
+   1978
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.868,
+  "contrast": 1.0,
+  "balance": 0.81,
+  "fill": 0.749,
+  "id": "gutenberg-72546-i-160",
+  "size": [
+   1703,
+   1978
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "170f6e6d27373333"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-180",
+  "title": "Hello! Santa Claus!",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_180.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   8,
+   1714,
+   2159
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.854,
+  "contrast": 1.0,
+  "balance": 0.704,
+  "fill": 0.81,
+  "id": "gutenberg-72546-i-180",
+  "size": [
+   1727,
+   2159
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "23cb13138b8b074e"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-190",
+  "title": "Hello! Little One!",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_190.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1706,
+   2153
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.88,
+  "contrast": 1.0,
+  "balance": 0.786,
+  "fill": 0.814,
+  "id": "gutenberg-72546-i-190",
+  "size": [
+   1706,
+   2153
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "398f175c7b391d41"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-290",
+  "title": "Christmas Eve",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_290.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1692,
+   2075
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.904,
+  "contrast": 1.0,
+  "balance": 0.887,
+  "fill": 0.791,
+  "id": "gutenberg-72546-i-290",
+  "size": [
+   1692,
+   2075
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "3b7d45c7c20b131e"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-300",
+  "title": "Seeing Santa Claus",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_300.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1727,
+   2055
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.865,
+  "contrast": 1.0,
+  "balance": 0.783,
+  "fill": 0.768,
+  "id": "gutenberg-72546-i-300",
+  "size": [
+   1727,
+   2064
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "17173333790f5e3f"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-330",
+  "title": "Christmas Station",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_330.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   33,
+   0,
+   1605,
+   2436
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.899,
+  "contrast": 1.0,
+  "balance": 0.709,
+  "fill": 0.954,
+  "id": "gutenberg-72546-i-330",
+  "size": [
+   1648,
+   2436
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "e1e9993781c4f421"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-370",
+  "title": "The Coming of Santa Claus",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_370.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "wide",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   2443,
+   1631
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.935,
+  "contrast": 1.0,
+  "balance": 0.99,
+  "fill": 0.794,
+  "id": "gutenberg-72546-i-370",
+  "size": [
+   2443,
+   1631
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "33614961e9664f1b"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-420",
+  "title": "Caught!",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_420.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   0,
+   1716,
+   1885
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.84,
+  "contrast": 1.0,
+  "balance": 0.76,
+  "fill": 0.709,
+  "id": "gutenberg-72546-i-420",
+  "size": [
+   1716,
+   1885
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "8e0f5b3d256d6f2f"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-560",
+  "title": "Merry Old Santa Claus",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_560.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "crop",
+  "box": [
+   66,
+   25,
+   1580,
+   2371
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.956,
+  "contrast": 1.0,
+  "balance": 0.933,
+  "fill": 0.919,
+  "id": "gutenberg-72546-i-560",
+  "size": [
+   1647,
+   2371
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "2487632311131d0b"
+ },
+ {
+  "source": "gutenberg",
+  "source_id": "72546-i-650",
+  "title": "A Merry Christmas",
+  "artist": "Thomas Nast",
+  "date": "c. 1890",
+  "medium": "Book illustration",
+  "museum": "Project Gutenberg",
+  "license": "Public domain (US)",
+  "url": "https://www.gutenberg.org/ebooks/72546",
+  "image_url": "https://raw.githubusercontent.com/GITenberg/Thomas-Nast-s-Christmas-drawings-for-the-human-race_72546/462c90ebaef218f7c301a8dc2339e3bd7a2bf01c/72546-h/images/i_650.jpg",
+  "keywords": [
+   "winter"
+  ],
+  "book": "Thomas Nast’s Christmas Drawings for the Human Race",
+  "retrieved": "2026-12-19",
+  "layout": "portrait",
+  "mode": "fit",
+  "box": [
+   0,
+   26,
+   1721,
+   2217
+  ],
+  "dither": "floyd-steinberg",
+  "captions": true,
+  "score": 0.889,
+  "contrast": 1.0,
+  "balance": 0.81,
+  "fill": 0.821,
+  "id": "gutenberg-72546-i-650",
+  "size": [
+   1721,
+   2217
+  ],
+  "themes": [
+   "winter"
+  ],
+  "flags": [],
+  "phash": "0b0d144959576d3b"
+ },
+ {
   "source": "loc",
   "source_id": "00552210",
   "title": "Robinson's aeroplane map of Sydney",

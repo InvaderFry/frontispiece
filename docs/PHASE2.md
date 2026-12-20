@@ -10,13 +10,59 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,528 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the May 14, 2028 pack |
-| Themes | Every themed pack in a simulated 80 weeks at Standard carries its label (December 2027 winter packs 21, 21, 14 and 6 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
+| Art | 1,559 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 31, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Apr 30, 2028 pack |
+| Themes | Every themed pack in a simulated 80 weeks at Standard carries its label (all four December 2027 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | art toward 2,000 (searches at the Art Institute and Cleveland now return mostly works already decided; a new source such as the Rijksmuseum or the National Gallery of Art would add more per batch); about 15 more winter works would fill the last December 2027 pack; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
+| Still open | 441 more works to reach 2,000, live NGA image downloads, X4 ratings to tune scoring, Phase 1’s two-week device exit |
+
+## Winter illustrations and review (Dec 20)
+
+The ninth batch adds 31 US public-domain book illustrations from Project Gutenberg.
+The source records include each book title, edition or approximate date, artist, book link
+and a commit-pinned GITenberg scan. For *The Little People of the Snow*, the saved boxes
+isolate the illustrations from the verse. The other books are *Winter Sports in Switzerland*,
+*Thomas Nast’s Christmas Drawings for the Human Race* and *Holiday Tales: Christmas in the
+Adirondacks*. Of 37 candidates, one hit the existing difference-hash cutoff. Contact sheets
+excluded five more for seasonal mismatch, darkness or loss of detail. The nudity check now
+distinguishes Christmas Eve from Eve. There are 143 winter works in the pool.
+
+The Standard simulation starting Dec 27, 2026 kept all labels for 80 weeks. December 2027
+went from 21, 21, 14, 6 to 21, 21, 21, 21 with the artist limit unchanged. The first repeat
+was April 30, 2028. Holiday reuse now requires the actual date range and a reachable label.
+A botanical rotation outside April 15–30 follows the normal no-repeat rule. Simulation restores
+its original state paths and removes its temporary files even after an error.
+
+### Next National Gallery of Art batch
+
+The manual `review-nga` workflow downloads the two [NGA open-data tables](https://github.com/NationalGalleryOfArt/opendata/tree/main/data)
+and returns contact sheets, an index, the base commit and a binary patch as the
+`nga-review` artifact. It has read-only repository access. Review the sheets, check the base
+commit and apply the patch with `git apply --check batch.patch` followed by
+`git apply batch.patch` on the matching checkout. Finish steps 3–4 under Tools for adding art
+before committing. The ordinary build does not fetch unreviewed NGA searches.
+
+Locally, put `objects.csv` and `published_images.csv` in `out/nga` and run
+`python -m tools.pool.build --nga out/nga --query "winter snow skating frost ice" --limit 36`.
+Any whole title word matches. The catalog returned 110 prints, paintings and drawings with
+primary open-access images before screening. Cloud network policy blocked api.nga.gov, so the
+image fetch and hosted workflow still need a live run. No NGA works are counted above.
+
+New builds stop at the smaller of the remaining space under `art.pool_target` (2,000)
+and the requested batch limit. Scores below `art.min_score` do not consume space.
+Reaching the target never removes existing art or prevents a retag or rerender.
+
+### Device scoring
+
+Run `python -m tools.pool.scorecard > out/review.csv` for the latest published pack
+or add `--pack YYYY-MM-DD`. Save each pack’s sheet separately. Match the slot and title
+on the X4, enter `keep` or `drop` in rating and leave unseen cards blank. Note issues such
+as lost detail, dark shadows, faint lines or poor framing. Judge the screen before looking
+at the computed values. Run `python -m tools.pool.scorecard --summary out/review.csv`
+with one or more sheets to compare mean metrics. Current weights remain 40% contrast,
+30% tone balance and 30% fill pending device feedback.
 
 ## Cloudflare clock (`worker/`)
 

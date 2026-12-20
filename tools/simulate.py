@@ -21,18 +21,27 @@ def main() -> None:
     ap.add_argument("--weeks", type=int, default=60)
     ap.add_argument("--start", type=date.fromisoformat, default=date(2026, 12, 27))
     args = ap.parse_args()
-    tmp = Path(tempfile.mkdtemp()) / "state"
-    shutil.copytree(P.STATE, tmp)
-    P.STATE, pub.PACKS = tmp, tmp / "packs.json"
-    P.source_commit = lambda: "simulation"
+    original = P.STATE, pub.PACKS, P.source_commit
+    with tempfile.TemporaryDirectory() as directory:
+        tmp = Path(directory) / "state"
+        shutil.copytree(P.STATE, tmp)
+        try:
+            P.STATE, pub.PACKS = tmp, tmp / "packs.json"
+            P.source_commit = lambda: "simulation"
+            simulate(args.start, args.weeks)
+        finally:
+            P.STATE, pub.PACKS, P.source_commit = original
+
+
+def simulate(start: date, weeks: int) -> None:
     cfg = cfgmod.load()
     pool = P.art_pool()
-    start, first_repeat = args.start, None
-    for _ in range(args.weeks):
+    first_repeat = None
+    for _ in range(weeks):
         rec = P.select(cfg, start, P.read_json(pub.PACKS, []), start - timedelta(days=1))
-        usage = P.read_json(tmp / "art_usage.json", {})
+        usage = P.read_json(P.STATE / "art_usage.json", {})
         art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
-        if not first_repeat and any(i in usage for i in art):
+        if not first_repeat and any(P.last_used(usage, i) for i in art):
             first_repeat = rec["pack_id"]
         theme = rec["theme"] or rec.get("theme_dropped")
         if theme:
@@ -41,8 +50,7 @@ def main() -> None:
         pub.record_usage(rec)
         pub.add_pack(rec)
         start += timedelta(days=7)
-    print("first art repeat:", first_repeat or f"none in {args.weeks} weeks")
-    shutil.rmtree(tmp.parent)
+    print("first art repeat:", first_repeat or f"none in {weeks} weeks")
 
 
 if __name__ == "__main__":

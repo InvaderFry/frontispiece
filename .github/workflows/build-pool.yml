@@ -10,7 +10,7 @@ on:
         type: boolean
         default: false
       limit:
-        description: 'Stop after this many new works (empty for no limit)'
+        description: 'Stop after this many new works (empty to use art.pool_target)'
         required: false
 
 permissions:
@@ -36,8 +36,18 @@ jobs:
         with:
           python-version: '3.13'
       - run: pip install -r requirements.txt
-      - run: |
-          python -m tools.pool.build ${{ inputs.rerender && '--rerender' || '' }} ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - name: Build pool
+        env:
+          LIMIT: ${{ inputs.limit }}
+          RERENDER: ${{ inputs.rerender }}
+        run: |
+          args=()
+          if [[ "$RERENDER" == true ]]; then
+            args+=(--rerender)
+          elif [[ -n "$LIMIT" ]]; then
+            args+=(--limit "$LIMIT")
+          fi
+          python -m tools.pool.build "${args[@]}"
       - run: python -m pytest -q
       - run: |
           git config user.name "github-actions[bot]"

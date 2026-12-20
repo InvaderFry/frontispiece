@@ -1,0 +1,50 @@
+name: review-nga
+
+# Manual. Export a review batch without committing unreviewed works to the pool.
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: 'Match any of these title words'
+        default: 'winter snow skating frost ice'
+        required: true
+      limit:
+        description: 'Maximum new works for review'
+        default: '36'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: pip install -r requirements.txt
+      - name: Fetch open-access records and render candidates
+        env:
+          QUERY: ${{ inputs.query }}
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          mkdir -p out/nga
+          for file in objects.csv published_images.csv; do
+            curl --fail --location --retry 3 "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/$file" -o "out/nga/$file"
+          done
+          python -m tools.pool.build --nga out/nga --query "$QUERY" --limit "$LIMIT"
+          python -m tools.pool.contact_sheet out/review
+          git add pool/art.json pool/art
+          if git diff --cached --quiet; then
+            echo "No candidates added. Check the build log for download errors or a full pool."
+            exit 1
+          fi
+          git diff --cached --binary > out/review/batch.patch
+          git rev-parse HEAD > out/review/base.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nga-review
+          path: out/review/
