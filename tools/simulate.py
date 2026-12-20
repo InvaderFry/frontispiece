@@ -1,0 +1,49 @@
+"""Simulate weekly packs: python -m tools.simulate [--weeks 60] [--start 2026-12-27]
+
+Drafts a pack a week from the start date with the owner's config.json, recording usage as a
+verified publish would, against a temporary copy of state/ (the real state is never touched).
+Prints each themed pack's label and how many of its art works carry the theme, and the first
+pack that reuses a work. Run it after adding art or changing selection.
+"""
+import argparse
+import shutil
+import tempfile
+from datetime import date, timedelta
+from pathlib import Path
+
+from tools import config as cfgmod
+from tools import pack as P
+from tools import publish as pub
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--weeks", type=int, default=60)
+    ap.add_argument("--start", type=date.fromisoformat, default=date(2026, 12, 27))
+    args = ap.parse_args()
+    tmp = Path(tempfile.mkdtemp()) / "state"
+    shutil.copytree(P.STATE, tmp)
+    P.STATE, pub.PACKS = tmp, tmp / "packs.json"
+    P.source_commit = lambda: "simulation"
+    cfg = cfgmod.load()
+    pool = P.art_pool()
+    start, first_repeat = args.start, None
+    for _ in range(args.weeks):
+        rec = P.select(cfg, start, P.read_json(pub.PACKS, []), start - timedelta(days=1))
+        usage = P.read_json(tmp / "art_usage.json", {})
+        art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
+        if not first_repeat and any(i in usage for i in art):
+            first_repeat = rec["pack_id"]
+        theme = rec["theme"] or rec.get("theme_dropped")
+        if theme:
+            n = sum(theme in pool[i]["themes"] for i in art)
+            print(rec["pack_id"], "label" if rec["theme"] else "DROPPED", theme, f"{n}/{len(art)}")
+        pub.record_usage(rec)
+        pub.add_pack(rec)
+        start += timedelta(days=7)
+    print("first art repeat:", first_repeat or f"none in {args.weeks} weeks")
+    shutil.rmtree(tmp.parent)
+
+
+if __name__ == "__main__":
+    main()

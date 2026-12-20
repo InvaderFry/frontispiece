@@ -10,7 +10,7 @@ Frontispiece turns the Xteink X4’s lock screen into a rotating almanac: public
 
 - A new, good-looking card on every lock, with few repeats.
 - Mostly offline: Wi-Fi once per pack (1 week by default).
-- No art repeated across packs until the eligible pool runs out.
+- No art repeated across packs until the eligible pool runs out (one exception: a holiday pack that has used up its unseen theme works may reuse a few old ones to keep its label).
 - Everything adjustable through one `config.json` in the repo.
 - Never touch wallpapers that Frontispiece didn’t install.
 
@@ -115,7 +115,7 @@ No card says “today” or “of the day”, because the order is shuffled. Dat
 
 **Themed packs**
 
-A theme biases the art draw (and optionally quotes) toward a tag. It never breaks the no-repeat rule: if the pool runs short of unseen art in a theme, general art fills the gap.
+A theme biases the art draw (and optionally quotes) toward a tag. A rotation theme never breaks the no-repeat rule: if the pool runs short of unseen art in a theme, general art fills the gap. A holiday theme (winter, macabre, spring botanical) may instead reuse its own works at least 6 weeks old, only as many as it needs for its label (a quarter of the art; decided Dec 20, 2026).
 
 - **Auto mode (default):** one themed pack every 4 packs, rotating through `themes.rotation`.
 - **Holiday overrides:** fixed date ranges always win, e.g. late October (macabre engravings), December (winter scenes), spring (botanical plates).
@@ -174,7 +174,7 @@ Render 10 sample images four ways and compare them on the device: 4-gray without
   2. Eligible, never-used general art.
   3. Eligible art used before, least recently first.
 
-  Within steps 2 and 3, works tagged with a theme due in the next 12 packs, or with any holiday theme at any time of year, come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old.
+  Within steps 2 and 3, works tagged with a theme due in the next 12 packs, or with any holiday theme at any time of year, come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old. A themed pack first takes its label quota from its theme, over the two-per-artist cap if it must; a holiday pack may fill that quota with 6-week-old theme works even while unseen general works remain.
 - “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
 - New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
 - **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards. Each record also snapshots its render settings, and a published one each card’s sha256; a rebuild that would change a published card needs a new revision.

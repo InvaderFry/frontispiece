@@ -4,7 +4,7 @@ Lock-screen card packs for the Xteink X4 (480×800, 4 grays) on CrossPoint 2.1.0
 The plan is `docs/SPEC.md`; Phase 0 device results are in `docs/PHASE0.md`. Read both
 before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unless asked.
 
-## Where things stand (Dec 19, 2026)
+## Where things stand (Dec 20, 2026)
 
 - **Phase 0 is done** (device results in `docs/PHASE0.md`): bundles install into `/.sleep/`,
   2-bit BMPs show four grays, 63 cards install, 64 files break the whole list.
@@ -12,10 +12,12 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
   Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
-  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 → 803 → 897 → 1,176 → 1,350 → 1,433 → 1,471 → 1,528 with Library of Congress maps (contact-sheet reviewed; `build --retag` reapplies theme tags, less `skip.json`'s per-work `wrong_themes`; holiday works are reserved all year),
+  its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 → 803 → 897 → 1,176 → 1,350 → 1,433 → 1,471 → 1,528 with Library of Congress maps (contact-sheet reviewed, steps in `docs/PHASE2.md` "Tools for adding art"; `build --retag` reapplies theme tags, less `skip.json`'s per-work `wrong_themes`; holiday works are reserved all year),
   history for all 366 days (`import-history` workflow), quotes 539 (each checked against Gutenberg) and words 1,500 (Dec 19), `CREDITS.md`. Fresh-card-per-lock over Wi-Fi
   is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27. Spring botanical holiday (Apr 15–30) added Dec 19.
-  Two outside reviews' fixes are listed in `docs/PHASE2.md` (Review response, Second review response). Notes in `docs/PHASE2.md`.
+  Four outside reviews' fixes are listed in `docs/PHASE2.md` (Review response, Second, Third and Fourth review).
+  Holiday packs may reuse 6-week-old theme works to keep their label; rotation themes never repeat early.
+  Notes in `docs/PHASE2.md`; its progress table lists what is still open.
 
 ## Layout today
 
@@ -28,9 +30,10 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   refuses to change a published current pack (publish with revise instead).
 - Tests use `tests/fixtures/config.json`, never the owner's `config.json`.
 - `tools/publish.py`: draft / stage / verify / record / reconcile. `tools/site.py`: Pages site.
-- `tools/pool/`: museum sources and `build.py`; `pool/art.json`, `pool/art/*.png` (dithered
+- `tools/pool/`: museum sources, `build.py`, `contact_sheet.py` (review sheets of new works); `pool/art.json`, `pool/art/*.png` (dithered
   regions, a cache), `pool/queries.json`, `pool/skip.json`, `pool/veto.json`.
 - `tools/import_text.py`: Wikipedia history import, quote checks against Gutenberg.
+- `tools/simulate.py`: drafts a pack a week against a temporary copy of `state/` (labels, first repeat).
 - `tools/credits.py`: writes `CREDITS.md` from the records; rerun after editing quotes or words.
 - `data/`: quotes, words, `history/MM-DD.json`. `state/`: usage, `draft.json`, `packs.json`.
 - `worker/`: Cloudflare Worker that dispatches draft/publish on Chicago time (`node --test worker/index.test.mjs`).
@@ -49,6 +52,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 pip install -r requirements.txt
 python -m pytest -q
 python -m tools.publish draft
+python -m tools.simulate --weeks 80
 python -m tools.site --base-url https://invaderfry.github.io/frontispiece/ out/site
 ```
 

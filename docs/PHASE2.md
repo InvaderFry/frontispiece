@@ -4,19 +4,19 @@ Started Dec 19, 2026, while Phase 1 is in device testing. Only work that can't c
 current pack goes in before Phase 1 exits: content added to the pool and `data/` only
 reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md](SPEC.md).
 
-## Progress (Dec 19)
+## Progress (Dec 20)
 
 | Item | State |
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
 | Art | 1,528 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the May 14, 2028 pack |
-| Themes | Every themed pack in a simulated 60 weeks at Standard carries its label, the four December 2027 winter packs and the spring botanical holiday included; holiday works are kept in reserve all year |
+| Themes | Every themed pack in a simulated 80 weeks at Standard carries its label (December 2027 winter packs 21, 21, 14 and 6 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | art toward 2,000; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
+| Still open | art toward 2,000 (searches at the Art Institute and Cleveland now return mostly works already decided; a new source such as the Rijksmuseum or the National Gallery of Art would add more per batch); about 15 more winter works would fill the last December 2027 pack; scoring tuned on the device; `art.pool_target`; Phase 1's two-week device exit |
 
 ## Cloudflare clock (`worker/`)
 
@@ -475,3 +475,38 @@ label. As with the Apr 16 pack after the seventh batch, the unseen theme works a
 weeks just before the first repeat, and the quota no longer reuses a work while unseen works
 remain (fourth review). Whether a holiday pack may reuse old theme works there to keep its
 label is the owner's call; more art moves the week later either way.
+
+## Holiday packs keep their label (Dec 20)
+
+After the eighth batch the Apr 30, 2028 spring botanical pack, two weeks before art first
+repeats, came out 0 of 21 and unlabelled: since the fourth review the quota reuses a work only
+when the pack is short of unseen works overall, and every unseen botanical work was gone. The
+owner left the choice to Claude, who chose to keep holiday labels: a holiday pack (winter,
+macabre, spring botanical; `is_holiday`) may now reuse theme works at least 6 weeks old, but only
+as many as it needs to reach its label quota (`themed_quota(..., holiday=True)`). Rotation themes
+keep the strict rule. Simulated 80 weeks at Standard from the Dec 27 pack: every themed pack
+labelled; Apr 30, 2028 botanical 6 of 21 with six reused works, so the first repeat moves from
+May 14 to that pack; nothing else changes. Test: `test_a_holiday_pack_reuses_old_theme_works_for_its_label`.
+
+## Tools for adding art (Dec 20)
+
+The steps every batch above followed, now in the repository:
+
+1. Add searches to `pool/queries.json` (a search's results don't change, so a batch needs new
+   ones; duplicates add nothing). Only public-domain or CC0 works come in.
+2. `python -m tools.pool.build --cache <dir>`: about an hour, most of it the Library of Congress
+   searches (1.5 s apart). Art Institute image downloads sometimes answer 403; those works are
+   skipped and tried again next time.
+3. `python -m tools.pool.contact_sheet <dir>` makes sheets of the works not in `HEAD`. Drop works
+   that look bad on e-ink (small images on wide margins, dark paintings and mezzotints, faint
+   sketches, photographs, nudes the `nudity` pattern misses, text pages, posters, strips and
+   sheets of several prints, county or railroad maps, second impressions) into `pool/skip.json`
+   `ids`, remove them from `pool/art.json` and `pool/art/`, list wrong theme tags under
+   `wrong_themes`, then `python -m tools.pool.build --retag`. Check new works' `phash` against the
+   pool for copies from the other museum.
+4. `python -m tools.credits`, `python -m pytest -q`, and `python -m tools.simulate --weeks 80`
+   (drafts a pack a week against a temporary copy of `state/`; prints each themed pack's label
+   and the first repeat). Commit the batch in one commit with the review notes here.
+
+Keep a batch's new searches uncommitted until its review is done: `build-pool` on `main`
+would add the works unreviewed.

@@ -196,6 +196,10 @@ def reserved_themes(cfg: dict, start: date, published: list[dict]) -> set[str]:
     return themes
 
 
+def is_holiday(cfg: dict, theme: str | None) -> bool:
+    return bool(theme) and theme in {h["name"] for h in cfg["themes"].get("holidays", [])}
+
+
 def label_quota(n_art: int) -> int:
     """Theme works a pack of n_art works needs for its label: a quarter, and at least three."""
     return max(3, (n_art + 3) // 4)
@@ -210,17 +214,22 @@ def theme_label(theme: str | None, art: list[str]) -> str | None:
     return theme if n >= label_quota(len(art)) else None
 
 
-def themed_quota(candidates: list[str], usage: dict, theme: str | None, pack_id: str, n: int) -> list[str]:
+def themed_quota(candidates: list[str], usage: dict, theme: str | None, pack_id: str, n: int,
+                 holiday: bool = False) -> list[str]:
     """The theme's works a themed pack may take before anything else, so the artist cap
     can't push it under its label quota: never-used ones, and once fewer than n never-used
     works remain, as many used ones (last used THEME_REUSE_WEEKS ago or more) as the pack is
     short of never-used works, so the quota never adds a repeat the pack could have done
-    without. Candidate order is kept."""
+    without. A holiday pack (winter, macabre, spring botanical: the point of the themes) may
+    also reuse as many as it needs to reach its label quota. Candidate order is kept."""
     if not theme:
         return []
     cutoff = (date.fromisoformat(pack_id) - timedelta(weeks=THEME_REUSE_WEEKS)).isoformat()
     shortfall = n - sum(1 for i in candidates if not last_used(usage, i))
     pool = art_pool()
+    if holiday:
+        unseen_theme = sum(1 for i in candidates if theme in pool[i].get("themes", []) and not last_used(usage, i))
+        shortfall = max(shortfall, min(label_quota(n), n) - unseen_theme)
     out = []
     for i in candidates:
         if theme not in pool[i].get("themes", []):
@@ -382,8 +391,8 @@ def select(cfg: dict, start: date, published: list[dict], today: date) -> dict:
     reserve = reserved_themes(cfg, start, published) - {theme}
     candidates = art_candidates(cfg, pack_id, theme, art_usage, reserve)
     artists: Counter = Counter()
-    art = pick_art(themed_quota(candidates, art_usage, theme, pack_id, counts["art"]), art_usage,
-                   min(label_quota(counts["art"]), counts["art"]), artists)
+    quota = themed_quota(candidates, art_usage, theme, pack_id, counts["art"], is_holiday(cfg, theme))
+    art = pick_art(quota, art_usage, min(label_quota(counts["art"]), counts["art"]), artists)
     art += pick_art(candidates, art_usage, counts["art"] - len(art), artists, exclude=set(art))
     chosen += [("art", i) for i in art]
     label = theme_label(theme, art)
@@ -473,7 +482,7 @@ def apply_vetoes(record: dict, cfg: dict) -> tuple[dict, list[str]]:
             # the artist cap if it must, so a veto doesn't cost the label needlessly.
             n_art = sum(k["type"] == "art" for k in record["cards"])
             if theme and sum(theme in art_pool()[k["id"]].get("themes", []) for k in kept) < label_quota(n_art):
-                quota = themed_quota(ids, art_usage, theme, pack_id, n_art)
+                quota = themed_quota(ids, art_usage, theme, pack_id, n_art, is_holiday(cfg, theme))
                 repl = next(iter(pick_art(quota, art_usage, 1, artists, exclude=in_pack)), None)
             if repl is None:
                 repl = next(iter(pick_art(ids, art_usage, 1, artists, exclude=in_pack)), None)

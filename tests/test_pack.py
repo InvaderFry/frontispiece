@@ -317,3 +317,17 @@ def test_veto_replacement_keeps_the_label_over_the_artist_cap(cfg, state, monkey
     new = [c["id"] for c in after["cards"] if c["type"] == "art" and c["id"] not in art]
     assert len(new) == 1 and "winter" in pool[new[0]]["themes"]
     assert after["theme"] == "winter" and not any("theme label" in s for s in swapped)
+
+
+def test_a_holiday_pack_reuses_old_theme_works_for_its_label(cfg):
+    """With unseen works left but no unseen winter ones, a winter (holiday) pack may reuse
+    winter works 6+ weeks old up to its label quota; a rotation theme may not."""
+    ids = [r["id"] for r in P.eligible_art(cfg)]
+    pool = P.art_pool()
+    winter = [i for i in ids if "winter" in pool[i]["themes"]]
+    birds = [i for i in ids if "birds" in pool[i]["themes"]]
+    usage = {i: ["2027-06-06"] for i in winter + birds}  # every winter and bird work seen, the rest unseen
+    quota = P.themed_quota(ids, usage, "winter", "2027-12-05", 21, holiday=True)
+    assert len(quota) == P.label_quota(21) and set(quota) <= set(winter)
+    assert P.themed_quota(ids, usage, "birds", "2027-12-05", 21) == []
+    assert P.is_holiday(cfg, "winter") and not P.is_holiday(cfg, "birds") and not P.is_holiday(cfg, None)
