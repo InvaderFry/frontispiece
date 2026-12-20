@@ -10,13 +10,38 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,742 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 139, National Gallery of Art 75, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the July 23, 2028 pack |
-| Themes | All 32 themed packs in 90 simulated weeks at Standard kept their labels and no artist exceeded two works per pack (all four December 2027 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
+| Art | 2,000 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 139, National Gallery of Art 333, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Oct 15, 2028 pack |
+| Themes | All 43 themed packs in 110 simulated weeks at Standard kept their labels and no artist exceeded two works per pack (all nine December 2027 and 2028 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | 258 more works to reach 2,000, X4 ratings to tune scoring, Phase 1’s two-week device exit |
+| Still open | X4 ratings to tune scoring, Phase 1’s two-week device exit |
+
+## Art pool target reached (Dec 20)
+
+The eleventh batch adds 258 National Gallery of Art works across 184 artist credits.
+All six searches used the same base commit, `39f4728`. They returned 549 unique candidates.
+After contact-sheet review and comparison with earlier prints, 144 wide and 114 portrait
+images entered the pool. The other 291 IDs went into `skip.json`. The review corrected theme
+tags on 62 works, including birds with “snow” in their names and riverside scenes tagged as
+seascapes. Title and artist comparisons caught duplicate impressions that passed the hash
+check, including *A Snow Slide in the City* and *The Apse of Notre-Dame*.
+
+| Review run | Works kept |
+| --- | ---: |
+| [Winter](https://github.com/InvaderFry/frontispiece/actions/runs/50568021274) | 50 |
+| [Sea](https://github.com/InvaderFry/frontispiece/actions/runs/50567999819) | 47 |
+| [Architecture](https://github.com/InvaderFry/frontispiece/actions/runs/50568010949) | 44 |
+| [Macabre](https://github.com/InvaderFry/frontispiece/actions/runs/50568016087) | 40 |
+| [Woodcuts and engraving subjects](https://github.com/InvaderFry/frontispiece/actions/runs/50568005661) | 39 |
+| [Sky and night](https://github.com/InvaderFry/frontispiece/actions/runs/50567993481) | 38 |
+
+These counts group works by search. A work can carry several tags. The June 25, 2028
+bird pack and July 23 woodcut pack now have 21 matching works each, up from 20 and 15.
+The first repeat moved from July 23 to October 15, 2028. The import now trims stray line endings in NGA credit fields. The art build now stops before
+any downloads. Further growth requires raising `art.pool_target` or making room in the pool.
+Keep the records and cached images needed by published packs.
 
 ## Botanical plates and the National Gallery of Art (Dec 20)
 

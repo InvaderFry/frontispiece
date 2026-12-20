@@ -23,7 +23,7 @@ OUT = ROOT / "CREDITS.md"
 
 
 def md(text: str) -> str:
-    return str(text).replace("|", "\\|").replace("\n", " ")
+    return str(text).replace("|", "\\|").replace("\r\n", " ").replace("\r", " ").replace("\n", " ")
 
 
 def build() -> str:

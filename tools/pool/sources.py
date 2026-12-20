@@ -210,8 +210,8 @@ def nga(directory: Path, query: str) -> list[dict]:
                 continue
             row = works.pop(oid)
             out.append({
-                "source": "nga", "source_id": oid, "title": row["title"],
-                "artist": row["attribution"] or "Unknown artist", "date": row["displaydate"],
+                "source": "nga", "source_id": oid, "title": row["title"].strip(),
+                "artist": row["attribution"].strip() or "Unknown artist", "date": row["displaydate"].strip(),
                 "medium": row["medium"], "museum": "National Gallery of Art",
                 "license": "Public domain",
                 "url": f"https://www.nga.gov/collection/art-object-page.{oid}.html",

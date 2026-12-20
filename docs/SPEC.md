@@ -525,7 +525,7 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection. *(Dec 20: fetch, dHash and selection in use. X4 scorecards available, calibration pending.)*
 - [x] *(Dec 19: all 366 history days, 539 checked quotes, 1,500 original CC0 words, `CREDITS.md` generated; see [PHASE2.md](PHASE2.md).)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
 - [x] *(Dec 19: rotation, `themes.force`, holidays for winter, macabre and spring botanical; labels need a quarter of the art; simulated 60 weeks all labelled; see [PHASE2.md](PHASE2.md).)* Themes and holiday overrides.
-- [ ] Grow the pool to 500, then 2,000. *(Dec 20: 1,742 works, including 75 from the National Gallery of Art. The build honors `art.pool_target`.)*
+- [x] Grow the pool to 500, then 2,000. *(Dec 20: 2,000 reviewed works, including 333 from the National Gallery of Art. The build stops at `art.pool_target`.)*
 
 **Phase 3 — Companion pages**
 

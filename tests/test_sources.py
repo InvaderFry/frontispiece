@@ -214,7 +214,7 @@ def _png(w: int, h: int) -> bytes:
 def test_nga_matches_only_primary_open_access_flat_works(tmp_path):
     (tmp_path / "objects.csv").write_text(
         "objectid,title,attribution,displaydate,medium,classification,accessioned,isvirtual\n"
-        "1,Snow at dawn,A,1899,oil,Painting,1,0\n"
+        "1,Snow at dawn,\"A\r\n\",1899,oil,Painting,1,0\n"
         "2,Winter,B,1900,ink,Drawing,1,0\n"
         "3,Winter,C,1901,bronze,Sculpture,1,0\n"
         "4,Office,D,1902,ink,Print,1,0\n"
