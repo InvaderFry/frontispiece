@@ -38,12 +38,18 @@ def simulate(start: date, weeks: int) -> None:
     cfg = cfgmod.load()
     pool = P.art_pool()
     first_repeat = None
+    text_repeat: dict[str, str] = {}
     for _ in range(weeks):
         rec = P.select(cfg, start, P.read_json(pub.PACKS, []), start - timedelta(days=1))
         usage = P.read_json(P.STATE / "art_usage.json", {})
         art = [c["id"] for c in rec["cards"] if c["type"] == "art"]
         if not first_repeat and any(P.last_used(usage, i) for i in art):
             first_repeat = rec["pack_id"]
+        text_usage = P.read_json(P.STATE / "text_usage.json", {})
+        for kind in ("quote", "word"):
+            ids = [c["id"] for c in rec["cards"] if c["type"] == kind]
+            if kind not in text_repeat and any(P.last_used(text_usage.get(kind, {}), i) for i in ids):
+                text_repeat[kind] = rec["pack_id"]
         theme = rec["theme"] or rec.get("theme_dropped")
         if theme:
             n = sum(theme in pool[i]["themes"] for i in art)
@@ -55,6 +61,8 @@ def simulate(start: date, weeks: int) -> None:
         pub.add_pack(rec)
         start += timedelta(days=7)
     print("first art repeat:", first_repeat or f"none in {weeks} weeks")
+    for kind in ("quote", "word"):
+        print(f"first {kind} repeat:", text_repeat.get(kind) or f"none in {weeks} weeks")
 
 
 if __name__ == "__main__":

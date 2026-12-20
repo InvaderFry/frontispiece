@@ -12,7 +12,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
 | Art | 2,000 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 139, National Gallery of Art 333, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Oct 15, 2028 pack |
 | Themes | All 43 themed packs in 110 simulated weeks at Standard kept their labels and no artist exceeded two works per pack (all nine December 2027 and 2028 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
-| Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
+| Quotes | 857, each found word for word in its Gutenberg text; first repeat in the Apr 22, 2029 pack (`simulate` now reports quote and word repeats too) |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
@@ -113,6 +113,29 @@ at the computed values. Run `python -m tools.pool.scorecard --summary out/review
 with one or more sheets to compare mean metrics. Current weights remain 40% contrast,
 30% tone balance and 30% fill pending device feedback.
 
+## Quotes, fourth batch (Dec 20)
+
+**Quotes 539 → 857**, so they last about as long as the art: at 7 a week the first repeat
+is now the Apr 22, 2029 pack (it was about June 2028), six months after art's first repeat
+(Oct 15, 2028). Most were taken straight from the source texts rather than recalled, which
+avoids misquotation: a scratch script split public-domain Gutenberg books into sentences,
+ranked the aphoristic ones, dropped any already in `data/quotes.json`, and the keepers were
+picked by hand. Sources new to the set include La Rochefoucauld's maxims, Samuel Butler's
+note-books, Goethe's maxims, Epictetus, Huxley, Schopenhauer, Coleridge's table talk,
+Lubbock, Holmes, Jerome, Hazlitt, Shaw's maxims, Wilde's aphorisms, and nature and sea
+writing for the theme packs (Beston's *The Outermost House*, Burroughs, Muir, Slocum, Dana,
+Cherry-Garrard, Jefferies), plus Ruskin on architecture and Hearn, Okakura and Nitobe on
+Japan. A smaller hand-written batch (novels, Tagore, and poems now in the public domain such
+as Frost's *New Hampshire* and Stevens's *Harmonium*, both 1923) was checked the same way:
+about half of the lines recalled from memory were already in, and a third failed the check
+(misquotations such as the "candle or the mirror" line, or a speech tag splitting the line in
+the book); a few were replaced with the wording printed in the edition. Poem lines keep their
+line breaks. `verify-quotes`: 857 of 857 match; every quote fits its card (tests).
+New theme tags: sea 47 → 80, botanical 46 → 66, winter 39 → 55, astronomy 29 → 42, birds 25 → 34,
+maps 25 → 27, macabre 24 → 26, architecture 12 → 17, japanese-prints 11 → 16.
+
+`python -m tools.simulate` now also prints the first quote and word repeat.
+
 ## Cloudflare clock (`worker/`)
 
 A Worker with Cron Triggers starts `draft-pack` and `publish-pack` through GitHub's
@@ -164,7 +187,7 @@ before they repeat, least recently used first.
 | --- | --- | --- |
 | Art | 72 works | 226 works, then 540 (second batch), then 641 (maps), then 803 (third batch), then 897 (winter and botanical), then 1,176 (fourth batch), then 1,350 (fifth batch), then 1,433 (sixth batch), then 1,471 (seventh batch), then 1,528 (eighth batch) |
 | History | Dec 19 – Mar 4 | All 366 days, 2,928 events (8 a day) |
-| Quotes | 43 | 216, then 394, then 539 |
+| Quotes | 43 | 216, then 394, then 539, then 857 (Dec 20) |
 | Words | 42 | 206, then 456, then 907, then 1,500 |
 
 **Art.** 75 new searches in `pool/queries.json` (maps, woodcuts, birds, sea, night skies,
