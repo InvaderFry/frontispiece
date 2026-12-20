@@ -361,3 +361,23 @@ def test_simulation_restores_state_after_error(state, monkeypatch):
         simulate.main()
     assert P.STATE == state and simulate.pub.PACKS == state / "packs.json"
     assert P.source_commit is original
+
+
+def test_large_reserved_series_is_spread_before_the_cycle_ends(cfg, monkeypatch):
+    # Three 12-art packs left, including six works by one illustrator. Saving
+    # all six until the end would force a pack over the two-per-artist cap.
+    cfg["preset"] = "light"
+    works = {str(i): dict(id=str(i), artist="Illustrator" if i < 6 else str(i),
+                          themes=["botanical"] if i < 6 else [], layout="portrait")
+             for i in range(36)}
+    monkeypatch.setattr(P, "art_pool", lambda: works)
+    monkeypatch.setattr(P, "vetoed", lambda: set())
+    usage = {}
+    for day in ("2027-02-07", "2027-02-14", "2027-02-21"):
+        ids = P.art_candidates(cfg, day, None, usage, reserve={"botanical"})
+        artists = Counter()
+        selected = P.pick_art(ids, usage, 12, artists)
+        assert artists["Illustrator"] == 2
+        assert not usage.keys() & set(selected)
+        usage.update({i: [day] for i in selected})
+    assert len(usage) == len(works)

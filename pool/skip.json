@@ -686,11 +686,44 @@
   "cleveland-98389",
   "cleveland-98391",
   "cleveland-99505",
+  "gutenberg-21843-img181",
+  "gutenberg-21843-img184",
+  "gutenberg-21843-img189",
+  "gutenberg-21843-img190",
+  "gutenberg-21843-img192",
+  "gutenberg-21843-img196",
+  "gutenberg-21843-img200",
+  "gutenberg-21843-img203",
+  "gutenberg-21843-img205",
+  "gutenberg-21843-img212",
+  "gutenberg-21843-img213",
+  "gutenberg-21843-img215",
   "gutenberg-22406-p020",
   "gutenberg-22406-p021",
   "gutenberg-22406-p025",
   "gutenberg-22406-p039",
+  "gutenberg-23579-img006",
+  "gutenberg-23579-img021",
+  "gutenberg-23579-img031",
+  "gutenberg-23579-img046",
+  "gutenberg-23579-img050",
+  "gutenberg-23579-img056",
+  "gutenberg-23579-img065",
+  "gutenberg-23579-img076",
+  "gutenberg-38382-i290",
+  "gutenberg-38382-i292",
+  "gutenberg-38382-i297",
+  "gutenberg-38382-i301",
+  "gutenberg-38382-i307",
+  "gutenberg-38382-i309",
   "gutenberg-60153-img-194-lg",
+  "gutenberg-65196-fig28big",
+  "gutenberg-65196-fig29big",
+  "gutenberg-65196-fig31big",
+  "gutenberg-65196-fig40big",
+  "gutenberg-65196-fig42big",
+  "gutenberg-65196-fig43big",
+  "gutenberg-65196-fig44big",
   "loc-00556409",
   "loc-00561384",
   "loc-2003625133",
@@ -786,7 +819,61 @@
   "loc-sanborn00513_003",
   "loc-sanborn04851_001",
   "met-264591",
-  "met-45734"
+  "met-45734",
+  "nga-108124",
+  "nga-110820",
+  "nga-11211",
+  "nga-11359",
+  "nga-119650",
+  "nga-124941",
+  "nga-129879",
+  "nga-130963",
+  "nga-138852",
+  "nga-142043",
+  "nga-146785",
+  "nga-153752",
+  "nga-154384",
+  "nga-156163",
+  "nga-174950",
+  "nga-184326",
+  "nga-208183",
+  "nga-212038",
+  "nga-213010",
+  "nga-214162",
+  "nga-220999",
+  "nga-227490",
+  "nga-227687",
+  "nga-32507",
+  "nga-34815",
+  "nga-34842",
+  "nga-34844",
+  "nga-38684",
+  "nga-39142",
+  "nga-39384",
+  "nga-39804",
+  "nga-40196",
+  "nga-42928",
+  "nga-4388",
+  "nga-46043",
+  "nga-46311",
+  "nga-48592",
+  "nga-50622",
+  "nga-52243",
+  "nga-52311",
+  "nga-52364",
+  "nga-52533",
+  "nga-53254",
+  "nga-53509",
+  "nga-55543",
+  "nga-61382",
+  "nga-62491",
+  "nga-69460",
+  "nga-71556",
+  "nga-73705",
+  "nga-76211",
+  "nga-8111",
+  "nga-9178",
+  "nga-96655"
  ],
  "wrong_themes": {
   "artic-13351": [
@@ -1268,6 +1355,15 @@
   "cleveland-95410": [
    "macabre"
   ],
+  "gutenberg-21843-img201": [
+   "birds"
+  ],
+  "gutenberg-23579-img023": [
+   "astronomy"
+  ],
+  "gutenberg-23579-img051": [
+   "birds"
+  ],
   "loc-2001620546": [
    "macabre"
   ],
@@ -1329,6 +1425,83 @@
   ],
   "loc-gm71000919": [
    "astronomy"
+  ],
+  "nga-111966": [
+   "architecture"
+  ],
+  "nga-208167": [
+   "sea"
+  ],
+  "nga-215451": [
+   "botanical"
+  ],
+  "nga-32232": [
+   "botanical"
+  ],
+  "nga-32253": [
+   "botanical"
+  ],
+  "nga-32347": [
+   "botanical"
+  ],
+  "nga-32385": [
+   "sea"
+  ],
+  "nga-32437": [
+   "sea"
+  ],
+  "nga-32534": [
+   "botanical"
+  ],
+  "nga-32535": [
+   "botanical"
+  ],
+  "nga-32565": [
+   "botanical"
+  ],
+  "nga-39445": [
+   "botanical",
+   "sea"
+  ],
+  "nga-46580": [
+   "sea"
+  ],
+  "nga-53541": [
+   "botanical"
+  ],
+  "nga-53807": [
+   "botanical"
+  ],
+  "nga-53831": [
+   "botanical"
+  ],
+  "nga-53853": [
+   "botanical"
+  ],
+  "nga-69898": [
+   "botanical"
+  ],
+  "nga-69922": [
+   "botanical",
+   "sea"
+  ],
+  "nga-69936": [
+   "botanical"
+  ],
+  "nga-69944": [
+   "botanical"
+  ],
+  "nga-73671": [
+   "botanical"
+  ],
+  "nga-80482": [
+   "botanical"
+  ],
+  "nga-82220": [
+   "botanical"
+  ],
+  "nga-82881": [
+   "botanical"
   ]
  }
 }

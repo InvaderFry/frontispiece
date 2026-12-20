@@ -174,7 +174,13 @@ Render 10 sample images four ways and compare them on the device: 4-gray without
   2. Eligible, never-used general art.
   3. Eligible art used before, least recently first.
 
-  Within steps 2 and 3, works tagged with a theme due in the next 12 packs, or with any holiday theme at any time of year, come last, so ordinary packs leave them for the themed one; in step 3 a themed pack takes its own theme’s works first once they are 6 weeks old. A themed pack first takes its label quota from its theme, over the two-per-artist cap if it must; a holiday pack may fill that quota with 6-week-old theme works even while unseen general works remain.
+  Within the unseen choices in each step, count the unseen works by artist and the packs
+  needed to use all unseen art at the current mix (round up). Give priority to artists with
+  more works left than packs, so ordinary packs gradually use large series. Within each priority
+  group, save works tagged with any holiday theme or a theme due in the next 12 packs for last.
+  In step 3 a themed pack takes its own theme’s works first once they are 6 weeks old.
+  A themed pack first takes its label quota from its theme, over the two-per-artist cap if needed.
+  A holiday pack may fill that quota with 6-week-old theme works even while unseen general works remain.
 - “Eligible” always means passing the filters and not vetoed. Filters are never loosened to fill a pack, and no artwork appears twice in one pack. If there still isn’t enough, validation fails and the last pack stays live.
 - New images added to the pool count as never-used, so a growing pool and the no-repeat rule don’t conflict.
 - **Reproducible drafts.** `state/draft.json` records the selected art, quote, word and history IDs, the config hash, renderer version and source commit. Saturday’s publish renders exactly those IDs; only vetoed items are swapped. Python dependencies are pinned and fonts are committed, so a rerun gives byte-identical cards. Each record also snapshots its render settings, and a published one each card’s sha256; a rebuild that would change a published card needs a new revision.
@@ -519,7 +525,7 @@ Exit: used as the real lock screen for two weeks. Build notes and the device che
 - [ ] Museum fetch, scoring, pHash de-duplication, least-recently-used selection. *(Dec 20: fetch, dHash and selection in use. X4 scorecards available, calibration pending.)*
 - [x] *(Dec 19: all 366 history days, 539 checked quotes, 1,500 original CC0 words, `CREDITS.md` generated; see [PHASE2.md](PHASE2.md).)* Full text imports (all 366 history days, about 1,500 words, 500+ quotes) with validation and per-record attribution; `CREDITS.md`.
 - [x] *(Dec 19: rotation, `themes.force`, holidays for winter, macabre and spring botanical; labels need a quarter of the art; simulated 60 weeks all labelled; see [PHASE2.md](PHASE2.md).)* Themes and holiday overrides.
-- [ ] Grow the pool to 500, then 2,000. *(Dec 20: 1,559 works, including 31 winter illustrations. The build honors `art.pool_target`.)*
+- [ ] Grow the pool to 500, then 2,000. *(Dec 20: 1,742 works, including 75 from the National Gallery of Art. The build honors `art.pool_target`.)*
 
 **Phase 3 — Companion pages**
 

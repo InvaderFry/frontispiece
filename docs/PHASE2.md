@@ -10,13 +10,37 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 | --- | --- |
 | Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
-| Art | 1,559 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 31, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Apr 30, 2028 pack |
-| Themes | Every themed pack in a simulated 80 weeks at Standard carries its label (all four December 2027 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
+| Art | 1,742 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 139, National Gallery of Art 75, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the July 23, 2028 pack |
+| Themes | All 32 themed packs in 90 simulated weeks at Standard kept their labels and no artist exceeded two works per pack (all four December 2027 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
 | Quotes | 539 (500+ target met), each found word for word in its Gutenberg text; last into about June 2028 |
 | Words | 1,500 (target met) with original CC0 definitions; more than four years at Standard |
 | History | All 366 days, 2,928 events |
 | Site | Every push to `main` since Dec 19 deployed and passed (`deploy-site`); new content reaches packs from the Dec 27 draft (Thursday Dec 24) |
-| Still open | 441 more works to reach 2,000, live NGA image downloads, X4 ratings to tune scoring, Phase 1’s two-week device exit |
+| Still open | 258 more works to reach 2,000, X4 ratings to tune scoring, Phase 1’s two-week device exit |
+
+## Botanical plates and the National Gallery of Art (Dec 20)
+
+The tenth batch adds 183 works. It includes 35 plates from Margaret Roscoe’s *Floral Illustrations of the
+Seasons* (1831) and 73 from *The Botanical Magazine* (volumes 6, 7 and 9, 1793–95).
+The magazine records credit William Curtis as publisher because the scans do not consistently
+identify the illustrator. All 108 links were checked against the source bytes. The first
+[National Gallery review](https://github.com/InvaderFry/frontispiece/actions/runs/50566272578)
+yielded 34 selections from 60 rendered works, including garden views and flower studies.
+The [bird review](https://github.com/InvaderFry/frontispiece/actions/runs/50566716461) added
+41 more from 70 renderings, including Audubon prints. One work appeared in both searches.
+Review rejected faint sketches, dark paintings and clipped blossoms.
+The tag corrections include crane’s-bill flowers under birds and a sea-green background under sea.
+
+With those additions, reserving every botanical plate until late in the cycle put 18 works
+from one publisher in a single July 2028 pack. Selection now spreads large series across
+packs. Within unseen theme matches, then within other unseen works, an artist with more
+works left than packs gets priority. The reserve still breaks ties within each group.
+The two-per-artist preference and the rules for repeats and holiday labels are unchanged.
+The simulator reports any artist above that cap. All four December 2027 packs and the
+three April 2028 spring holiday packs filled all 21 art slots with their theme. The June 25,
+2028 birds pack has 20 bird works. The first repeat moved from April 30 to July 23, 2028.
+A regression test covers a six-work series over three packs. The pool test checks the cache,
+attribution fields, tags, flags and difference hashes across collections.
 
 ## Winter illustrations and review (Dec 20)
 
@@ -47,8 +71,8 @@ before committing. The ordinary build does not fetch unreviewed NGA searches.
 Locally, put `objects.csv` and `published_images.csv` in `out/nga` and run
 `python -m tools.pool.build --nga out/nga --query "winter snow skating frost ice" --limit 36`.
 Any whole title word matches. The catalog returned 110 prints, paintings and drawings with
-primary open-access images before screening. Cloud network policy blocked api.nga.gov, so the
-image fetch and hosted workflow still need a live run. No NGA works are counted above.
+primary open-access images before screening. The hosted workflow successfully retrieved
+images even though the Cloud workspace blocks direct downloads from api.nga.gov.
 
 New builds stop at the smaller of the remaining space under `art.pool_target` (2,000)
 and the requested batch limit. Scores below `art.min_score` do not consume space.

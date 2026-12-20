@@ -36,6 +36,7 @@ ART_DIR = POOL / "art"
 ART_JSON = POOL / "art.json"
 SKIP_JSON = POOL / "skip.json"
 MIN_LONG_SIDE = 1000
+DUPLICATE_DISTANCE = 6
 Image.MAX_IMAGE_PIXELS = 400_000_000
 
 REJECT = re.compile(r"\b(fragment|binding|book ?cover|label|textile sample|photograph of|verso|"
@@ -54,7 +55,7 @@ THEMES = {
     # Eagle Wharf, hawk moths, "Swallow it", and "owl" inside bowl or howl.
     "birds": r"\bbirds?\b(?![’']s.eye)|\bowls?\b|heron|(?<!great |a big )\bcranes?\b(?!-like)|eagle(?! wharf)|"
              r"sparrow|\bhawks?\b(?! moth)|parrot|swallows?\b(?! it)|goose|geese|duck|rooster|cock\b|pheasant|"
-             r"peacock|peahen|egret|stork|magpie|finch|pigeon|\bdoves?\b|kingfisher|\bwren|\bswans?\b|night.?jar|"
+             r"peacock|peahen|egret|stork|magpie|finch|pigeon|\bdoves?\b|woodpecker|kingfisher|\bwren|\bswans?\b|night.?jar|"
              r"\bgulls?\b|falcon|\bkites?\b|pelican|ostrich|flamingo|cuckoo|bunting|warbler|\bjay\b|\bcrows?\b|\braven",
     "woodcuts": r"woodcut",
     "astronomy": r"\bmoon|\bstars?\b|comet|eclipse|astronom|planet(?!\))|celestial|\bsun\b|\bnight\b(?! ?(?:scenes|life))",
@@ -104,7 +105,7 @@ def dhash(img: Image.Image) -> str:
 
 
 def hamming(a: str, b: str) -> int:
-    return bin(int(a, 16) ^ int(b, 16)).count("1")
+    return (int(a, 16) ^ int(b, 16)).bit_count()
 
 
 def is_flat(rec: dict) -> bool:
@@ -290,7 +291,7 @@ def main() -> None:
         if rec["score"] < cfg["art"].get("min_score", 0):
             print(f"  skip {rid}: score {rec['score']} below art.min_score")
             continue
-        dup = next((p for p in pool if hamming(p["phash"], rec["phash"]) <= 6), None)
+        dup = next((p for p in pool if hamming(p["phash"], rec["phash"]) <= DUPLICATE_DISTANCE), None)
         if dup:
             print(f"  skip {rid}: looks like {dup['id']}")
             continue

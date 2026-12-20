@@ -2,12 +2,13 @@
 
 Drafts a pack a week from the start date with the owner's config.json, recording usage as a
 verified publish would, against a temporary copy of state/ (the real state is never touched).
-Prints each themed pack's label and how many of its art works carry the theme, and the first
-pack that reuses a work. Run it after adding art or changing selection.
+Prints each themed pack's label and how many of its art works carry the theme, and any artist
+over the preferred cap, then the first pack that reuses a work. Run it after adding art or changing selection.
 """
 import argparse
 import shutil
 import tempfile
+from collections import Counter
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -47,6 +48,9 @@ def simulate(start: date, weeks: int) -> None:
         if theme:
             n = sum(theme in pool[i]["themes"] for i in art)
             print(rec["pack_id"], "label" if rec["theme"] else "DROPPED", theme, f"{n}/{len(art)}")
+        for artist, count in Counter(pool[i]["artist"] for i in art).most_common():
+            if count > P.MAX_PER_ARTIST:
+                print(rec["pack_id"], "artist over cap", artist, f"{count}/{len(art)}")
         pub.record_usage(rec)
         pub.add_pack(rec)
         start += timedelta(days=7)

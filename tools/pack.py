@@ -284,8 +284,8 @@ def eligible_art(cfg: dict) -> list[dict]:
 
 def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
                    reserve: set[str] = frozenset()) -> list[str]:
-    """Never-used works first: themed, then general, then those tagged with an upcoming
-    theme (`reserve`), so ordinary packs don't use up a themed pack's works. Then works
+    """Never-used works first: themed, then general. Within each, spread large
+    series first and use the theme reserve to break ties. Then works
     used before, least recently first, except that a themed pack takes its theme's works
     first once they are THEME_REUSE_WEEKS old, and reserved works again come last."""
     pool = eligible_art(cfg)
@@ -293,13 +293,20 @@ def art_candidates(cfg: dict, pack_id: str, theme: str | None, usage: dict,
     ids = [r["id"] for r in pool]
     rng.shuffle(ids)
     tags = {r["id"]: set(r.get("themes", [])) for r in pool}
+    # A large series reserved until the end of a cycle can leave a whole pack
+    # by one artist. Spread those series while there are still alternatives.
+    artists = {r["id"]: r["artist"] for r in pool}
+    remaining = Counter(artists[i] for i in ids if not last_used(usage, i))
+    per_pack = max(1, cfgmod.mix(cfg)["art"])
+    packs_left = (sum(remaining.values()) + per_pack - 1) // per_pack
     cutoff = (date.fromisoformat(pack_id) - timedelta(weeks=THEME_REUSE_WEEKS)).isoformat()
 
     def key(i):
         last = last_used(usage, i)
         themed = bool(theme) and theme in tags[i]
         if not last:
-            return (0, not themed, bool(tags[i] & reserve), "")
+            spread = remaining[artists[i]] > packs_left
+            return (0, not themed, not spread, bool(tags[i] & reserve))
         return (1, not (themed and last <= cutoff), bool(tags[i] & reserve), last)
     return sorted(ids, key=key)
 
