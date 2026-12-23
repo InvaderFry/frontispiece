@@ -8,7 +8,7 @@ reaches packs drafted from now on. The plan is the Phase 2 checklist in [SPEC.md
 
 | Item | State |
 | --- | --- |
-| Cloudflare clock | Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
+| Cloudflare clock | **Paused Dec 23** (triggers removed; GitHub's schedules run alone, see below). Deployed and verified with a real dispatch; status page caches its GitHub check and shows the last dispatch |
 | Publishing reliability | Two outside reviews answered (below); rollback picks the artifact that matches the live site; repairs need a whole manifest |
 | Art | 2,000 works (Art Institute 485, Cleveland 870, Library of Congress 167 maps, Project Gutenberg 139, National Gallery of Art 333, Met 6), every batch contact-sheet reviewed; wrong theme tags corrected per work; first repeat in the Oct 15, 2028 pack |
 | Themes | All 43 themed packs in 110 simulated weeks at Standard kept their labels and no artist exceeded two works per pack (all nine December 2027 and 2028 winter packs 21 of 21); holiday works are kept in reserve all year, and a holiday pack may reuse 6-week-old theme works to keep its label |
@@ -137,6 +137,26 @@ maps 25 → 27, macabre 24 → 26, architecture 12 → 17, japanese-prints 11 �
 `python -m tools.simulate` now also prints the first quote and word repeat.
 
 ## Cloudflare clock (`worker/`)
+
+### Paused (Dec 23, 2026)
+
+The owner removed both cron triggers to free slots under Cloudflare's free limit of 5 per
+account, and to see how well GitHub's own schedules do alone. The Worker, its token and its
+status page are still deployed; nothing calls `scheduled()`. The rest of this section
+describes the clock as it works when the triggers are on.
+
+- **What to watch:** `draft-pack` Thursday 5:37 pm (backup Friday 9:17 am) and `publish-pack`
+  Saturday 5:37 pm (backup Sunday 9:17 am), Central. Before the pause, GitHub started the
+  Dec 19 evening publish at 8:16 pm and the Dec 20 morning one at 1:19 pm.
+- **If a run is missed:** Actions tab → `publish-pack` → Run workflow (`draft-pack` first if
+  there is no draft).
+- **Status page:** it will answer 503 with `"dispatch_overdue": true` once the last dispatch
+  is more than 9 days old. That is expected while paused; `overdue` still tells whether the
+  pack itself is late.
+- **To resume:** restore the `crons` line in `worker/wrangler.toml` and run
+  `npx wrangler deploy` from `worker/`. The evening trigger alone is enough (one slot).
+
+### How it works
 
 A Worker with Cron Triggers starts `draft-pack` and `publish-pack` through GitHub's
 `workflow_dispatch` API at the same Chicago times as the GitHub schedules (Thursday and

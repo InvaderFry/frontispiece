@@ -11,7 +11,7 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
 - **Phase 1 is built** and in device testing; notes and the owner's checklist are in
   `docs/PHASE1.md`. Exit: two weeks as the real lock screen.
 - **Phase 2 started early** (Dec 19), limited to work that can't change a published pack:
-  Cloudflare clock in `worker/` (deployed Dec 19, token verified with a real dispatch;
+  Cloudflare clock in `worker/` (**cron triggers removed Dec 23** at the owner's request; GitHub's schedules run alone, see `docs/PHASE2.md` "Paused"; deployed Dec 19, token verified with a real dispatch;
   its URL reports `"token"` and `last_dispatch`, cached 10 minutes), art pool 72 → 226 → 540 → 641 → 803 → 897 → 1,176 → 1,350 → 1,433 → 1,471 → 1,528 → 1,559 → 1,742 → 2,000 (target reached) with Library of Congress maps, Project Gutenberg illustrations and National Gallery of Art works (contact-sheet reviewed, steps in `docs/PHASE2.md` "Tools for adding art"; `build --retag` reapplies theme tags, less `skip.json`'s per-work `wrong_themes`; holiday works are reserved all year),
   history for all 366 days (`import-history` workflow), quotes 857 (each checked against Gutenberg; 318 added Dec 20, first repeat Apr 2029) and words 1,500 (Dec 19), `CREDITS.md`. Fresh-card-per-lock over Wi-Fi
   is noted in SPEC as a possible later mode; the owner decided against it for now. Preset is Standard (42) from Dec 27. Spring botanical holiday (Apr 15–30) added Dec 19.
