@@ -1,0 +1,338 @@
+{
+ "pack_id": "2026-12-27",
+ "revision": 1,
+ "start": "2026-12-27",
+ "end": "2027-01-02",
+ "theme": "winter",
+ "forced": null,
+ "force_seen": null,
+ "built": "2026-12-24",
+ "render": {
+  "display": "light",
+  "bit_depth": 2,
+  "captions": true,
+  "wide_layout": "rotate",
+  "wide_rotation": "ccw",
+  "etymology": true
+ },
+ "config_hash": "0cb5da98e7cdadd4",
+ "renderer_version": "1.1",
+ "source_commit": "64b0bf8fe01ba100ae1f51a7094b8fc14993a56d",
+ "cards": [
+  {
+   "slot": 1,
+   "type": "quote",
+   "id": "q-burroughs-4"
+  },
+  {
+   "slot": 2,
+   "type": "art",
+   "id": "artic-77579"
+  },
+  {
+   "slot": 3,
+   "type": "art",
+   "id": "artic-89897"
+  },
+  {
+   "slot": 4,
+   "type": "history",
+   "id": "01-01-1878-agner-krarup-erlang"
+  },
+  {
+   "slot": 5,
+   "type": "quote",
+   "id": "q-emerson-15"
+  },
+  {
+   "slot": 6,
+   "type": "history",
+   "id": "01-02-1860-vulcan-hypothetical-planet"
+  },
+  {
+   "slot": 7,
+   "type": "word",
+   "id": "woodsmoke"
+  },
+  {
+   "slot": 8,
+   "type": "quote",
+   "id": "q-burns-3"
+  },
+  {
+   "slot": 9,
+   "type": "art",
+   "id": "nga-165221"
+  },
+  {
+   "slot": 10,
+   "type": "quote",
+   "id": "q-london-2"
+  },
+  {
+   "slot": 11,
+   "type": "art",
+   "id": "nga-69349"
+  },
+  {
+   "slot": 12,
+   "type": "art",
+   "id": "nga-101749"
+  },
+  {
+   "slot": 13,
+   "type": "quote",
+   "id": "q-joyce-1"
+  },
+  {
+   "slot": 14,
+   "type": "history",
+   "id": "12-27-1713-giovanni-battista-borra"
+  },
+  {
+   "slot": 15,
+   "type": "art",
+   "id": "gutenberg-60153-img-132-lg"
+  },
+  {
+   "slot": 16,
+   "type": "art",
+   "id": "gutenberg-72546-i-330"
+  },
+  {
+   "slot": 17,
+   "type": "art",
+   "id": "artic-84458"
+  },
+  {
+   "slot": 18,
+   "type": "art",
+   "id": "cleveland-129374"
+  },
+  {
+   "slot": 19,
+   "type": "word",
+   "id": "gossamer"
+  },
+  {
+   "slot": 20,
+   "type": "history",
+   "id": "12-30-1869-stephen-leacock"
+  },
+  {
+   "slot": 21,
+   "type": "art",
+   "id": "nga-66576"
+  },
+  {
+   "slot": 22,
+   "type": "art",
+   "id": "cleveland-102820"
+  },
+  {
+   "slot": 23,
+   "type": "quote",
+   "id": "q-dickinson-2"
+  },
+  {
+   "slot": 24,
+   "type": "word",
+   "id": "icefall"
+  },
+  {
+   "slot": 25,
+   "type": "word",
+   "id": "benevolent"
+  },
+  {
+   "slot": 26,
+   "type": "art",
+   "id": "nga-45614"
+  },
+  {
+   "slot": 27,
+   "type": "calendar",
+   "id": "week-2026-12-27"
+  },
+  {
+   "slot": 28,
+   "type": "art",
+   "id": "nga-195072"
+  },
+  {
+   "slot": 29,
+   "type": "art",
+   "id": "artic-89900"
+  },
+  {
+   "slot": 30,
+   "type": "art",
+   "id": "cleveland-160358"
+  },
+  {
+   "slot": 31,
+   "type": "art",
+   "id": "nga-75822"
+  },
+  {
+   "slot": 32,
+   "type": "word",
+   "id": "bauble"
+  },
+  {
+   "slot": 33,
+   "type": "art",
+   "id": "cleveland-123312"
+  },
+  {
+   "slot": 34,
+   "type": "quote",
+   "id": "q-scott-2"
+  },
+  {
+   "slot": 35,
+   "type": "art",
+   "id": "artic-267871"
+  },
+  {
+   "slot": 36,
+   "type": "art",
+   "id": "artic-62393"
+  },
+  {
+   "slot": 37,
+   "type": "quote",
+   "id": "q-stevens-1"
+  },
+  {
+   "slot": 38,
+   "type": "quote",
+   "id": "q-shakespeare-11"
+  },
+  {
+   "slot": 39,
+   "type": "art",
+   "id": "nga-45630"
+  },
+  {
+   "slot": 40,
+   "type": "art",
+   "id": "nga-39887"
+  },
+  {
+   "slot": 41,
+   "type": "word",
+   "id": "surimono"
+  },
+  {
+   "slot": 42,
+   "type": "art",
+   "id": "cleveland-104279"
+  },
+  {
+   "slot": 43,
+   "type": "art",
+   "id": "gutenberg-72546-i-180"
+  },
+  {
+   "slot": 44,
+   "type": "quote",
+   "id": "q-dickens-10"
+  },
+  {
+   "slot": 45,
+   "type": "art",
+   "id": "gutenberg-22406-p035"
+  },
+  {
+   "slot": 46,
+   "type": "art",
+   "id": "nga-72073"
+  },
+  {
+   "slot": 47,
+   "type": "art",
+   "id": "cleveland-120228"
+  },
+  {
+   "slot": 48,
+   "type": "art",
+   "id": "artic-56240"
+  },
+  {
+   "slot": 49,
+   "type": "quote",
+   "id": "q-shakespeare-38"
+  },
+  {
+   "slot": 50,
+   "type": "quote",
+   "id": "q-dickens-18"
+  },
+  {
+   "slot": 51,
+   "type": "art",
+   "id": "nga-70279"
+  },
+  {
+   "slot": 52,
+   "type": "art",
+   "id": "cleveland-127227"
+  },
+  {
+   "slot": 53,
+   "type": "quote",
+   "id": "q-dickens-3"
+  },
+  {
+   "slot": 54,
+   "type": "history",
+   "id": "12-29-1766-charles-macintosh"
+  },
+  {
+   "slot": 55,
+   "type": "art",
+   "id": "cleveland-163853"
+  },
+  {
+   "slot": 56,
+   "type": "history",
+   "id": "12-31-1983-wells-and-wellington-affair"
+  },
+  {
+   "slot": 57,
+   "type": "art",
+   "id": "artic-268263"
+  },
+  {
+   "slot": 58,
+   "type": "history",
+   "id": "12-28-1612-neptune"
+  },
+  {
+   "slot": 59,
+   "type": "art",
+   "id": "cleveland-121435"
+  },
+  {
+   "slot": 60,
+   "type": "quote",
+   "id": "q-dickens-19"
+  },
+  {
+   "slot": 61,
+   "type": "word",
+   "id": "carillon"
+  },
+  {
+   "slot": 62,
+   "type": "art",
+   "id": "gutenberg-60153-img-156-lg"
+  },
+  {
+   "slot": 63,
+   "type": "art",
+   "id": "artic-158296"
+  }
+ ]
+}
