@@ -190,5 +190,407 @@
    "etymology": true
   },
   "force_seen": null
+ },
+ {
+  "pack_id": "2026-12-27",
+  "revision": 1,
+  "start": "2026-12-27",
+  "end": "2027-01-02",
+  "theme": "winter",
+  "forced": null,
+  "force_seen": null,
+  "built": "2026-12-24",
+  "render": {
+   "display": "light",
+   "bit_depth": 2,
+   "captions": true,
+   "wide_layout": "rotate",
+   "wide_rotation": "ccw",
+   "etymology": true
+  },
+  "config_hash": "0cb5da98e7cdadd4",
+  "renderer_version": "1.1",
+  "source_commit": "64b0bf8fe01ba100ae1f51a7094b8fc14993a56d",
+  "cards": [
+   {
+    "slot": 1,
+    "type": "quote",
+    "id": "q-burroughs-4",
+    "sha256": "9a187295d1026f1c22945b7843c7945bc76c8438b76ad36386439b16a8ba62a3"
+   },
+   {
+    "slot": 2,
+    "type": "art",
+    "id": "artic-77579",
+    "sha256": "8d3a8815284be6c2c44d0b238b9733810b507893a085d12f66ab7ffac338a5a1"
+   },
+   {
+    "slot": 3,
+    "type": "art",
+    "id": "artic-89897",
+    "sha256": "fafa2242e13c61fc1c2b697dcc4693e916e0fab56b8ddf26f7725e06b5ec6e8f"
+   },
+   {
+    "slot": 4,
+    "type": "history",
+    "id": "01-01-1878-agner-krarup-erlang",
+    "sha256": "46a6d71337a8aca4011bf370a24482f8b794710373a17bcbeb95113bbae59762"
+   },
+   {
+    "slot": 5,
+    "type": "quote",
+    "id": "q-emerson-15",
+    "sha256": "57efd55acab0ee9e59335765762eb218180b6bc49aaae3c346dcae62aebc1653"
+   },
+   {
+    "slot": 6,
+    "type": "history",
+    "id": "01-02-1860-vulcan-hypothetical-planet",
+    "sha256": "82178d29350ec249bdbf719b19c5b919e63df5513486e50e406cd28f75012343"
+   },
+   {
+    "slot": 7,
+    "type": "word",
+    "id": "woodsmoke",
+    "sha256": "4ca1772d538217c83b7459706c39dcb66df6fa66fb0cbe8b777fac11913cd101"
+   },
+   {
+    "slot": 8,
+    "type": "quote",
+    "id": "q-burns-3",
+    "sha256": "3f1cb260ab41f8048f0c773300529c556ed12b67e3500453e2490030a52270ff"
+   },
+   {
+    "slot": 9,
+    "type": "art",
+    "id": "nga-165221",
+    "sha256": "721f8b2d69b1bb4d40cfb84f9565eb80f611f864b6fb0ade988ff49472a188e8"
+   },
+   {
+    "slot": 10,
+    "type": "quote",
+    "id": "q-london-2",
+    "sha256": "4d564be05f33159965c14cd85b233439a6d46a00d97aa864e7aa0f3340752499"
+   },
+   {
+    "slot": 11,
+    "type": "art",
+    "id": "nga-69349",
+    "sha256": "d90c720da410aa6e45c2a21c55ced1ead09f4a660cd379b9459cf554af6b3cde"
+   },
+   {
+    "slot": 12,
+    "type": "art",
+    "id": "nga-101749",
+    "sha256": "b14067492f94a21978536c5cf11ab4b1088638b857308f2d0741b366e0801721"
+   },
+   {
+    "slot": 13,
+    "type": "quote",
+    "id": "q-joyce-1",
+    "sha256": "5af7bc12451dd8d7a79f3eeed21f9f1bc67ec421addd38f034905956d7c32ab1"
+   },
+   {
+    "slot": 14,
+    "type": "history",
+    "id": "12-27-1713-giovanni-battista-borra",
+    "sha256": "fb85113f768c7da308dea4396d73526c5f7c088d43aef17bd59081c114f730fc"
+   },
+   {
+    "slot": 15,
+    "type": "art",
+    "id": "gutenberg-60153-img-132-lg",
+    "sha256": "e5e6f8bfbda2b459e26276705ff4abd703089ad21a8bd44bac8f93f2cd8327d0"
+   },
+   {
+    "slot": 16,
+    "type": "art",
+    "id": "gutenberg-72546-i-330",
+    "sha256": "d75f9858fd8477dbad9fcc0284d84dba35363ff13a7dfa6e022402dc658e502f"
+   },
+   {
+    "slot": 17,
+    "type": "art",
+    "id": "artic-84458",
+    "sha256": "e3fd1ee4c22c129e6106ebf8ef3732be082044eeb98b20e821a04f725a0ff196"
+   },
+   {
+    "slot": 18,
+    "type": "art",
+    "id": "cleveland-129374",
+    "sha256": "b12b508fc15880d9937b15190a97dc469f0437b3c041ee40da91139c767b5a0a"
+   },
+   {
+    "slot": 19,
+    "type": "word",
+    "id": "gossamer",
+    "sha256": "add111dc30dca0d4a40d16c6987d86f81563d2b3c9d538ce879d881f6afca84f"
+   },
+   {
+    "slot": 20,
+    "type": "history",
+    "id": "12-30-1869-stephen-leacock",
+    "sha256": "40c7e648a010dcfeec70876dc6c94d3705c5ca51efab3e4443501efc1f717f56"
+   },
+   {
+    "slot": 21,
+    "type": "art",
+    "id": "nga-66576",
+    "sha256": "3b7221e3d2d14729568a2dcdb68e65a5a99d984604834c7a3d0247ce5976dc6b"
+   },
+   {
+    "slot": 22,
+    "type": "art",
+    "id": "cleveland-102820",
+    "sha256": "f60f7f0e72083f15af069e57c00494795262923732cc79952bdccfd0a4212874"
+   },
+   {
+    "slot": 23,
+    "type": "quote",
+    "id": "q-dickinson-2",
+    "sha256": "e8cacf11cbf74829c58fe74e7a9fc9ce863a73a0978025c4be3d4b668c3bad1e"
+   },
+   {
+    "slot": 24,
+    "type": "word",
+    "id": "icefall",
+    "sha256": "777c802093283f8f8e95a2a46a3b04c06cbcb8f86c783f91265a046fa6ef7e06"
+   },
+   {
+    "slot": 25,
+    "type": "word",
+    "id": "benevolent",
+    "sha256": "9f66b8ff955a7330296a4b6301c2ceeacfeecd570ac9d8622c20ec7c9c1bf2b2"
+   },
+   {
+    "slot": 26,
+    "type": "art",
+    "id": "nga-45614",
+    "sha256": "ac8220f2381696c977ae710e6eb09253e672d2f72b3ee9cd525ea6f5acabee85"
+   },
+   {
+    "slot": 27,
+    "type": "calendar",
+    "id": "week-2026-12-27",
+    "sha256": "ce35a8ab6c8e5a47f68fa0f93f486c6703cb4edd742717c3e45ac5ef15ef2b4f"
+   },
+   {
+    "slot": 28,
+    "type": "art",
+    "id": "nga-195072",
+    "sha256": "310e16b748a0f2fe11b18861606f2d86dc860ec892d03889ec95815f9509d115"
+   },
+   {
+    "slot": 29,
+    "type": "art",
+    "id": "artic-89900",
+    "sha256": "cc0f651dbb8a9d16bc91e76296208ce89ab28b8c31a354d1495f9c5e4068d286"
+   },
+   {
+    "slot": 30,
+    "type": "art",
+    "id": "cleveland-160358",
+    "sha256": "290269e27d2674fbba4f3df7cde85d2062ba0a43cbcc7da50cd92b64f844d1b9"
+   },
+   {
+    "slot": 31,
+    "type": "art",
+    "id": "nga-75822",
+    "sha256": "9d4c33bc5bf67ad69129d83553fd51f941780235b6e897ae8ba9885e3bacdb66"
+   },
+   {
+    "slot": 32,
+    "type": "word",
+    "id": "bauble",
+    "sha256": "7de0ee952ba8497ae1958410e339be81acb58d03e4e99102abbf288fb460d326"
+   },
+   {
+    "slot": 33,
+    "type": "art",
+    "id": "cleveland-123312",
+    "sha256": "40454bb20b509497df811036852fcb686e3ca756120217afbe72cc952ff27d6e"
+   },
+   {
+    "slot": 34,
+    "type": "quote",
+    "id": "q-scott-2",
+    "sha256": "c3c42e25bc6eeecfc0b1dd116a33ef62e8a35bf0facdead8d9b060d68615882b"
+   },
+   {
+    "slot": 35,
+    "type": "art",
+    "id": "artic-267871",
+    "sha256": "52c77d0c55f3dfa64849048f689e59c07ce628045be00ad65e2b1ababff2313f"
+   },
+   {
+    "slot": 36,
+    "type": "art",
+    "id": "artic-62393",
+    "sha256": "69e58c9e70311639f2df4199ee81f2f36af31d01de694cba262e56f032907365"
+   },
+   {
+    "slot": 37,
+    "type": "quote",
+    "id": "q-stevens-1",
+    "sha256": "2eba4ffbae805e787f5606621994cdaf454f450245c162711e0406be71b1c7ff"
+   },
+   {
+    "slot": 38,
+    "type": "quote",
+    "id": "q-shakespeare-11",
+    "sha256": "f6c84204a42c7488ca29d323ebcc3ed669bb14bb4fe0da1455b95da0dfbae01e"
+   },
+   {
+    "slot": 39,
+    "type": "art",
+    "id": "nga-45630",
+    "sha256": "1b1b41c4dde31cbca4af24a419e6311f68594f0484f10402eb3e389c6e13fcfa"
+   },
+   {
+    "slot": 40,
+    "type": "art",
+    "id": "nga-39887",
+    "sha256": "4864da8fa423a65771ce2189233676f3e0f8f640c1675698f5f37753f06ef168"
+   },
+   {
+    "slot": 41,
+    "type": "word",
+    "id": "surimono",
+    "sha256": "b4a1430a778723567b23f9ba3a415dfdd70012db9a10846e5558ee7eef4d37c7"
+   },
+   {
+    "slot": 42,
+    "type": "art",
+    "id": "cleveland-104279",
+    "sha256": "ce464ce5a33dafc328bcae6b038b94153636a158b35552ad4655af9ed4ab1933"
+   },
+   {
+    "slot": 43,
+    "type": "art",
+    "id": "gutenberg-72546-i-180",
+    "sha256": "c66d8984777828f60197fbb0eedd773dbe556489aabf74e173f97a04d793c691"
+   },
+   {
+    "slot": 44,
+    "type": "quote",
+    "id": "q-dickens-10",
+    "sha256": "f186f16ccf82d1b450f50a6deebcd5b8799763417d67faff416ac580dd55827a"
+   },
+   {
+    "slot": 45,
+    "type": "art",
+    "id": "gutenberg-22406-p035",
+    "sha256": "177b434ba275bd513c39b5cd225bcddae89a3781d5aa6aa31861fbd91b0f48f9"
+   },
+   {
+    "slot": 46,
+    "type": "art",
+    "id": "nga-72073",
+    "sha256": "a2d4ce2375f0b5a2bb3d75e7d9e47a9085bab0534bf532aa6f78c281c64ea147"
+   },
+   {
+    "slot": 47,
+    "type": "art",
+    "id": "cleveland-120228",
+    "sha256": "7bbbefb26a135766cc7a955ba78f5b20aa42c1d96c0640b41d6d51ea088d2f3a"
+   },
+   {
+    "slot": 48,
+    "type": "art",
+    "id": "artic-56240",
+    "sha256": "467fd04f862beab40d95b128b2d9007a894e903562d243ebfe04defff0be85b6"
+   },
+   {
+    "slot": 49,
+    "type": "quote",
+    "id": "q-shakespeare-38",
+    "sha256": "a5bdba64765f9877eabf90c07328c6c75b59795250eabfff6a3c47a315ec6ec4"
+   },
+   {
+    "slot": 50,
+    "type": "quote",
+    "id": "q-dickens-18",
+    "sha256": "0fab1564e294f1562b6b050e3fc6995ee38a7a9bb35f846b16e3e2e8e4c6e8e2"
+   },
+   {
+    "slot": 51,
+    "type": "art",
+    "id": "nga-70279",
+    "sha256": "d7a667e3ebc3b62063fa085596982a5b484c0747b12c6f28f73a756c7d6d0d05"
+   },
+   {
+    "slot": 52,
+    "type": "art",
+    "id": "cleveland-127227",
+    "sha256": "757e2ef9dbda94f5a9d7489bbd9e56527fe52167dce4d7c69b4305606a83c06b"
+   },
+   {
+    "slot": 53,
+    "type": "quote",
+    "id": "q-dickens-3",
+    "sha256": "75f76de4017fbf467bcb94b2c65fd4ff4a57329d1650d2fea27dcc80da0db9d5"
+   },
+   {
+    "slot": 54,
+    "type": "history",
+    "id": "12-29-1766-charles-macintosh",
+    "sha256": "861ac4d77c70be7f205ba1631d102c17798ce8c799cd0e916d361cf24d5580e5"
+   },
+   {
+    "slot": 55,
+    "type": "art",
+    "id": "cleveland-163853",
+    "sha256": "163e1845884c742ced36c82b001cb8dfdb322759bdb963db711efd1f310f3322"
+   },
+   {
+    "slot": 56,
+    "type": "history",
+    "id": "12-31-1983-wells-and-wellington-affair",
+    "sha256": "193eb6d0924c3f82acb90beea26f361eb36c4012d75dd5d075feb6e50e69ab62"
+   },
+   {
+    "slot": 57,
+    "type": "art",
+    "id": "artic-268263",
+    "sha256": "8bbbea3ecd3d0b5fb2f20a7822f5f56d7f4d612f0a709baecfef82499e26ed18"
+   },
+   {
+    "slot": 58,
+    "type": "history",
+    "id": "12-28-1612-neptune",
+    "sha256": "b0cc742e2ff44824e79ff50e3559ac398e8f09399a1fa5a9002f35b4dae6137e"
+   },
+   {
+    "slot": 59,
+    "type": "art",
+    "id": "cleveland-121435",
+    "sha256": "b5502083daaaba6f65e0dcd5e0ddaea147a135b8c984b9245e16339bf87b7fbb"
+   },
+   {
+    "slot": 60,
+    "type": "quote",
+    "id": "q-dickens-19",
+    "sha256": "041d2f07e87d41c1f716aed10a67fa9a6c7445b2b801eb99e50d774c318e4f81"
+   },
+   {
+    "slot": 61,
+    "type": "word",
+    "id": "carillon",
+    "sha256": "35edb1f13a5342df0fc91c3b35e6aff824cfe8a252d52468b638622e650eaa1d"
+   },
+   {
+    "slot": 62,
+    "type": "art",
+    "id": "gutenberg-60153-img-156-lg",
+    "sha256": "209e32820a75e289a752de9dca8bbf920d535a2ae11610afe15d2f3d3a2cdfd7"
+   },
+   {
+    "slot": 63,
+    "type": "art",
+    "id": "artic-158296",
+    "sha256": "9b6d24efce4b658e79639f159a27250bb466a037ad05b24887eebc79c5c9c3d0"
+   }
+  ],
+  "published": "2026-12-27T00:35:20Z"
  }
 ]
