@@ -71,7 +71,7 @@ def metadata(p: dict, card_files: list[dict], cfg: dict) -> dict:
 
 
 def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool,
-               leftover_from: int = 0) -> dict | None:
+               leftover_from: int = 0, current_count: int = 0) -> dict | None:
     """Cards + frontispiece.json for one pack; returns its catalog item, or None when the
     previous pack can no longer be rebuilt as published."""
     try:
@@ -106,6 +106,10 @@ def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool,
         "author": f"{len(files)} cards · built {p['built']}" + (f" · rev {p['revision']}" if p["revision"] > 1 else ""),
         "description": (f"{long_range(a, b)}. Installing replaces the Frontispiece cards in /.sleep/."
                         + (" Reinstall this to roll back." if previous else "")
+                        # Bundles only add and replace files, so a smaller pack leaves the higher slots.
+                        + (f" The current pack has {current_count} cards, so fp-{len(files) + 1:03d} to"
+                           f" fp-{current_count:03d} stay in the rotation unless you delete them from /.sleep/."
+                           if current_count > len(files) else "")
                         + (f" An earlier pack had {leftover_from} cards: if you installed it, delete fp-{len(files) + 1:03d}"
                            f" to fp-{leftover_from:03d} from /.sleep/ on a computer, or they stay in the rotation."
                            if leftover_from > len(files) else "")),
@@ -211,12 +215,7 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
         leftover = max((len(p["cards"]) for p in shown_packs[1:]), default=0)
         items.append(write_pack(site, base_url, shown_packs[0], cfg, previous=False, leftover_from=leftover))
         for p in shown_packs[1:]:
-            if len(p["cards"]) < cur:
-                # Installing it over the current pack would leave the current pack's higher
-                # slots in /.sleep/ (bundles only add and replace files), mixing two packs.
-                print(f"note: pack {p['pack_id']} has {len(p['cards'])} cards, fewer than the "
-                      f"current {cur}; it isn't offered as a rollback")
-            elif prev := write_pack(site, base_url, p, cfg, previous=True):
+            if prev := write_pack(site, base_url, p, cfg, previous=True, current_count=cur):
                 items.append(prev)
     (site / "catalog.json").write_text(json.dumps({"items": items}, separators=(",", ":"), ensure_ascii=False))
     current = packs[-1] if packs else None

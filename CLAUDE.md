@@ -44,8 +44,8 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   artifact whose status, catalog and manifest match the live site, not by run conclusion).
 - Reconcile repairs a lost state commit only if `manifest_problems` finds the live pack whole.
 - The catalog lists the last four packs (`site.CATALOG_PACKS`).
-  An earlier pack with fewer cards than the current one is never offered as a rollback
-  (bundles can't delete files). Themed packs are labelled only if a quarter of the art matches.
+  An earlier pack with fewer cards than the current one is listed too (owner's choice, Dec 27);
+  bundles can't delete files, so its description names the leftover slots. Themed packs are labelled only if a quarter of the art matches.
 
 ## Commands
 

@@ -219,15 +219,16 @@ def test_overdue_warning_is_checked_in_the_browser(cfg, state, tmp_path):
     assert " hidden>" not in (tmp_path / "b/index.html").read_text()
 
 
-def test_smaller_previous_pack_is_not_a_rollback(cfg, state, tmp_path):
+def test_smaller_previous_pack_warns_about_leftovers(cfg, state, tmp_path):
     """Bundles only add and replace files: a 28-card pack over a 42-card one leaves 14."""
     publish_week(cfg, state, tmp_path / "a", "2026-12-19")  # Light, 28
     cfg["preset"] = "standard"
     out = tmp_path / "b"
     publish_week(cfg, state, out, "2026-12-26")  # Standard, 42
     items = json.loads((out / "catalog.json").read_text())["items"]
-    assert [i["id"] for i in items] == ["2026-12-27"]
+    assert [i["id"] for i in items] == ["2026-12-27", "2026-12-20"]
     assert len(items[0]["files"]) == 43 and "delete" not in items[0]["description"]
+    assert "fp-029 to fp-042 stay in the rotation" in items[1]["description"]
 
     cfg["preset"] = "light"
     out = tmp_path / "c"
@@ -235,7 +236,7 @@ def test_smaller_previous_pack_is_not_a_rollback(cfg, state, tmp_path):
     items = json.loads((out / "catalog.json").read_text())["items"]
     assert [i["id"] for i in items] == ["2027-01-03", "2026-12-27", "2026-12-20"]
     assert "delete fp-029 to fp-042" in items[0]["description"]
-    assert "delete" not in items[1]["description"]
+    assert "rotation" not in items[1]["description"]
 
 
 def test_catalog_keeps_four_packs(cfg, state, tmp_path):

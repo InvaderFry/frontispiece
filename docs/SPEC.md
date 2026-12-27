@@ -444,7 +444,7 @@ The plugin folder is small: a manifest, an on-device catalog, and a phone page. 
 
 - Appears under Home → Plugins → Frontispiece.
 - `browse.url` points to `https://invaderfry.github.io/frontispiece/catalog.json`.
-- The catalog lists up to four items, the current pack and the three before it, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · earlier pack**. Installing an earlier pack is the rollback. A pack with fewer cards than the current one is left out.
+- The catalog lists up to four items, the current pack and the three before it, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · earlier pack**. Installing an earlier pack is the rollback. A pack with fewer cards than the current one is listed too; its description says which newer cards stay in the rotation.
 - Each item is a bundle of up to 63 `fp-NNN.bmp` files, with `frontispiece.json` listed last.
 - Download block, the only native configuration (an empty `subdir` is rejected, and `dest_dir: "/"` fails manifest validation):
 
