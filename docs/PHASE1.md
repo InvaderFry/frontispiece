@@ -61,9 +61,9 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
 - A pack's render settings (display theme, bit depth, captions, wide layout and rotation,
   etymology) are snapshotted when it is drafted, so a `config.json` edit applies from the next
   draft and never changes a drafted or published pack. Staging also records each card's
-  sha256. Every site build checks the current and previous packs against those: if a renderer
+  sha256. Every site build checks the packs in the catalog against those: if a renderer
   or art-cache change (`build-pool --rerender`) would alter the current pack, the build stops
-  until **publish-pack** runs with **revise**; an altered previous pack leaves the catalog
+  until **publish-pack** runs with **revise**; an altered earlier pack leaves the catalog
   (no rollback that week) rather than being offered under its old revision.
 - Two-week packs: a draft or publish is skipped while the coming Sunday is inside a published
   pack.
@@ -92,5 +92,5 @@ python -m tools.import_text verify-quotes     # every quote against its Gutenber
 | 4 | Captions sit clear of the bezel | ✅ Dec 19: looks clear |
 | 5 | Phone page (file-transfer mode): shows installed vs live pack | |
 | 6 | Card number on a lock screen matches the gallery | |
-| 7 | Next Saturday: new pack appears with the old one listed as "previous pack" | |
+| 7 | Next Saturday: new pack appears with the old one listed as "earlier pack" | |
 | 8 | Two weeks as the real lock screen (Phase 1 exit) | |

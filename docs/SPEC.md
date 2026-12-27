@@ -407,8 +407,8 @@ GitHub disables scheduled workflows in a public repo after 60 days without activ
 
 | Path | Contents |
 | --- | --- |
-| `/catalog.json` | On-device catalog: current pack, previous pack |
-| `/packs/<pack-id>/fp-NNN.bmp` | Card files (current and previous pack only) |
+| `/catalog.json` | On-device catalog: the last four packs, newest first |
+| `/packs/<pack-id>/fp-NNN.bmp` | Card files (packs in the catalog only) |
 | `/packs/<pack-id>/frontispiece.json` | Pack metadata, installed with the cards |
 | `/draft/` | Draft contact sheet (Thursday to Saturday) |
 | `/review/` | Veto page and pool previews |
@@ -444,7 +444,7 @@ The plugin folder is small: a manifest, an on-device catalog, and a phone page. 
 
 - Appears under Home → Plugins → Frontispiece.
 - `browse.url` points to `https://invaderfry.github.io/frontispiece/catalog.json`.
-- The catalog lists two items with descriptive names, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · previous pack**. Installing the previous pack is the rollback.
+- The catalog lists up to four items, the current pack and the three before it, e.g. **Dec 20–26 · Winter · 28 cards** and **Dec 13–19 · earlier pack**. Installing an earlier pack is the rollback. A pack with fewer cards than the current one is left out.
 - Each item is a bundle of up to 63 `fp-NNN.bmp` files, with `frontispiece.json` listed last.
 - Download block, the only native configuration (an empty `subdir` is rejected, and `dest_dir: "/"` fails manifest validation):
 

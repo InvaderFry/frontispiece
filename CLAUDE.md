@@ -43,7 +43,8 @@ before starting a phase. Owner: InvaderFry. Push straight to `main` (no PRs) unl
   a failed publish redeploys the saved live site (`.github/scripts/save-live-site.sh` picks the
   artifact whose status, catalog and manifest match the live site, not by run conclusion).
 - Reconcile repairs a lost state commit only if `manifest_problems` finds the live pack whole.
-- A previous pack with fewer cards than the current one is never offered as a rollback
+- The catalog lists the last four packs (`site.CATALOG_PACKS`).
+  An earlier pack with fewer cards than the current one is never offered as a rollback
   (bundles can't delete files). Themed packs are labelled only if a quarter of the art matches.
 
 ## Commands

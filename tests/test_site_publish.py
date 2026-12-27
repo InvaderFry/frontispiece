@@ -48,7 +48,7 @@ def test_publish_cycle(cfg, state, tmp_path):
     publish_week(cfg, state, out2, "2026-12-26")
     items = json.loads((out2 / "catalog.json").read_text())["items"]
     assert [i["id"] for i in items] == ["2026-12-27", "2026-12-20"]
-    assert items[1]["title"] == "Dec 20–26 · previous pack"
+    assert items[1]["title"] == "Dec 20–26 · earlier pack"
     packs = json.loads((state / "packs.json").read_text())
     arts = [{c["id"] for c in p["cards"] if c["type"] == "art"} for p in packs]
     assert not arts[0] & arts[1]
@@ -233,9 +233,18 @@ def test_smaller_previous_pack_is_not_a_rollback(cfg, state, tmp_path):
     out = tmp_path / "c"
     publish_week(cfg, state, out, "2027-01-02")  # back to 28 after 42
     items = json.loads((out / "catalog.json").read_text())["items"]
-    assert [i["id"] for i in items] == ["2027-01-03", "2026-12-27"]
+    assert [i["id"] for i in items] == ["2027-01-03", "2026-12-27", "2026-12-20"]
     assert "delete fp-029 to fp-042" in items[0]["description"]
     assert "delete" not in items[1]["description"]
+
+
+def test_catalog_keeps_four_packs(cfg, state, tmp_path):
+    for i, today in enumerate(("2026-12-19", "2026-12-26", "2027-01-02", "2027-01-09", "2027-01-16")):
+        publish_week(cfg, state, tmp_path / str(i), today)
+    out = tmp_path / "4"
+    items = json.loads((out / "catalog.json").read_text())["items"]
+    assert [i["id"] for i in items] == ["2027-01-17", "2027-01-10", "2027-01-03", "2026-12-27"]
+    assert not (out / "packs/2026-12-20").exists() and (out / "gallery/2026-12-20").exists()
 
 
 def test_reconcile_checks_checksums(cfg, state, tmp_path, monkeypatch):

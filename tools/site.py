@@ -7,12 +7,12 @@ packs), an optional staged pack (being published right now) and
 state/draft.json (preview only). Old BMPs are never stored: packs are re-rendered
 from the recorded IDs and render settings, and the catalog packs are checked
 against the sha256 recorded at publish time. If the current pack would change, the
-build stops (publish a new revision); if the previous pack would, it leaves the
+build stops (publish a new revision); if an earlier pack would, it leaves the
 catalog rather than offering different cards under its old revision.
 
-  catalog.json                 reader catalog: current pack, previous pack
+  catalog.json                 reader catalog: current pack and up to three earlier ones
   status.json                  current pack ID and revision, for the phone page
-  packs/<id>/fp-NNN.bmp        cards of the current and previous pack
+  packs/<id>/fp-NNN.bmp        cards of the packs in the catalog
   packs/<id>/frontispiece.json pack metadata, installed last
   gallery/                     every published pack, newest first
   gallery/<id>/NN.png          numbered previews (the footer number)
@@ -34,6 +34,7 @@ from tools.render.cards import long_range, short_range, theme_name
 
 SCHEMA_VERSION = 2
 OVERDUE_DAYS = 9
+CATALOG_PACKS = 4  # the current pack and the three before it
 PREVIEW_SCALE = 0.5
 
 
@@ -52,7 +53,7 @@ def pack_label(p: dict, previous: bool = False) -> str:
     a, b = date.fromisoformat(p["start"]), date.fromisoformat(p["end"])
     rng = short_range(a, b).title().replace("–", "–")
     if previous:
-        return f"{rng} · previous pack"
+        return f"{rng} · earlier pack"
     parts = [rng] + ([theme_name(p["theme"])] if p.get("theme") else []) + [f"{len(p['cards'])} cards"]
     return " · ".join(parts)
 
@@ -73,12 +74,18 @@ def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool,
                leftover_from: int = 0) -> dict | None:
     """Cards + frontispiece.json for one pack; returns its catalog item, or None when the
     previous pack can no longer be rebuilt as published."""
-    rendered, changed = P.changed_cards(p, cfg)
+    try:
+        rendered, changed = P.changed_cards(p, cfg)
+    except KeyError as e:
+        if not previous:
+            raise
+        print(f"warning: pack {p['pack_id']} uses {e}, no longer in the pool; leaving it out of the catalog")
+        return None
     if changed:
         what = (f"pack {p['pack_id']} r{p['revision']} would change on cards {', '.join(map(str, changed))} "
                 "(renderer or art cache differs from when it was published)")
         if previous:
-            print(f"warning: {what}; leaving it out of the catalog, so there is no rollback this week")
+            print(f"warning: {what}; leaving it out of the catalog")
             return None
         raise P.PackError(f"{what}. Run publish-pack with revise to publish it as revision "
                           f"{p['revision'] + 1}, or undo the change.")
@@ -99,7 +106,7 @@ def write_pack(site: Path, base_url: str, p: dict, cfg: dict, previous: bool,
         "author": f"{len(files)} cards · built {p['built']}" + (f" · rev {p['revision']}" if p["revision"] > 1 else ""),
         "description": (f"{long_range(a, b)}. Installing replaces the Frontispiece cards in /.sleep/."
                         + (" Reinstall this to roll back." if previous else "")
-                        + (f" The previous pack had {leftover_from} cards: delete fp-{len(files) + 1:03d}"
+                        + (f" An earlier pack had {leftover_from} cards: if you installed it, delete fp-{len(files) + 1:03d}"
                            f" to fp-{leftover_from:03d} from /.sleep/ on a computer, or they stay in the rotation."
                            if leftover_from > len(files) else "")),
         "base": f"{base_url}packs/{p['pack_id']}/",
@@ -198,18 +205,19 @@ def build(site: Path, base_url: str, staged: dict | None = None, now: datetime |
     (site / ".nojekyll").write_text("")
     packs = published_packs(staged)
     items = []
-    if packs:
-        before = len(packs[-2]["cards"]) if len(packs) > 1 else 0
-        items.append(write_pack(site, base_url, packs[-1], cfg, previous=False, leftover_from=before))
-    if len(packs) > 1:
-        cur, old = len(packs[-1]["cards"]), len(packs[-2]["cards"])
-        if old < cur:
-            # Installing it over the current pack would leave the current pack's higher
-            # slots in /.sleep/ (bundles only add and replace files), mixing two packs.
-            print(f"note: previous pack {packs[-2]['pack_id']} has {old} cards, fewer than the "
-                  f"current {cur}; it isn't offered as a rollback")
-        elif prev := write_pack(site, base_url, packs[-2], cfg, previous=True):
-            items.append(prev)
+    shown_packs = packs[-CATALOG_PACKS:][::-1]  # newest first
+    if shown_packs:
+        cur = len(shown_packs[0]["cards"])
+        leftover = max((len(p["cards"]) for p in shown_packs[1:]), default=0)
+        items.append(write_pack(site, base_url, shown_packs[0], cfg, previous=False, leftover_from=leftover))
+        for p in shown_packs[1:]:
+            if len(p["cards"]) < cur:
+                # Installing it over the current pack would leave the current pack's higher
+                # slots in /.sleep/ (bundles only add and replace files), mixing two packs.
+                print(f"note: pack {p['pack_id']} has {len(p['cards'])} cards, fewer than the "
+                      f"current {cur}; it isn't offered as a rollback")
+            elif prev := write_pack(site, base_url, p, cfg, previous=True):
+                items.append(prev)
     (site / "catalog.json").write_text(json.dumps({"items": items}, separators=(",", ":"), ensure_ascii=False))
     current = packs[-1] if packs else None
     draft = P.read_json(P.STATE / "draft.json", None)
