@@ -1,0 +1,338 @@
+{
+ "pack_id": "2027-01-03",
+ "revision": 1,
+ "start": "2027-01-03",
+ "end": "2027-01-09",
+ "theme": null,
+ "forced": null,
+ "force_seen": null,
+ "built": "2026-12-31",
+ "render": {
+  "display": "light",
+  "bit_depth": 2,
+  "captions": true,
+  "wide_layout": "rotate",
+  "wide_rotation": "ccw",
+  "etymology": true
+ },
+ "config_hash": "0cb5da98e7cdadd4",
+ "renderer_version": "1.1",
+ "source_commit": "3a9050d3ce24ab050584d3c4a3e97813cb6b3f57",
+ "cards": [
+  {
+   "slot": 1,
+   "type": "art",
+   "id": "artic-57191"
+  },
+  {
+   "slot": 2,
+   "type": "quote",
+   "id": "q-blake-6"
+  },
+  {
+   "slot": 3,
+   "type": "history",
+   "id": "01-07-1834-johann-philipp-reis"
+  },
+  {
+   "slot": 4,
+   "type": "word",
+   "id": "doldrums"
+  },
+  {
+   "slot": 5,
+   "type": "quote",
+   "id": "q-ruskin-10"
+  },
+  {
+   "slot": 6,
+   "type": "history",
+   "id": "01-03-1749-berlingske"
+  },
+  {
+   "slot": 7,
+   "type": "art",
+   "id": "nga-154323"
+  },
+  {
+   "slot": 8,
+   "type": "art",
+   "id": "artic-73912"
+  },
+  {
+   "slot": 9,
+   "type": "history",
+   "id": "01-04-1839-carl-humann"
+  },
+  {
+   "slot": 10,
+   "type": "art",
+   "id": "nga-60865"
+  },
+  {
+   "slot": 11,
+   "type": "quote",
+   "id": "q-goethe-4"
+  },
+  {
+   "slot": 12,
+   "type": "art",
+   "id": "artic-154371"
+  },
+  {
+   "slot": 13,
+   "type": "quote",
+   "id": "q-verne-3"
+  },
+  {
+   "slot": 14,
+   "type": "art",
+   "id": "nga-32479"
+  },
+  {
+   "slot": 15,
+   "type": "art",
+   "id": "cleveland-152490"
+  },
+  {
+   "slot": 16,
+   "type": "art",
+   "id": "cleveland-121589"
+  },
+  {
+   "slot": 17,
+   "type": "quote",
+   "id": "q-thoreau-26"
+  },
+  {
+   "slot": 18,
+   "type": "art",
+   "id": "cleveland-165171"
+  },
+  {
+   "slot": 19,
+   "type": "art",
+   "id": "artic-43145"
+  },
+  {
+   "slot": 20,
+   "type": "art",
+   "id": "cleveland-452194"
+  },
+  {
+   "slot": 21,
+   "type": "word",
+   "id": "bibelot"
+  },
+  {
+   "slot": 22,
+   "type": "history",
+   "id": "01-05-1886-markus-reiner"
+  },
+  {
+   "slot": 23,
+   "type": "art",
+   "id": "artic-46092"
+  },
+  {
+   "slot": 24,
+   "type": "art",
+   "id": "artic-23506"
+  },
+  {
+   "slot": 25,
+   "type": "art",
+   "id": "cleveland-163010"
+  },
+  {
+   "slot": 26,
+   "type": "art",
+   "id": "cleveland-108758"
+  },
+  {
+   "slot": 27,
+   "type": "quote",
+   "id": "q-tennyson-1"
+  },
+  {
+   "slot": 28,
+   "type": "art",
+   "id": "cleveland-679352"
+  },
+  {
+   "slot": 29,
+   "type": "word",
+   "id": "plover"
+  },
+  {
+   "slot": 30,
+   "type": "art",
+   "id": "cleveland-114521"
+  },
+  {
+   "slot": 31,
+   "type": "art",
+   "id": "nga-47597"
+  },
+  {
+   "slot": 32,
+   "type": "art",
+   "id": "artic-18743"
+  },
+  {
+   "slot": 33,
+   "type": "word",
+   "id": "lantern"
+  },
+  {
+   "slot": 34,
+   "type": "art",
+   "id": "artic-53213"
+  },
+  {
+   "slot": 35,
+   "type": "art",
+   "id": "cleveland-104084"
+  },
+  {
+   "slot": 36,
+   "type": "quote",
+   "id": "q-eliot-9"
+  },
+  {
+   "slot": 37,
+   "type": "quote",
+   "id": "q-muir-17"
+  },
+  {
+   "slot": 38,
+   "type": "art",
+   "id": "cleveland-441006"
+  },
+  {
+   "slot": 39,
+   "type": "word",
+   "id": "kindred"
+  },
+  {
+   "slot": 40,
+   "type": "art",
+   "id": "cleveland-101062"
+  },
+  {
+   "slot": 41,
+   "type": "art",
+   "id": "cleveland-108402"
+  },
+  {
+   "slot": 42,
+   "type": "history",
+   "id": "01-06-1912-alfred-wegener"
+  },
+  {
+   "slot": 43,
+   "type": "art",
+   "id": "cleveland-153668"
+  },
+  {
+   "slot": 44,
+   "type": "art",
+   "id": "cleveland-138830"
+  },
+  {
+   "slot": 45,
+   "type": "history",
+   "id": "01-09-1992-aleksander-wolszczan"
+  },
+  {
+   "slot": 46,
+   "type": "history",
+   "id": "01-08-1923-joseph-weizenbaum"
+  },
+  {
+   "slot": 47,
+   "type": "art",
+   "id": "cleveland-118414"
+  },
+  {
+   "slot": 48,
+   "type": "art",
+   "id": "gutenberg-38382-i298"
+  },
+  {
+   "slot": 49,
+   "type": "quote",
+   "id": "q-browne-3"
+  },
+  {
+   "slot": 50,
+   "type": "quote",
+   "id": "q-lear-1"
+  },
+  {
+   "slot": 51,
+   "type": "art",
+   "id": "gutenberg-23579-img069"
+  },
+  {
+   "slot": 52,
+   "type": "art",
+   "id": "cleveland-132502"
+  },
+  {
+   "slot": 53,
+   "type": "word",
+   "id": "shingle"
+  },
+  {
+   "slot": 54,
+   "type": "art",
+   "id": "cleveland-118188"
+  },
+  {
+   "slot": 55,
+   "type": "quote",
+   "id": "q-muir-12"
+  },
+  {
+   "slot": 56,
+   "type": "calendar",
+   "id": "week-2027-01-03"
+  },
+  {
+   "slot": 57,
+   "type": "quote",
+   "id": "q-holmes-3"
+  },
+  {
+   "slot": 58,
+   "type": "quote",
+   "id": "q-okakura-9"
+  },
+  {
+   "slot": 59,
+   "type": "art",
+   "id": "cleveland-139693"
+  },
+  {
+   "slot": 60,
+   "type": "art",
+   "id": "artic-26019"
+  },
+  {
+   "slot": 61,
+   "type": "word",
+   "id": "vim"
+  },
+  {
+   "slot": 62,
+   "type": "quote",
+   "id": "q-sterne-1"
+  },
+  {
+   "slot": 63,
+   "type": "art",
+   "id": "artic-495"
+  }
+ ]
+}
